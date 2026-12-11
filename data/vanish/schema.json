@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mha/vanish_scene/v1",
+  "title": "Adegan hilangnya kapal (JSON)",
+  "description": "Satu adegan = 4 tahap tetap: seen (kapal terlihat), danger (tanda bahaya), vanish (hilang), aftermath (sisa: buih, '?', teks penutup). Tiap tahap memilih varian dari data/vanish/library.json atau 'auto' (dipilih dari facts + seed). Waktu dikunci ke kata narasi lewat cues.",
+  "type": "object",
+  "required": ["format", "beats"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": "MHA_VANISH_V1"},
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "label": {"type": "string"},
+    "seed": {"type": ["integer", "string"], "description": "Sama seed = sama hasil. Kosong = dari id scene."},
+    "ship": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["auto", "steam", "sail"]},
+        "position": {"$ref": "#/$defs/point"},
+        "width": {"type": "number", "minimum": 0.2, "maximum": 1.4}
+      }
+    },
+    "facts": {
+      "type": "object", "additionalProperties": false,
+      "description": "Fakta cerita untuk memilih varian 'auto'. 'auto' = dibaca dari narasi.",
+      "properties": {
+        "weather": {"enum": ["auto", "calm", "fog", "storm"]},
+        "radio": {"type": ["boolean", "string"], "description": "true bila ada pesan radio terakhir; 'auto' = dari narasi"}
+      }
+    },
+    "cues": {
+      "type": "object", "additionalProperties": false,
+      "description": "Kata di narasi scene yang mengunci waktu. ratio = cadangan bila kata tidak ada (0..1 dari durasi scene).",
+      "properties": {
+        "danger": {"$ref": "#/$defs/cue"},
+        "vanish": {"$ref": "#/$defs/cue"},
+        "text": {"$ref": "#/$defs/cue"}
+      }
+    },
+    "hold": {"type": "number", "minimum": 0.3, "maximum": 1.5, "description": "Jeda diam (detik) tepat sebelum hilang: kapal berhenti maju, kamera berhenti."},
+    "beats": {
+      "type": "object", "additionalProperties": false,
+      "required": ["seen", "danger", "vanish", "aftermath"],
+      "properties": {
+        "seen": {"$ref": "#/$defs/beat"},
+        "danger": {"$ref": "#/$defs/beat"},
+        "vanish": {"$ref": "#/$defs/beat"},
+        "aftermath": {"$ref": "#/$defs/beat"}
+      }
+    },
+    "camera": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "push": {"type": "number", "minimum": 1.0, "maximum": 1.15, "description": "zoom akhir dorongan kamera (berhenti di hold.start lalu diam)"},
+        "start": {"type": "number", "minimum": 0.9, "maximum": 1.2}
+      }
+    },
+    "text": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "closing": {"type": "string", "maxLength": 60},
+        "question": {"type": "boolean"},
+        "label": {"type": "string", "maxLength": 40}
+      }
+    },
+    "ambience": {"type": "array", "maxItems": 2, "items": {"type": "string"}}
+  },
+  "$defs": {
+    "point": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}},
+    "cue": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "word": {"type": "string", "description": "kata/frasa yang benar-benar diucapkan di scene ini"},
+        "ratio": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+        "offset": {"type": "number", "minimum": -1.0, "maximum": 1.0, "description": "geser detik dari awal kata"}
+      }
+    },
+    "beat": {
+      "type": "object", "additionalProperties": false, "required": ["variant"],
+      "properties": {
+        "variant": {"type": "string", "pattern": "^[a-z0-9_]+$", "description": "id varian di library atau 'auto'"},
+        "params": {"type": "object", "additionalProperties": {"type": "number"}},
+        "duration": {"type": "number", "minimum": 0.8, "maximum": 4.0, "description": "hanya untuk vanish: lama tahap hilang"}
+      }
+    },
+    "time": {"type": "string", "pattern": "^(?:(?:scene|seen|danger|hold|vanish|aftermath)\\.(?:start|end)|cue:[a-z_]+)(?:\\s*[+-]\\s*(?:\\d+(?:\\.\\d+)?|\\$[a-z_]+)%?)?$"},
+    "num_or_param": {"type": ["number", "string"], "pattern": "^\\$[a-z_]+$"},
+    "when": {"type": "object", "additionalProperties": false,
+             "properties": {"weather": {"type": "array", "items": {"enum": ["calm", "fog", "storm"]}},
+                            "kind": {"type": "array", "items": {"enum": ["steam", "sail"]}},
+                            "radio": {"type": "array", "items": {"type": "boolean"}}}},
+    "key": {
+      "type": "object", "additionalProperties": false, "required": ["prop", "at", "until"],
+      "properties": {
+        "prop": {"enum": ["position", "scale", "rotation", "opacity", "blur", "offset", "reveal", "zoom", "center"]},
+        "to": {}, "by": {"$ref": "#/$defs/point_or_param"}, "mul": {"$ref": "#/$defs/num_or_param"},
+        "at": {"$ref": "#/$defs/time"}, "until": {"$ref": "#/$defs/time"},
+        "ease": {"enum": ["linear", "easeInOutSine", "easeInOutCubic", "easeOutCubic", "easeInCubic", "easeOutQuint", "easeInOutQuad", "gentleSpring", "smoothDamped"]}
+      }
+    },
+    "point_or_param": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": ["number", "string"]}},
+    "motion": {
+      "type": "object", "required": ["type"],
+      "properties": {
+        "type": {"enum": ["oscillate", "noise", "drift", "flicker", "spin_settle", "flash"]},
+        "at": {"$ref": "#/$defs/time"},
+        "times": {"type": "array", "items": {"$ref": "#/$defs/time"}}
+      }
+    },
+    "track": {
+      "type": "object", "additionalProperties": false, "required": ["target"],
+      "properties": {
+        "target": {"type": "string"},
+        "each": {"type": "object", "additionalProperties": false,
+                 "properties": {"stagger": {"$ref": "#/$defs/num_or_param"}, "order": {"enum": ["index", "reverse", "seeded"]}}},
+        "keys": {"type": "array", "items": {"$ref": "#/$defs/key"}},
+        "motions": {"type": "array", "items": {"$ref": "#/$defs/motion"}}
+      }
+    },
+    "sfx": {
+      "type": "object", "additionalProperties": false, "required": ["sound", "at"],
+      "properties": {"sound": {"type": "string"}, "at": {"$ref": "#/$defs/time"}, "volume": {"type": "number", "minimum": 0.0, "maximum": 0.6},
+                     "role": {"enum": ["primary", "secondary"]}, "when": {"$ref": "#/$defs/when"}}
+    },
+    "variant": {
+      "type": "object", "additionalProperties": false, "required": ["label", "tracks"],
+      "properties": {
+        "label": {"type": "string"},
+        "when": {"$ref": "#/$defs/when"},
+        "weight": {"type": "number", "minimum": 0.0},
+        "duration": {"type": "number", "minimum": 0.8, "maximum": 4.0},
+        "params": {"type": "object", "additionalProperties": {"type": "number"}},
+        "jitter": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0.0}},
+        "tracks": {"type": "array", "items": {"$ref": "#/$defs/track"}},
+        "sfx": {"type": "array", "items": {"$ref": "#/$defs/sfx"}}
+      }
+    },
+    "library": {
+      "type": "object", "required": ["version", "ships", "extras", "beats"],
+      "properties": {
+        "version": {"const": 1},
+        "beats": {"type": "object", "additionalProperties": false, "required": ["seen", "danger", "vanish", "aftermath"],
+                  "properties": {"seen": {"$ref": "#/$defs/variants"}, "danger": {"$ref": "#/$defs/variants"},
+                                 "vanish": {"$ref": "#/$defs/variants"}, "aftermath": {"$ref": "#/$defs/variants"}}}
+      }
+    },
+    "variants": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/variant"}}
+  }
+}

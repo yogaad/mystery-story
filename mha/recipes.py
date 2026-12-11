@@ -137,6 +137,14 @@ RECIPES = {
         "label": "Penutup: malam, kapal (siluet simbolis) berlayar menjauh ke cakrawala, mengecil dan hilang di kabut; teks penutup + tanda tanya besar",
         "use_when": "scene terakhir (pertanyaan) cerita kapal yang hilang / tak pernah tiba",
         "params": {"text": "teks penutup, mis. Setelah Barbados", "kind": "steam (kapal uap/baja) | sail (kapal layar)", "cue": "kata saat teks muncul"}},
+    "vanish_json": {
+        "label": "Kapal hilang dari JSON (data/vanish): 4 tahap terlihat > tanda bahaya > hilang > sisa, varian dipilih dari fakta cerita "
+                 "(kabut menelan, lampu padam satu per satu, ombak badai, mengecil ke cakrawala), dikunci ke kata narasi; teks penutup + tanda tanya",
+        "use_when": "scene kapal hilang / tak pernah tiba (biasanya pertanyaan penutup cerita laut)",
+        "params": {"spec": "auto | fog_swallow | lights_out | storm_wave (pilot di data/vanish/pilots) atau JSON MHA_VANISH_V1",
+                   "text": "teks penutup", "kind": "steam | sail", "weather": "calm | fog | storm", "radio": "true | false",
+                   "cue": "kata saat teks muncul", "cue_vanish": "kata saat kapal mulai hilang, mis. lenyap",
+                   "cue_danger": "kata tanda bahaya, mis. badai", "seed": "angka/teks agar pilihan varian tetap sama"}},
 }
 
 
@@ -1583,9 +1591,16 @@ def pre_silhouettes(pre, pr):
                            "note": "simbolis; tidak menggambarkan mereka lenyap, tenggelam, atau naik perahu"})
 
 
+def r_vanish_json(sc, pr, ch):
+    """Ship vanish built from data/vanish JSON (see mha/vanish.py); the spec param is a pilot id or a JSON object/string."""
+    from . import vanish
+    vanish.build(sc, vanish.load_spec(pr.get("spec") or "auto"), pr, ch)
+
+
 BUILD = {"title_fog": r_title_fog, "route_map": r_route_map_any, "hold_lantern": r_hold_lantern, "deck_discovery": r_deck_discovery,
          "myth_newspaper": r_myth_newspaper, "log_page": r_log_page, "silhouettes_to_empty": r_silhouettes_to_empty,
          "myth_map": r_myth_map, "crowd_count": r_crowd_count, "cargo_hold": r_cargo_hold, "vanish_horizon": r_vanish_horizon,
+         "vanish_json": r_vanish_json,
          "lost_map": r_lost_map, "war_theory": r_war_theory, "theory_map": r_theory_map, "place_map": r_place_map,
          "ai_scene": r_ai_scene}
 PRE = {"deck_discovery": pre_deck_steps, "silhouettes_to_empty": pre_silhouettes}

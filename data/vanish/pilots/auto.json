@@ -1,0 +1,45 @@
+{
+  "format": "MHA_VANISH_V1",
+  "id": "auto",
+  "label": "Otomatis dari fakta cerita",
+  "ship": {
+    "kind": "auto"
+  },
+  "facts": {
+    "weather": "auto",
+    "radio": "auto"
+  },
+  "cues": {
+    "danger": {
+      "ratio": 0.2
+    },
+    "vanish": {
+      "ratio": 0.45
+    },
+    "text": {
+      "ratio": 0.7
+    }
+  },
+  "hold": 0.45,
+  "beats": {
+    "seen": {
+      "variant": "auto"
+    },
+    "danger": {
+      "variant": "auto"
+    },
+    "vanish": {
+      "variant": "auto"
+    },
+    "aftermath": {
+      "variant": "auto"
+    }
+  },
+  "camera": {
+    "push": 1.06
+  },
+  "text": {
+    "question": true,
+    "label": "Ilustrasi simbolis"
+  }
+}

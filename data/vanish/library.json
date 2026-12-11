@@ -1,0 +1,1382 @@
+{
+  "version": 1,
+  "about": "Pustaka varian adegan hilangnya kapal. Satu adegan = 4 tahap tetap (seen, danger, vanish, aftermath); tiap tahap memilih satu varian di sini. Semua posisi ditulis seolah kapal bergerak ke KANAN; untuk kapal yang menghadap kiri (heading -1) x dicerminkan otomatis (x -> 1 - x, dx -> -dx, rotasi dibalik). Waktu memakai ekspresi anchor: '<anchor>.<start|end>[+|-]<angka>[%]' atau 'cue:<nama>[+|-]<angka>'. Anchor: scene, seen, danger, hold, vanish, aftermath. Persen = persen durasi tahap itu. Nilai '$nama' diambil dari params varian (bisa ditimpa oleh adegan).",
+  "ships": {
+    "steam": {
+      "label": "Kapal uap / baja (siluet)",
+      "heading": -1,
+      "position": [
+        0.44,
+        0.6
+      ],
+      "width": 0.8,
+      "motions": [
+        {
+          "type": "oscillate",
+          "preset": "ship_bob",
+          "ramp": 0.4,
+          "channels": [
+            {
+              "prop": "y",
+              "amp": 0.0025,
+              "period": 3.3,
+              "phase": 0.0,
+              "lag": 0.0
+            }
+          ]
+        },
+        {
+          "type": "oscillate",
+          "preset": "ship_roll",
+          "ramp": 0.4,
+          "channels": [
+            {
+              "prop": "rotation",
+              "amp": 0.8,
+              "period": 4.1,
+              "phase": 0.3,
+              "lag": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    "sail": {
+      "label": "Kapal layar (siluet)",
+      "heading": 1,
+      "position": [
+        0.42,
+        0.648
+      ],
+      "width": 0.8,
+      "motions": [
+        {
+          "type": "oscillate",
+          "preset": "ship_bob",
+          "ramp": 0.4,
+          "channels": [
+            {
+              "prop": "y",
+              "amp": 0.003,
+              "period": 3.6,
+              "phase": 0.0,
+              "lag": 0.0
+            }
+          ]
+        },
+        {
+          "type": "oscillate",
+          "preset": "ship_roll",
+          "ramp": 0.4,
+          "channels": [
+            {
+              "prop": "rotation",
+              "amp": 1.1,
+              "period": 4.4,
+              "phase": 0.3,
+              "lag": 0.15
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part_order": [
+    "smoke",
+    "rigging",
+    "hull",
+    "lights",
+    "wake"
+  ],
+  "cue_words": {
+    "vanish": [
+      "lenyap",
+      "menghilang",
+      "hilang",
+      "tanpa jejak",
+      "tak pernah",
+      "tidak pernah"
+    ],
+    "danger": [
+      "badai",
+      "kabut",
+      "gelap",
+      "pesan",
+      "radio",
+      "terakhir",
+      "sinyal"
+    ]
+  },
+  "kit": {
+    "id": "sea_night_ship",
+    "drop": [
+      "ship_hull",
+      "ship_rigging",
+      "rope",
+      "rail"
+    ]
+  },
+  "extras": {
+    "fog_wall": {
+      "label": "Dinding kabut tebal",
+      "asset": "@fog_bank",
+      "role": "atmosphere",
+      "place": "front_of_ship",
+      "position": [
+        1.3,
+        0.585
+      ],
+      "width": 2.2,
+      "depth": 0.5,
+      "opacity": 0.0,
+      "motions": [
+        {
+          "type": "oscillate",
+          "preset": "fog_wall_breath",
+          "ramp": 1.0,
+          "channels": [
+            {
+              "prop": "y",
+              "amp": 0.004,
+              "period": 5.3,
+              "phase": 0.0,
+              "lag": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    "rain": {
+      "label": "Hujan badai",
+      "asset": "placeholder/rain_streaks.png",
+      "role": "atmosphere",
+      "place": "front",
+      "position": [
+        0.5,
+        0.5
+      ],
+      "width": 1.25,
+      "depth": 0.95,
+      "opacity": 0.0,
+      "tile": true,
+      "blend": "screen",
+      "motions": [
+        {
+          "type": "drift",
+          "preset": "rain_wind",
+          "ramp": 0,
+          "channels": [
+            {
+              "prop": "offset_x",
+              "velocity": 0.22
+            }
+          ]
+        },
+        {
+          "type": "oscillate",
+          "preset": "rain_fall",
+          "ramp": 0,
+          "channels": [
+            {
+              "prop": "y",
+              "amp": 0.012,
+              "period": 0.33,
+              "phase": 0.0,
+              "lag": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    "wave_big": {
+      "label": "Ombak besar",
+      "asset": "@wave_crest",
+      "role": "midground",
+      "place": "front_of_ship",
+      "position": [
+        0.5,
+        0.86
+      ],
+      "width": 1.7,
+      "anchor": [
+        0.5,
+        0.0
+      ],
+      "depth": 0.62,
+      "opacity": 0.0,
+      "tile": false,
+      "motions": [
+        {
+          "type": "drift",
+          "preset": "wave_big_roll",
+          "ramp": 0,
+          "channels": [
+            {
+              "prop": "offset_x",
+              "velocity": 0.03
+            }
+          ]
+        }
+      ]
+    },
+    "flash": {
+      "label": "Kilat",
+      "asset": "placeholder/moon_glow.png",
+      "role": "light",
+      "place": "front",
+      "position": [
+        0.62,
+        0.3
+      ],
+      "width": 2.4,
+      "depth": 0.05,
+      "opacity": 0.0,
+      "blend": "screen"
+    },
+    "night_dim": {
+      "label": "Malam makin gelap",
+      "asset": "@night_dim",
+      "role": "light",
+      "place": "front",
+      "position": [
+        0.5,
+        0.5
+      ],
+      "width": 1.4,
+      "depth": 0.0,
+      "opacity": 0.0
+    }
+  },
+  "beats": {
+    "seen": {
+      "sail_on": {
+        "label": "Kapal berlayar pelan, lalu berhenti maju sesaat sebelum hilang",
+        "params": {
+          "advance": 0.035
+        },
+        "jitter": {
+          "advance": 0.01
+        },
+        "tracks": [
+          {
+            "target": "ship",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  "$advance",
+                  -0.006
+                ],
+                "at": "seen.start+0.2",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ]
+      },
+      "drift_still": {
+        "label": "Kapal nyaris diam, hanya terayun ombak; kamera yang bergerak",
+        "params": {
+          "advance": 0.012
+        },
+        "tracks": [
+          {
+            "target": "ship",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  "$advance",
+                  0.0
+                ],
+                "at": "seen.start+0.3",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "fog_back",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.62,
+                "at": "seen.start",
+                "until": "seen.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "danger": {
+      "fog_rolls_in": {
+        "label": "Kabut tebal datang dari depan haluan, kabut depan dan belakang bergerak beda kecepatan",
+        "when": {
+          "weather": [
+            "fog",
+            "calm"
+          ]
+        },
+        "weight": 2,
+        "tracks": [
+          {
+            "target": "fog_wall",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.7,
+                "at": "danger.start",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              },
+              {
+                "prop": "position",
+                "to": [
+                  0.86,
+                  0.585
+                ],
+                "at": "danger.start",
+                "until": "hold.start",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "fog_back",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.8,
+                "at": "danger.start+0.2",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ],
+            "motions": [
+              {
+                "type": "drift",
+                "preset": "fog_back_slow",
+                "at": "danger.start",
+                "channels": [
+                  {
+                    "prop": "offset_x",
+                    "velocity": 0.006
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "target": "fog_front",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.6,
+                "at": "danger.start+0.35",
+                "until": "hold.end",
+                "ease": "easeInOutSine"
+              }
+            ],
+            "motions": [
+              {
+                "type": "drift",
+                "preset": "fog_front_fast",
+                "at": "danger.start",
+                "channels": [
+                  {
+                    "prop": "offset_x",
+                    "velocity": 0.018
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "target": "moon_glow",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.55,
+                "at": "danger.start",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "low_drone_sea",
+            "at": "danger.start+0.2",
+            "volume": 0.25,
+            "role": "secondary"
+          }
+        ]
+      },
+      "lights_flicker": {
+        "label": "Lampu kapal mulai berkedip, bulan meredup; ada desis radio bila ada pesan terakhir",
+        "weight": 2,
+        "params": {
+          "flicker": 0.35
+        },
+        "tracks": [
+          {
+            "target": "lights",
+            "each": {
+              "stagger": 0.18,
+              "order": "seeded"
+            },
+            "motions": [
+              {
+                "type": "flicker",
+                "preset": "ship_light_flicker",
+                "at": "danger.start+0.2",
+                "amount": "$flicker",
+                "speed": 5.0
+              }
+            ]
+          },
+          {
+            "target": "moon_glow",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.5,
+                "at": "danger.start",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "moon_reflection",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.45,
+                "at": "danger.start+0.25",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "radio_static",
+            "at": "danger.start+0.15",
+            "volume": 0.28,
+            "role": "secondary",
+            "when": {
+              "radio": [
+                true
+              ]
+            }
+          },
+          {
+            "sound": "ship_hull_groan",
+            "at": "danger.start+0.3",
+            "volume": 0.3,
+            "role": "secondary",
+            "when": {
+              "radio": [
+                false
+              ]
+            }
+          }
+        ]
+      },
+      "storm_builds": {
+        "label": "Hujan turun, langit menggelap, kilat jauh, kapal mulai oleng",
+        "when": {
+          "weather": [
+            "storm"
+          ]
+        },
+        "weight": 3,
+        "tracks": [
+          {
+            "target": "rain",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.5,
+                "at": "danger.start",
+                "until": "danger.start+60%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "night_dim",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.3,
+                "at": "danger.start",
+                "until": "hold.start",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "waves_front",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  0.0,
+                  -0.012
+                ],
+                "at": "danger.start+0.2",
+                "until": "hold.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "ship",
+            "motions": [
+              {
+                "type": "oscillate",
+                "preset": "storm_roll",
+                "at": "danger.start+0.15",
+                "ramp": 1.0,
+                "channels": [
+                  {
+                    "prop": "rotation",
+                    "amp": 2.4,
+                    "period": 2.6,
+                    "phase": 0.0,
+                    "lag": 0.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "target": "flash",
+            "motions": [
+              {
+                "type": "flash",
+                "preset": "lightning_far",
+                "times": [
+                  "danger.start+0.35"
+                ],
+                "amount": 0.45,
+                "decay": 7.0
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "thunder_distant",
+            "at": "danger.start+0.3",
+            "volume": 0.4,
+            "role": "primary"
+          }
+        ]
+      },
+      "swell_rises": {
+        "label": "Laut tenang berubah: ombak depan naik pelan, kapal mengangguk lebih dalam",
+        "weight": 1,
+        "tracks": [
+          {
+            "target": "waves_front",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  0.0,
+                  -0.01
+                ],
+                "at": "danger.start",
+                "until": "hold.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "ship",
+            "motions": [
+              {
+                "type": "oscillate",
+                "preset": "swell_pitch",
+                "at": "danger.start+0.2",
+                "ramp": 1.2,
+                "channels": [
+                  {
+                    "prop": "rotation",
+                    "amp": 1.4,
+                    "period": 3.2,
+                    "phase": 0.0,
+                    "lag": 0.0
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "ship_hull_groan",
+            "at": "danger.start+0.4",
+            "volume": 0.3,
+            "role": "secondary"
+          }
+        ]
+      }
+    },
+    "vanish": {
+      "fog_swallow": {
+        "label": "Kapal masuk ke kabut: lampu padam dulu, tiang dan asap memudar, lambung terakhir dan kabur",
+        "when": {
+          "weather": [
+            "fog",
+            "calm"
+          ]
+        },
+        "weight": 2,
+        "duration": 2.4,
+        "params": {
+          "light_gap": 0.16
+        },
+        "jitter": {
+          "light_gap": 0.05
+        },
+        "tracks": [
+          {
+            "target": "fog_wall",
+            "keys": [
+              {
+                "prop": "position",
+                "to": [
+                  0.5,
+                  0.585
+                ],
+                "at": "vanish.start",
+                "until": "vanish.start+70%",
+                "ease": "easeInOutSine"
+              },
+              {
+                "prop": "opacity",
+                "to": 0.95,
+                "at": "vanish.start",
+                "until": "vanish.start+55%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "ship",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  0.03,
+                  -0.004
+                ],
+                "at": "vanish.start",
+                "until": "vanish.end",
+                "ease": "easeInOutQuad"
+              },
+              {
+                "prop": "scale",
+                "mul": 0.93,
+                "at": "vanish.start",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "lights",
+            "each": {
+              "stagger": "$light_gap",
+              "order": "seeded"
+            },
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.05",
+                "until": "vanish.start+0.45",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "smoke",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start",
+                "until": "vanish.start+45%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "rigging",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.3",
+                "until": "vanish.start+70%",
+                "ease": "easeInCubic"
+              },
+              {
+                "prop": "blur",
+                "to": 5.0,
+                "at": "vanish.start+0.2",
+                "until": "vanish.start+70%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "hull",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.6",
+                "until": "vanish.end",
+                "ease": "easeInCubic"
+              },
+              {
+                "prop": "blur",
+                "to": 7.0,
+                "at": "vanish.start+0.4",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.5,
+                "at": "vanish.start+0.4",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "ship_bell_distant",
+            "at": "vanish.start+0.25",
+            "volume": 0.3,
+            "role": "primary"
+          }
+        ]
+      },
+      "lights_out": {
+        "label": "Lampu kapal padam satu per satu, bulan tertutup awan, kapal larut ke gelap",
+        "weight": 2,
+        "duration": 2.6,
+        "params": {
+          "light_gap": 0.42
+        },
+        "jitter": {
+          "light_gap": 0.08
+        },
+        "tracks": [
+          {
+            "target": "lights",
+            "each": {
+              "stagger": "$light_gap",
+              "order": "seeded"
+            },
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start",
+                "until": "vanish.start+0.12",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "moon",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.35,
+                "at": "vanish.start+0.3",
+                "until": "vanish.start+75%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "moon_glow",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.12,
+                "at": "vanish.start+0.2",
+                "until": "vanish.start+75%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "moon_reflection",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.08,
+                "at": "vanish.start+0.3",
+                "until": "vanish.start+80%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "night_dim",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.42,
+                "at": "vanish.start+0.2",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "smoke",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.3",
+                "until": "vanish.start+60%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "rigging",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+45%",
+                "until": "vanish.end-0.2",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "hull",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+55%",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.4,
+                "at": "vanish.start+50%",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "radio_signal_lost",
+            "at": "vanish.start",
+            "volume": 0.4,
+            "role": "primary",
+            "when": {
+              "radio": [
+                true
+              ]
+            }
+          },
+          {
+            "sound": "clock_stop",
+            "at": "vanish.start",
+            "volume": 0.35,
+            "role": "primary",
+            "when": {
+              "radio": [
+                false
+              ]
+            }
+          }
+        ]
+      },
+      "storm_wave": {
+        "label": "Ombak besar naik menutup kapal saat kilat; kapal miring dan turun, lalu laut kosong",
+        "when": {
+          "weather": [
+            "storm"
+          ]
+        },
+        "weight": 3,
+        "duration": 2.0,
+        "params": {
+          "tilt": 9.0,
+          "light_gap": 0.1
+        },
+        "jitter": {
+          "tilt": 2.5
+        },
+        "tracks": [
+          {
+            "target": "flash",
+            "motions": [
+              {
+                "type": "flash",
+                "preset": "lightning_close",
+                "times": [
+                  "vanish.start-0.05",
+                  "vanish.start+0.22"
+                ],
+                "amount": 0.75,
+                "decay": 6.0
+              }
+            ]
+          },
+          {
+            "target": "wave_big",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 1.0,
+                "at": "vanish.start",
+                "until": "vanish.start+0.25",
+                "ease": "easeOutCubic"
+              },
+              {
+                "prop": "position",
+                "to": [
+                  0.5,
+                  0.53
+                ],
+                "at": "vanish.start",
+                "until": "vanish.start+55%",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "ship",
+            "keys": [
+              {
+                "prop": "rotation",
+                "to": "$tilt",
+                "at": "vanish.start",
+                "until": "vanish.start+50%",
+                "ease": "easeOutCubic"
+              },
+              {
+                "prop": "position",
+                "by": [
+                  0.012,
+                  0.04
+                ],
+                "at": "vanish.start+0.2",
+                "until": "vanish.end",
+                "ease": "easeInCubic"
+              }
+            ]
+          },
+          {
+            "target": "lights",
+            "each": {
+              "stagger": "$light_gap",
+              "order": "index"
+            },
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.05",
+                "until": "vanish.start+0.2",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "smoke",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start",
+                "until": "vanish.start+30%",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "hull",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+30%",
+                "until": "vanish.start+80%",
+                "ease": "easeInCubic"
+              }
+            ]
+          },
+          {
+            "target": "rigging",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+45%",
+                "until": "vanish.end",
+                "ease": "easeInCubic"
+              }
+            ]
+          },
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start",
+                "until": "vanish.start+40%",
+                "ease": "easeOutCubic"
+              }
+            ]
+          },
+          {
+            "target": "camera",
+            "motions": [
+              {
+                "type": "spin_settle",
+                "preset": "wave_hit",
+                "at": "vanish.start+0.1",
+                "amp": 0.7,
+                "decay": 2.4,
+                "freq": 2.1,
+                "prop": "rotation"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "thunder_distant",
+            "at": "vanish.start-0.1",
+            "volume": 0.45,
+            "role": "primary"
+          },
+          {
+            "sound": "impact_low_hit",
+            "at": "vanish.start+0.35",
+            "volume": 0.3,
+            "role": "secondary"
+          }
+        ]
+      },
+      "shrink_horizon": {
+        "label": "Kapal menjauh ke cakrawala dan mengecil; lampu, tiang, lalu lambung hilang bergantian",
+        "weight": 1,
+        "duration": 2.8,
+        "params": {
+          "light_gap": 0.25
+        },
+        "tracks": [
+          {
+            "target": "ship",
+            "keys": [
+              {
+                "prop": "position",
+                "by": [
+                  0.16,
+                  -0.075
+                ],
+                "at": "vanish.start",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              },
+              {
+                "prop": "scale",
+                "mul": 0.42,
+                "at": "vanish.start",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "lights",
+            "each": {
+              "stagger": "$light_gap",
+              "order": "reverse"
+            },
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+0.2",
+                "until": "vanish.start+0.7",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "smoke",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start",
+                "until": "vanish.start+50%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "rigging",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+35%",
+                "until": "vanish.start+85%",
+                "ease": "easeInCubic"
+              }
+            ]
+          },
+          {
+            "target": "hull",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+55%",
+                "until": "vanish.end",
+                "ease": "easeInCubic"
+              }
+            ]
+          },
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "vanish.start+20%",
+                "until": "vanish.start+70%",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "fog_front",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.7,
+                "at": "vanish.start+30%",
+                "until": "vanish.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ],
+        "sfx": [
+          {
+            "sound": "reverse_swell",
+            "at": "vanish.start-0.3",
+            "volume": 0.25,
+            "role": "secondary"
+          }
+        ]
+      }
+    },
+    "aftermath": {
+      "wake_lingers": {
+        "label": "Hanya buih bekas kapal yang tersisa, lalu ikut hilang; laut kosong",
+        "weight": 2,
+        "tracks": [
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "aftermath.start+0.5",
+                "until": "aftermath.start+1.8",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "fog_wall",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.75,
+                "at": "aftermath.start+0.3",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ]
+      },
+      "empty_sea_still": {
+        "label": "Kabut menipis, bulan kembali, laut kosong dan sunyi",
+        "when": {
+          "weather": [
+            "fog",
+            "calm"
+          ]
+        },
+        "weight": 1,
+        "tracks": [
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "aftermath.start",
+                "until": "aftermath.start+0.9",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "fog_wall",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.45,
+                "at": "aftermath.start+0.4",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "moon_glow",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.85,
+                "at": "aftermath.start+0.4",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "moon_reflection",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.7,
+                "at": "aftermath.start+0.6",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          }
+        ]
+      },
+      "storm_passes": {
+        "label": "Ombak besar surut, hujan mereda, laut tetap kosong",
+        "when": {
+          "weather": [
+            "storm"
+          ]
+        },
+        "weight": 3,
+        "tracks": [
+          {
+            "target": "wave_big",
+            "keys": [
+              {
+                "prop": "position",
+                "to": [
+                  0.5,
+                  0.86
+                ],
+                "at": "aftermath.start",
+                "until": "aftermath.start+1.4",
+                "ease": "easeInOutSine"
+              },
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "aftermath.start+0.6",
+                "until": "aftermath.start+1.4",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "rain",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.22,
+                "at": "aftermath.start+0.3",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "night_dim",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.18,
+                "at": "aftermath.start+0.5",
+                "until": "aftermath.end",
+                "ease": "easeInOutSine"
+              }
+            ]
+          },
+          {
+            "target": "wake",
+            "keys": [
+              {
+                "prop": "opacity",
+                "to": 0.0,
+                "at": "aftermath.start",
+                "until": "aftermath.start+0.4",
+                "ease": "easeOutCubic"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
