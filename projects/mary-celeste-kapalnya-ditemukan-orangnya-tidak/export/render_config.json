@@ -1,0 +1,35 @@
+{
+ "project_id": "mary-celeste-kapalnya-ditemukan-orangnya-tidak",
+ "project_file": "projects/mary-celeste-kapalnya-ditemukan-orangnya-tidak/project.json",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 86.15,
+ "frames": 2584,
+ "video": {
+  "codec": "libx264",
+  "crf": 18,
+  "preset": "medium",
+  "pix_fmt": "yuv420p"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "mix": "audio_plan.json"
+ },
+ "output": "projects/mary-celeste-kapalnya-ditemukan-orangnya-tidak/render/mary-celeste-kapalnya-ditemukan-orangnya-tidak-1080x1920.mp4",
+ "preview": {
+  "scale": 0.5,
+  "fps": 15,
+  "scenes": "1-5"
+ },
+ "font": null,
+ "workers": "auto",
+ "commands": {
+  "full": "./render.sh mary-celeste-kapalnya-ditemukan-orangnya-tidak",
+  "preview_5_scenes": "./render.sh mary-celeste-kapalnya-ditemukan-orangnya-tidak --preview",
+  "python": "python -m mha.render projects/mary-celeste-kapalnya-ditemukan-orangnya-tidak/project.json"
+ },
+ "note": "Render dijalankan lokal di Mac. Engine render membaca scene JSON yang sama dengan preview browser."
+}

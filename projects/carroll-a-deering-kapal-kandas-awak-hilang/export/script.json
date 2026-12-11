@@ -1,0 +1,132 @@
+{
+ "title": "Carroll A. Deering — Kapal Kandas, Awak Hilang",
+ "topic": "Carroll A. Deering — Kapal Kandas, Awak Hilang",
+ "template_id": "ship_vanished",
+ "word_count": 135,
+ "estimated_seconds": 54.0,
+ "words_per_second": 2.5,
+ "target_words": [
+  95,
+  165
+ ],
+ "narration_text": "Januari 1921. Seorang petugas penjaga pantai melihat kapal layar bertiang lima kandas di Diamond Shoals. Layarnya masih terbentang. Dua hari sebelumnya, seorang awak Deering melapor kepada kapal suar bahwa jangkar mereka hilang. Kapal meneruskan perjalanan menuju Hampton Roads. Gelombang menghalangi tim penyelamat. Mereka baru bisa naik pada 4 Februari. Begitu sampai di geladak, mereka tidak menemukan awak. Di geladak, tim penyelamat melihat dudukan sekoci kosong. Sekoci kapal tidak ada. Belakangan, muncul cerita populer tentang bajak laut. Petunjuknya berupa surat dalam botol yang ternyata ditulis oleh orang yang mengaku menemukannya. Kapten Ballance dari penjaga pantai menduga awak meninggalkan kapal, lalu kapal sengaja diarahkan ke beting. Penyelidikan tidak memastikan urutan peristiwanya. Bangkainya akhirnya disingkirkan. Kapal sudah ditemukan, tetapi penyelidikan tidak menemukan jejak awaknya. Kapalnya ditemukan. Tapi kapan para awak meninggalkan Deering, dan ke mana mereka pergi setelahnya?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Januari 1921. Seorang petugas penjaga pantai melihat kapal layar bertiang lima kandas di Diamond Shoals. Layarnya masih terbentang.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 18,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Dua hari sebelumnya, seorang awak Deering melapor kepada kapal suar bahwa jangkar mereka hilang. Kapal meneruskan perjalanan menuju Hampton Roads.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 20,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Gelombang menghalangi tim penyelamat. Mereka baru bisa naik pada 4 Februari. Begitu sampai di geladak, mereka tidak menemukan awak.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 19,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Di geladak, tim penyelamat melihat dudukan sekoci kosong. Sekoci kapal tidak ada.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 12,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Belakangan, muncul cerita populer tentang bajak laut. Petunjuknya berupa surat dalam botol yang ternyata ditulis oleh orang yang mengaku menemukannya.",
+   "validity": "myth",
+   "validity_label": "Mitos",
+   "beat": "contradiction",
+   "words": 20,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Kapten Ballance dari penjaga pantai menduga awak meninggalkan kapal, lalu kapal sengaja diarahkan ke beting. Penyelidikan tidak memastikan urutan peristiwanya.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 20,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Bangkainya akhirnya disingkirkan. Kapal sudah ditemukan, tetapi penyelidikan tidak menemukan jejak awaknya.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 12,
+   "sources": [
+    "The Ghost Ship of the Outer Banks"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Kapalnya ditemukan. Tapi kapan para awak meninggalkan Deering, dan ke mana mereka pergi setelahnya?",
+   "validity": "question",
+   "validity_label": "Pertanyaan terbuka",
+   "beat": "open_ending",
+   "words": 14,
+   "sources": []
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Januari 1921. Seorang petugas penjaga pantai melihat kapal layar bertiang lima kandas di Diamond Shoals. Layarnya masih terbentang.",
+   "Dua hari sebelumnya, seorang awak Deering melapor kepada kapal suar bahwa jangkar mereka hilang. Kapal meneruskan perjalanan menuju Hampton Roads.",
+   "Gelombang menghalangi tim penyelamat. Mereka baru bisa naik pada 4 Februari. Begitu sampai di geladak, mereka tidak menemukan awak.",
+   "Di geladak, tim penyelamat melihat dudukan sekoci kosong. Sekoci kapal tidak ada.",
+   "Bangkainya akhirnya disingkirkan. Kapal sudah ditemukan, tetapi penyelidikan tidak menemukan jejak awaknya."
+  ],
+  "myths": [
+   "Belakangan, muncul cerita populer tentang bajak laut. Petunjuknya berupa surat dalam botol yang ternyata ditulis oleh orang yang mengaku menemukannya."
+  ],
+  "theories": [
+   "Kapten Ballance dari penjaga pantai menduga awak meninggalkan kapal, lalu kapal sengaja diarahkan ke beting. Penyelidikan tidak memastikan urutan peristiwanya."
+  ],
+  "interpretations": [],
+  "questions": [
+   "Kapalnya ditemukan. Tapi kapan para awak meninggalkan Deering, dan ke mana mereka pergi setelahnya?"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src_1",
+   "title": "The Ghost Ship of the Outer Banks",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.nps.gov/caha/learn/historyculture/theghostship.htm",
+   "author": "",
+   "note": ""
+  }
+ ]
+}

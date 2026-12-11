@@ -1,0 +1,120 @@
+{
+ "climb_aboard": {
+  "label": "Naik ke dek melewati pagar",
+  "only_for": [
+   "kapal"
+  ],
+  "reason": "Tokoh naik dari perahu/tangga lambung ke dek: tangan bertumpu di pagar, satu lutut naik, lalu turun ke dek.",
+  "default_duration": 1.8,
+  "params": {
+   "rail": [
+    0.32,
+    0.535
+   ],
+   "deck_y": 0.705,
+   "land_x": 0.38,
+   "until": "full",
+   "occluder": "rail_front"
+  },
+  "param_help": {
+   "rail": "[x, y] puncak pagar tempat tangan bertumpu",
+   "deck_y": "garis pijak dek",
+   "land_x": "x kaki pertama mendarat",
+   "until": "full = sampai di dek, hands_on_rail = berhenti dengan tangan di pagar",
+   "occluder": "id layer salinan pagar yang menutupi tubuh selama di balik pagar"
+  }
+ },
+ "walk_steps": {
+  "label": "Berjalan beberapa langkah (kaki terkunci)",
+  "only_for": [],
+  "reason": "Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+  "default_duration": 1.2,
+  "params": {
+   "steps": 2,
+   "to": [
+    0.6,
+    0.705
+   ]
+  },
+  "param_help": {
+   "steps": "jumlah langkah",
+   "to": "[x, y] titik pijak langkah terakhir",
+   "footfalls": "daftar [x, y] titik pijak (menggantikan steps/to)",
+   "lift": "tinggi ayunan kaki (lebar frame)",
+   "swing": "bagian langkah di udara (0..1)",
+   "bob": "naik-turun pinggul",
+   "arm_swing": "ayunan lengan (derajat)"
+  }
+ },
+ "stop_settle": {
+  "label": "Berhenti dan menahan berat",
+  "only_for": [],
+  "reason": "Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+  "default_duration": 0.6,
+  "params": {
+   "weight": 0.6,
+   "overshoot": 0.008
+  },
+  "param_help": {
+   "weight": "0 = berat di kaki belakang, 1 = kaki depan",
+   "notice": "[x, y] benda yang dilirik",
+   "overshoot": "dorongan maju sebelum diam"
+  }
+ },
+ "head_turn": {
+  "label": "Menoleh ke target pandang",
+  "only_for": [],
+  "reason": "Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+  "default_duration": 0.7,
+  "params": {
+   "target": "camera"
+  },
+  "param_help": {
+   "target": "[x, y] atau \"camera\"",
+   "turn": "bagian durasi untuk menoleh (0..1)",
+   "gesture": "{\"arm\": \"R\", \"toward\": [x, y]}"
+  }
+ },
+ "hold_line": {
+  "label": "Menahan tali (figuran)",
+  "only_for": [],
+  "reason": "Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+  "default_duration": 3.0,
+  "params": {
+   "grip": null,
+   "lean": 12.0,
+   "tug": {
+    "period": 1.6,
+    "amp": 3.0
+   },
+   "weight": 0.35
+  },
+  "param_help": {
+   "grip": "[[x, y] tangan dekat, [x, y] tangan jauh] titik di tali",
+   "lean": "derajat condong ke belakang",
+   "tug": "{\"period\": dtk, \"amp\": derajat} sentakan berirama",
+   "weight": "0..1 berat ke kaki belakang"
+  }
+ },
+ "carry_prop": {
+  "label": "Membawa properti di tangan (figuran)",
+  "only_for": [],
+  "reason": "Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+  "default_duration": 3.0,
+  "params": {
+   "arm": "R",
+   "prop": "lantern",
+   "hold": [
+    -12.0,
+    -38.0
+   ],
+   "swing": 1.0
+  },
+  "param_help": {
+   "arm": "\"R\" atau \"L\"",
+   "prop": "id lampiran (layer.attach[].id) yang berayun",
+   "hold": "[derajat lengan atas, derajat lengan bawah]",
+   "swing": "kekuatan ayun (0 = diam)"
+  }
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "duration": 93.55,
+ "fps": 30,
+ "frames": 2806,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 11.4,
+   "duration": 11.4,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Desember 1928.",
+     "start": 0.0,
+     "end": 2.68
+    },
+    {
+     "text": "Kapal layar lima tiang København mengirim pesan",
+     "start": 3.04,
+     "end": 6.42
+    },
+    {
+     "text": "radio terakhirnya dari Atlantik Selatan.",
+     "start": 6.42,
+     "end": 8.8
+    },
+    {
+     "text": "Lalu, sunyi.",
+     "start": 9.1,
+     "end": 10.94
+    }
+   ],
+   "keyframes": 26,
+   "layers": 19
+  },
+  {
+   "id": "sc_02",
+   "start": 11.4,
+   "end": 22.42,
+   "duration": 11.02,
+   "beat": "context",
+   "validity": "fact",
+   "camera": "tilt_up",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 11.4,
+    "end": 11.4
+   },
+   "subtitles": [
+    {
+     "text": "Kisahnya dimulai tahun 1921.",
+     "start": 11.7,
+     "end": 15.06
+    },
+    {
+     "text": "Kapal latih raksasa ini dibangun di Skotlandia",
+     "start": 15.88,
+     "end": 18.88
+    },
+    {
+     "text": "untuk perusahaan Denmark,",
+     "start": 18.88,
+     "end": 20.3
+    },
+    {
+     "text": "East Asiatic Company.",
+     "start": 20.6,
+     "end": 22.04
+    }
+   ],
+   "keyframes": 12,
+   "layers": 13
+  },
+  {
+   "id": "sc_03",
+   "start": 22.42,
+   "end": 31.04,
+   "duration": 8.62,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 22.42,
+    "end": 22.42
+   },
+   "subtitles": [
+    {
+     "text": "Di kapal itu,",
+     "start": 22.72,
+     "end": 23.5
+    },
+    {
+     "text": "kadet muda belajar menjadi pelaut.",
+     "start": 23.96,
+     "end": 25.86
+    },
+    {
+     "text": "Pada pelayaran terakhirnya,",
+     "start": 25.86,
+     "end": 27.9
+    },
+    {
+     "text": "sekitar 75 orang ada di dalamnya.",
+     "start": 28.28,
+     "end": 30.84
+    }
+   ],
+   "keyframes": 76,
+   "layers": 51
+  },
+  {
+   "id": "sc_04",
+   "start": 31.04,
+   "end": 42.82,
+   "duration": 11.78,
+   "beat": "escalation",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "sound_bridge",
+    "render_as": "cut",
+    "start": 31.04,
+    "end": 31.04
+   },
+   "subtitles": [
+    {
+     "text": "Pada 14 Desember 1928,",
+     "start": 31.34,
+     "end": 35.18
+    },
+    {
+     "text": "København berangkat dari Buenos Aires menuju Australia.",
+     "start": 35.88,
+     "end": 39.02
+    },
+    {
+     "text": "Rutenya menyeberangi Atlantik Selatan yang dingin.",
+     "start": 39.74,
+     "end": 42.48
+    }
+   ],
+   "keyframes": 34,
+   "layers": 26
+  },
+  {
+   "id": "sc_05",
+   "start": 42.82,
+   "end": 50.04,
+   "duration": 7.22,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": "overhead_evidence_camera",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 42.82,
+    "end": 42.82
+   },
+   "subtitles": [
+    {
+     "text": "Sekitar sepekan kemudian,",
+     "start": 43.12,
+     "end": 44.58
+    },
+    {
+     "text": "datang pesan radio terakhirnya.",
+     "start": 44.82,
+     "end": 46.68
+    },
+    {
+     "text": "Isinya singkat:",
+     "start": 47.04,
+     "end": 48.08
+    },
+    {
+     "text": "semua baik di kapal.",
+     "start": 48.56,
+     "end": 49.88
+    }
+   ],
+   "keyframes": 13,
+   "layers": 15
+  },
+  {
+   "id": "sc_06",
+   "start": 50.04,
+   "end": 61.01,
+   "duration": 10.97,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "fog_wipe",
+    "render_as": "mask",
+    "start": 50.04,
+    "end": 50.94
+   },
+   "subtitles": [
+    {
+     "text": "Kapal itu tak pernah tiba.",
+     "start": 50.34,
+     "end": 52.62
+    },
+    {
+     "text": "Pada 1929,",
+     "start": 52.62,
+     "end": 55.64
+    },
+    {
+     "text": "kapal pencari menyisir pulau-pulau terpencil,",
+     "start": 56.3,
+     "end": 59.0
+    },
+    {
+     "text": "termasuk Tristan da Cunha.",
+     "start": 59.22,
+     "end": 60.96
+    }
+   ],
+   "keyframes": 21,
+   "layers": 15
+  },
+  {
+   "id": "sc_07",
+   "start": 61.01,
+   "end": 68.3,
+   "duration": 7.29,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": null,
+   "transition_in": {
+    "type": "fog_wipe",
+    "render_as": "mask",
+    "start": 61.01,
+    "end": 61.91
+   },
+   "subtitles": [
+    {
+     "text": "Karena tak ada jejak,",
+     "start": 60.96,
+     "end": 62.72
+    },
+    {
+     "text": "dugaan paling umum muncul:",
+     "start": 62.94,
+     "end": 64.4
+    },
+    {
+     "text": "kapal mungkin menabrak gunung es",
+     "start": 64.4,
+     "end": 66.86
+    },
+    {
+     "text": "dan tenggelam cepat.",
+     "start": 66.86,
+     "end": 68.04
+    }
+   ],
+   "keyframes": 35,
+   "layers": 28
+  },
+  {
+   "id": "sc_08",
+   "start": 68.3,
+   "end": 78.87,
+   "duration": 10.57,
+   "beat": "myth",
+   "validity": "myth",
+   "camera": null,
+   "transition_in": {
+    "type": "paper_texture",
+    "render_as": "mask",
+    "start": 68.3,
+    "end": 69.1
+   },
+   "subtitles": [
+    {
+     "text": "Setelah itu muncul cerita populer: konon,",
+     "start": 68.6,
+     "end": 71.92
+    },
+    {
+     "text": "pelaut melihat kapal hantu lima tiang mengapung",
+     "start": 72.18,
+     "end": 74.98
+    },
+    {
+     "text": "di laut selatan.",
+     "start": 74.98,
+     "end": 75.84
+    },
+    {
+     "text": "Laporan itu tak pernah dikonfirmasi.",
+     "start": 75.84,
+     "end": 78.82
+    }
+   ],
+   "keyframes": 9,
+   "layers": 9
+  },
+  {
+   "id": "sc_09",
+   "start": 78.87,
+   "end": 85.89,
+   "duration": 7.02,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": "extreme_pull_out",
+   "transition_in": {
+    "type": "silence_drop",
+    "render_as": "cut",
+    "start": 78.87,
+    "end": 78.87
+   },
+   "subtitles": [
+    {
+     "text": "Hingga kini,",
+     "start": 78.82,
+     "end": 80.16
+    },
+    {
+     "text": "tak ada bangkai, sekoci,",
+     "start": 80.4,
+     "end": 82.2
+    },
+    {
+     "text": "atau serpihan yang dikonfirmasi berasal dari København.",
+     "start": 82.36,
+     "end": 85.84
+    }
+   ],
+   "keyframes": 11,
+   "layers": 13
+  },
+  {
+   "id": "sc_10",
+   "start": 85.89,
+   "end": 93.55,
+   "duration": 7.66,
+   "beat": "open_ending",
+   "validity": "question",
+   "camera": null,
+   "transition_in": {
+    "type": "silence_drop",
+    "render_as": "cut",
+    "start": 85.89,
+    "end": 85.89
+   },
+   "subtitles": [
+    {
+     "text": "Sekitar 75 orang lenyap tanpa jejak.",
+     "start": 85.84,
+     "end": 89.56
+    },
+    {
+     "text": "Apa yang terjadi setelah pesan",
+     "start": 89.56,
+     "end": 92.08
+    },
+    {
+     "text": "radio terakhir itu?",
+     "start": 92.08,
+     "end": 93.1
+    }
+   ],
+   "keyframes": 89,
+   "layers": 43
+  }
+ ]
+}

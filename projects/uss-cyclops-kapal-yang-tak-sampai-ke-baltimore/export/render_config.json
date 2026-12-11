@@ -1,0 +1,35 @@
+{
+ "project_id": "uss-cyclops-kapal-yang-tak-sampai-ke-baltimore",
+ "project_file": "projects/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore/project.json",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 73.37,
+ "frames": 2201,
+ "video": {
+  "codec": "libx264",
+  "crf": 18,
+  "preset": "medium",
+  "pix_fmt": "yuv420p"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "mix": "audio_plan.json"
+ },
+ "output": "projects/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore/render/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore-1080x1920.mp4",
+ "preview": {
+  "scale": 0.5,
+  "fps": 15,
+  "scenes": "1-5"
+ },
+ "font": null,
+ "workers": "auto",
+ "commands": {
+  "full": "./render.sh uss-cyclops-kapal-yang-tak-sampai-ke-baltimore",
+  "preview_5_scenes": "./render.sh uss-cyclops-kapal-yang-tak-sampai-ke-baltimore --preview",
+  "python": "python -m mha.render projects/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore/project.json"
+ },
+ "note": "Render dijalankan lokal di Mac. Engine render membaca scene JSON yang sama dengan preview browser."
+}

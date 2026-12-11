@@ -1,0 +1,109 @@
+{
+ "tracks": {
+  "drone_cold_sea": {
+   "name": "Drone laut dingin",
+   "filename": "audio/music/drone_cold_sea.wav",
+   "mood": "misteri dingin",
+   "bpm": null,
+   "synth": {
+    "type": "pad",
+    "root": 55,
+    "chord": [
+     1,
+     1.5,
+     2.0
+    ],
+    "lfo": 0.05
+   },
+   "volume_default": 0.28
+  },
+  "pulse_investigation": {
+   "name": "Denyut investigasi",
+   "filename": "audio/music/pulse_investigation.wav",
+   "mood": "investigasi",
+   "bpm": 72,
+   "synth": {
+    "type": "pulse_pad",
+    "root": 65.4,
+    "chord": [
+     1,
+     1.2,
+     1.5
+    ],
+    "bpm": 72
+   },
+   "volume_default": 0.25
+  },
+  "strings_unease": {
+   "name": "Ketegangan halus",
+   "filename": "audio/music/strings_unease.wav",
+   "mood": "tegang",
+   "bpm": null,
+   "synth": {
+    "type": "pad",
+    "root": 61.7,
+    "chord": [
+     1,
+     1.06,
+     1.5,
+     2.12
+    ],
+    "lfo": 0.08
+   },
+   "volume_default": 0.25
+  },
+  "music_box_memory": {
+   "name": "Kotak musik kenangan (mitos)",
+   "filename": "audio/music/music_box_memory.wav",
+   "mood": "kenangan, mitos",
+   "bpm": 60,
+   "synth": {
+    "type": "plucks",
+    "root": 523,
+    "scale": [
+     1,
+     1.189,
+     1.335,
+     1.498,
+     1.782
+    ],
+    "bpm": 60
+   },
+   "volume_default": 0.2
+  },
+  "low_choir_legend": {
+   "name": "Pad paduan suara rendah (legenda)",
+   "filename": "audio/music/low_choir_legend.wav",
+   "mood": "legenda",
+   "bpm": null,
+   "synth": {
+    "type": "pad",
+    "root": 98,
+    "chord": [
+     1,
+     1.2,
+     1.5
+    ],
+    "lfo": 0.04
+   },
+   "volume_default": 0.22
+  },
+  "ending_suspended": {
+   "name": "Akhir menggantung",
+   "filename": "audio/music/ending_suspended.wav",
+   "mood": "pertanyaan",
+   "bpm": null,
+   "synth": {
+    "type": "pad",
+    "root": 73.4,
+    "chord": [
+     1,
+     1.414,
+     2.0
+    ],
+    "lfo": 0.03
+   },
+   "volume_default": 0.22
+  }
+ }
+}

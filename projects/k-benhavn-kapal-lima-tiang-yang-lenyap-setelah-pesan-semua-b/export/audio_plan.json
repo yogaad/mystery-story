@@ -1,0 +1,227 @@
+{
+ "duration": 47.67,
+ "narration": {
+  "file": "projects/k-benhavn-kapal-lima-tiang-yang-lenyap-setelah-pesan-semua-b/narasi.wav",
+  "volume": 1.0,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.0,
+    2.52
+   ],
+   [
+    3.02,
+    5.78
+   ],
+   [
+    6.06,
+    7.94
+   ],
+   [
+    8.16,
+    9.92
+   ],
+   [
+    10.56,
+    14.0
+   ],
+   [
+    14.86,
+    16.5
+   ],
+   [
+    16.5,
+    18.42
+   ],
+   [
+    18.74,
+    20.88
+   ],
+   [
+    21.44,
+    23.06
+   ],
+   [
+    23.44,
+    25.02
+   ],
+   [
+    25.32,
+    26.88
+   ],
+   [
+    27.44,
+    29.48
+   ],
+   [
+    30.0,
+    32.44
+   ],
+   [
+    33.06,
+    35.34
+   ],
+   [
+    35.34,
+    36.44
+   ],
+   [
+    36.76,
+    38.1
+   ],
+   [
+    38.3,
+    41.24
+   ],
+   [
+    41.52,
+    44.1
+   ],
+   [
+    44.5,
+    47.22
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "pulse_investigation",
+   "start": 0.0,
+   "end": 41.29,
+   "volume": 0.3,
+   "label": "Denyut investigasi"
+  },
+  {
+   "track_id": "ending_suspended",
+   "start": 41.29,
+   "end": 47.67,
+   "volume": 0.3,
+   "label": "Akhir menggantung"
+  }
+ ],
+ "silence_drops": [],
+ "ambience": [
+  {
+   "sound_id": "silence_room_tone",
+   "start": 0.0,
+   "end": 10.26,
+   "volume": 0.2,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 10.26,
+   "end": 21.14,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 21.14,
+   "end": 27.14,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 27.14,
+   "end": 36.49,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "tension_pulse",
+   "start": 36.49,
+   "end": 41.29,
+   "volume": 0.18,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 36.49,
+   "end": 41.29,
+   "volume": 0.15,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 41.29,
+   "end": 47.67,
+   "volume": 0.2,
+   "scene": "sc_06"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "paper_rustle",
+   "time": 10.56,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 27.64,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 27.64,
+   "volume": 0.35,
+   "role": "secondary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 37.39,
+   "volume": 0.3,
+   "role": "secondary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 40.89,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 40.49,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "radio_signal_lost",
+   "time": 43.97,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 45.07,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_06"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

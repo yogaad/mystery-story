@@ -1,0 +1,1885 @@
+{
+ "title": "København: kapal lima tiang yang lenyap setelah pesan 'semua baik' (30 detik)",
+ "aspect": "9:16",
+ "scenes": [
+  {
+   "n": 1,
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 10.26,
+   "duration": 10.26,
+   "beat": "hook",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_wiki_da",
+    "src_wiki_en"
+   ],
+   "narration": "Desember 1928. Kapal lima tiang Denmark, København, mengirim pesan radio terakhir. Lalu, sunyi.",
+   "subtitle": [
+    "Desember 1928.",
+    "Kapal lima tiang Denmark, København,",
+    "mengirim pesan radio terakhir.",
+    "Lalu, sunyi."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Ilustrasi AI dianimasikan (lapisan air, cuaca)"
+   },
+   "focal_point": "as_full",
+   "visual_question": "Apa yang terjadi di sini?",
+   "staging": {
+    "focal_point": "as_full",
+    "visual_question": "Apa yang terjadi di sini?",
+    "eye_path": "Ruang radio → radio_set_4481",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "wall",
+    "primary_motion": "gambar mendekat pelan; air, kabut, hujan bergerak sendiri",
+    "secondary_motion": "object_reveal",
+    "emotional_pause": "",
+    "visual_note": "Pembuka ai_scene: air bergerak di sepertiga bawah, kapal sendirian lalu judul muncul."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "fog_wipe",
+   "atmosphere": [
+    "sea_mist_horizon"
+   ],
+   "grade": {
+    "saturation": 0.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "as_full",
+     "role": "background",
+     "asset": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_water",
+     "role": "midground",
+     "asset": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full_water.png",
+     "depth": 0.2,
+     "motion": [
+      "water_heave",
+      "water_sway"
+     ],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_fog",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.3,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_grain",
+     "role": "atmosphere",
+     "asset": "placeholder/film_grain.png",
+     "depth": 0.9,
+     "motion": [
+      "grain"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "overlay",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_as_label",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_eacdea70de.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_k-benhavn-kapal-lima--6c13d2_thumb",
+     "role": "overlay",
+     "asset": "scenes/collage/k-benhavn-kapal-lima--6c13d2_thumb_full.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_shade",
+     "role": "overlay",
+     "asset": "scenes/collage/thumb_shade.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "subtitle_place",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_label_ai",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_lbl",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [],
+   "ambience": [
+    "silence_room_tone"
+   ],
+   "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera cinematic push toward radio_set_4481; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; k_dial_glow: flickering_radio; k_signal: signal_pulse; k_dust: dust_motion; a_sea_mist_horizon_fog: atmospheric_drift, breathing_fog; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 2,
+   "id": "sc_02",
+   "start": 10.26,
+   "end": 21.14,
+   "duration": 10.88,
+   "beat": "context",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_trove",
+    "src_wiki_da",
+    "src_wiki_en"
+   ],
+   "narration": "Pada 14 Desember 1928, kapal latih itu berangkat dari Buenos Aires menuju Australia, membawa sekitar 75 orang.",
+   "subtitle": [
+    "Pada 14 Desember 1928,",
+    "kapal latih itu berangkat dari",
+    "Buenos Aires menuju Australia,",
+    "membawa sekitar 75 orang."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship_0",
+   "visual_question": "Ke mana kapal ini berlayar?",
+   "staging": {
+    "focal_point": "ship_0",
+    "visual_question": "Ke mana kapal ini berlayar?",
+    "eye_path": "Peta di meja (overhead) → route",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kapal bergerak mengikuti rute ilustrasi",
+    "secondary_motion": "compass_spin, map_route_trace",
+    "emotional_pause": "",
+    "visual_note": "Australia tidak pernah dicapai: reached 1, ruas kedua putus-putus dengan tanda '?'."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "fog_light"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/fadc72d167_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "plan_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_10.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_12.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_14.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_16.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_9",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_18.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "lost_mark",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_lost.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_end.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship_0",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 9,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_place_0",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_45d4b51a02.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_cc95f8daf0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "paper_rustle"
+   ],
+   "ambience": [
+    "silence_room_tone"
+   ],
+   "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera map trace (overhead) toward k_route; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; a_fog_light_fog: atmospheric_drift, breathing_fog; Rute: map_route_trace; Jarum kompas: compass_spin; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 3,
+   "id": "sc_03",
+   "start": 21.14,
+   "end": 27.14,
+   "duration": 6.0,
+   "beat": "evidence",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_wiki_da",
+    "src_wiki_en"
+   ],
+   "narration": "Sekitar sepekan kemudian, datang pesan radio terakhir: semua baik di kapal.",
+   "subtitle": [
+    "Sekitar sepekan kemudian,",
+    "datang pesan radio terakhir:",
+    "semua baik di kapal."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": "radio_room",
+    "description": "Ruang radio"
+   },
+   "focal_point": "radio_set_5cbd",
+   "visual_question": "Apa yang dikatakan benda ini?",
+   "staging": {
+    "focal_point": "radio_set_5cbd",
+    "visual_question": "Apa yang dikatakan benda ini?",
+    "eye_path": "Ruang radio → radio_set_5cbd",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "wall",
+    "primary_motion": "kamera Overhead evidence",
+    "secondary_motion": "object_reveal",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Bukti kunci: pesan 'semua baik'. Operator hanya dari belakang. Bunyi radio_static lalu radio_signal_lost di akhir scene."
+   },
+   "camera": "push_to_detail",
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "fog_wipe",
+   "atmosphere": [
+    "dust_motes_beam",
+    "radio_glow"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9eb3cc",
+    "tint_opacity": 0.2
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 6,
+   "layers": [
+    {
+     "id": "k_wall",
+     "role": "background",
+     "asset": "placeholder/basement_wall.png",
+     "depth": 0.1,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_shadow_drift",
+     "role": "light",
+     "asset": "placeholder/shadow_shape.png",
+     "depth": 0.25,
+     "motion": [
+      "moving_shadow"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_panel",
+     "role": "midground",
+     "asset": "placeholder/radio_panel.png",
+     "depth": 0.4,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dial_glow",
+     "role": "light",
+     "asset": "placeholder/warm_glow.png",
+     "depth": 0.4,
+     "motion": [
+      "lantern_flicker",
+      "flickering_radio"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_signal",
+     "role": "light",
+     "asset": "placeholder/moon_glow.png",
+     "depth": 0.4,
+     "motion": [
+      "signal_blink",
+      "signal_pulse"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.7,
+     "motion": [
+      "dust_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "a_dust_motes_beam_beam",
+     "role": "light",
+     "asset": "placeholder/light_beam.png",
+     "depth": 0.4,
+     "motion": [
+      "light_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "a_radio_glow_radio_glow",
+     "role": "light",
+     "asset": "placeholder/warm_glow.png",
+     "depth": 0.4,
+     "motion": [
+      "flickering_radio"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "radio_set_5cbd",
+     "role": "evidence",
+     "asset": "placeholder/radio_set.png",
+     "depth": 0.65,
+     "motion": [
+      "object_reveal",
+      "object_reveal"
+     ],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "lv_spot",
+     "role": "light",
+     "asset": "placeholder/warm_glow.png",
+     "depth": 0.65,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "a_dust_motes_beam_dust",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.7,
+     "motion": [
+      "dust_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_dim_k-benhavn-kapal-lima--6c13d2_sc_03",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_k-benhavn-kapal-lima--6c13d2_sc_03",
+     "role": "overlay",
+     "asset": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_03_card.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ai_k-benhavn-kapal-lima--6c13d2_sc_03",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [],
+   "ambience": [
+    "silence_room_tone"
+   ],
+   "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward radio_set_5cbd; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; k_dial_glow: flickering_radio; k_signal: signal_pulse; k_dust: dust_motion; a_dust_motes_beam_beam: light_flicker; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 4,
+   "id": "sc_04",
+   "start": 27.14,
+   "end": 36.49,
+   "duration": 9.35,
+   "beat": "escalation",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_trove",
+    "src_wiki_en"
+   ],
+   "narration": "Kapal itu tak pernah tiba. Pada 1929, kapal pencari menyisir pulau seperti Tristan da Cunha.",
+   "subtitle": [
+    "Kapal itu tak pernah tiba.",
+    "Pada 1929,",
+    "kapal pencari menyisir pulau seperti",
+    "Tristan da Cunha."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta lokasi dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship",
+   "visual_question": "Di mana ini terjadi?",
+   "staging": {
+    "focal_point": "ship",
+    "visual_question": "Di mana ini terjadi?",
+    "eye_path": "Laut siang mendung + kapal → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "peristiwa di lokasi itu dimainkan di peta",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Orang beraksi (mencari), jadi picture true. Nama kapal pencari sengaja tidak ditampilkan."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "fog_wipe",
+   "atmosphere": [
+    "lantern_warm"
+   ],
+   "grade": {
+    "saturation": 0.75,
+    "tint": "#a9b8ba",
+    "tint_opacity": 0.15
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/a90f3a800b_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "rough_sea",
+     "role": "atmosphere",
+     "asset": "placeholder/sea_waves_mid.png",
+     "depth": 0.2,
+     "motion": [
+      "wave_motion",
+      "rolling_wave"
+     ],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "spot",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [
+      "ship_rock"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "rescue_boat",
+     "role": "subject",
+     "asset": "scenes/geomap/lifeboat.png",
+     "depth": 0.05,
+     "motion": [
+      "boat_pitch",
+      "boat_heave"
+     ],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_ev_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_46f467f945.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_ev_2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_55196a35a9.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_date",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_b526603917.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_spot",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_605d8f4000.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_dim_k-benhavn-kapal-lima--6c13d2_sc_04",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_k-benhavn-kapal-lima--6c13d2_sc_04",
+     "role": "overlay",
+     "asset": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_04_card.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ev_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ev_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_date",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_spot",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ai_k-benhavn-kapal-lima--6c13d2_sc_04",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit",
+    "ocean_hull_lap"
+   ],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera lateral tracking toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_lantern_warm_lantern_glow: lantern_flicker; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 5,
+   "id": "sc_05",
+   "start": 36.49,
+   "end": 41.29,
+   "duration": 4.8,
+   "beat": "theory",
+   "validity": "theory",
+   "on_screen_label": "TEORI · BELUM TERBUKTI",
+   "evidence_level": "speculative",
+   "sources": [
+    "src_wiki_da",
+    "src_wiki_en"
+   ],
+   "narration": "Karena tak ada jejak, banyak pihak menduga kapal menabrak gunung es.",
+   "subtitle": [
+    "Karena tak ada jejak,",
+    "banyak pihak menduga kapal menabrak gunung es."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta dugaan dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship",
+   "visual_question": "Apa yang terjadi lebih dulu?",
+   "staging": {
+    "focal_point": "ship",
+    "visual_question": "Apa yang terjadi lebih dulu?",
+    "eye_path": "Laut malam + kapal → ship_hull",
+    "foreground_shape": "rope, rail",
+    "background_depth": "sky, moon, sea",
+    "primary_motion": "sekoci menjauh, lalu kapal kosong bergerak ke beting (dugaan)",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Teori di peta rute yang sama dengan cap BELUM PASTI. Tidak menggambarkan tenggelam atau korban.",
+    "note": "dugaan Kapten Ballance; urutan tidak dipastikan penyelidikan"
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "fog_wipe",
+   "transition_out": "fog_reveal",
+   "atmosphere": [
+    "fog_dense_low"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "tint": "#3a2a2a",
+    "tint_opacity": 0.08
+   },
+   "palette": [
+    "#0e1730",
+    "#2c3f66",
+    "#7f93b8"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/4a5217bf35_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "known_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_tk2_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_th2_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_th2_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_th2_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_th2_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/4a5217bf35_th2_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "abandon_zone",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_lost.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "lifeboat",
+     "role": "subject",
+     "asset": "scenes/geomap/lifeboat.png",
+     "depth": 0.05,
+     "motion": [
+      "boat_bob"
+     ],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "aground",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 34,
+     "visibility": "clear"
+    },
+    {
+     "id": "stamp_unsure",
+     "role": "overlay",
+     "asset": "scenes/generic/stamp_4b2839c3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_theory",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_a7888bf5b4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_g1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_f5ddfd2d17.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_g2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_ea9efe4128.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_theory",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_g1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_g2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "validity_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [
+      "slow_reveal"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "ocean_hull_lap",
+    "impact_low_hit",
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "tension_pulse",
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera parallax drift toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_moon_glow: light_flicker; k_fog_back: atmospheric_drift, breathing_fog; k_moon_reflection: light_flicker; k_waves_mid: wave_motion, rolling_wave; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway"
+  },
+  {
+   "n": 6,
+   "id": "sc_06",
+   "start": 41.29,
+   "end": 47.67,
+   "duration": 6.38,
+   "beat": "open_ending",
+   "validity": "question",
+   "on_screen_label": "",
+   "evidence_level": "unknown",
+   "sources": [],
+   "narration": "Sekitar 75 orang lenyap. Apa yang terjadi setelah pesan terakhir itu?",
+   "subtitle": [
+    "Sekitar 75 orang lenyap.",
+    "Apa yang terjadi setelah pesan terakhir itu?"
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "stamp_lost",
+   "visual_question": "Ke mana mereka pergi?",
+   "staging": {
+    "focal_point": "stamp_lost",
+    "visual_question": "Ke mana mereka pergi?",
+    "eye_path": "Koran di meja → radio_set_7a20",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera Subtle camera breathing",
+    "secondary_motion": "object_reveal, paper_flutter",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Penutup lost_map: kapal berkedip lalu hilang, 75 ikon orang memudar, cap LOST, lalu pertanyaan terbuka. Transisi ending_hold.",
+    "note": "posisi hilang / posisi awak tidak diketahui; ikon orang simbolis"
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "fog_reveal",
+   "transition_out": "cut",
+   "atmosphere": [],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9aa3a8",
+    "tint_opacity": 0.15
+   },
+   "palette": [
+    "#0c0f11",
+    "#3a4246",
+    "#a9b1b4"
+   ],
+   "intensity": 9,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/fadc72d167_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "plan_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_10.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_12.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_14.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_16.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_0_9",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_p0_18.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fadc72d167_t0_x6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "lost_mark",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_lost.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_end.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship_0",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 9,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_place_0",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_45d4b51a02.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_cc95f8daf0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "crew_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_9",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_10",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_11",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "stamp_lost",
+     "role": "overlay",
+     "asset": "scenes/generic/stamp_29494e88.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_close",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_c3bf46ff76.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_people",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_d607122de7.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_close",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_people",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "radio_signal_lost",
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "archive_crackle"
+   ],
+   "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces",
+   "animation_prompt": "camera subtle camera breathing toward radio_set_7a20; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; Koran: paper_flutter; Radio: object_reveal; no fast zoom, no linear camera, hold the last beat"
+  }
+ ]
+}

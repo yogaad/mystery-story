@@ -1,0 +1,176 @@
+{
+ "project_id": "mary-celeste-kapalnya-ditemukan-orangnya-tidak",
+ "title": "Mary Celeste — Kapalnya Ditemukan, Orangnya Tidak",
+ "summary": {
+  "scenes": 12,
+  "duration": 86.15,
+  "word_count": 159,
+  "errors": 0,
+  "warnings": 0,
+  "info": 6,
+  "ok": true
+ },
+ "issues": [
+  {
+   "code": "MQ12",
+   "severity": "info",
+   "scene_id": null,
+   "scene_index": null,
+   "message": "4 dari 12 scene di intensitas 8–9; kurva emosi datar.",
+   "hint": ""
+  },
+  {
+   "code": "VIS03",
+   "severity": "info",
+   "scene_id": "sc_05_pre",
+   "scene_index": 5,
+   "message": "Scene tanpa narasi (visual saja).",
+   "hint": ""
+  },
+  {
+   "code": "VIS03",
+   "severity": "info",
+   "scene_id": "sc_10_pre",
+   "scene_index": 11,
+   "message": "Scene tanpa narasi (visual saja).",
+   "hint": ""
+  },
+  {
+   "code": "MQ11",
+   "severity": "info",
+   "scene_id": "sc_10",
+   "scene_index": 12,
+   "message": "Semua elemen mulai bersamaan.",
+   "hint": ""
+  },
+  {
+   "code": "ST04",
+   "severity": "info",
+   "scene_id": "sc_10",
+   "scene_index": 12,
+   "message": "Tidak ada gerakan sekunder yang terlambat 0.1–0.4 dtk.",
+   "hint": ""
+  },
+  {
+   "code": "VAL07",
+   "severity": "info",
+   "scene_id": "sc_10",
+   "scene_index": 12,
+   "message": "Ending tidak terbuka (bukan pertanyaan).",
+   "hint": ""
+  }
+ ],
+ "checklist": [
+  {
+   "id": "MQ01",
+   "text": "Tidak ada gambar statis yang hanya digeser: tiap scene punya >= 3 layer bergerak dengan kecepatan berbeda.",
+   "pass": true
+  },
+  {
+   "id": "MQ02",
+   "text": "Zoom tidak monoton: preset kamera tidak sama di 2 scene berurutan.",
+   "pass": true
+  },
+  {
+   "id": "MQ03",
+   "text": "Animasi tidak sama di semua scene: variasi preset kamera >= 50% jumlah scene.",
+   "pass": true
+  },
+  {
+   "id": "MQ04",
+   "text": "Dissolve tidak berulang: maks 2 dissolve, >= 60% transisi cut/match cut/sound bridge/movement.",
+   "pass": true
+  },
+  {
+   "id": "MQ05",
+   "text": "Objek tidak berpindah tanpa alasan: keyframe posisi besar butuh alasan (staging.primary_motion).",
+   "pass": true
+  },
+  {
+   "id": "MQ06",
+   "text": "Karakter tidak terasa cutout: karakter punya secondary motion (silhouette_hold / follow-through).",
+   "pass": true
+  },
+  {
+   "id": "MQ07",
+   "text": "Background punya kedalaman: ada layer background + midground/atmosphere + foreground.",
+   "pass": true
+  },
+  {
+   "id": "MQ08",
+   "text": "Gerakan tidak kaku: kamera tidak pakai easing linear.",
+   "pass": true
+  },
+  {
+   "id": "MQ09",
+   "text": "Kamera punya fokus dramatis: focal point diisi.",
+   "pass": true
+  },
+  {
+   "id": "MQ10",
+   "text": "Motion tidak terlalu cepat: zoom per detik <= 0.04 kecuali sudden_zoom.",
+   "pass": true
+  },
+  {
+   "id": "MQ11",
+   "text": "Tidak semua elemen bergerak bersamaan: ada delay sekunder 0.1–0.4 dtk.",
+   "pass": true
+  },
+  {
+   "id": "MQ12",
+   "text": "Intensitas tidak datar: maksimal 30% scene di intensitas 8–9.",
+   "pass": true
+  },
+  {
+   "id": "ST01",
+   "text": "Satu focal point utama per scene.",
+   "pass": true
+  },
+  {
+   "id": "ST02",
+   "text": "Kamera bergerak menuju focal point.",
+   "pass": true
+  },
+  {
+   "id": "ST03",
+   "text": "Gerakan utama terjadi lebih dulu.",
+   "pass": true
+  },
+  {
+   "id": "ST04",
+   "text": "Gerakan sekunder terlambat 100–400 ms.",
+   "pass": true
+  },
+  {
+   "id": "ST05",
+   "text": "Atmosfer bergerak paling lambat.",
+   "pass": true
+  },
+  {
+   "id": "ST06",
+   "text": "Foreground bergerak paling sedikit (selain parallax kamera).",
+   "pass": true
+  },
+  {
+   "id": "ST07",
+   "text": "Sisakan ruang kosong untuk subtitle (y 0.72–0.9).",
+   "pass": true
+  },
+  {
+   "id": "ST08",
+   "text": "Jangan menaruh objek penting di belakang teks.",
+   "pass": true
+  },
+  {
+   "id": "ST09",
+   "text": "Tidak semua scene zoom; maksimal 2 scene berturut-turut dengan preset zoom.",
+   "pass": true
+  },
+  {
+   "id": "ST10",
+   "text": "Satu gerakan kamera per scene.",
+   "pass": true
+  }
+ ],
+ "generated_at": "2026-12-01T06:21:56+00:00"
+}

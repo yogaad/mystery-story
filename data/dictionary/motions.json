@@ -1,0 +1,2618 @@
+{
+ "group": "motions",
+ "label": "Preset gerakan objek & secondary motion",
+ "count": 59,
+ "entries": [
+  {
+   "id": "MOTION_SUBTLE_CAMERA_BREATHING_001",
+   "category": "motion",
+   "group": "motion",
+   "name": "Subtle camera breathing",
+   "dramatic_function": "Frame terasa hidup tanpa gerak yang disadari.",
+   "suitable_for": [
+    "camera"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Frame terasa hidup tanpa gerak yang disadari.",
+   "object_behavior": "tipe oscillate, kategori camera",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "subtle camera breathing: Frame terasa hidup tanpa gerak yang disadari.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer camera.",
+   "keywords": [
+    "subtle_camera_breathing"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "subtle_camera_breathing"
+   }
+  },
+  {
+   "id": "MOTION_LAYERED_PARALLAX_002",
+   "category": "motion",
+   "group": "motion",
+   "name": "Layered parallax",
+   "dramatic_function": "Layer bergeser sedikit berbeda sehingga kedalaman terbaca.",
+   "suitable_for": [
+    "midground",
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer bergeser sedikit berbeda sehingga kedalaman terbaca.",
+   "object_behavior": "tipe oscillate, kategori depth",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.5, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "layered parallax: Layer bergeser sedikit berbeda sehingga kedalaman terbaca.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground, foreground.",
+   "keywords": [
+    "layered_parallax"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "layered_parallax"
+   }
+  },
+  {
+   "id": "MOTION_FOREGROUND_OCCLUSION_003",
+   "category": "motion",
+   "group": "motion",
+   "name": "Foreground occlusion",
+   "dramatic_function": "Benda dekat melintas dan menutup frame sebentar, memberi lapisan.",
+   "suitable_for": [
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Benda dekat melintas dan menutup frame sebentar, memberi lapisan.",
+   "object_behavior": "tipe envelope, kategori depth",
+   "camera_behavior": "",
+   "motion_behavior": "start {'x': 0} → end {'x': 0.35}, durasi 6.0, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    6.0,
+    6.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "foreground occlusion: Benda dekat melintas dan menutup frame sebentar, memberi lapisan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground.",
+   "keywords": [
+    "foreground_occlusion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "foreground_occlusion"
+   }
+  },
+  {
+   "id": "MOTION_SLOW_REVEAL_004",
+   "category": "motion",
+   "group": "motion",
+   "name": "Slow reveal",
+   "dramatic_function": "Objek muncul dari gelap dan blur, tidak langsung.",
+   "suitable_for": [
+    "subject",
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek muncul dari gelap dan blur, tidak langsung.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {'opacity': 0, 'blur': 6} → end {'opacity': 1, 'blur': 0}, durasi 2.2, delay 0.3, easing easeOutQuint, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2.2,
+    2.2
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "slow reveal: Objek muncul dari gelap dan blur, tidak langsung.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject, evidence.",
+   "keywords": [
+    "slow_reveal"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "slow_reveal"
+   }
+  },
+  {
+   "id": "MOTION_SECONDARY_MOTION_005",
+   "category": "motion",
+   "group": "motion",
+   "name": "Secondary motion",
+   "dramatic_function": "Detail kecil yang bergerak setelah gerakan utama.",
+   "suitable_for": [
+    "subject",
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Detail kecil yang bergerak setelah gerakan utama.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.25, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "secondary motion: Detail kecil yang bergerak setelah gerakan utama.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject, midground.",
+   "keywords": [
+    "secondary_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "secondary_motion"
+   }
+  },
+  {
+   "id": "MOTION_ENVIRONMENTAL_MOTION_006",
+   "category": "motion",
+   "group": "motion",
+   "name": "Environmental motion",
+   "dramatic_function": "Dunia tetap bergerak walau subjek diam.",
+   "suitable_for": [
+    "atmosphere",
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Dunia tetap bergerak walau subjek diam.",
+   "object_behavior": "tipe drift, kategori environment",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "environmental motion: Dunia tetap bergerak walau subjek diam.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere, midground.",
+   "keywords": [
+    "environmental_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "environmental_motion"
+   }
+  },
+  {
+   "id": "MOTION_FOCUS_SHIFT_007",
+   "category": "motion",
+   "group": "motion",
+   "name": "Focus shift (layer)",
+   "dramatic_function": "Layer berpindah dari blur ke tajam saat narasi menyebutnya.",
+   "suitable_for": [
+    "evidence",
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer berpindah dari blur ke tajam saat narasi menyebutnya.",
+   "object_behavior": "tipe envelope, kategori focus",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.6, delay 0.8, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.6,
+    1.6
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "focus shift (layer): Layer berpindah dari blur ke tajam saat narasi menyebutnya.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence, subject.",
+   "keywords": [
+    "focus_shift"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "focus_shift"
+   }
+  },
+  {
+   "id": "MOTION_LIGHT_SWEEP_008",
+   "category": "motion",
+   "group": "motion",
+   "name": "Light sweep",
+   "dramatic_function": "Sapuan cahaya membawa mata ke focal point.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Sapuan cahaya membawa mata ke focal point.",
+   "object_behavior": "tipe envelope, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 3.5, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3.5,
+    3.5
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "light sweep: Sapuan cahaya membawa mata ke focal point.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "light_sweep"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "light_sweep"
+   }
+  },
+  {
+   "id": "MOTION_ATMOSPHERIC_DRIFT_009",
+   "category": "motion",
+   "group": "motion",
+   "name": "Atmospheric drift",
+   "dramatic_function": "Kabut/partikel bergerak paling lambat, linear.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabut/partikel bergerak paling lambat, linear.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "atmospheric drift: Kabut/partikel bergerak paling lambat, linear.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "atmospheric_drift"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "atmospheric_drift"
+   }
+  },
+  {
+   "id": "MOTION_OBJECT_SETTLE_010",
+   "category": "motion",
+   "group": "motion",
+   "name": "Object settle",
+   "dramatic_function": "Objek mendarat dan diam dengan overshoot kecil.",
+   "suitable_for": [
+    "evidence",
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek mendarat dan diam dengan overshoot kecil.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.2, delay 0.0, easing gentleSpring, intensitas 0.6, overshoot 0.08, settle 0.6, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.2,
+    1.2
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "object settle: Objek mendarat dan diam dengan overshoot kecil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence, subject.",
+   "keywords": [
+    "object_settle"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "object_settle"
+   }
+  },
+  {
+   "id": "MOTION_DELAYED_FOLLOW_THROUGH_011",
+   "category": "motion",
+   "group": "motion",
+   "name": "Delayed follow-through",
+   "dramatic_function": "Bagian lunak mengikuti gerak utama dengan terlambat.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Bagian lunak mengikuti gerak utama dengan terlambat.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.3, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "delayed follow-through: Bagian lunak mengikuti gerak utama dengan terlambat.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "delayed_follow_through"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "delayed_follow_through"
+   }
+  },
+  {
+   "id": "MOTION_GENTLE_SHIP_ROLL_012",
+   "category": "motion",
+   "group": "motion",
+   "name": "Gentle ship roll",
+   "dramatic_function": "Kapal mengapung, naik-turun sangat halus.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kapal mengapung, naik-turun sangat halus.",
+   "object_behavior": "tipe oscillate, kategori ship",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.7, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "gentle ship roll: Kapal mengapung, naik-turun sangat halus.",
+   "avoid_when": "Jangan dipakai bersama roda kemudi berputar sendiri.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "gentle_ship_roll"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "gentle_ship_roll"
+   }
+  },
+  {
+   "id": "MOTION_CLOTH_SWAY_013",
+   "category": "motion",
+   "group": "motion",
+   "name": "Cloth sway",
+   "dramatic_function": "Layar/kain mengikuti angin dengan terlambat.",
+   "suitable_for": [
+    "subject",
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layar/kain mengikuti angin dengan terlambat.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.3, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "cloth sway: Layar/kain mengikuti angin dengan terlambat.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject, midground.",
+   "keywords": [
+    "cloth_sway"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "cloth_sway"
+   }
+  },
+  {
+   "id": "MOTION_ROPE_SWAY_014",
+   "category": "motion",
+   "group": "motion",
+   "name": "Rope sway",
+   "dramatic_function": "Tali bergerak kecil, terlambat dari badan kapal.",
+   "suitable_for": [
+    "foreground",
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tali bergerak kecil, terlambat dari badan kapal.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.2, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "rope sway: Tali bergerak kecil, terlambat dari badan kapal.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground, midground.",
+   "keywords": [
+    "rope_sway"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "rope_sway"
+   }
+  },
+  {
+   "id": "MOTION_LANTERN_FLICKER_015",
+   "category": "motion",
+   "group": "motion",
+   "name": "Lantern flicker",
+   "dramatic_function": "Lampu minyak berkedip tidak beraturan.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lampu minyak berkedip tidak beraturan.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "lantern flicker: Lampu minyak berkedip tidak beraturan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "lantern_flicker"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "lantern_flicker"
+   }
+  },
+  {
+   "id": "MOTION_PAPER_FLUTTER_016",
+   "category": "motion",
+   "group": "motion",
+   "name": "Paper flutter",
+   "dramatic_function": "Kertas bergerak oleh angin halus.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kertas bergerak oleh angin halus.",
+   "object_behavior": "tipe oscillate, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "paper flutter: Kertas bergerak oleh angin halus.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "paper_flutter"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "paper_flutter"
+   }
+  },
+  {
+   "id": "MOTION_FOG_DEPTH_MOTION_017",
+   "category": "motion",
+   "group": "motion",
+   "name": "Fog depth motion",
+   "dramatic_function": "Kabut dengan kecepatan berbeda per kedalaman.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabut dengan kecepatan berbeda per kedalaman.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "fog depth motion: Kabut dengan kecepatan berbeda per kedalaman.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "fog_depth_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "fog_depth_motion"
+   }
+  },
+  {
+   "id": "MOTION_WAVE_MOTION_018",
+   "category": "motion",
+   "group": "motion",
+   "name": "Wave motion",
+   "dramatic_function": "Ombak bergerak konstan dan mengayun.",
+   "suitable_for": [
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ombak bergerak konstan dan mengayun.",
+   "object_behavior": "tipe drift, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "wave motion: Ombak bergerak konstan dan mengayun.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground.",
+   "keywords": [
+    "wave_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "wave_motion"
+   }
+  },
+  {
+   "id": "MOTION_DUST_MOTION_019",
+   "category": "motion",
+   "group": "motion",
+   "name": "Dust motion",
+   "dramatic_function": "Debu melayang pelan.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Debu melayang pelan.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "dust motion: Debu melayang pelan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "dust_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "dust_motion"
+   }
+  },
+  {
+   "id": "MOTION_SHADOW_PASS_020",
+   "category": "motion",
+   "group": "motion",
+   "name": "Shadow pass",
+   "dramatic_function": "Bayangan melintas perlahan, memberi rasa ada yang lewat.",
+   "suitable_for": [
+    "light",
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Bayangan melintas perlahan, memberi rasa ada yang lewat.",
+   "object_behavior": "tipe envelope, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 5.0, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    5.0,
+    5.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "shadow pass: Bayangan melintas perlahan, memberi rasa ada yang lewat.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light, foreground.",
+   "keywords": [
+    "shadow_pass"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "shadow_pass"
+   }
+  },
+  {
+   "id": "MOTION_LIGHT_FLICKER_021",
+   "category": "motion",
+   "group": "motion",
+   "name": "Light flicker",
+   "dramatic_function": "Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "light flicker: Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "light_flicker"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "light_flicker"
+   }
+  },
+  {
+   "id": "MOTION_SILHOUETTE_HOLD_022",
+   "category": "motion",
+   "group": "motion",
+   "name": "Silhouette hold",
+   "dramatic_function": "Siluet diam tapi bernapas.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Siluet diam tapi bernapas.",
+   "object_behavior": "tipe oscillate, kategori character",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "silhouette hold: Siluet diam tapi bernapas.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer character.",
+   "keywords": [
+    "silhouette_hold"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "silhouette_hold"
+   }
+  },
+  {
+   "id": "MOTION_RESTRAINED_HANDHELD_023",
+   "category": "motion",
+   "group": "motion",
+   "name": "Restrained handheld",
+   "dramatic_function": "Getar kamera dokumenter kecil.",
+   "suitable_for": [
+    "camera"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Getar kamera dokumenter kecil.",
+   "object_behavior": "tipe noise, kategori camera",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "restrained handheld: Getar kamera dokumenter kecil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer camera.",
+   "keywords": [
+    "restrained_handheld"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "restrained_handheld"
+   }
+  },
+  {
+   "id": "MOTION_CINEMATIC_PUSH_024",
+   "category": "motion",
+   "group": "motion",
+   "name": "Cinematic push (layer)",
+   "dramatic_function": "Subjek membesar halus lalu settle.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Subjek membesar halus lalu settle.",
+   "object_behavior": "tipe envelope, kategori camera",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 4.0, delay 0.0, easing easeInOutCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    4.0,
+    4.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "cinematic push (layer): Subjek membesar halus lalu settle.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "cinematic_push"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "cinematic_push"
+   }
+  },
+  {
+   "id": "MOTION_CINEMATIC_PULL_025",
+   "category": "motion",
+   "group": "motion",
+   "name": "Cinematic pull (layer)",
+   "dramatic_function": "Subjek mengecil halus lalu settle.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Subjek mengecil halus lalu settle.",
+   "object_behavior": "tipe envelope, kategori camera",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 4.0, delay 0.0, easing easeInOutCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    4.0,
+    4.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "cinematic pull (layer): Subjek mengecil halus lalu settle.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "cinematic_pull"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "cinematic_pull"
+   }
+  },
+  {
+   "id": "MOTION_FLOATING_DUST_026",
+   "category": "motion",
+   "group": "motion",
+   "name": "Floating dust",
+   "dramatic_function": "Partikel debu di sinar cahaya.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Partikel debu di sinar cahaya.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "floating dust: Partikel debu di sinar cahaya.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "floating_dust"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "floating_dust"
+   }
+  },
+  {
+   "id": "MOTION_FLICKERING_LANTERN_027",
+   "category": "motion",
+   "group": "motion",
+   "name": "Flickering lantern",
+   "dramatic_function": "Api lampu minyak.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Api lampu minyak.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "flickering lantern: Api lampu minyak.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "flickering_lantern"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "flickering_lantern"
+   }
+  },
+  {
+   "id": "MOTION_BREATHING_FOG_028",
+   "category": "motion",
+   "group": "motion",
+   "name": "Breathing fog",
+   "dramatic_function": "Kabut menebal dan menipis.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabut menebal dan menipis.",
+   "object_behavior": "tipe oscillate, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "breathing fog: Kabut menebal dan menipis.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "breathing_fog"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "breathing_fog"
+   }
+  },
+  {
+   "id": "MOTION_ROLLING_WAVE_029",
+   "category": "motion",
+   "group": "motion",
+   "name": "Rolling wave",
+   "dramatic_function": "Ombak mengayun naik-turun.",
+   "suitable_for": [
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ombak mengayun naik-turun.",
+   "object_behavior": "tipe oscillate, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "rolling wave: Ombak mengayun naik-turun.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground.",
+   "keywords": [
+    "rolling_wave"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "rolling_wave"
+   }
+  },
+  {
+   "id": "MOTION_SWAYING_ROPE_030",
+   "category": "motion",
+   "group": "motion",
+   "name": "Swaying rope",
+   "dramatic_function": "Tali menggantung berayun.",
+   "suitable_for": [
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tali menggantung berayun.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.2, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "swaying rope: Tali menggantung berayun.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground.",
+   "keywords": [
+    "swaying_rope"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "swaying_rope"
+   }
+  },
+  {
+   "id": "MOTION_TURNING_SHIP_WHEEL_031",
+   "category": "motion",
+   "group": "motion",
+   "name": "Ship wheel drift",
+   "dramatic_function": "Roda kemudi bergeser sedikit mengikuti ombak (tidak berputar sendiri).",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Roda kemudi bergeser sedikit mengikuti ombak (tidak berputar sendiri).",
+   "object_behavior": "tipe oscillate, kategori ship",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "ship wheel drift: Roda kemudi bergeser sedikit mengikuti ombak (tidak berputar sendiri).",
+   "avoid_when": "Jangan berputar penuh kecuali narasi menyebutnya.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "turning_ship_wheel"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "turning_ship_wheel"
+   }
+  },
+  {
+   "id": "MOTION_MOVING_SHADOW_032",
+   "category": "motion",
+   "group": "motion",
+   "name": "Moving shadow",
+   "dramatic_function": "Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "object_behavior": "tipe oscillate, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "moving shadow: Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "moving_shadow"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "moving_shadow"
+   }
+  },
+  {
+   "id": "MOTION_FLICKERING_RADIO_033",
+   "category": "motion",
+   "group": "motion",
+   "name": "Flickering radio",
+   "dramatic_function": "Lampu radio tidak stabil.",
+   "suitable_for": [
+    "light",
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lampu radio tidak stabil.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "flickering radio: Lampu radio tidak stabil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light, evidence.",
+   "keywords": [
+    "flickering_radio"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "flickering_radio"
+   }
+  },
+  {
+   "id": "MOTION_INK_SPREAD_034",
+   "category": "motion",
+   "group": "motion",
+   "name": "Ink spread",
+   "dramatic_function": "Tinta menyebar sedikit.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tinta menyebar sedikit.",
+   "object_behavior": "tipe envelope, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 2.5, delay 0.0, easing easeOutQuint, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "ink spread: Tinta menyebar sedikit.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "ink_spread"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "ink_spread"
+   }
+  },
+  {
+   "id": "MOTION_CANDLE_EXTINGUISH_035",
+   "category": "motion",
+   "group": "motion",
+   "name": "Candle extinguish",
+   "dramatic_function": "Cahaya padam perlahan.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Cahaya padam perlahan.",
+   "object_behavior": "tipe envelope, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.8, delay 0.0, easing easeInCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.8,
+    1.8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "candle extinguish: Cahaya padam perlahan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "candle_extinguish"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "candle_extinguish"
+   }
+  },
+  {
+   "id": "MOTION_CLOCK_STOP_036",
+   "category": "motion",
+   "group": "motion",
+   "name": "Clock stop",
+   "dramatic_function": "Jarum jam berhenti dengan getar kecil.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Jarum jam berhenti dengan getar kecil.",
+   "object_behavior": "tipe spin_settle, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "clock stop: Jarum jam berhenti dengan getar kecil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "clock_stop"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "clock_stop"
+   }
+  },
+  {
+   "id": "MOTION_WATER_DRIP_037",
+   "category": "motion",
+   "group": "motion",
+   "name": "Water drip",
+   "dramatic_function": "Tetes air jatuh berulang.",
+   "suitable_for": [
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tetes air jatuh berulang.",
+   "object_behavior": "tipe oscillate, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "water drip: Tetes air jatuh berulang.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground.",
+   "keywords": [
+    "water_drip"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "water_drip"
+   }
+  },
+  {
+   "id": "MOTION_DISTANT_LIGHT_038",
+   "category": "motion",
+   "group": "motion",
+   "name": "Distant light",
+   "dramatic_function": "Cahaya jauh yang tidak pasti.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Cahaya jauh yang tidak pasti.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "distant light: Cahaya jauh yang tidak pasti.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "distant_light"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "distant_light"
+   }
+  },
+  {
+   "id": "MOTION_SIGNAL_PULSE_039",
+   "category": "motion",
+   "group": "motion",
+   "name": "Signal pulse",
+   "dramatic_function": "Denyut sinyal radio/mercusuar.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Denyut sinyal radio/mercusuar.",
+   "object_behavior": "tipe oscillate, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "signal pulse: Denyut sinyal radio/mercusuar.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "signal_pulse"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "signal_pulse"
+   }
+  },
+  {
+   "id": "MOTION_GRAIN_FLICKER_040",
+   "category": "motion",
+   "group": "motion",
+   "name": "Grain flicker",
+   "dramatic_function": "Butiran film berkedip.",
+   "suitable_for": [
+    "overlay"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Butiran film berkedip.",
+   "object_behavior": "tipe flicker, kategori texture",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "grain flicker: Butiran film berkedip.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer overlay.",
+   "keywords": [
+    "grain_flicker"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "grain_flicker"
+   }
+  },
+  {
+   "id": "MOTION_FILM_JITTER_041",
+   "category": "motion",
+   "group": "motion",
+   "name": "Film jitter",
+   "dramatic_function": "Gambar arsip sedikit goyah.",
+   "suitable_for": [
+    "evidence",
+    "background"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Gambar arsip sedikit goyah.",
+   "object_behavior": "tipe noise, kategori texture",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "film jitter: Gambar arsip sedikit goyah.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence, background.",
+   "keywords": [
+    "film_jitter"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "film_jitter"
+   }
+  },
+  {
+   "id": "MOTION_OBJECT_REVEAL_042",
+   "category": "motion",
+   "group": "motion",
+   "name": "Object reveal",
+   "dramatic_function": "Objek muncul perlahan dari bayangan.",
+   "suitable_for": [
+    "evidence",
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek muncul perlahan dari bayangan.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.6, delay 0.0, easing easeOutQuint, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.6,
+    1.6
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "object reveal: Objek muncul perlahan dari bayangan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence, subject.",
+   "keywords": [
+    "object_reveal"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "object_reveal"
+   }
+  },
+  {
+   "id": "MOTION_OBJECT_DISAPPEAR_043",
+   "category": "motion",
+   "group": "motion",
+   "name": "Object disappear",
+   "dramatic_function": "Objek memudar hilang.",
+   "suitable_for": [
+    "subject",
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek memudar hilang.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.6, delay 0.0, easing easeInCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.6,
+    1.6
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "object disappear: Objek memudar hilang.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject, character.",
+   "keywords": [
+    "object_disappear"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "object_disappear"
+   }
+  },
+  {
+   "id": "MOTION_SILHOUETTE_CROSSING_044",
+   "category": "motion",
+   "group": "motion",
+   "name": "Silhouette crossing",
+   "dramatic_function": "Siluet melintas jauh tanpa wajah.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Siluet melintas jauh tanpa wajah.",
+   "object_behavior": "tipe envelope, kategori character",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 6.0, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    6.0,
+    6.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "silhouette crossing: Siluet melintas jauh tanpa wajah.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer character.",
+   "keywords": [
+    "silhouette_crossing"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "silhouette_crossing"
+   }
+  },
+  {
+   "id": "MOTION_SMOKE_RISE_045",
+   "category": "motion",
+   "group": "motion",
+   "name": "Smoke rise",
+   "dramatic_function": "Asap naik dan bergoyang.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Asap naik dan bergoyang.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "smoke rise: Asap naik dan bergoyang.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "smoke_rise"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "smoke_rise"
+   }
+  },
+  {
+   "id": "MOTION_PAGE_TURN_046",
+   "category": "motion",
+   "group": "motion",
+   "name": "Page turn",
+   "dramatic_function": "Halaman berganti.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Halaman berganti.",
+   "object_behavior": "tipe envelope, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 0.9, delay 0.0, easing easeOutCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "page turn: Halaman berganti.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "page_turn"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "page_turn"
+   }
+  },
+  {
+   "id": "MOTION_MAP_ROUTE_TRACE_047",
+   "category": "motion",
+   "group": "motion",
+   "name": "Map route trace",
+   "dramatic_function": "Garis rute digambar perlahan.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Garis rute digambar perlahan.",
+   "object_behavior": "tipe keyframe, kategori map",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 4.0, delay 0.5, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    4.0,
+    4.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "map route trace: Garis rute digambar perlahan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "map_route_trace"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "map_route_trace"
+   }
+  },
+  {
+   "id": "MOTION_PHOTOGRAPH_COME_ALIVE_048",
+   "category": "motion",
+   "group": "motion",
+   "name": "Photograph come alive",
+   "dramatic_function": "Foto lama bernapas sangat halus.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Foto lama bernapas sangat halus.",
+   "object_behavior": "tipe oscillate, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "photograph come alive: Foto lama bernapas sangat halus.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "photograph_come_alive"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "photograph_come_alive"
+   }
+  },
+  {
+   "id": "MOTION_TEXT_HANDWRITING_REVEAL_049",
+   "category": "motion",
+   "group": "motion",
+   "name": "Handwriting reveal",
+   "dramatic_function": "Tulisan muncul seperti ditulis.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tulisan muncul seperti ditulis.",
+   "object_behavior": "tipe keyframe, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 2.5, delay 0.3, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "handwriting reveal: Tulisan muncul seperti ditulis.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "text_handwriting_reveal"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "text_handwriting_reveal"
+   }
+  },
+  {
+   "id": "MOTION_DEBRIS_FLOAT_050",
+   "category": "motion",
+   "group": "motion",
+   "name": "Debris float",
+   "dramatic_function": "Puing mengapung.",
+   "suitable_for": [
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Puing mengapung.",
+   "object_behavior": "tipe oscillate, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "debris float: Puing mengapung.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground.",
+   "keywords": [
+    "debris_float"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "debris_float"
+   }
+  },
+  {
+   "id": "MOTION_RAIN_ON_WINDOW_051",
+   "category": "motion",
+   "group": "motion",
+   "name": "Rain on window",
+   "dramatic_function": "Hujan di kaca.",
+   "suitable_for": [
+    "foreground",
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Hujan di kaca.",
+   "object_behavior": "tipe drift, kategori weather",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "rain on window: Hujan di kaca.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground, atmosphere.",
+   "keywords": [
+    "rain_on_window"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "rain_on_window"
+   }
+  },
+  {
+   "id": "MOTION_LIGHTNING_FLASH_052",
+   "category": "motion",
+   "group": "motion",
+   "name": "Lightning flash",
+   "dramatic_function": "Kilat sekejap menerangi siluet.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kilat sekejap menerangi siluet.",
+   "object_behavior": "tipe flash, kategori weather",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "lightning flash: Kilat sekejap menerangi siluet.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "lightning_flash"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "lightning_flash"
+   }
+  },
+  {
+   "id": "MOTION_DOOR_SLOW_OPEN_053",
+   "category": "motion",
+   "group": "motion",
+   "name": "Door slow open",
+   "dramatic_function": "Pintu terbuka pelan.",
+   "suitable_for": [
+    "foreground",
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Pintu terbuka pelan.",
+   "object_behavior": "tipe envelope, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 4.0, delay 0.0, easing easeInOutCubic, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    4.0,
+    4.0
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "door slow open: Pintu terbuka pelan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground, midground.",
+   "keywords": [
+    "door_slow_open"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "door_slow_open"
+   }
+  },
+  {
+   "id": "MOTION_CURTAIN_MOVE_054",
+   "category": "motion",
+   "group": "motion",
+   "name": "Curtain move",
+   "dramatic_function": "Tirai bergerak tertiup.",
+   "suitable_for": [
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tirai bergerak tertiup.",
+   "object_behavior": "tipe oscillate, kategori secondary",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "curtain move: Tirai bergerak tertiup.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground.",
+   "keywords": [
+    "curtain_move"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "curtain_move"
+   }
+  },
+  {
+   "id": "MOTION_BOAT_DRIFT_055",
+   "category": "motion",
+   "group": "motion",
+   "name": "Boat drift",
+   "dramatic_function": "Sekoci terombang-ambing menjauh.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Sekoci terombang-ambing menjauh.",
+   "object_behavior": "tipe oscillate, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "boat drift: Sekoci terombang-ambing menjauh.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "boat_drift"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "boat_drift"
+   }
+  },
+  {
+   "id": "MOTION_SHIP_ROLL_056",
+   "category": "motion",
+   "group": "motion",
+   "name": "Ship roll (stronger)",
+   "dramatic_function": "Kapal di laut berat.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kapal di laut berat.",
+   "object_behavior": "tipe oscillate, kategori ship",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "ship roll (stronger): Kapal di laut berat.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject.",
+   "keywords": [
+    "ship_roll"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "ship_roll"
+   }
+  },
+  {
+   "id": "MOTION_ROPE_SNAP_057",
+   "category": "motion",
+   "group": "motion",
+   "name": "Rope snap",
+   "dramatic_function": "Tali putus lalu berayun dan diam.",
+   "suitable_for": [
+    "foreground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tali putus lalu berayun dan diam.",
+   "object_behavior": "tipe spin_settle, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "rope snap: Tali putus lalu berayun dan diam.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer foreground.",
+   "keywords": [
+    "rope_snap"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "rope_snap"
+   }
+  },
+  {
+   "id": "MOTION_COMPASS_SPIN_058",
+   "category": "motion",
+   "group": "motion",
+   "name": "Compass spin",
+   "dramatic_function": "Jarum kompas berputar lalu tenang.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Jarum kompas berputar lalu tenang.",
+   "object_behavior": "tipe spin_settle, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "compass spin: Jarum kompas berputar lalu tenang.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "compass_spin"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "compass_spin"
+   }
+  },
+  {
+   "id": "MOTION_NEEDLE_STOP_059",
+   "category": "motion",
+   "group": "motion",
+   "name": "Needle stop",
+   "dramatic_function": "Jarum berhenti mendadak dengan getar kecil.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Jarum berhenti mendadak dengan getar kecil.",
+   "object_behavior": "tipe spin_settle, kategori object",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "needle stop: Jarum berhenti mendadak dengan getar kecil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence.",
+   "keywords": [
+    "needle_stop"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "needle_stop"
+   }
+  }
+ ]
+}

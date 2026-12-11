@@ -1,0 +1,418 @@
+{
+ "duration": 86.15,
+ "fps": 30,
+ "frames": 2584,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 13.64,
+   "duration": 13.64,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": "cinematic_push",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Desember 1872.",
+     "start": 0.0,
+     "end": 2.18
+    },
+    {
+     "text": "Di Atlantik,",
+     "start": 2.18,
+     "end": 3.96
+    },
+    {
+     "text": "antara Azores dan Portugal,",
+     "start": 4.12,
+     "end": 6.18
+    },
+    {
+     "text": "awak Dei Gratia melihat sebuah",
+     "start": 7.02,
+     "end": 9.44
+    },
+    {
+     "text": "kapal berlayar sendirian.",
+     "start": 9.44,
+     "end": 11.06
+    },
+    {
+     "text": "Arahnya tak menentu.",
+     "start": 11.68,
+     "end": 13.38
+    }
+   ],
+   "keyframes": 20,
+   "layers": 20
+  },
+  {
+   "id": "sc_02",
+   "start": 13.64,
+   "end": 19.8,
+   "duration": 6.16,
+   "beat": "escalation",
+   "validity": "fact",
+   "camera": "locked_off",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 13.64,
+    "end": 13.64
+   },
+   "subtitles": [
+    {
+     "text": "Dua awak mendayung mendekat dan",
+     "start": 13.94,
+     "end": 16.36
+    },
+    {
+     "text": "naik ke geladaknya.",
+     "start": 16.36,
+     "end": 17.44
+    },
+    {
+     "text": "Tidak seorang pun ada di sana.",
+     "start": 17.92,
+     "end": 19.68
+    }
+   ],
+   "keyframes": 8,
+   "layers": 16
+  },
+  {
+   "id": "sc_03",
+   "start": 19.8,
+   "end": 32.14,
+   "duration": 12.34,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 19.8,
+    "end": 19.8
+   },
+   "subtitles": [
+    {
+     "text": "Namanya Mary Celeste.",
+     "start": 20.1,
+     "end": 22.24
+    },
+    {
+     "text": "Kapal itu berangkat dari New",
+     "start": 22.7,
+     "end": 24.56
+    },
+    {
+     "text": "York menuju Genoa.",
+     "start": 24.56,
+     "end": 25.98
+    },
+    {
+     "text": "Ada 10 orang di atasnya, termasuk kapten, istri,",
+     "start": 25.98,
+     "end": 30.52
+    },
+    {
+     "text": "dan putri mereka.",
+     "start": 30.68,
+     "end": 31.8
+    }
+   ],
+   "keyframes": 17,
+   "layers": 16
+  },
+  {
+   "id": "sc_04",
+   "start": 32.14,
+   "end": 39.57,
+   "duration": 7.43,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 32.14,
+    "end": 32.14
+   },
+   "subtitles": [
+    {
+     "text": "Di bawah geladak,",
+     "start": 32.44,
+     "end": 33.72
+    },
+    {
+     "text": "muatan 1.701 tong alkohol industri masih ada.",
+     "start": 34.2,
+     "end": 38.06
+    },
+    {
+     "text": "Kapal itu sendiri masih bisa berlayar.",
+     "start": 38.8,
+     "end": 40.94
+    }
+   ],
+   "keyframes": 10,
+   "layers": 8
+  },
+  {
+   "id": "sc_05_pre",
+   "start": 39.57,
+   "end": 41.12,
+   "duration": 1.55,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 39.57,
+    "end": 39.57
+   },
+   "subtitles": [],
+   "keyframes": 100,
+   "layers": 15
+  },
+  {
+   "id": "sc_05",
+   "start": 41.12,
+   "end": 46.84,
+   "duration": 5.72,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 41.12,
+    "end": 41.12
+   },
+   "subtitles": [
+    {
+     "text": "Ada satu benda penting yang tidak ditemukan",
+     "start": 41.42,
+     "end": 44.04
+    },
+    {
+     "text": "di kapal itu.",
+     "start": 44.04,
+     "end": 44.72
+    },
+    {
+     "text": "Sekocinya hilang.",
+     "start": 45.24,
+     "end": 46.76
+    }
+   ],
+   "keyframes": 5,
+   "layers": 7
+  },
+  {
+   "id": "sc_06",
+   "start": 46.84,
+   "end": 53.22,
+   "duration": 6.38,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": "overhead_evidence_camera",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 46.84,
+    "end": 46.84
+   },
+   "subtitles": [
+    {
+     "text": "Di Gibraltar,",
+     "start": 47.14,
+     "end": 48.26
+    },
+    {
+     "text": "pemeriksaan kapal tidak menemukan alasan",
+     "start": 48.76,
+     "end": 51.04
+    },
+    {
+     "text": "mengapa Mary Celeste ditinggalkan.",
+     "start": 51.04,
+     "end": 53.06
+    }
+   ],
+   "keyframes": 9,
+   "layers": 15
+  },
+  {
+   "id": "sc_07",
+   "start": 53.22,
+   "end": 60.46,
+   "duration": 7.24,
+   "beat": "contradiction",
+   "validity": "myth",
+   "camera": null,
+   "transition_in": {
+    "type": "paper_texture",
+    "render_as": "mask",
+    "start": 53.22,
+    "end": 54.02
+   },
+   "subtitles": [
+    {
+     "text": "Pernah dengar nama Marie Celeste?",
+     "start": 53.52,
+     "end": 55.86
+    },
+    {
+     "text": "Itu nama yang dipakai Arthur Conan Doyle",
+     "start": 55.98,
+     "end": 58.9
+    },
+    {
+     "text": "dalam cerpen fiksinya.",
+     "start": 58.9,
+     "end": 60.3
+    }
+   ],
+   "keyframes": 9,
+   "layers": 11
+  },
+  {
+   "id": "sc_08",
+   "start": 60.46,
+   "end": 69.86,
+   "duration": 9.4,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": "push_to_detail",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 60.46,
+    "end": 60.46
+   },
+   "subtitles": [
+    {
+     "text": "Penyelidik di Gibraltar,",
+     "start": 60.76,
+     "end": 62.38
+    },
+    {
+     "text": "Frederick Solly Flood,",
+     "start": 62.64,
+     "end": 63.64
+    },
+    {
+     "text": "menduga ada kejahatan.",
+     "start": 64.08,
+     "end": 65.3
+    },
+    {
+     "text": "Kecurigaannya tidak menjelaskan ke mana",
+     "start": 66.0,
+     "end": 68.3
+    },
+    {
+     "text": "semua orang pergi.",
+     "start": 68.3,
+     "end": 69.28
+    }
+   ],
+   "keyframes": 9,
+   "layers": 17
+  },
+  {
+   "id": "sc_09",
+   "start": 69.86,
+   "end": 76.78,
+   "duration": 6.92,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "silence_drop",
+    "render_as": "cut",
+    "start": 69.86,
+    "end": 69.86
+   },
+   "subtitles": [
+    {
+     "text": "Catatan pelayaran menempatkan kapal dekat",
+     "start": 70.16,
+     "end": 72.42
+    },
+    {
+     "text": "Pulau Santa Maria, di Azores.",
+     "start": 72.42,
+     "end": 74.42
+    },
+    {
+     "text": "Catatan itu tidak menjelaskan kepergian mereka.",
+     "start": 75.1,
+     "end": 77.82
+    }
+   ],
+   "keyframes": 7,
+   "layers": 10
+  },
+  {
+   "id": "sc_10_pre",
+   "start": 76.78,
+   "end": 78.38,
+   "duration": 1.6,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 76.78,
+    "end": 76.78
+   },
+   "subtitles": [],
+   "keyframes": 0,
+   "layers": 22
+  },
+  {
+   "id": "sc_10",
+   "start": 78.38,
+   "end": 86.15,
+   "duration": 7.77,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 78.38,
+    "end": 78.38
+   },
+   "subtitles": [
+    {
+     "text": "Kesepuluh orang itu tak pernah ditemukan.",
+     "start": 78.68,
+     "end": 81.18
+    },
+    {
+     "text": "Apa yang membuat mereka meninggalkan kapal yang",
+     "start": 81.56,
+     "end": 84.58
+    },
+    {
+     "text": "masih bisa berlayar?",
+     "start": 84.58,
+     "end": 85.7
+    }
+   ],
+   "keyframes": 3,
+   "layers": 13
+  }
+ ]
+}

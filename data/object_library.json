@@ -1,0 +1,649 @@
+{
+ "logbook": {
+  "label": "Buku log",
+  "role": "evidence",
+  "asset": "placeholder/logbook.png",
+  "width": 0.55,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   },
+   {
+    "name": "paper_flutter"
+   }
+  ],
+  "tags": [
+   "log",
+   "logbook",
+   "catatan",
+   "jurnal"
+  ],
+  "visibility": "clear"
+ },
+ "slate_log": {
+  "label": "Papan log (slate)",
+  "role": "evidence",
+  "asset": "placeholder/slate_log.png",
+  "width": 0.55,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   },
+   {
+    "name": "text_handwriting_reveal"
+   }
+  ],
+  "tags": [
+   "papan log",
+   "slate",
+   "catatan terakhir"
+  ],
+  "visibility": "clear"
+ },
+ "compass": {
+  "label": "Kompas",
+  "role": "evidence",
+  "asset": "placeholder/compass_body.png",
+  "width": 0.35,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_settle"
+   }
+  ],
+  "tags": [
+   "kompas",
+   "compass",
+   "arah"
+  ],
+  "visibility": "clear",
+  "parts": [
+   {
+    "asset": "placeholder/compass_needle.png",
+    "presets": [
+     "compass_spin"
+    ],
+    "suffix": "needle"
+   }
+  ]
+ },
+ "sextant": {
+  "label": "Sekstan",
+  "role": "evidence",
+  "asset": "placeholder/sextant.png",
+  "width": 0.5,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   }
+  ],
+  "tags": [
+   "sekstan",
+   "sextant",
+   "navigasi"
+  ],
+  "visibility": "clear"
+ },
+ "barrel": {
+  "label": "Tong",
+  "role": "evidence",
+  "asset": "placeholder/barrel.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [],
+  "tags": [
+   "tong",
+   "barrel",
+   "alkohol",
+   "muatan"
+  ],
+  "visibility": "clear"
+ },
+ "lifeboat": {
+  "label": "Sekoci",
+  "role": "subject",
+  "asset": "placeholder/lifeboat.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "boat_drift"
+   }
+  ],
+  "tags": [
+   "sekoci",
+   "lifeboat",
+   "yawl"
+  ],
+  "visibility": "clear"
+ },
+ "lifeboat_cradle_empty": {
+  "label": "Dua penyangga sekoci kosong",
+  "role": "evidence",
+  "asset": "scenes/objects/lifeboat_cradle_empty.png",
+  "width": 0.42,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [],
+  "tags": [
+   "dudukan sekoci",
+   "sekoci hilang",
+   "chock",
+   "penyangga"
+  ],
+  "visibility": "clear",
+  "missing_object": "lifeboat"
+ },
+ "discovery_boat": {
+  "label": "Perahu tim penemu (perahu dayung kayu)",
+  "role": "subject",
+  "asset": "scenes/objects/discovery_boat.png",
+  "width": 0.26,
+  "anchor": [
+   0.5,
+   0.8
+  ],
+  "presets": [
+   {
+    "name": "boat_drift"
+   }
+  ],
+  "tags": [
+   "perahu dayung",
+   "tim penemu",
+   "dei gratia"
+  ],
+  "visibility": "clear"
+ },
+ "peg_rail": {
+  "label": "Gantungan jas",
+  "role": "evidence",
+  "asset": "scenes/objects/peg_rail.png",
+  "width": 0.42,
+  "anchor": [
+   0.0,
+   0.0
+  ],
+  "presets": [],
+  "tags": [
+   "gantungan",
+   "jas",
+   "pasak"
+  ],
+  "visibility": "clear"
+ },
+ "oilskin_one": {
+  "label": "Jas hujan tergantung",
+  "role": "evidence",
+  "asset": "scenes/objects/oilskin_one.png",
+  "width": 0.12,
+  "anchor": [
+   0.5,
+   0.02
+  ],
+  "presets": [
+   {
+    "name": "cloth_sway"
+   }
+  ],
+  "tags": [
+   "jas hujan",
+   "oilskin"
+  ],
+  "visibility": "clear"
+ },
+ "lantern": {
+  "label": "Lampu minyak",
+  "role": "subject",
+  "asset": "placeholder/lantern.png",
+  "width": 0.22,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "swaying_rope"
+   }
+  ],
+  "tags": [
+   "lampu",
+   "lantern"
+  ],
+  "visibility": "clear",
+  "parts": [
+   {
+    "asset": "placeholder/warm_glow.png",
+    "presets": [
+     "lantern_flicker"
+    ],
+    "suffix": "glow",
+    "blend": "screen",
+    "width_mul": 4.0,
+    "role": "light"
+   }
+  ]
+ },
+ "pocket_watch": {
+  "label": "Jam saku",
+  "role": "evidence",
+  "asset": "placeholder/pocket_watch.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   }
+  ],
+  "tags": [
+   "jam",
+   "watch",
+   "waktu"
+  ],
+  "visibility": "clear"
+ },
+ "letter": {
+  "label": "Surat",
+  "role": "evidence",
+  "asset": "placeholder/letter.png",
+  "width": 0.4,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "paper_flutter"
+   }
+  ],
+  "tags": [
+   "surat",
+   "letter",
+   "dokumen"
+  ],
+  "visibility": "clear"
+ },
+ "photo_old": {
+  "label": "Foto lama",
+  "role": "evidence",
+  "asset": "placeholder/photo_old.png",
+  "width": 0.45,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "photograph_come_alive"
+   }
+  ],
+  "tags": [
+   "foto",
+   "photo"
+  ],
+  "visibility": "clear"
+ },
+ "radio_set": {
+  "label": "Radio",
+  "role": "evidence",
+  "asset": "placeholder/radio_set.png",
+  "width": 0.5,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   }
+  ],
+  "tags": [
+   "radio",
+   "pesan",
+   "sinyal"
+  ],
+  "visibility": "clear"
+ },
+ "tent_torn": {
+  "label": "Tenda sobek",
+  "role": "subject",
+  "asset": "placeholder/tent_torn.png",
+  "width": 0.5,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [],
+  "tags": [
+   "tenda",
+   "tent"
+  ],
+  "visibility": "clear"
+ },
+ "footprints": {
+  "label": "Jejak kaki",
+  "role": "evidence",
+  "asset": "placeholder/footprints.png",
+  "width": 0.25,
+  "anchor": [
+   0.5,
+   0.0
+  ],
+  "presets": [],
+  "tags": [
+   "jejak",
+   "footprints"
+  ],
+  "visibility": "clear"
+ },
+ "key_old": {
+  "label": "Kunci tua",
+  "role": "evidence",
+  "asset": "placeholder/key_old.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "object_reveal"
+   }
+  ],
+  "tags": [
+   "kunci",
+   "key"
+  ],
+  "visibility": "clear"
+ },
+ "oilskin_coat": {
+  "label": "Jas hujan",
+  "role": "evidence",
+  "asset": "placeholder/oilskin_coat.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   0.0
+  ],
+  "presets": [
+   {
+    "name": "cloth_sway"
+   }
+  ],
+  "tags": [
+   "jas",
+   "coat",
+   "oilskin"
+  ],
+  "visibility": "clear"
+ },
+ "bottle_message": {
+  "label": "Botol pesan",
+  "role": "evidence",
+  "asset": "placeholder/bottle_message.png",
+  "width": 0.2,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "debris_float"
+   }
+  ],
+  "tags": [
+   "botol",
+   "bottle",
+   "pesan dalam botol"
+  ],
+  "visibility": "clear"
+ },
+ "ship_wheel": {
+  "label": "Roda kemudi",
+  "role": "evidence",
+  "asset": "placeholder/ship_wheel.png",
+  "width": 0.5,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "turning_ship_wheel"
+   }
+  ],
+  "tags": [
+   "kemudi",
+   "wheel"
+  ],
+  "visibility": "clear"
+ },
+ "anchor": {
+  "label": "Jangkar",
+  "role": "evidence",
+  "asset": "placeholder/anchor.png",
+  "width": 0.35,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [],
+  "tags": [
+   "jangkar",
+   "anchor"
+  ],
+  "visibility": "clear"
+ },
+ "newspaper": {
+  "label": "Koran",
+  "role": "evidence",
+  "asset": "placeholder/newspaper_page.png",
+  "width": 0.7,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "paper_flutter"
+   }
+  ],
+  "tags": [
+   "koran",
+   "newspaper"
+  ],
+  "visibility": "clear"
+ },
+ "map_route": {
+  "label": "Garis rute",
+  "role": "evidence",
+  "asset": "placeholder/map_route.png",
+  "width": 0.95,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "map_route_trace"
+   }
+  ],
+  "tags": [
+   "rute",
+   "route",
+   "peta"
+  ],
+  "visibility": "clear"
+ },
+ "silhouette_standing": {
+  "label": "Siluet berdiri",
+  "role": "character",
+  "asset": "placeholder/silhouette_standing.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "orang",
+   "saksi",
+   "awak"
+  ],
+  "visibility": "silhouette"
+ },
+ "silhouette_captain": {
+  "label": "Siluet kapten",
+  "role": "character",
+  "asset": "placeholder/silhouette_captain.png",
+  "width": 0.3,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "kapten",
+   "captain"
+  ],
+  "visibility": "silhouette"
+ },
+ "silhouette_back_far": {
+  "label": "Siluet jauh dari belakang",
+  "role": "character",
+  "asset": "placeholder/silhouette_back_far.png",
+  "width": 0.12,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "siluet",
+   "jauh"
+  ],
+  "visibility": "silhouette"
+ },
+ "silhouette_seated_writing": {
+  "label": "Siluet menulis",
+  "role": "character",
+  "asset": "placeholder/silhouette_seated_writing.png",
+  "width": 0.45,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "menulis",
+   "penyelidik"
+  ],
+  "visibility": "silhouette"
+ },
+ "silhouette_group": {
+  "label": "Kelompok siluet",
+  "role": "character",
+  "asset": "placeholder/silhouette_group.png",
+  "width": 0.7,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "awak",
+   "kelompok",
+   "pendaki"
+  ],
+  "visibility": "silhouette"
+ },
+ "silhouette_robed_far": {
+  "label": "Sosok berjubah jauh",
+  "role": "character",
+  "asset": "placeholder/silhouette_robed_far.png",
+  "width": 0.1,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   },
+   {
+    "name": "breathing_fog"
+   }
+  ],
+  "tags": [
+   "legenda",
+   "sosok"
+  ],
+  "visibility": "silhouette"
+ },
+ "hands_reach": {
+  "label": "Tangan meraih",
+  "role": "character",
+  "asset": "placeholder/hands_reach.png",
+  "width": 0.5,
+  "anchor": [
+   0.5,
+   0.5
+  ],
+  "presets": [
+   {
+    "name": "silhouette_hold"
+   }
+  ],
+  "tags": [
+   "tangan",
+   "hand"
+  ],
+  "visibility": "silhouette"
+ }
+}

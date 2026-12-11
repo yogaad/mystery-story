@@ -1,0 +1,235 @@
+{
+ "title": "Mary Celeste — Kapalnya Ditemukan, Orangnya Tidak",
+ "topic": "Penemuan Mary Celeste oleh awak Dei Gratia di Atlantik pada Desember 1872.",
+ "template_id": "ship_vanished",
+ "word_count": 159,
+ "estimated_seconds": 63.6,
+ "words_per_second": 2.5,
+ "target_words": [
+  121,
+  214
+ ],
+ "narration_text": "Desember 1872. Di Atlantik, antara Azores dan Portugal, awak Dei Gratia melihat sebuah kapal berlayar sendirian. Arahnya tak menentu. Dua awak mendayung mendekat dan naik ke geladaknya. Tidak seorang pun ada di sana. Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa. Ada 10 orang di atasnya, termasuk kapten, istri, dan putri mereka. Di bawah geladak, muatan 1.701 tong alkohol industri masih ada. Kapal itu sendiri masih bisa berlayar. Ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang. Di Gibraltar, pemeriksaan kapal tidak menemukan alasan mengapa Mary Celeste ditinggalkan. Pernah dengar nama Marie Celeste? Itu nama yang dipakai Arthur Conan Doyle dalam cerpen fiksinya. Penyelidik di Gibraltar, Frederick Solly Flood, menduga ada kejahatan. Kecurigaannya tidak menjelaskan ke mana semua orang pergi. Catatan pelayaran menempatkan kapal dekat Pulau Santa Maria, di Azores. Catatan itu tidak menjelaskan kepergian mereka. Kesepuluh orang itu tak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Desember 1872. Di Atlantik, antara Azores dan Portugal, awak Dei Gratia melihat sebuah kapal berlayar sendirian. Arahnya tak menentu.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 19,
+   "sources": [
+    "The Mary Celeste, abandoned at sea between the Azores and the coast of Portugal",
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Dua awak mendayung mendekat dan naik ke geladaknya. Tidak seorang pun ada di sana.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "escalation",
+   "words": 14,
+   "sources": [
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa. Ada 10 orang di atasnya, termasuk kapten, istri, dan putri mereka.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 22,
+   "sources": [
+    "Surat Sarah Briggs dari dekat Staten Island, 7 November 1872",
+    "Old Dartmouth Historical Sketches No. 74",
+    "The Mary Celeste: the history of a mystery"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Di bawah geladak, muatan 1.701 tong alkohol industri masih ada. Kapal itu sendiri masih bisa berlayar.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 17,
+   "sources": [
+    "The Mary Celeste: the history of a mystery"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 12,
+   "sources": [
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Di Gibraltar, pemeriksaan kapal tidak menemukan alasan mengapa Mary Celeste ditinggalkan.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 11,
+   "sources": [
+    "Old Dartmouth Historical Sketches No. 74"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Pernah dengar nama Marie Celeste? Itu nama yang dipakai Arthur Conan Doyle dalam cerpen fiksinya.",
+   "validity": "myth",
+   "validity_label": "Mitos",
+   "beat": "contradiction",
+   "words": 15,
+   "sources": [
+    "J. Habakuk Jephson’s Statement",
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Penyelidik di Gibraltar, Frederick Solly Flood, menduga ada kejahatan. Kecurigaannya tidak menjelaskan ke mana semua orang pergi.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 17,
+   "sources": [
+    "The Mary Celeste: the history of a mystery",
+    "Old Dartmouth Historical Sketches No. 74"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Catatan pelayaran menempatkan kapal dekat Pulau Santa Maria, di Azores. Catatan itu tidak menjelaskan kepergian mereka.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "climax",
+   "words": 16,
+   "sources": [
+    "Old Dartmouth Historical Sketches No. 74",
+    "The Mary Celeste: the history of a mystery"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Kesepuluh orang itu tak pernah ditemukan.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "climax",
+   "words": 6,
+   "sources": [
+    "The mystery of the Mary Celeste",
+    "The Mary Celeste: the history of a mystery"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+   "validity": "question",
+   "validity_label": "Pertanyaan terbuka",
+   "beat": "open_ending",
+   "words": 10,
+   "sources": []
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Desember 1872. Di Atlantik, antara Azores dan Portugal, awak Dei Gratia melihat sebuah kapal berlayar sendirian. Arahnya tak menentu.",
+   "Dua awak mendayung mendekat dan naik ke geladaknya. Tidak seorang pun ada di sana.",
+   "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa. Ada 10 orang di atasnya, termasuk kapten, istri, dan putri mereka.",
+   "Di bawah geladak, muatan 1.701 tong alkohol industri masih ada. Kapal itu sendiri masih bisa berlayar.",
+   "Ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang.",
+   "Di Gibraltar, pemeriksaan kapal tidak menemukan alasan mengapa Mary Celeste ditinggalkan.",
+   "Catatan pelayaran menempatkan kapal dekat Pulau Santa Maria, di Azores. Catatan itu tidak menjelaskan kepergian mereka.",
+   "Kesepuluh orang itu tak pernah ditemukan."
+  ],
+  "myths": [
+   "Pernah dengar nama Marie Celeste? Itu nama yang dipakai Arthur Conan Doyle dalam cerpen fiksinya."
+  ],
+  "theories": [
+   "Penyelidik di Gibraltar, Frederick Solly Flood, menduga ada kejahatan. Kecurigaannya tidak menjelaskan ke mana semua orang pergi."
+  ],
+  "interpretations": [],
+  "questions": [
+   "Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src_huntington",
+   "title": "The Mary Celeste, abandoned at sea between the Azores and the coast of Portugal",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.huntington.org/collections/lib-prijhk-aspace-96aaa4a3eb5547046876543faf1d65e1",
+   "author": "",
+   "note": "Wilayah penemuan dan tanggal 4 Desember 1872."
+  },
+  {
+   "id": "src_rmg",
+   "title": "The mystery of the Mary Celeste",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+   "author": "Andrew Choong Han Lin",
+   "note": "Penemuan, pemeriksaan kapal, sekoci hilang, dan nasib orang di kapal."
+  },
+  {
+   "id": "src_ha",
+   "title": "The Mary Celeste: the history of a mystery",
+   "year": 2023,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.history.org.uk/publications/resource/10590/the-mary-celeste-the-history-of-a-mystery",
+   "author": "Graham Faiella",
+   "note": "Jumlah orang, muatan, kondisi kapal, dan penyelidikan Frederick Solly Flood."
+  },
+  {
+   "id": "src_nbwm",
+   "title": "Old Dartmouth Historical Sketches No. 74",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.whalingmuseum.org/wp-content/uploads/2021/11/Old-Dartmouth-Historical-Sketches_No.74.pdf",
+   "author": "",
+   "note": "Catatan pelayaran dekat Santa Maria dan laporan survei Gibraltar."
+  },
+  {
+   "id": "src_sarah",
+   "title": "Surat Sarah Briggs dari dekat Staten Island, 7 November 1872",
+   "year": 1872,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://www.whalingmuseum.org/wp-content/uploads/2021/11/Old-Dartmouth-Historical-Sketches_No.74.pdf#page=14",
+   "author": "Sarah Briggs",
+   "note": "Transkripsi surat dari perjalanan."
+  },
+  {
+   "id": "src_sci",
+   "title": "Catatan Mary Celeste dalam arsip Seamen’s Church Institute",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://seamenschurch-archives.org/sci/archive/files/3d9045950e289eabead050bca60e5213.pdf",
+   "author": "",
+   "note": "Mencatat 5 Desember sebagai tanggal penemuan."
+  },
+  {
+   "id": "src_doyle",
+   "title": "J. Habakuk Jephson’s Statement",
+   "year": 1884,
+   "type": "",
+   "reliability": "fiksi",
+   "url": "https://www.gutenberg.org/ebooks/294",
+   "author": "Arthur Conan Doyle",
+   "note": "Cerpen memakai nama Marie Celeste."
+  }
+ ]
+}

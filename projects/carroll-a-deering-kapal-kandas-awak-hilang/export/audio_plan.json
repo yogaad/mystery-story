@@ -1,0 +1,379 @@
+{
+ "duration": 77.95,
+ "narration": {
+  "file": "projects/carroll-a-deering-kapal-kandas-awak-hilang/narasi.wav",
+  "volume": 1.0,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.0,
+    2.2
+   ],
+   [
+    2.72,
+    6.94
+   ],
+   [
+    6.94,
+    9.72
+   ],
+   [
+    10.2,
+    12.4
+   ],
+   [
+    13.08,
+    14.12
+   ],
+   [
+    14.62,
+    17.3
+   ],
+   [
+    17.3,
+    19.02
+   ],
+   [
+    19.86,
+    22.84
+   ],
+   [
+    23.52,
+    25.68
+   ],
+   [
+    26.06,
+    28.86
+   ],
+   [
+    29.64,
+    31.24
+   ],
+   [
+    31.4,
+    32.96
+   ],
+   [
+    33.66,
+    34.76
+   ],
+   [
+    35.08,
+    37.7
+   ],
+   [
+    38.22,
+    39.94
+   ],
+   [
+    40.58,
+    41.46
+   ],
+   [
+    41.66,
+    44.16
+   ],
+   [
+    44.62,
+    48.12
+   ],
+   [
+    48.12,
+    50.56
+   ],
+   [
+    51.24,
+    53.34
+   ],
+   [
+    53.34,
+    55.74
+   ],
+   [
+    55.9,
+    58.3
+   ],
+   [
+    58.86,
+    61.82
+   ],
+   [
+    62.42,
+    64.86
+   ],
+   [
+    65.42,
+    66.86
+   ],
+   [
+    67.1,
+    70.4
+   ],
+   [
+    71.02,
+    72.2
+   ],
+   [
+    72.64,
+    75.44
+   ],
+   [
+    75.44,
+    77.5
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "drone_cold_sea",
+   "start": 0.0,
+   "end": 70.72,
+   "volume": 0.3,
+   "label": "Drone laut dingin"
+  },
+  {
+   "track_id": "ending_suspended",
+   "start": 70.72,
+   "end": 77.95,
+   "volume": 0.3,
+   "label": "Akhir menggantung"
+  }
+ ],
+ "silence_drops": [],
+ "ambience": [
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 0.0,
+   "end": 12.78,
+   "volume": 0.22,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "wind_rigging_whistle",
+   "start": 0.0,
+   "end": 12.78,
+   "volume": 0.15,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 12.78,
+   "end": 23.22,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 23.22,
+   "end": 33.36,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 23.22,
+   "end": 33.36,
+   "volume": 0.22,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 33.36,
+   "end": 34.91,
+   "volume": 0.2,
+   "scene": "sc_04_pre"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 34.91,
+   "end": 40.28,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 40.28,
+   "end": 50.94,
+   "volume": 0.2,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "tension_pulse",
+   "start": 50.94,
+   "end": 62.12,
+   "volume": 0.18,
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 50.94,
+   "end": 62.12,
+   "volume": 0.15,
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 62.12,
+   "end": 70.72,
+   "volume": 0.2,
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "low_drone_sea",
+   "start": 70.72,
+   "end": 77.95,
+   "volume": 0.2,
+   "scene": "sc_08"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "thunder_distant",
+   "time": 1.85,
+   "volume": 0.4,
+   "role": "secondary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 8.17,
+   "volume": 0.4,
+   "role": "secondary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 7.09,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "tension_riser",
+   "time": 3.19,
+   "volume": 0.3,
+   "role": "secondary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 13.08,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "metal_chain",
+   "time": 17.45,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 23.72,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 23.72,
+   "volume": 0.35,
+   "role": "secondary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 23.52,
+   "volume": 0.35,
+   "role": "secondary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "footsteps_wood",
+   "time": 33.36,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_04_pre"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 38.37,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "ink_pen_scratch",
+   "time": 40.58,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 53.74,
+   "volume": 0.3,
+   "role": "secondary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 57.5,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 59.06,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 62.62,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 62.67,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "radio_signal_lost",
+   "time": 74.6,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_08"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 75.7,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_08"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

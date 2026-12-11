@@ -1,0 +1,143 @@
+{
+ "title": "København: kapal lima tiang yang lenyap setelah pesan 'semua baik' (30 detik)",
+ "topic": "Hilangnya kapal layar latih lima tiang Denmark København di Atlantik Selatan, Desember 1928",
+ "template_id": "last_radio",
+ "word_count": 78,
+ "estimated_seconds": 31.2,
+ "words_per_second": 2.5,
+ "target_words": [
+  65,
+  80
+ ],
+ "narration_text": "Desember 1928. Kapal lima tiang Denmark, København, mengirim pesan radio terakhir. Lalu, sunyi. Pada 14 Desember 1928, kapal latih itu berangkat dari Buenos Aires menuju Australia, membawa sekitar 75 orang. Sekitar sepekan kemudian, datang pesan radio terakhir: semua baik di kapal. Kapal itu tak pernah tiba. Pada 1929, kapal pencari menyisir pulau seperti Tristan da Cunha. Karena tak ada jejak, banyak pihak menduga kapal menabrak gunung es. Sekitar 75 orang lenyap. Apa yang terjadi setelah pesan terakhir itu?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Desember 1928. Kapal lima tiang Denmark, København, mengirim pesan radio terakhir. Lalu, sunyi.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 13,
+   "sources": [
+    "København (ship)",
+    "København (skib)"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Pada 14 Desember 1928, kapal latih itu berangkat dari Buenos Aires menuju Australia, membawa sekitar 75 orang.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 17,
+   "sources": [
+    "København (ship)",
+    "København (skib)",
+    "Pemberitaan koran Australia 1929 tentang kapal latih København yang tak kunjung tiba dan pencariannya"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Sekitar sepekan kemudian, datang pesan radio terakhir: semua baik di kapal.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 11,
+   "sources": [
+    "København (ship)",
+    "København (skib)"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Kapal itu tak pernah tiba. Pada 1929, kapal pencari menyisir pulau seperti Tristan da Cunha.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "escalation",
+   "words": 15,
+   "sources": [
+    "København (ship)",
+    "Pemberitaan koran Australia 1929 tentang kapal latih København yang tak kunjung tiba dan pencariannya"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Karena tak ada jejak, banyak pihak menduga kapal menabrak gunung es.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 11,
+   "sources": [
+    "København (ship)",
+    "København (skib)"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Sekitar 75 orang lenyap. Apa yang terjadi setelah pesan terakhir itu?",
+   "validity": "question",
+   "validity_label": "Pertanyaan terbuka",
+   "beat": "open_ending",
+   "words": 11,
+   "sources": []
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Desember 1928. Kapal lima tiang Denmark, København, mengirim pesan radio terakhir. Lalu, sunyi.",
+   "Pada 14 Desember 1928, kapal latih itu berangkat dari Buenos Aires menuju Australia, membawa sekitar 75 orang.",
+   "Sekitar sepekan kemudian, datang pesan radio terakhir: semua baik di kapal.",
+   "Kapal itu tak pernah tiba. Pada 1929, kapal pencari menyisir pulau seperti Tristan da Cunha."
+  ],
+  "myths": [],
+  "theories": [
+   "Karena tak ada jejak, banyak pihak menduga kapal menabrak gunung es."
+  ],
+  "interpretations": [],
+  "questions": [
+   "Sekitar 75 orang lenyap. Apa yang terjadi setelah pesan terakhir itu?"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src_wiki_en",
+   "title": "København (ship)",
+   "year": 2024,
+   "type": "",
+   "reliability": "tersier",
+   "url": "https://en.wikipedia.org/wiki/K%C3%B8benhavn_(ship)",
+   "author": "Wikipedia contributors",
+   "note": "Ringkasan: dibangun 1921 di Leith, Skotlandia, untuk East Asiatic Company; berangkat dari Buenos Aires 14 Desember 1928 menuju Australia; kontak radio terakhir sekitar sepekan kemudian ('all well'); pencarian 1929; dugaan gunung es; laporan 'kapal hantu' tak terkonfirmasi. Dipakai sebagai peta sumber, bukan bukti tunggal."
+  },
+  {
+   "id": "src_wiki_da",
+   "title": "København (skib)",
+   "year": 2024,
+   "type": "",
+   "reliability": "tersier",
+   "url": "https://da.wikipedia.org/wiki/K%C3%B8benhavn_(skib)",
+   "author": "Wikipedia (bahasa Denmark)",
+   "note": "Versi Denmark untuk mencocokkan tanggal, jumlah orang di kapal, dan pencarian."
+  },
+  {
+   "id": "src_mfs",
+   "title": "M/S Museet for Søfart (Museum Maritim Denmark), koleksi dan arsip tentang skoleskibet København",
+   "year": 0,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://mfs.dk/",
+   "author": "M/S Museet for Søfart",
+   "note": "Institusi yang menyimpan arsip dan foto kapal latih København. URL mengarah ke halaman utama; cari 'København' di koleksi."
+  },
+  {
+   "id": "src_trove",
+   "title": "Pemberitaan koran Australia 1929 tentang kapal latih København yang tak kunjung tiba dan pencariannya",
+   "year": 1929,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://trove.nla.gov.au/search?keyword=Kobenhavn%20training%20ship%201929",
+   "author": "Berbagai koran (via Trove, National Library of Australia)",
+   "note": "Laporan kontemporer: kapal tak tiba di Australia, pencarian, dan laporan penampakan yang tak terkonfirmasi. Tautan berupa pencarian arsip."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "fact": {
+  "label": "FAKTA",
+  "grade": {
+   "saturation": 0.8,
+   "tint": "#a3b8ba",
+   "tint_opacity": 0.12
+  },
+  "palette": [
+   "#3d5257",
+   "#7f9597",
+   "#c9d0cf"
+  ],
+  "camera_allowed": [
+   "locked_off",
+   "slow_push_in",
+   "cinematic_push",
+   "cinematic_pull",
+   "slow_pull_out",
+   "overhead_evidence_camera",
+   "push_to_detail",
+   "rack_focus",
+   "pan_left",
+   "pan_right",
+   "tilt_up",
+   "tilt_down",
+   "lateral_tracking",
+   "map_trace_camera",
+   "subtle_camera_breathing",
+   "restrained_handheld",
+   "parallax_drift",
+   "extreme_pull_out",
+   "sudden_zoom",
+   "reveal_from_behind_object",
+   "slow_reveal_drift",
+   "follow_light",
+   "vertical_tracking",
+   "orbital_camera",
+   "focus_shift"
+  ],
+  "camera_forbidden": [
+   "handheld_shake",
+   "first_person_flashlight",
+   "underwater_drift"
+  ],
+  "transitions": [
+   "cut",
+   "match_cut",
+   "sound_bridge",
+   "pull_out",
+   "impact_cut",
+   "evidence_montage"
+  ],
+  "required_prompt_words": [
+   "documentary"
+  ],
+  "forbidden_prompt_words": [
+   "possible",
+   "imagined",
+   "legend says"
+  ],
+  "label_required": false,
+  "max_fog": 0.5,
+  "rules": [
+   "visual lebih jelas",
+   "kamera stabil",
+   "arsip, peta, benda, lokasi nyata",
+   "jangan menambah kejadian yang tidak tercatat"
+  ]
+ },
+ "myth": {
+  "label": "MITOS / FIKSI",
+  "grade": {
+   "saturation": 0.0,
+   "tint": "#c9a06b",
+   "tint_opacity": 0.55
+  },
+  "palette": [
+   "#3b2a18",
+   "#8a6a43",
+   "#d8c39a"
+  ],
+  "camera_allowed": null,
+  "camera_forbidden": [
+   "restrained_handheld"
+  ],
+  "transitions": [
+   "paper_texture",
+   "page_turn",
+   "ink",
+   "cut"
+  ],
+  "required_prompt_words": [
+   "illustration",
+   "myth"
+  ],
+  "forbidden_prompt_words": [
+   "photograph",
+   "documentary footage"
+  ],
+  "label_required": true,
+  "overlay_atmosphere": "paper_overlay_myth",
+  "rules": [
+   "sepia",
+   "tekstur kertas",
+   "ilustrasi/halaman cetak",
+   "label mitos atau fiksi",
+   "transisi halaman atau tinta"
+  ]
+ },
+ "theory": {
+  "label": "TEORI · BELUM TERBUKTI",
+  "grade": {
+   "saturation": 0.55,
+   "tint": "#5c74a8",
+   "tint_opacity": 0.35
+  },
+  "palette": [
+   "#0e1730",
+   "#2c3f66",
+   "#7f93b8"
+  ],
+  "camera_allowed": null,
+  "camera_forbidden": [
+   "locked_off",
+   "sudden_zoom",
+   "overhead_evidence_camera"
+  ],
+  "transitions": [
+   "fog_wipe",
+   "fog_reveal",
+   "cut",
+   "sound_bridge"
+  ],
+  "required_prompt_words": [
+   "possible",
+   "unconfirmed"
+  ],
+  "forbidden_prompt_words": [
+   "proven",
+   "confirmed",
+   "actual event"
+  ],
+  "label_required": true,
+  "min_fog": 0.3,
+  "overlay_atmosphere": "fog_dense_low",
+  "rules": [
+   "biru gelap",
+   "kabut",
+   "objek sebagian tertutup",
+   "tidak boleh tampil sebagai kejadian pasti",
+   "kata possible/suggested/unconfirmed"
+  ]
+ },
+ "interpretation": {
+  "label": "INTERPRETASI",
+  "grade": {
+   "saturation": 0.25,
+   "tint": "#8c8f94",
+   "tint_opacity": 0.2
+  },
+  "palette": [
+   "#141618",
+   "#4a4e52",
+   "#a3a7ab"
+  ],
+  "camera_allowed": null,
+  "camera_forbidden": [
+   "overhead_evidence_camera",
+   "push_to_detail"
+  ],
+  "transitions": [
+   "cut",
+   "shadow",
+   "silhouette_reveal",
+   "fog_wipe"
+  ],
+  "required_prompt_words": [
+   "symbolic"
+  ],
+  "forbidden_prompt_words": [
+   "face",
+   "portrait"
+  ],
+  "label_required": false,
+  "character_visibility_max": "silhouette",
+  "rules": [
+   "desaturasi",
+   "siluet",
+   "simbol",
+   "tidak literal",
+   "ruang kosong dan framing ambigu"
+  ]
+ },
+ "question": {
+  "label": "",
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9aa3a8",
+   "tint_opacity": 0.15
+  },
+  "palette": [
+   "#0c0f11",
+   "#3a4246",
+   "#a9b1b4"
+  ],
+  "camera_allowed": [
+   "locked_off",
+   "subtle_camera_breathing",
+   "camera_stops_before_object",
+   "cinematic_pull",
+   "slow_pull_out"
+  ],
+  "camera_forbidden": [
+   "handheld_shake",
+   "sudden_zoom",
+   "orbital_camera"
+  ],
+  "transitions": [
+   "cut",
+   "fog_reveal",
+   "ending_hold",
+   "smash_to_black"
+  ],
+  "required_prompt_words": [
+   "unresolved"
+  ],
+  "forbidden_prompt_words": [
+   "solved",
+   "answer revealed"
+  ],
+  "label_required": false,
+  "min_duration": 4.0,
+  "rules": [
+   "kamera statis",
+   "informasi dikurangi",
+   "tahan frame lebih lama",
+   "akhiri dengan objek yang tidak terjawab"
+  ]
+ }
+}

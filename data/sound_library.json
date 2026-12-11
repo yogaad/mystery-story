@@ -1,0 +1,743 @@
+{
+ "rules": {
+  "narration_volume": 1.0,
+  "music_max_ratio": 0.35,
+  "music_min_ratio": 0.25,
+  "ambience_max_ratio": 0.25,
+  "ambience_min_ratio": 0.15,
+  "sfx_peak_max": 0.8,
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "silence_drop_before_key_fact": {
+   "duration": 0.6,
+   "music_to": 0.0
+  }
+ },
+ "sounds": {
+  "ocean_calm_night": {
+   "name": "Ombak tenang malam",
+   "category": "ocean",
+   "filename": "audio/ocean/ocean_calm_night.wav",
+   "duration": 20,
+   "volume_default": 0.2,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "loopable": true,
+   "suitable_scene": "laut malam, dek",
+   "emotional_intensity": 3,
+   "synth": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   }
+  },
+  "ocean_open_day": {
+   "name": "Laut lepas siang",
+   "category": "ocean",
+   "filename": "audio/ocean/ocean_open_day.wav",
+   "duration": 20,
+   "volume_default": 0.22,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "loopable": true,
+   "suitable_scene": "laut, dek siang",
+   "emotional_intensity": 3,
+   "synth": {
+    "type": "noise_swell",
+    "lp": 1100,
+    "rate": 0.15
+   }
+  },
+  "ocean_hull_lap": {
+   "name": "Air menampar lambung",
+   "category": "ocean",
+   "filename": "audio/ocean/ocean_hull_lap.wav",
+   "duration": 12,
+   "volume_default": 0.25,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "loopable": true,
+   "suitable_scene": "dek, sekoci",
+   "emotional_intensity": 4,
+   "synth": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   }
+  },
+  "wind_low": {
+   "name": "Angin rendah",
+   "category": "wind",
+   "filename": "audio/wind/wind_low.wav",
+   "duration": 20,
+   "volume_default": 0.18,
+   "fade_in": 2,
+   "fade_out": 2,
+   "loopable": true,
+   "suitable_scene": "laut, gunung, desa",
+   "emotional_intensity": 4,
+   "synth": {
+    "type": "wind",
+    "lp": 400
+   }
+  },
+  "wind_rigging_whistle": {
+   "name": "Angin di tali-temali",
+   "category": "wind",
+   "filename": "audio/wind/wind_rigging_whistle.wav",
+   "duration": 15,
+   "volume_default": 0.15,
+   "fade_in": 2,
+   "fade_out": 2,
+   "loopable": true,
+   "suitable_scene": "kapal, layar",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "wind",
+    "lp": 900,
+    "tone": 620
+   }
+  },
+  "ship_hull_groan": {
+   "name": "Lambung kayu mengerang",
+   "category": "ship",
+   "filename": "audio/ship/ship_hull_groan.wav",
+   "duration": 4,
+   "volume_default": 0.4,
+   "fade_in": 0.2,
+   "fade_out": 0.8,
+   "loopable": false,
+   "suitable_scene": "kapal kosong",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "creak",
+    "f": 90,
+    "len": 2.5
+   },
+   "disabled": true,
+   "disabled_reason": "Sintesis \"creak\" terdengar seperti kentut; tidak dipakai."
+  },
+  "ship_bell_distant": {
+   "name": "Lonceng kapal jauh",
+   "category": "bell",
+   "filename": "audio/bell/ship_bell_distant.wav",
+   "duration": 5,
+   "volume_default": 0.3,
+   "fade_in": 0,
+   "fade_out": 2,
+   "loopable": false,
+   "suitable_scene": "kapal, pelabuhan",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "bell",
+    "f": 520
+   }
+  },
+  "wood_creak_01": {
+   "name": "Kayu berderit",
+   "category": "wood",
+   "filename": "audio/wood/wood_creak_01.wav",
+   "duration": 2.5,
+   "volume_default": 0.45,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "loopable": false,
+   "suitable_scene": "dek, kabin, pintu",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "creak",
+    "f": 180,
+    "len": 1.5
+   },
+   "disabled": true,
+   "disabled_reason": "Sintesis \"creak\" terdengar seperti kentut; tidak dipakai."
+  },
+  "wood_door_slow": {
+   "name": "Pintu perlahan terbuka",
+   "category": "wood",
+   "filename": "audio/wood/wood_door_slow.wav",
+   "duration": 3.5,
+   "volume_default": 0.45,
+   "fade_in": 0.1,
+   "fade_out": 0.6,
+   "loopable": false,
+   "suitable_scene": "kabin, rumah",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "creak",
+    "f": 140,
+    "len": 3.0
+   },
+   "disabled": true,
+   "disabled_reason": "Sintesis \"creak\" terdengar seperti kentut; tidak dipakai."
+  },
+  "metal_chain": {
+   "name": "Rantai logam",
+   "category": "metal",
+   "filename": "audio/metal/metal_chain.wav",
+   "duration": 2.5,
+   "volume_default": 0.35,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "loopable": false,
+   "suitable_scene": "kapal, ruang bawah",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "metal",
+    "f": 900,
+    "hits": 6
+   }
+  },
+  "metal_hatch_clank": {
+   "name": "Palka logam",
+   "category": "metal",
+   "filename": "audio/metal/metal_hatch_clank.wav",
+   "duration": 1.5,
+   "volume_default": 0.45,
+   "fade_in": 0.0,
+   "fade_out": 0.6,
+   "loopable": false,
+   "suitable_scene": "palka, kapal",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "metal",
+    "f": 300,
+    "hits": 1
+   }
+  },
+  "radio_static": {
+   "name": "Radio static",
+   "category": "radio",
+   "filename": "audio/radio/radio_static.wav",
+   "duration": 10,
+   "volume_default": 0.25,
+   "fade_in": 0.2,
+   "fade_out": 0.5,
+   "loopable": true,
+   "suitable_scene": "ruang radio, transisi",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "static"
+   }
+  },
+  "radio_tuning": {
+   "name": "Frekuensi radio dicari",
+   "category": "radio",
+   "filename": "audio/radio/radio_tuning.wav",
+   "duration": 4,
+   "volume_default": 0.3,
+   "fade_in": 0.1,
+   "fade_out": 0.5,
+   "loopable": false,
+   "suitable_scene": "radio",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "tuning"
+   }
+  },
+  "radio_signal_lost": {
+   "name": "Sinyal terputus",
+   "category": "radio",
+   "filename": "audio/radio/radio_signal_lost.wav",
+   "duration": 2,
+   "volume_default": 0.35,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "akhir pesan radio",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "beep_cut",
+    "f": 1000
+   }
+  },
+  "paper_page_turn": {
+   "name": "Halaman dibalik",
+   "category": "paper",
+   "filename": "audio/paper/paper_page_turn.wav",
+   "duration": 1.2,
+   "volume_default": 0.4,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "buku, arsip, log",
+   "emotional_intensity": 3,
+   "synth": {
+    "type": "paper",
+    "n": 1
+   }
+  },
+  "paper_rustle": {
+   "name": "Kertas berdesir",
+   "category": "paper",
+   "filename": "audio/paper/paper_rustle.wav",
+   "duration": 2.5,
+   "volume_default": 0.3,
+   "fade_in": 0.1,
+   "fade_out": 0.4,
+   "loopable": false,
+   "suitable_scene": "surat, peta",
+   "emotional_intensity": 3,
+   "synth": {
+    "type": "paper",
+    "n": 4
+   }
+  },
+  "ink_pen_scratch": {
+   "name": "Pena menulis",
+   "category": "paper",
+   "filename": "audio/paper/ink_pen_scratch.wav",
+   "duration": 3,
+   "volume_default": 0.3,
+   "fade_in": 0.1,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "log, surat",
+   "emotional_intensity": 4,
+   "synth": {
+    "type": "scratch"
+   }
+  },
+  "footsteps_wood": {
+   "name": "Langkah di kayu",
+   "category": "footsteps",
+   "filename": "audio/footsteps/footsteps_wood.wav",
+   "duration": 4,
+   "volume_default": 0.35,
+   "fade_in": 0.1,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "dek, rumah (interpretasi)",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "steps",
+    "f": 120
+   }
+  },
+  "breath_short": {
+   "name": "Napas pendek",
+   "category": "breathing",
+   "filename": "audio/breathing/breath_short.wav",
+   "duration": 3,
+   "volume_default": 0.25,
+   "fade_in": 0.2,
+   "fade_out": 0.5,
+   "loopable": false,
+   "suitable_scene": "subjektif, takut",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "breath"
+   }
+  },
+  "clock_tick": {
+   "name": "Detak jam",
+   "category": "clock",
+   "filename": "audio/clock/clock_tick.wav",
+   "duration": 8,
+   "volume_default": 0.3,
+   "fade_in": 0.1,
+   "fade_out": 0.4,
+   "loopable": true,
+   "suitable_scene": "waktu, menunggu",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "tick",
+    "bpm": 60
+   }
+  },
+  "clock_stop": {
+   "name": "Jam berhenti",
+   "category": "clock",
+   "filename": "audio/clock/clock_stop.wav",
+   "duration": 2,
+   "volume_default": 0.35,
+   "fade_in": 0,
+   "fade_out": 0.2,
+   "loopable": false,
+   "suitable_scene": "waktu berhenti",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "tick_stop"
+   }
+  },
+  "water_drip": {
+   "name": "Tetes air",
+   "category": "water",
+   "filename": "audio/water/water_drip.wav",
+   "duration": 6,
+   "volume_default": 0.3,
+   "fade_in": 0.1,
+   "fade_out": 0.4,
+   "loopable": true,
+   "suitable_scene": "gua, palka, bawah tanah",
+   "emotional_intensity": 4,
+   "synth": {
+    "type": "drip"
+   }
+  },
+  "water_bilge_slosh": {
+   "name": "Air di palka",
+   "category": "water",
+   "filename": "audio/water/water_bilge_slosh.wav",
+   "duration": 8,
+   "volume_default": 0.3,
+   "fade_in": 0.5,
+   "fade_out": 1,
+   "loopable": true,
+   "suitable_scene": "palka berisi air",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "noise_swell",
+    "lp": 350,
+    "rate": 0.3
+   }
+  },
+  "thunder_distant": {
+   "name": "Guntur jauh",
+   "category": "thunder",
+   "filename": "audio/thunder/thunder_distant.wav",
+   "duration": 5,
+   "volume_default": 0.4,
+   "fade_in": 0.1,
+   "fade_out": 2.5,
+   "loopable": false,
+   "suitable_scene": "badai (teori)",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "thunder"
+   }
+  },
+  "impact_low_hit": {
+   "name": "Bass hit",
+   "category": "impact",
+   "filename": "audio/impact/impact_low_hit.wav",
+   "duration": 2.5,
+   "volume_default": 0.55,
+   "fade_in": 0,
+   "fade_out": 1.8,
+   "loopable": false,
+   "suitable_scene": "fakta penting, hook",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "hit",
+    "f": 48
+   }
+  },
+  "impact_knock_three": {
+   "name": "Ketukan tiga kali",
+   "category": "impact",
+   "filename": "audio/impact/impact_knock_three.wav",
+   "duration": 2.5,
+   "volume_default": 0.45,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "pintu, misteri",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "knock",
+    "n": 3
+   }
+  },
+  "tension_riser": {
+   "name": "Riser tegang",
+   "category": "tension",
+   "filename": "audio/tension/tension_riser.wav",
+   "duration": 4,
+   "volume_default": 0.3,
+   "fade_in": 1.5,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "menjelang klimaks",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "riser"
+   }
+  },
+  "tension_pulse": {
+   "name": "Denyut tegang",
+   "category": "tension",
+   "filename": "audio/tension/tension_pulse.wav",
+   "duration": 8,
+   "volume_default": 0.25,
+   "fade_in": 1,
+   "fade_out": 1,
+   "loopable": true,
+   "suitable_scene": "investigasi",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "pulse",
+    "f": 55,
+    "bpm": 72
+   }
+  },
+  "silence_room_tone": {
+   "name": "Room tone (hampir sunyi)",
+   "category": "silence",
+   "filename": "audio/silence/silence_room_tone.wav",
+   "duration": 6,
+   "volume_default": 0.06,
+   "fade_in": 0.3,
+   "fade_out": 0.3,
+   "loopable": true,
+   "suitable_scene": "silence drop, pertanyaan",
+   "emotional_intensity": 2,
+   "synth": {
+    "type": "roomtone"
+   }
+  },
+  "reverse_swell": {
+   "name": "Reverse swell",
+   "category": "reverse",
+   "filename": "audio/reverse/reverse_swell.wav",
+   "duration": 2.5,
+   "volume_default": 0.4,
+   "fade_in": 2.0,
+   "fade_out": 0.05,
+   "loopable": false,
+   "suitable_scene": "sebelum transisi / reveal",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "reverse_swell"
+   }
+  },
+  "low_drone_sea": {
+   "name": "Drone rendah laut",
+   "category": "low_drone",
+   "filename": "audio/low_drone/low_drone_sea.wav",
+   "duration": 20,
+   "volume_default": 0.22,
+   "fade_in": 3,
+   "fade_out": 3,
+   "loopable": true,
+   "suitable_scene": "laut, misteri",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "drone",
+    "f": 55
+   }
+  },
+  "low_drone_sub": {
+   "name": "Sub-bass rumble",
+   "category": "low_drone",
+   "filename": "audio/low_drone/low_drone_sub.wav",
+   "duration": 15,
+   "volume_default": 0.25,
+   "fade_in": 2,
+   "fade_out": 2,
+   "loopable": true,
+   "suitable_scene": "klimaks, gua",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "drone",
+    "f": 38
+   }
+  },
+  "archive_crackle": {
+   "name": "Crackle arsip",
+   "category": "archive_noise",
+   "filename": "audio/archive_noise/archive_crackle.wav",
+   "duration": 10,
+   "volume_default": 0.15,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "loopable": true,
+   "suitable_scene": "foto, koran, mitos",
+   "emotional_intensity": 3,
+   "synth": {
+    "type": "crackle"
+   }
+  },
+  "distant_whisper_wind": {
+   "name": "Bisik angin jauh (ambigu)",
+   "category": "wind",
+   "filename": "audio/wind/distant_whisper_wind.wav",
+   "duration": 6,
+   "volume_default": 0.12,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "loopable": false,
+   "suitable_scene": "legenda, interpretasi",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "wind",
+    "lp": 1500,
+    "tone": 300
+   }
+  },
+  "radio_sos_morse": {
+   "name": "Sinyal SOS (Morse)",
+   "category": "radio",
+   "filename": "audio/radio/radio_sos_morse.wav",
+   "duration": 4.5,
+   "volume_default": 0.35,
+   "fade_in": 0.05,
+   "fade_out": 0.4,
+   "loopable": false,
+   "suitable_scene": "panggilan darurat, ruang radio",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "morse_sos",
+    "f": 720
+   }
+  },
+  "war_distant": {
+   "name": "Perang di kejauhan (meriam, tembakan)",
+   "category": "war",
+   "filename": "audio/war/war_distant.wav",
+   "duration": 5.5,
+   "volume_default": 0.4,
+   "fade_in": 0.1,
+   "fade_out": 1.2,
+   "loopable": false,
+   "suitable_scene": "perang, serangan (teori)",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "war_distant"
+   }
+  },
+  "explosion_big": {
+   "name": "Ledakan besar",
+   "category": "impact",
+   "filename": "audio/impact/explosion_big.wav",
+   "duration": 3.5,
+   "volume_default": 0.6,
+   "fade_in": 0,
+   "fade_out": 1.5,
+   "loopable": false,
+   "suitable_scene": "ledakan, pesawat meledak",
+   "emotional_intensity": 10,
+   "synth": {
+    "type": "explosion"
+   }
+  },
+  "engine_prop": {
+   "name": "Mesin baling-baling",
+   "category": "engine",
+   "filename": "audio/engine/engine_prop.wav",
+   "duration": 8,
+   "volume_default": 0.22,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "loopable": true,
+   "suitable_scene": "pesawat terbang, jalan",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "engine",
+    "f": 85,
+    "rpm": 22
+   }
+  },
+  "engine_car": {
+   "name": "Mesin mobil",
+   "category": "engine",
+   "filename": "audio/engine/engine_car.wav",
+   "duration": 8,
+   "volume_default": 0.22,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "loopable": true,
+   "suitable_scene": "mobil di jalan",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "engine",
+    "f": 48,
+    "rpm": 9,
+    "hi": 520
+   }
+  },
+  "whistle_fall": {
+   "name": "Siulan jatuh",
+   "category": "impact",
+   "filename": "audio/impact/whistle_fall.wav",
+   "duration": 3,
+   "volume_default": 0.4,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "pesawat jatuh, benda jatuh",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "whistle_fall"
+   }
+  },
+  "radar_ping": {
+   "name": "Ping radar",
+   "category": "radar",
+   "filename": "audio/radar/radar_ping.wav",
+   "duration": 2,
+   "volume_default": 0.35,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "loopable": false,
+   "suitable_scene": "radar, kontak hilang",
+   "emotional_intensity": 5,
+   "synth": {
+    "type": "ping"
+   }
+  },
+  "tire_screech": {
+   "name": "Ban berdecit",
+   "category": "engine",
+   "filename": "audio/engine/tire_screech.wav",
+   "duration": 2,
+   "volume_default": 0.4,
+   "fade_in": 0,
+   "fade_out": 0.2,
+   "loopable": false,
+   "suitable_scene": "mobil mengerem, tergelincir",
+   "emotional_intensity": 7,
+   "synth": {
+    "type": "screech"
+   }
+  },
+  "rock_rumble": {
+   "name": "Gemuruh batu",
+   "category": "impact",
+   "filename": "audio/impact/rock_rumble.wav",
+   "duration": 4,
+   "volume_default": 0.4,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "loopable": false,
+   "suitable_scene": "longsor, gunung",
+   "emotional_intensity": 8,
+   "synth": {
+    "type": "rumble"
+   }
+  },
+  "wind_blizzard": {
+   "name": "Badai salju",
+   "category": "wind",
+   "filename": "audio/wind/wind_blizzard.wav",
+   "duration": 10,
+   "volume_default": 0.3,
+   "fade_in": 1.0,
+   "fade_out": 1.0,
+   "loopable": true,
+   "suitable_scene": "gunung, badai",
+   "emotional_intensity": 6,
+   "synth": {
+    "type": "wind",
+    "lp": 1100
+   }
+  },
+  "metal_crash": {
+   "name": "Benturan logam",
+   "category": "impact",
+   "filename": "audio/impact/metal_crash.wav",
+   "duration": 3,
+   "volume_default": 0.5,
+   "fade_in": 0,
+   "fade_out": 1.0,
+   "loopable": false,
+   "suitable_scene": "tabrakan, jatuh",
+   "emotional_intensity": 9,
+   "synth": {
+    "type": "metal",
+    "hits": 8,
+    "f": 520
+   }
+  }
+ }
+}

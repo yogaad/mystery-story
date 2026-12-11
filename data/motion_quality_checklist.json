@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "id": "MQ01",
+   "text": "Tidak ada gambar statis yang hanya digeser: tiap scene punya >= 3 layer bergerak dengan kecepatan berbeda.",
+   "auto": "layer_speed_spread"
+  },
+  {
+   "id": "MQ02",
+   "text": "Zoom tidak monoton: preset kamera tidak sama di 2 scene berurutan.",
+   "auto": "camera_repeat"
+  },
+  {
+   "id": "MQ03",
+   "text": "Animasi tidak sama di semua scene: variasi preset kamera >= 50% jumlah scene.",
+   "auto": "camera_variety"
+  },
+  {
+   "id": "MQ04",
+   "text": "Dissolve tidak berulang: maks 2 dissolve, >= 60% transisi cut/match cut/sound bridge/movement.",
+   "auto": "transition_mix"
+  },
+  {
+   "id": "MQ05",
+   "text": "Objek tidak berpindah tanpa alasan: keyframe posisi besar butuh alasan (staging.primary_motion).",
+   "auto": "unmotivated_move"
+  },
+  {
+   "id": "MQ06",
+   "text": "Karakter tidak terasa cutout: karakter punya secondary motion (silhouette_hold / follow-through).",
+   "auto": "character_secondary"
+  },
+  {
+   "id": "MQ07",
+   "text": "Background punya kedalaman: ada layer background + midground/atmosphere + foreground.",
+   "auto": "depth_layers"
+  },
+  {
+   "id": "MQ08",
+   "text": "Gerakan tidak kaku: kamera tidak pakai easing linear.",
+   "auto": "camera_easing"
+  },
+  {
+   "id": "MQ09",
+   "text": "Kamera punya fokus dramatis: focal point diisi.",
+   "auto": "focal_point"
+  },
+  {
+   "id": "MQ10",
+   "text": "Motion tidak terlalu cepat: zoom per detik <= 0.04 kecuali sudden_zoom.",
+   "auto": "camera_speed"
+  },
+  {
+   "id": "MQ11",
+   "text": "Tidak semua elemen bergerak bersamaan: ada delay sekunder 0.1–0.4 dtk.",
+   "auto": "secondary_delay"
+  },
+  {
+   "id": "MQ12",
+   "text": "Intensitas tidak datar: maksimal 30% scene di intensitas 8–9.",
+   "auto": "intensity_curve"
+  }
+ ]
+}

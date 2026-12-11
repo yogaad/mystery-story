@@ -1,0 +1,35 @@
+{
+ "project_id": "carroll-a-deering-kapal-kandas-awak-hilang",
+ "project_file": "projects/carroll-a-deering-kapal-kandas-awak-hilang/project.json",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 77.95,
+ "frames": 2338,
+ "video": {
+  "codec": "libx264",
+  "crf": 18,
+  "preset": "medium",
+  "pix_fmt": "yuv420p"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "mix": "audio_plan.json"
+ },
+ "output": "projects/carroll-a-deering-kapal-kandas-awak-hilang/render/carroll-a-deering-kapal-kandas-awak-hilang-1080x1920.mp4",
+ "preview": {
+  "scale": 0.5,
+  "fps": 15,
+  "scenes": "1-5"
+ },
+ "font": null,
+ "workers": "auto",
+ "commands": {
+  "full": "./render.sh carroll-a-deering-kapal-kandas-awak-hilang",
+  "preview_5_scenes": "./render.sh carroll-a-deering-kapal-kandas-awak-hilang --preview",
+  "python": "python -m mha.render projects/carroll-a-deering-kapal-kandas-awak-hilang/project.json"
+ },
+ "note": "Render dijalankan lokal di Mac. Engine render membaca scene JSON yang sama dengan preview browser."
+}

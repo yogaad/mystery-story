@@ -1,0 +1,7272 @@
+{
+ "schema_version": 1,
+ "id": "amelia-earhart-sinyal-terakhir-di-atas-pasifik",
+ "title": "Amelia Earhart: sinyal terakhir di atas Pasifik",
+ "topic": "Hilangnya pesawat Amelia Earhart di Samudra Pasifik, 1937",
+ "mystery_type": "pesawat hilang",
+ "template_id": "plane_vanished",
+ "created_at": "2026-12-09T14:44:51+00:00",
+ "updated_at": "2026-12-09T14:48:24+00:00",
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "target_duration": 30.0,
+  "duration_tolerance": 2.0,
+  "word_min": 60,
+  "word_max": 78,
+  "words_per_second": 2.5,
+  "style": {
+   "name": "layered_2d_documentary",
+   "keywords": [
+    "2D layered illustration",
+    "cinematic documentary",
+    "muted palette",
+    "silhouette",
+    "vertical 9:16"
+   ],
+   "forbidden": [
+    "photorealistic",
+    "3d render",
+    "gore",
+    "monster",
+    "ghost",
+    "anime",
+    "cartoon",
+    "face close-up",
+    "jump scare"
+   ],
+   "no_faces": true
+  },
+  "duration_mode": "max"
+ },
+ "sources": [
+  {
+   "id": "src_nasm",
+   "title": "Amelia Earhart (artikel koleksi dan sejarah)",
+   "year": 0,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://airandspace.si.edu/explore/stories/amelia-earhart",
+   "author": "Smithsonian National Air and Space Museum",
+   "note": "Kronologi penerbangan keliling dunia, Lockheed Electra 10E, Fred Noonan, Lae, Howland, hilang 2 Juli 1937"
+  },
+  {
+   "id": "src_brit",
+   "title": "Amelia Earhart",
+   "year": 0,
+   "type": "",
+   "reliability": "tersier",
+   "url": "https://www.britannica.com/biography/Amelia-Earhart",
+   "author": "Encyclopaedia Britannica",
+   "note": "Ringkasan: berangkat dari Lae, tujuan Pulau Howland, pencarian Angkatan Laut dan Coast Guard dihentikan 19 Juli 1937"
+  },
+  {
+   "id": "src_itasca",
+   "title": "Radio log USCGC Itasca, 2 Juli 1937 (arsip Coast Guard)",
+   "year": 1937,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://catalog.archives.gov/search?q=Itasca%20Earhart",
+   "author": "U.S. Coast Guard / National Archives and Records Administration",
+   "note": "Transmisi Earhart yang diterima Itasca pagi 2 Juli: pesan bahan bakar menipis, lalu transmisi terakhir sekitar pukul 08:43 waktu kapal"
+  },
+  {
+   "id": "src_navy",
+   "title": "Report of Earhart Search (U.S. Navy, 1937)",
+   "year": 1937,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://catalog.archives.gov/search?q=Earhart%20search%201937",
+   "author": "U.S. Navy / National Archives and Records Administration",
+   "note": "Operasi pencarian Angkatan Laut; kesimpulan pesawat kemungkinan jatuh ke laut dekat Howland"
+  },
+  {
+   "id": "src_purdue",
+   "title": "George Palmer Putnam Collection of Amelia Earhart Papers",
+   "year": 0,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://collections.lib.purdue.edu/aearhart/",
+   "author": "Purdue University Libraries, Archives and Special Collections",
+   "note": "Dokumen, foto, dan korespondensi seputar penerbangan 1937"
+  },
+  {
+   "id": "src_long",
+   "title": "Amelia Earhart: The Mystery Solved",
+   "year": 1999,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://openlibrary.org/search?q=Amelia+Earhart+The+Mystery+Solved",
+   "author": "Elgen M. Long & Marie K. Long",
+   "note": "Mendukung teori 'crash and sink': kehabisan bahan bakar dan tenggelam di dekat Howland"
+  },
+  {
+   "id": "src_tighar",
+   "title": "The Earhart Project",
+   "year": 0,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://tighar.org/Projects/Earhart/AEdescr.html",
+   "author": "TIGHAR (The International Group for Historic Aircraft Recovery), Richard Gillespie",
+   "note": "Hipotesis Nikumaroro (dulu Gardner Island): pendaratan darurat di karang atol"
+  },
+  {
+   "id": "src_goerner",
+   "title": "The Search for Amelia Earhart",
+   "year": 1966,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://openlibrary.org/search?q=The+Search+for+Amelia+Earhart+Goerner",
+   "author": "Fred Goerner",
+   "note": "Teori penangkapan oleh Jepang (Saipan); tidak didukung bukti fisik"
+  },
+  {
+   "id": "src_klaas",
+   "title": "Amelia Earhart Lives",
+   "year": 1970,
+   "type": "",
+   "reliability": "tidak jelas",
+   "url": "https://openlibrary.org/search?q=Amelia+Earhart+Lives+Klaas",
+   "author": "Joe Klaas (berdasarkan riset Joseph Gervais)",
+   "note": "Asal cerita populer bahwa Earhart hidup dengan nama Irene Bolam; dibantah Bolam sendiri (gugatan hukum) dan ditarik penerbit"
+  },
+  {
+   "id": "src_dsv2024",
+   "title": "Liputan berita: gambar sonar Deep Sea Vision (2024) ternyata formasi batuan",
+   "year": 2024,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://apnews.com/search?q=Earhart%20sonar",
+   "author": "Associated Press dan media lain",
+   "note": "Januari 2024 gambar sonar diklaim mirip Electra; November 2024 pemeriksaan ulang menunjukkan formasi batuan alami"
+  }
+ ],
+ "research_notes": [
+  {
+   "id": "n1",
+   "text": "Earhart dan navigator Fred Noonan berangkat dari Lae (Teritori Nugini, kini Papua Nugini) pada 2 Juli 1937 dengan Lockheed Electra 10E menuju Pulau Howland.",
+   "validity": "fact",
+   "beat": "context",
+   "source_ids": [
+    "src_nasm",
+    "src_brit",
+    "src_purdue"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n2",
+   "text": "Kapal Coast Guard USCGC Itasca berjaga di Howland sebagai pemandu radio. Itasca menerima suara Earhart pagi itu, termasuk laporan bahan bakar menipis, tetapi kedua pihak gagal saling memandu lewat radio.",
+   "validity": "fact",
+   "beat": "escalation",
+   "source_ids": [
+    "src_itasca",
+    "src_nasm"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n3",
+   "text": "Transmisi terakhir yang tercatat Itasca sekitar pukul 08:43 waktu kapal. Lama terbang sekitar 20 jam setelah lepas landas. Kutipan kata per kata tidak dipakai di naskah karena transkrip log berbeda-beda.",
+   "validity": "fact",
+   "beat": "climax",
+   "source_ids": [
+    "src_itasca"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n4",
+   "text": "Pencarian besar Angkatan Laut dan Coast Guard AS dihentikan 19 Juli 1937. Angka biaya pencarian berbeda antar sumber, jadi tidak disebut di naskah.",
+   "validity": "fact",
+   "beat": "evidence",
+   "source_ids": [
+    "src_brit",
+    "src_navy"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "n5",
+   "text": "Teori 'crash and sink': pesawat kehabisan bahan bakar dan jatuh ke laut dekat Howland. Ini kesimpulan pencarian Angkatan Laut 1937, kemudian dibela Elgen dan Marie Long (1999).",
+   "validity": "theory",
+   "beat": "theory",
+   "source_ids": [
+    "src_navy",
+    "src_long"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n6",
+   "text": "Teori Nikumaroro: TIGHAR (Richard Gillespie) menduga Earhart mendarat darurat di karang Gardner Island. Temuan tulang 1940 (kini hilang) dan artefak masih diperdebatkan, belum terbukti.",
+   "validity": "theory",
+   "beat": "theory",
+   "source_ids": [
+    "src_tighar"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "n7",
+   "text": "Teori penangkapan oleh Jepang di Kepulauan Marshall atau Saipan dipopulerkan Fred Goerner (1966). Foto 'Earhart di Jaluit' yang ditayangkan 2017 ternyata terbit di buku perjalanan Jepang tahun 1935.",
+   "validity": "theory",
+   "beat": "contradiction",
+   "source_ids": [
+    "src_goerner"
+   ],
+   "priority": 3
+  },
+  {
+   "id": "n8",
+   "text": "Cerita populer bahwa Earhart hidup dengan nama Irene Bolam berasal dari buku Amelia Earhart Lives (1970). Bolam membantahnya dan menggugat, lalu buku itu ditarik.",
+   "validity": "myth",
+   "beat": "myth",
+   "source_ids": [
+    "src_klaas"
+   ],
+   "priority": 3
+  },
+  {
+   "id": "n9",
+   "text": "Bukti paling akhir: gambar sonar Deep Sea Vision (Januari 2024) sempat diklaim sebagai Electra. Pada November 2024 dinyatakan sebagai formasi batuan alami.",
+   "validity": "fact",
+   "beat": "evidence",
+   "source_ids": [
+    "src_dsv2024"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "n10",
+   "text": "Karena naskah dibatasi 5 scene sesuai permintaan, mitos Irene Bolam dan temuan sonar 2024 hanya dicatat di sini, tidak masuk narasi.",
+   "validity": "interpretation",
+   "beat": "context",
+   "source_ids": [],
+   "priority": 3
+  }
+ ],
+ "script": {
+  "title": "Amelia Earhart: sinyal terakhir di atas Pasifik",
+  "lines": [
+   {
+    "id": "l1",
+    "text": "2 Juli 1937, Amelia Earhart dan Fred Noonan lenyap di atas Samudra Pasifik.",
+    "validity": "fact",
+    "beat": "hook",
+    "source_ids": [
+     "src_nasm",
+     "src_brit",
+     "src_navy"
+    ],
+    "scene": 1
+   },
+   {
+    "id": "l2",
+    "text": "Hari itu, mereka terbang dari Lae, Papua Nugini, menuju Pulau Howland.",
+    "validity": "fact",
+    "beat": "context",
+    "source_ids": [
+     "src_nasm",
+     "src_brit"
+    ],
+    "scene": 2
+   },
+   {
+    "id": "l3",
+    "text": "Sekitar 20 jam kemudian, kapal Itasca di Howland mendengar Earhart melapor bahan bakar menipis. Lalu sinyalnya hilang.",
+    "validity": "fact",
+    "beat": "climax",
+    "source_ids": [
+     "src_itasca",
+     "src_nasm"
+    ],
+    "scene": 3
+   },
+   {
+    "id": "l4",
+    "text": "Angkatan Laut AS menduga pesawat kehabisan bahan bakar dan jatuh ke laut.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_navy",
+     "src_long"
+    ],
+    "scene": 4
+   },
+   {
+    "id": "l5",
+    "text": "Kelompok TIGHAR menduga mereka mendarat di Nikumaroro.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_tighar"
+    ],
+    "scene": 4
+   },
+   {
+    "id": "l6",
+    "text": "Hampir 90 tahun berlalu, pesawatnya belum ditemukan.",
+    "validity": "fact",
+    "beat": "evidence",
+    "source_ids": [
+     "src_nasm",
+     "src_dsv2024"
+    ],
+    "scene": 5
+   },
+   {
+    "id": "l7",
+    "text": "Jadi, di mana sebenarnya Earhart dan Noonan mengakhiri penerbangan itu?",
+    "validity": "question",
+    "beat": "open_ending",
+    "source_ids": [],
+    "scene": 5
+   }
+  ],
+  "word_count": 0
+ },
+ "scenes": [
+  {
+   "id": "sc_01",
+   "beat": "hook",
+   "start_time": 0.0,
+   "end_time": 7.17,
+   "duration": 7.17,
+   "narration": "2 Juli 1937, Amelia Earhart dan Fred Noonan lenyap di atas Samudra Pasifik.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_brit",
+    "src_nasm",
+    "src_navy"
+   ],
+   "intensity": 7,
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Ilustrasi AI dianimasikan (lapisan air, cuaca)"
+   },
+   "layers": [
+    {
+     "id": "as_full",
+     "name": "Ilustrasi AI (layar penuh)",
+     "role": "background",
+     "type": "image",
+     "asset": "scenes/collage/amelia-earhart-sinyal-5f555f_sc_01_full.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "scale",
+       "from": 1.04,
+       "to": 1.12,
+       "start": 0.0,
+       "end": 7.17,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.51,
+        0.5
+       ],
+       "to": [
+        0.49,
+        0.5
+       ],
+       "start": 0.0,
+       "end": 7.17,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_water",
+     "name": "Air di bawah kapal (bergerak sendiri)",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/collage/amelia-earhart-sinyal-5f555f_sc_01_full_water.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "scale",
+       "from": 1.04,
+       "to": 1.12,
+       "start": 0.0,
+       "end": 7.17,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.51,
+        0.5
+       ],
+       "to": [
+        0.49,
+        0.5
+       ],
+       "start": 0.0,
+       "end": 7.17,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "water_heave",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 3.1,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ]
+      },
+      {
+       "type": "oscillate",
+       "preset": "water_sway",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.4,
+       "channels": [
+        {
+         "prop": "x",
+         "amp": 0.002,
+         "period": 4.7,
+         "phase": 0.3,
+         "lag": 0.0
+        }
+       ]
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_fog",
+     "name": "Kabut melintas",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.62
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.32,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.0,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.08,
+         "period": 7.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ]
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_grain",
+     "name": "Butir film",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/film_grain.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.12,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "grain",
+       "start": 0.0,
+       "intensity": 1.0,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.4
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "overlay",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.75,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "thumb_amelia-earhart-sinyal-5f555f_thumb",
+     "name": "Thumbnail: amelia-earhart-sinyal-5f555f_thumb",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/collage/amelia-earhart-sinyal-5f555f_thumb_full.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      },
+      {
+       "property": "scale",
+       "from": 1.0,
+       "to": 1.025,
+       "start": 0.0,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "thumb_shade",
+     "name": "Bayangan teks thumbnail",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/collage/thumb_shade.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "title",
+     "name": "Judul",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.105
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.0,
+       "end": 1.9,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5,
+        0.11499999999999999
+       ],
+       "to": [
+        0.5,
+        0.105
+       ],
+       "start": 1.0,
+       "end": 2.1,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "AMELIA EARHART: SINYAL TERAKHIR DI ATAS PASIFIK",
+     "size": 0.074,
+     "color": "#efe6d2",
+     "align": "center",
+     "font": "serif",
+     "tracking": 0.06
+    },
+    {
+     "id": "as_label_ai",
+     "name": "Label ilustrasi AI",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.95,
+      0.035
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Ilustrasi AI",
+     "size": 0.019,
+     "color": "#e7e2d6",
+     "align": "right",
+     "font": "sans",
+     "tracking": 0.0
+    },
+    {
+     "id": "thumb_txt_0",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.11000000000000001
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "SINYAL TERAKHIR",
+     "size": 0.07,
+     "color": "#ffffff",
+     "align": "center",
+     "font": "sans",
+     "weight": 800,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_txt_1",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "LALU HILANG",
+     "size": 0.07,
+     "color": "#ffffff",
+     "align": "center",
+     "font": "sans",
+     "weight": 800,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_txt_2",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.29000000000000004
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "DI MANA?",
+     "size": 0.092,
+     "color": "#ffd23f",
+     "align": "center",
+     "font": "sans",
+     "weight": 900,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_lbl",
+     "name": "Label ilustrasi AI",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.95,
+      0.035
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Ilustrasi AI",
+     "size": 0.019,
+     "color": "#e7e2d6",
+     "align": "right",
+     "font": "sans",
+     "tracking": 0.0
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "intensity": 1.0,
+    "keyframes": [],
+    "motions": [
+     {
+      "type": "oscillate",
+      "preset": "subtle_camera_breathing",
+      "start": 0.0,
+      "intensity": 0.3,
+      "channels": [
+       {
+        "prop": "zoom",
+        "amp": 0.003,
+        "period": 7.1,
+        "phase": 0.0,
+        "lag": 0.0
+       }
+      ],
+      "ramp": 1.0
+     }
+    ],
+    "style": "manual_ai_scene"
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "fog_wipe",
+    "duration": 0.9,
+    "mask": "placeholder/mask_fog_wipe.png",
+    "render_as": "mask",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "tenang tapi salah",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "sea_mist_horizon"
+    ]
+   },
+   "lighting": {
+    "key": "siang mendung merata",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "grade": {
+    "saturation": 0.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "sound_effects": [],
+   "music": {
+    "track_id": "pulse_investigation",
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "silence_room_tone",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "2 Juli 1937,",
+      "start": 0.0,
+      "end": 2.56
+     },
+     {
+      "text": "Amelia Earhart dan Fred Noonan lenyap di",
+      "start": 3.08,
+      "end": 5.96
+     },
+     {
+      "text": "atas Samudra Pasifik.",
+      "start": 5.96,
+      "end": 7.12
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Wide opening shot of the silver twin-engine Lockheed Electra 10E flying low and alone above the endless central Pacific, plane in the upper middle, dark ocean swell filling the lower third. Hazy horizon with no land in sight, thin clouds drifting past the twin tail fins. Fading amber dusk light, documentary, 1937, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera cinematic push toward k_panel; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; k_dial_glow: flickering_radio; k_signal: signal_pulse; k_dust: dust_motion; a_sea_mist_horizon_fog: atmospheric_drift, breathing_fog; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "as_full",
+    "visual_question": "Apa yang terjadi di sini?",
+    "eye_path": "Ruang radio → panel",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "wall",
+    "primary_motion": "gambar mendekat pelan; air, kabut, hujan bergerak sendiri",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "",
+    "visual_note": "Gambar AI scene 1 dari 2 maksimal (satu-satunya stage image). Judul muncul saat nama Amelia disebut."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l1"
+   ],
+   "order": 1,
+   "picture": true,
+   "beats": [
+    {
+     "type": "label",
+     "cue": "Juli",
+     "for": 2.5,
+     "text": "2 Juli 1937",
+     "y": 0.18
+    },
+    {
+     "type": "title",
+     "cue": "Amelia",
+     "for": 3,
+     "text": "AMELIA EARHART",
+     "sub": "Samudra Pasifik · 1937"
+    }
+   ],
+   "stage": {
+    "kind": "image",
+    "tone": "dusk"
+   },
+   "recipe": {
+    "id": "ai_scene",
+    "params": {
+     "title": "AMELIA EARHART: SINYAL TERAKHIR DI ATAS PASIFIK",
+     "subtitle": "",
+     "fx": "calm"
+    }
+   },
+   "image": {
+    "source": "ai",
+    "name": "amelia-earhart-sinyal-5f555f_sc_01",
+    "provider": "cx/gpt-image-2.6-sunburst (sunburst)"
+   }
+  },
+  {
+   "id": "sc_02",
+   "beat": "context",
+   "start_time": 7.17,
+   "end_time": 12.46,
+   "duration": 5.29,
+   "narration": "Hari itu, mereka terbang dari Lae, Papua Nugini, menuju Pulau Howland.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_brit",
+    "src_nasm"
+   ],
+   "intensity": 5,
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "layers": [
+    {
+     "id": "map_base",
+     "name": "Peta (OpenStreetMap)",
+     "role": "background",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_base.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "map_haze",
+     "name": "Kabut tipis di atas laut",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.18,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.6,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_0",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_0.png",
+     "width": 0.040795206971677614,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7389705882352943,
+      0.43785176289875266
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_1",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_2.png",
+     "width": 0.03466775599128545,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7849264705882353,
+      0.43548710055927536
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_2",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_4.png",
+     "width": 0.02536310820624555,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.791621278140886,
+      0.47225180644162823
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_3",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_6.png",
+     "width": 0.04919208424110395,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7579202977487292,
+      0.5007827500690794
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_4",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_8.png",
+     "width": 0.052349828820417055,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.694094304388422,
+      0.5092025242287431
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_5",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_10.png",
+     "width": 0.05460379308418529,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.6283535137701804,
+      0.5125204846928433
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_6",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_12.png",
+     "width": 0.051991043330912555,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5631656983781167,
+      0.5143461181246348
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_7",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_14.png",
+     "width": 0.05350399419026867,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.4970497458242557,
+      0.5153992737618897
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_8",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_16.png",
+     "width": 0.05194781616350244,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.4327277207179168,
+      0.5147655567334116
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_9",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_18.png",
+     "width": 0.04760348583877998,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.3729121278140886,
+      0.5048038897749616
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_10",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_20.png",
+     "width": 0.04230815783103362,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.3233629871701767,
+      0.4808898102542644
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_11",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_22.png",
+     "width": 0.03602941176470585,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.28610657225853303,
+      0.4501993656736544
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "plan_0_12",
+     "name": "Rute rencana (tak pernah selesai)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_p0_24.png",
+     "width": 0.051348039215686314,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.23623592955700798,
+      0.42961496003639954
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.6,
+       "start": 0.8,
+       "end": 1.3,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_0",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x0.png",
+     "width": 0.044498910675381316,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7389705882352943,
+      0.43785176289875266
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.65,
+       "end": 0.77,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_1",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x1.png",
+     "width": 0.05266884531590403,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7634803921568628,
+      0.4275777627495255
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.965,
+       "end": 1.085,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_2",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x2.png",
+     "width": 0.03837145969498915,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7849264705882353,
+      0.43548710055927536
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.286,
+       "end": 1.406,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_3",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x3.png",
+     "width": 0.02611655773420483,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7930964052287582,
+      0.45386945350045177
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.624,
+       "end": 1.744,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_4",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x4.png",
+     "width": 0.029066811909949256,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.791621278140886,
+      0.47225180644162823
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.954,
+       "end": 2.074,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_5",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x5.png",
+     "width": 0.04086782861292654,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7807280319535223,
+      0.4891022966377067
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.26,
+       "end": 2.38,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_6",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x6.png",
+     "width": 0.052895787944807655,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7579202977487292,
+      0.5007827500690794
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.584,
+       "end": 2.704,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_7",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x7.png",
+     "width": 0.057396100367661886,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7268484276665684,
+      0.5062488424644452
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.892,
+       "end": 3.012,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "track_0_8",
+     "name": "Jejak pelayaran (ilustrasi)",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/40b887789f_t0_x8.png",
+     "width": 0.027169199976551723,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7086398515685357,
+      0.5082218448668819
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 3.22,
+       "end": 3.34,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lost_mark",
+     "name": "Posisi terakhir tak diketahui",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/marker_lost.png",
+     "width": 0.07777777777777778,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7070922886172969,
+      0.5083669288935606
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 3.25,
+       "end": 3.5,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "scale",
+       "from": 1.6,
+       "to": 1.0,
+       "start": 3.25,
+       "end": 3.65,
+       "easing": "easeOutBack"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "marker_pulse",
+       "start": 3.75,
+       "intensity": 1.0,
+       "ramp": 0.5,
+       "channels": [
+        {
+         "prop": "scale",
+         "amp": 0.07,
+         "period": 1.6,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ]
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "place_0",
+     "name": "Penanda Lae",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/marker_stop.png",
+     "width": 0.05185185185185185,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7287581699346406,
+      0.44502107130780644
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.4,
+       "end": 0.6,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "scale",
+       "from": 1.7,
+       "to": 1.0,
+       "start": 0.4,
+       "end": 0.75,
+       "easing": "easeOutBack"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "place_1",
+     "name": "Penanda Pulau Howland",
+     "role": "evidence",
+     "type": "image",
+     "asset": "scenes/geomap/marker_end.png",
+     "width": 0.05185185185185185,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.20588235294117643,
+      0.43815696968002527
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 4.35,
+       "end": 4.55,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "scale",
+       "from": 1.7,
+       "to": 1.0,
+       "start": 4.35,
+       "end": 4.7,
+       "easing": "easeOutBack"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "ship_0",
+     "name": "Kapal (penanda)",
+     "role": "subject",
+     "type": "image",
+     "asset": "scenes/geomap/ship_l.png",
+     "width": 0.10185185185185185,
+     "anchor": [
+      0.5,
+      0.78
+     ],
+     "position": [
+      0.7287581699346406,
+      0.44502107130780644
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.5,
+       "end": 0.7,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7287581699346406,
+        0.44502107130780644
+       ],
+       "to": [
+        0.7293255265068991,
+        0.44462277639619224
+       ],
+       "start": 0.65,
+       "end": 0.659,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7293255265068991,
+        0.44462277639619224
+       ],
+       "to": [
+        0.7304602396514162,
+        0.44382618657296413
+       ],
+       "start": 0.659,
+       "end": 0.676,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7304602396514162,
+        0.44382618657296413
+       ],
+       "to": [
+        0.7321623093681918,
+        0.4426313018381219
+       ],
+       "start": 0.676,
+       "end": 0.702,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7321623093681918,
+        0.4426313018381219
+       ],
+       "to": [
+        0.7344317356572259,
+        0.4410381221916654
+       ],
+       "start": 0.702,
+       "end": 0.737,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7344317356572259,
+        0.4410381221916654
+       ],
+       "to": [
+        0.7372685185185185,
+        0.4390466476335949
+       ],
+       "start": 0.737,
+       "end": 0.781,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7372685185185185,
+        0.4390466476335949
+       ],
+       "to": [
+        0.7406726579520698,
+        0.4366568781639103
+       ],
+       "start": 0.781,
+       "end": 0.834,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7406726579520698,
+        0.4366568781639103
+       ],
+       "to": [
+        0.7446441539578795,
+        0.43386881378261155
+       ],
+       "start": 0.834,
+       "end": 0.895,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7446441539578795,
+        0.43386881378261155
+       ],
+       "to": [
+        0.7491830065359478,
+        0.43068245448969894
+       ],
+       "start": 0.895,
+       "end": 0.965,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7491830065359478,
+        0.43068245448969894
+       ],
+       "to": [
+        0.7536083877995644,
+        0.42814970056591656
+       ],
+       "start": 0.965,
+       "end": 1.026,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7536083877995644,
+        0.42814970056591656
+       ],
+       "to": [
+        0.757920297748729,
+        0.4262705520112646
+       ],
+       "start": 1.026,
+       "end": 1.078,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.757920297748729,
+        0.4262705520112646
+       ],
+       "to": [
+        0.7621187363834424,
+        0.4250450088257431
+       ],
+       "start": 1.078,
+       "end": 1.124,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7621187363834424,
+        0.4250450088257431
+       ],
+       "to": [
+        0.7662037037037038,
+        0.4244730710093521
+       ],
+       "start": 1.124,
+       "end": 1.165,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7662037037037038,
+        0.4244730710093521
+       ],
+       "to": [
+        0.7701751997095135,
+        0.42455473856209147
+       ],
+       "start": 1.165,
+       "end": 1.203,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7701751997095135,
+        0.42455473856209147
+       ],
+       "to": [
+        0.7740332244008715,
+        0.42529001148396134
+       ],
+       "start": 1.203,
+       "end": 1.242,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7740332244008715,
+        0.42529001148396134
+       ],
+       "to": [
+        0.7777777777777778,
+        0.42667888977496166
+       ],
+       "start": 1.242,
+       "end": 1.286,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7777777777777778,
+        0.42667888977496166
+       ],
+       "to": [
+        0.7814088598402325,
+        0.4287213734350923
+       ],
+       "start": 1.286,
+       "end": 1.335,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7814088598402325,
+        0.4287213734350923
+       ],
+       "to": [
+        0.7845860566448801,
+        0.43127447801025576
+       ],
+       "start": 1.335,
+       "end": 1.388,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7845860566448801,
+        0.43127447801025576
+       ],
+       "to": [
+        0.7873093681917211,
+        0.43433820350045177
+       ],
+       "start": 1.388,
+       "end": 1.447,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7873093681917211,
+        0.43433820350045177
+       ],
+       "to": [
+        0.7895787944807553,
+        0.43791254990568057
+       ],
+       "start": 1.447,
+       "end": 1.512,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7895787944807553,
+        0.43791254990568057
+       ],
+       "to": [
+        0.7913943355119826,
+        0.441997517225942
+       ],
+       "start": 1.512,
+       "end": 1.584,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7913943355119826,
+        0.441997517225942
+       ],
+       "to": [
+        0.7927559912854031,
+        0.4465931054612361
+       ],
+       "start": 1.584,
+       "end": 1.664,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7927559912854031,
+        0.4465931054612361
+       ],
+       "to": [
+        0.7936637618010168,
+        0.45169931461156293
+       ],
+       "start": 1.664,
+       "end": 1.752,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7936637618010168,
+        0.45169931461156293
+       ],
+       "to": [
+        0.7941176470588236,
+        0.4573161446769224
+       ],
+       "start": 1.752,
+       "end": 1.849,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7941176470588236,
+        0.4573161446769224
+       ],
+       "to": [
+        0.7941176470588236,
+        0.4634435956573145
+       ],
+       "start": 1.849,
+       "end": 1.954,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7941176470588236,
+        0.4634435956573145
+       ],
+       "to": [
+        0.7934368191721134,
+        0.4691880809514322
+       ],
+       "start": 1.954,
+       "end": 2.052,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7934368191721134,
+        0.4691880809514322
+       ],
+       "to": [
+        0.7920751633986929,
+        0.47454960055927536
+       ],
+       "start": 2.052,
+       "end": 2.145,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7920751633986929,
+        0.47454960055927536
+       ],
+       "to": [
+        0.7900326797385621,
+        0.47952815448084396
+       ],
+       "start": 2.145,
+       "end": 2.233,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7900326797385621,
+        0.47952815448084396
+       ],
+       "to": [
+        0.7873093681917211,
+        0.48412374271613806
+       ],
+       "start": 2.233,
+       "end": 2.316,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7873093681917211,
+        0.48412374271613806
+       ],
+       "to": [
+        0.78390522875817,
+        0.4883363652651577
+       ],
+       "start": 2.316,
+       "end": 2.395,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.78390522875817,
+        0.4883363652651577
+       ],
+       "to": [
+        0.7798202614379085,
+        0.49216602212790284
+       ],
+       "start": 2.395,
+       "end": 2.472,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7798202614379085,
+        0.49216602212790284
+       ],
+       "to": [
+        0.7750544662309369,
+        0.4956127133043734
+       ],
+       "start": 2.472,
+       "end": 2.547,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7750544662309369,
+        0.4956127133043734
+       ],
+       "to": [
+        0.7696078431372549,
+        0.49867643879456947
+       ],
+       "start": 2.547,
+       "end": 2.621,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7696078431372549,
+        0.49867643879456947
+       ],
+       "to": [
+        0.7600762527233117,
+        0.5014848538272492
+       ],
+       "start": 2.621,
+       "end": 2.725,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7600762527233117,
+        0.5014848538272492
+       ],
+       "to": [
+        0.7464596949891068,
+        0.5040379584024126
+       ],
+       "start": 2.725,
+       "end": 2.863,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7464596949891068,
+        0.5040379584024126
+       ],
+       "to": [
+        0.7287581699346406,
+        0.5063357525200597
+       ],
+       "start": 2.863,
+       "end": 3.038,
+       "easing": "linear"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7287581699346406,
+        0.5063357525200597
+       ],
+       "to": [
+        0.7070922886172969,
+        0.5083669288935606
+       ],
+       "start": 3.038,
+       "end": 3.25,
+       "easing": "linear"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 2.75,
+       "end": 3.55,
+       "easing": "easeInQuad"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lbl_place_0",
+     "name": "Label Lae",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/map_route/lbl_05e59cb65810.png",
+     "width": 0.053703703703703705,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.7287581699346406,
+      0.4950210713078064
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.97,
+       "end": 2.42,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7287581699346406,
+        0.5050210713078064
+       ],
+       "to": [
+        0.7287581699346406,
+        0.4950210713078064
+       ],
+       "start": 1.97,
+       "end": 2.47,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lbl_place_1",
+     "name": "Label Pulau Howland",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/map_route/lbl_c3ffc57d1ffb.png",
+     "width": 0.2462962962962963,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.20588235294117643,
+      0.48815696968002525
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 1.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 4.45,
+       "end": 4.9,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.20588235294117643,
+        0.49815696968002526
+       ],
+       "to": [
+        0.20588235294117643,
+        0.48815696968002525
+       ],
+       "start": 4.45,
+       "end": 4.95,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lbl_title",
+     "name": "Judul peta",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/map_route/lbl_661b3406cf64.png",
+     "width": 0.6509259259259259,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.075
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.1,
+       "end": 0.7,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lbl_illus",
+     "name": "Rute ilustrasi",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/map_route/lbl_76cb98f96ff1.png",
+     "width": 0.18703703703703703,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.122
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.4,
+       "end": 0.85,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "lbl_osm",
+     "name": "Atribusi OSM",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.962
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.1,
+       "end": 0.7,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Peta: © kontributor OpenStreetMap (ODbL)",
+     "size": 0.019,
+     "color": "#aab6c2",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "style": "manual_route_follow",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.8,
+      "to": 1.8900000000000001,
+      "start": 0.0,
+      "end": 5.19,
+      "easing": "easeInOutSine"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.7222222222222222,
+       0.4839099601966953
+      ],
+      "to": [
+       0.7222222222222222,
+       0.4839099601966953
+      ],
+      "start": 0.0,
+      "end": 0.25,
+      "easing": "easeInOutSine"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.7222222222222222,
+       0.4839099601966953
+      ],
+      "to": [
+       0.7070922886172969,
+       0.5472558177824495
+      ],
+      "start": 0.25,
+      "end": 3.45,
+      "easing": "easeInOutSine"
+     }
+    ],
+    "motions": []
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "match_cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "silence_drop",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "fog_light"
+    ]
+   },
+   "lighting": {
+    "key": "",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "sound_effects": [
+    {
+     "sound_id": "paper_rustle",
+     "start": 0.3,
+     "volume": 0.3,
+     "role": "primary"
+    }
+   ],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "silence_room_tone",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Hari itu,",
+      "start": 0.25,
+      "end": 1.09
+     },
+     {
+      "text": "mereka terbang dari Lae, Papua Nugini,",
+      "start": 1.57,
+      "end": 3.77
+     },
+     {
+      "text": "menuju Pulau Howland.",
+      "start": 4.05,
+      "end": 5.15
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Overhead close-up of a 1930s Pacific navigation chart on a cockpit map board, a pencilled arc running from Lae toward a tiny dot marking Howland Island, brass dividers and a worn leather glove in the foreground. Warm morning light through the same Electra cockpit window, documentary, 1937, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera map trace (overhead) toward k_route; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; a_fog_light_fog: atmospheric_drift, breathing_fog; Rute: map_route_trace; Jarum kompas: compass_spin; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "ship_0",
+    "visual_question": "Ke mana kapal ini berlayar?",
+    "eye_path": "Peta di meja (overhead) → route",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera mengikuti kapal di sepanjang rute",
+    "secondary_motion": "compass_spin, map_route_trace",
+    "emotional_pause": "",
+    "visual_note": "Recipe route_map berfungsi sebagai stage (peta asli); stage terpisah tidak dipasang agar tidak bentrok. Beat label menambah animasi. Howland digambar putus-putus (reached=1)."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l2"
+   ],
+   "order": 2,
+   "recipe": {
+    "id": "route_map",
+    "params": {
+     "places": [
+      {
+       "name": "Lae",
+       "lat": -6.73,
+       "lon": 147.0,
+       "cue": "Lae"
+      },
+      {
+       "name": "Pulau Howland",
+       "lat": 0.807,
+       "lon": -176.617,
+       "cue": "Howland"
+      }
+     ],
+     "reached": 1,
+     "stranded": false,
+     "title": "Penerbangan terakhir, 2 Juli 1937",
+     "vehicle": "plane"
+    }
+   },
+   "beats": [
+    {
+     "type": "label",
+     "cue": "terbang",
+     "for": 2.5,
+     "text": "Lockheed Electra 10E · 2 orang",
+     "y": 0.12
+    }
+   ],
+   "image": {
+    "source": "recipe"
+   }
+  },
+  {
+   "id": "sc_03",
+   "beat": "climax",
+   "start_time": 12.46,
+   "end_time": 21.44,
+   "duration": 8.98,
+   "narration": "Sekitar 20 jam kemudian, kapal Itasca di Howland mendengar Earhart melapor bahan bakar menipis. Lalu sinyalnya hilang.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_itasca",
+    "src_nasm"
+   ],
+   "intensity": 8,
+   "background": {
+    "dict_id": null,
+    "kit": "evidence_table_overhead",
+    "description": "Meja bukti (overhead)"
+   },
+   "layers": [
+    {
+     "id": "k_table",
+     "name": "k_table",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/table_wood.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_shadow_drift",
+     "name": "k_shadow_drift",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/shadow_shape.png",
+     "width": 1.7,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.42,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.28,
+     "blur": 0.0,
+     "depth": 0.25,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "moving_shadow",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "x",
+         "amp": 0.01,
+         "period": 7.2,
+         "phase": 0,
+         "lag": 0.2
+        },
+        {
+         "prop": "rotation",
+         "amp": 1.2,
+         "period": 7.2,
+         "phase": 0,
+         "lag": 0.2
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "moving_shadow",
+       "intensity": 0.8
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_dust_far",
+     "name": "k_dust_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "floating_dust",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.003
+        },
+        {
+         "prop": "y",
+         "velocity": -0.002
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "floating_dust",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_paper_tex",
+     "name": "k_paper_tex",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/paper_texture.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.25,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_lamp_glow",
+     "name": "k_lamp_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.45,
+      0.42
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.35,
+     "blur": 0.0,
+     "depth": 0.1,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.07,
+         "period": 0.7,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      },
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 167
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_dust",
+     "name": "k_dust",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.25,
+     "blur": 0.0,
+     "depth": 0.6,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 0.8
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_fog_light_fog",
+     "name": "a_fog_light_fog",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.55
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.8
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_light"
+    },
+    {
+     "id": "a_radio_glow_radio_glow",
+     "name": "a_radio_glow_radio_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.7,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.45,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "flickering_radio",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.5,
+       "speed": 9.0,
+       "seed": 419
+      }
+     ],
+     "presets": [
+      {
+       "name": "flickering_radio"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "radio_glow"
+    },
+    {
+     "id": "pocket_watch_a93d",
+     "name": "Jam saku",
+     "role": "evidence",
+     "type": "image",
+     "asset": "placeholder/pocket_watch.png",
+     "width": 0.3,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.47
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.65,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5,
+        0.485
+       ],
+       "to": [
+        0.5,
+        0.47
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "envelope",
+       "preset": "object_reveal",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "duration": 1.6,
+       "delta": {
+        "opacity": -1.0,
+        "blur": 3.0
+       },
+       "mode": "in",
+       "easing": "easeOutQuint"
+      },
+      {
+       "type": "envelope",
+       "preset": "object_reveal",
+       "start": 0.4,
+       "intensity": 0.6,
+       "auto": true,
+       "duration": 1.6,
+       "delta": {
+        "opacity": -1.0,
+        "blur": 3.0
+       },
+       "mode": "in",
+       "easing": "easeOutQuint"
+      }
+     ],
+     "presets": [
+      {
+       "name": "object_reveal"
+      }
+     ],
+     "enter": {
+      "preset": "object_reveal",
+      "start": 0.4
+     },
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": "src_itasca",
+     "tags": [
+      "jam",
+      "watch",
+      "waktu"
+     ],
+     "library_id": "pocket_watch",
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.5,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.47
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.65,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "style": "manual_lv_pull_pocket_watch_a93d",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.1,
+      "to": 1.0,
+      "start": 0.2,
+      "end": 8.88,
+      "easing": "easeInOutCubic"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.5,
+       0.4895
+      ],
+      "to": [
+       0.5,
+       0.5
+      ],
+      "start": 0.2,
+      "end": 8.88,
+      "easing": "easeInOutCubic"
+     }
+    ],
+    "motions": []
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "page_turn",
+    "duration": 0.7,
+    "mask": "placeholder/mask_page_turn.png",
+    "render_as": "mask",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "fog_light",
+     "radio_glow"
+    ]
+   },
+   "lighting": {
+    "key": "",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "sound_effects": [
+    {
+     "sound_id": "impact_low_hit",
+     "start": 0.3,
+     "volume": 0.55,
+     "role": "primary"
+    }
+   ],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": true
+   },
+   "ambience": [
+    {
+     "sound_id": "archive_crackle",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Sekitar 20 jam kemudian,",
+      "start": 0.3,
+      "end": 2.12
+     },
+     {
+      "text": "kapal Itasca di Howland mendengar Earhart melapor",
+      "start": 2.6,
+      "end": 5.54
+     },
+     {
+      "text": "bahan bakar menipis.",
+      "start": 5.54,
+      "end": 6.84
+     },
+     {
+      "text": "Lalu sinyalnya hilang.",
+      "start": 7.08,
+      "end": 8.84
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot of a radio operator seen from behind inside the white Coast Guard cutter Itasca, headphones on, hand on the tuning dial of a 1930s radio set, porthole showing the same flat Pacific outside. Glowing dial light and bright morning haze, documentary, 1937, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera locked off toward pocket_watch_a93d; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; k_lamp_glow: light_flicker; k_dust: dust_motion; a_fog_light_fog: atmospheric_drift, breathing_fog; Jam saku: object_reveal; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "pocket_watch_a93d",
+    "visual_question": "Apa yang tetap tidak terjelaskan?",
+    "eye_path": "Meja bukti (overhead) → pocket_watch_a93d",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera Locked off",
+    "secondary_motion": "object_reveal",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Pesawat melintas, lalu titik radar lenyap saat kata 'hilang'. Pesan radio diparafrasekan, bukan kutipan langsung."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l3"
+   ],
+   "order": 3,
+   "beats": [
+    {
+     "type": "fly",
+     "cue": "Sekitar",
+     "for": 2
+    },
+    {
+     "type": "radar",
+     "cue": "Itasca",
+     "for": 4.5,
+     "bx": 0.58,
+     "by": 0.4,
+     "lost_at": 4
+    },
+    {
+     "type": "call",
+     "cue": "melapor",
+     "for": 2,
+     "kind": "radio",
+     "text": "Bahan bakar menipis"
+    }
+   ],
+   "stage": {
+    "kind": "sky",
+    "tone": "day"
+   },
+   "image": {
+    "source": "kit"
+   }
+  },
+  {
+   "id": "sc_04",
+   "beat": "theory",
+   "start_time": 21.44,
+   "end_time": 30.33,
+   "duration": 8.89,
+   "narration": "Angkatan Laut AS menduga pesawat kehabisan bahan bakar dan jatuh ke laut. Kelompok TIGHAR menduga mereka mendarat di Nikumaroro.",
+   "validity": "theory",
+   "evidence_level": "speculative",
+   "source_ids": [
+    "src_long",
+    "src_navy",
+    "src_tighar"
+   ],
+   "intensity": 8,
+   "background": {
+    "dict_id": null,
+    "kit": "sea_night_ship",
+    "description": "Laut malam + kapal"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sky_night.png",
+     "width": 1.22,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.36
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon",
+     "name": "k_moon",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/moon.png",
+     "width": 0.17,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.73,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.04,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon_glow",
+     "name": "k_moon_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_glow.png",
+     "width": 0.75,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.73,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.04,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 182
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_back",
+     "name": "k_fog_back",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.47
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.55,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.8
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_sea",
+     "name": "k_sea",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sea_far.png",
+     "width": 1.3,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.505
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon_reflection",
+     "name": "k_moon_reflection",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_reflection.png",
+     "width": 0.42,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.73,
+      0.51
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.22,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 1.4,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 808
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker",
+       "intensity": 1.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_waves_mid",
+     "name": "k_waves_mid",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/sea_waves_mid.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.56
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.85,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "wave_motion",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "rolling_wave",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.004,
+         "period": 4.6,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "offset_x",
+         "amp": 0.01,
+         "period": 9.0,
+         "phase": 0.25,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "wave_motion",
+       "intensity": 0.6
+      },
+      {
+       "name": "rolling_wave",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_fog_dense_low_fog_low",
+     "name": "a_fog_dense_low_fog_low",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.7
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.6,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 1.0
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_dense_low"
+    },
+    {
+     "id": "a_rain_storm_lightning",
+     "name": "a_rain_storm_lightning",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_glow.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.4,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flash",
+       "preset": "lightning_flash",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "times": [
+        1.2,
+        1.45
+       ],
+       "amount": 0.9,
+       "decay": 9.0,
+       "prop": "opacity"
+      }
+     ],
+     "presets": [
+      {
+       "name": "lightning_flash"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "rain_storm"
+    },
+    {
+     "id": "k_ship_rigging",
+     "name": "Layar & tali",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/ship_rigging.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.78
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.45,
+        0.663
+       ],
+       "to": [
+        0.45,
+        0.648
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "gentle_ship_roll",
+       "start": 0.0,
+       "intensity": 0.7,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.1,
+         "period": 7.2,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 5.3,
+         "phase": 0.2,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.5
+      },
+      {
+       "type": "oscillate",
+       "preset": "cloth_sway",
+       "start": 0.3,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.4,
+         "period": 7.2,
+         "phase": 0,
+         "lag": 0.4
+        },
+        {
+         "prop": "x",
+         "amp": 0.002,
+         "period": 3.1,
+         "phase": 0.3,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "gentle_ship_roll",
+       "intensity": 0.7
+      },
+      {
+       "name": "cloth_sway",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_ship_hull",
+     "name": "Kapal",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/ship_hull.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.78
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "gentle_ship_roll",
+       "start": 0.0,
+       "intensity": 0.7,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.1,
+         "period": 7.2,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 5.3,
+         "phase": 0.2,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.5
+      }
+     ],
+     "presets": [
+      {
+       "name": "gentle_ship_roll",
+       "intensity": 0.7
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_waves_front",
+     "name": "k_waves_front",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/sea_waves_mid.png",
+     "width": 2.3,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.632
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.62,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.37,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "wave_motion",
+       "start": 0.0,
+       "intensity": 0.9,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "rolling_wave",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.004,
+         "period": 4.6,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "offset_x",
+         "amp": 0.01,
+         "period": 9.0,
+         "phase": 0.25,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "wave_motion",
+       "intensity": 0.9
+      },
+      {
+       "name": "rolling_wave",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_front",
+     "name": "k_fog_front",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_front.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.66
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.4,
+     "blur": 0.0,
+     "depth": 0.8,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "fog_depth_motion",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.008
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 1.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "fog_depth_motion",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 1.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_dust",
+     "name": "k_dust",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 0.8
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_rope",
+     "name": "k_rope",
+     "role": "foreground",
+     "type": "image",
+     "asset": "placeholder/foreground_rope.png",
+     "width": 0.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.09,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.15,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "swaying_rope",
+       "start": 0.2,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 2.2,
+         "period": 4.4,
+         "phase": 0,
+         "lag": 0.3
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "swaying_rope",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_rail",
+     "name": "k_rail",
+     "role": "foreground",
+     "type": "image",
+     "asset": "placeholder/foreground_rail.png",
+     "width": 1.3,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      1.03
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "layered_parallax",
+       "start": 0.0,
+       "intensity": 0.4,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "x",
+         "amp": 0.006,
+         "period": 14.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 2.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "layered_parallax",
+       "intensity": 0.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_fog_dense_low_fog_low_front",
+     "name": "a_fog_dense_low_fog_low_front",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_front.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.75
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.8,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "fog_depth_motion",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.008
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "fog_depth_motion",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_dense_low"
+    },
+    {
+     "id": "a_rain_storm_rain",
+     "name": "a_rain_storm_rain",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/rain_streaks.png",
+     "width": 1.3,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.7,
+     "blur": 0.0,
+     "depth": 0.95,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "rain_on_window",
+       "start": 0.0,
+       "intensity": 1.4,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_y",
+         "velocity": 0.25
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "rain_on_window",
+       "intensity": 1.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "rain_storm"
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "validity_label",
+     "name": "validity_label",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.07
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.85,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "envelope",
+       "preset": "slow_reveal",
+       "start": 0.2,
+       "intensity": 0.6,
+       "auto": true,
+       "duration": 2.2,
+       "delta": {
+        "opacity": -1.0,
+        "blur": 6.0,
+        "y": 0.008
+       },
+       "mode": "in",
+       "easing": "easeOutQuint"
+      }
+     ],
+     "presets": [],
+     "enter": {
+      "preset": "slow_reveal",
+      "start": 0.2
+     },
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "TEORI · BELUM TERBUKTI",
+     "size": 0.024,
+     "color": "#e7e2d6",
+     "tracking": 0.12
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "style": "manual_lv_push_ship_rigging",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.0,
+      "to": 1.1,
+      "start": 0.2,
+      "end": 8.79,
+      "easing": "easeInOutCubic"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.5,
+       0.5
+      ],
+      "to": [
+       0.4825,
+       0.542
+      ],
+      "start": 0.2,
+      "end": 8.79,
+      "easing": "easeInOutCubic"
+     }
+    ],
+    "motions": []
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "sunyi, dingin",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "fog_dense_low",
+     "rain_storm"
+    ]
+   },
+   "lighting": {
+    "key": "bulan kanan atas",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#0e1730",
+    "#2c3f66",
+    "#7f93b8"
+   ],
+   "grade": {
+    "saturation": 0.55,
+    "tint": "#5c74a8",
+    "tint_opacity": 0.35
+   },
+   "sound_effects": [
+    {
+     "sound_id": "thunder_distant",
+     "start": 0.3,
+     "volume": 0.4,
+     "role": "primary"
+    }
+   ],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "ocean_calm_night",
+     "volume": 0.2
+    },
+    {
+     "sound_id": "tension_pulse",
+     "volume": 0.18
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Angkatan Laut AS menduga pesawat kehabisan bahan",
+      "start": 0.3,
+      "end": 3.48
+     },
+     {
+      "text": "bakar dan jatuh ke laut.",
+      "start": 3.48,
+      "end": 5.02
+     },
+     {
+      "text": "Kelompok TIGHAR menduga mereka mendarat di Nikumaroro.",
+      "start": 5.02,
+      "end": 8.84
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot of the same silver Lockheed Electra 10E descending toward a dark storm-grey Pacific, propellers slowing, spray rising from the swell below. Low heavy clouds and cold grey light, no people visible, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera parallax drift toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_moon_glow: light_flicker; k_fog_back: atmospheric_drift, breathing_fog; k_moon_reflection: light_flicker; k_waves_mid: wave_motion, rolling_wave; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway",
+   "staging": {
+    "focal_point": "k_ship_rigging",
+    "visual_question": "Mungkinkah begitu?",
+    "eye_path": "Laut malam + kapal → ship_hull",
+    "foreground_shape": "rope, rail",
+    "background_depth": "sky, moon, sea",
+    "primary_motion": "kamera Parallax drift",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Satu efek besar saja (fall). Shake dipakai, bukan explode, karena teori tidak menyebut ledakan. Label TEORI otomatis."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l4",
+    "l5"
+   ],
+   "order": 4,
+   "beats": [
+    {
+     "type": "fall",
+     "cue": "jatuh",
+     "for": 2.5,
+     "vehicle": "plane",
+     "x0": 0.3,
+     "y0": 0.25,
+     "x1": 0.62,
+     "y1": 0.85,
+     "spin": true
+    },
+    {
+     "type": "shake",
+     "cue": "laut",
+     "for": 1,
+     "amp": 0.4
+    },
+    {
+     "type": "label",
+     "cue": "Nikumaroro",
+     "for": 2.5,
+     "text": "Nikumaroro? · teori TIGHAR",
+     "y": 0.2
+    }
+   ],
+   "stage": {
+    "kind": "sky",
+    "tone": "storm"
+   },
+   "image": {
+    "source": "kit"
+   }
+  },
+  {
+   "id": "sc_05",
+   "beat": "evidence",
+   "start_time": 30.33,
+   "end_time": 40.27,
+   "duration": 9.94,
+   "narration": "Hampir 90 tahun berlalu, pesawatnya belum ditemukan. Jadi, di mana sebenarnya Earhart dan Noonan mengakhiri penerbangan itu?",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_dsv2024",
+    "src_nasm"
+   ],
+   "intensity": 8,
+   "background": {
+    "dict_id": null,
+    "kit": "sea_night_ship",
+    "description": "Laut malam + kapal"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sky_night.png",
+     "width": 1.22,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.36
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon",
+     "name": "k_moon",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/moon.png",
+     "width": 0.17,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.73,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.04,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon_glow",
+     "name": "k_moon_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_glow.png",
+     "width": 0.75,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.73,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.04,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 182
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_back",
+     "name": "k_fog_back",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.47
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.55,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.8
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_sea",
+     "name": "k_sea",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sea_far.png",
+     "width": 1.3,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.505
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_moon_reflection",
+     "name": "k_moon_reflection",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_reflection.png",
+     "width": 0.42,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.73,
+      0.51
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.22,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 1.4,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 808
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker",
+       "intensity": 1.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_waves_mid",
+     "name": "k_waves_mid",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/sea_waves_mid.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.56
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.85,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "wave_motion",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "rolling_wave",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.004,
+         "period": 4.6,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "offset_x",
+         "amp": 0.01,
+         "period": 9.0,
+         "phase": 0.25,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "wave_motion",
+       "intensity": 0.6
+      },
+      {
+       "name": "rolling_wave",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_ship_rigging",
+     "name": "Layar & tali",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/ship_rigging.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.78
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.45,
+        0.663
+       ],
+       "to": [
+        0.45,
+        0.648
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "gentle_ship_roll",
+       "start": 0.0,
+       "intensity": 0.7,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.1,
+         "period": 7.2,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 5.3,
+         "phase": 0.2,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.5
+      },
+      {
+       "type": "oscillate",
+       "preset": "cloth_sway",
+       "start": 0.3,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.4,
+         "period": 7.2,
+         "phase": 0,
+         "lag": 0.4
+        },
+        {
+         "prop": "x",
+         "amp": 0.002,
+         "period": 3.1,
+         "phase": 0.3,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "gentle_ship_roll",
+       "intensity": 0.7
+      },
+      {
+       "name": "cloth_sway",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_ship_hull",
+     "name": "Kapal",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/ship_hull.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.78
+     ],
+     "position": [
+      0.45,
+      0.648
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "gentle_ship_roll",
+       "start": 0.0,
+       "intensity": 0.7,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 1.1,
+         "period": 7.2,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 5.3,
+         "phase": 0.2,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.5
+      }
+     ],
+     "presets": [
+      {
+       "name": "gentle_ship_roll",
+       "intensity": 0.7
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_waves_front",
+     "name": "k_waves_front",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/sea_waves_mid.png",
+     "width": 2.3,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.632
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.62,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.37,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "wave_motion",
+       "start": 0.0,
+       "intensity": 0.9,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "rolling_wave",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.004,
+         "period": 4.6,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "offset_x",
+         "amp": 0.01,
+         "period": 9.0,
+         "phase": 0.25,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "wave_motion",
+       "intensity": 0.9
+      },
+      {
+       "name": "rolling_wave",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_dust_motes_beam_beam",
+     "name": "a_dust_motes_beam_beam",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/light_beam.png",
+     "width": 1.6,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.8,
+      0.15
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.4,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 293
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "dust_motes_beam"
+    },
+    {
+     "id": "a_moonlight_moon_glow",
+     "name": "a_moonlight_moon_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/moon_glow.png",
+     "width": 0.75,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.72,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "light_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.18,
+       "speed": 1.6,
+       "seed": 247
+      }
+     ],
+     "presets": [
+      {
+       "name": "light_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "moonlight"
+    },
+    {
+     "id": "a_dust_motes_beam_dust",
+     "name": "a_dust_motes_beam_dust",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.7,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "dust_motes_beam"
+    },
+    {
+     "id": "k_fog_front",
+     "name": "k_fog_front",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_front.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.66
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.4,
+     "blur": 0.0,
+     "depth": 0.8,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "fog_depth_motion",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.008
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 1.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "fog_depth_motion",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 1.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_dust",
+     "name": "k_dust",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 0.8
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_rope",
+     "name": "k_rope",
+     "role": "foreground",
+     "type": "image",
+     "asset": "placeholder/foreground_rope.png",
+     "width": 0.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.09,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.15,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "swaying_rope",
+       "start": 0.2,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "rotation",
+         "amp": 2.2,
+         "period": 4.4,
+         "phase": 0,
+         "lag": 0.3
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "swaying_rope",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_rail",
+     "name": "k_rail",
+     "role": "foreground",
+     "type": "image",
+     "asset": "placeholder/foreground_rail.png",
+     "width": 1.3,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      1.03
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "layered_parallax",
+       "start": 0.0,
+       "intensity": 0.4,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "x",
+         "amp": 0.006,
+         "period": 14.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 2.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "layered_parallax",
+       "intensity": 0.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    }
+   ],
+   "camera": {
+    "preset": "cinematic_pull",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.06,
+      "to": 1.0,
+      "start": 0.3,
+      "end": 9.1448,
+      "easing": "easeInOutCubic",
+      "preset": "cinematic_pull",
+      "auto": true
+     }
+    ],
+    "motions": [
+     {
+      "type": "oscillate",
+      "preset": "subtle_camera_breathing",
+      "start": 0.0,
+      "intensity": 0.3,
+      "auto": true,
+      "channels": [
+       {
+        "prop": "zoom",
+        "amp": 0.004,
+        "period": 7.1,
+        "phase": 0.0,
+        "lag": 0.0
+       },
+       {
+        "prop": "x",
+        "amp": 0.0015,
+        "period": 9.3,
+        "phase": 0.3,
+        "lag": 0.0
+       },
+       {
+        "prop": "y",
+        "amp": 0.002,
+        "period": 8.2,
+        "phase": 0.6,
+        "lag": 0.0
+       }
+      ],
+      "ramp": 1.0
+     }
+    ]
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "dip",
+    "duration": 0.9,
+    "mask": null,
+    "color": "#000000",
+    "render_as": "dip",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "sunyi, dingin",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "dust_motes_beam",
+     "moonlight"
+    ]
+   },
+   "lighting": {
+    "key": "bulan kanan atas",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#0b141a",
+    "#22404a",
+    "#9fb7bd"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "tint": "#9fb7bd",
+    "tint_opacity": 0.18
+   },
+   "sound_effects": [],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "ocean_calm_night",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Hampir 90 tahun berlalu,",
+      "start": 0.17,
+      "end": 2.59
+     },
+     {
+      "text": "pesawatnya belum ditemukan.",
+      "start": 2.97,
+      "end": 4.67
+     },
+     {
+      "text": "Jadi,",
+      "start": 5.19,
+      "end": 5.61
+     },
+     {
+      "text": "di mana sebenarnya Earhart dan",
+      "start": 5.87,
+      "end": 7.73
+     },
+     {
+      "text": "Noonan mengakhiri penerbangan itu?",
+      "start": 7.73,
+      "end": 9.49
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot of the empty moonlit Pacific near the same tiny flat coral island, gentle swell filling the lower frame, a single drifting cloud shadow over the water. Cold silver moonlight and deep teal night, symbolic, documentary, 1937, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_dust_motes_beam_beam: light_flicker; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "k_ship_rigging",
+    "visual_question": "Apa yang dikatakan benda ini?",
+    "eye_path": "Laut siang mendung + kapal → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Overhead evidence",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Penutup: dua ikon orang memudar, lalu cap LOST. Pertanyaan tetap terbuka, tanpa jawaban pasti."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l6",
+    "l7"
+   ],
+   "order": 5,
+   "beats": [
+    {
+     "type": "people",
+     "cue": "pesawatnya",
+     "for": 3,
+     "n": 2
+    },
+    {
+     "type": "stamp",
+     "cue": "Jadi",
+     "for": 2,
+     "text": "LOST"
+    }
+   ],
+   "stage": {
+    "kind": "sea",
+    "tone": "night"
+   },
+   "image": {
+    "source": "kit"
+   }
+  }
+ ],
+ "audio": {
+  "narration": {
+   "file": "projects/amelia-earhart-sinyal-terakhir-di-atas-pasifik/narasi.wav",
+   "volume": 1.0,
+   "voice": "rekaman/impor: tts.mp3",
+   "locked": true,
+   "duration": 40.16,
+   "note": "satu WAV untuk preview, SRT dan MP4; timestamp dari WAV ini",
+   "sync": {
+    "source": "whisper",
+    "match_ratio": 0.935,
+    "flags": [],
+    "not_heard": [],
+    "not_in_script": [],
+    "max_error_s": 0.61
+   }
+  },
+  "music_volume": 0.3,
+  "ambience_volume": 0.2,
+  "sfx_volume": 0.6
+ },
+ "visual_bible": "A polished silver twin-engine Lockheed Electra 10E with two radial engines, twin tail fins and a long cabin with small round-cornered windows; two 1930s aviators in leather flight jackets, always seen from behind or as silhouettes; the vast central Pacific, a tiny flat coral island and a white US Coast Guard cutter; morning haze turning to storm grey; palette silver, ocean teal, slate grey, warm amber; 2D layered documentary illustration, 1937.",
+ "thumbnail_plan": {
+  "image_prompt": "Close medium shot of the silver twin-engine Lockheed Electra 10E seen from behind and above, flying into a hazy empty Pacific horizon with no island in sight, ocean filling the lower frame, eerie fading amber light, documentary, 1937, 2D layered illustration, cinematic documentary, muted palette, no faces",
+  "cta": "SINYAL TERAKHIR | LALU HILANG | DI MANA?"
+ },
+ "image_report": {
+  "footage": 0,
+  "generated": 0,
+  "pending": 0,
+  "kit": 3,
+  "failed": [],
+  "scenes": [
+   {
+    "scene": "sc_01",
+    "source": "pending"
+   },
+   {
+    "scene": "sc_02",
+    "source": "recipe"
+   },
+   {
+    "scene": "sc_03",
+    "source": "kit"
+   },
+   {
+    "scene": "sc_04",
+    "source": "kit"
+   },
+   {
+    "scene": "sc_05",
+    "source": "kit"
+   }
+  ]
+ },
+ "llm_import": {
+  "format": "MHA_IMPORT_V1",
+  "open_questions": [
+   "Di mana tepatnya Electra berhenti terbang: di laut dekat Howland, di Nikumaroro, atau di tempat lain?",
+   "Apakah sinyal radio yang dilaporkan setelah 2 Juli 1937 benar dari pesawat Earhart? Ini masih diperdebatkan.",
+   "Tulang yang ditemukan di Nikumaroro tahun 1940 hilang; identitasnya tidak bisa diuji ulang.",
+   "Catatan riset: jalur URL tertentu (TIGHAR, Smithsonian, Purdue, pencarian NARA/AP) perlu dicek ulang sebelum terbit, karena tautan bisa berubah."
+  ],
+  "warnings": []
+ }
+}

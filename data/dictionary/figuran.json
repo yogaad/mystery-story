@@ -1,0 +1,490 @@
+{
+ "group": "figuran",
+ "label": "Figuran (rig, skin, aksi, properti)",
+ "count": 10,
+ "entries": [
+  {
+   "id": "FIGURAN_RIG_SAILOR_001",
+   "category": "figuran_rig",
+   "group": "figuran",
+   "name": "Rig manusia dewasa (17 tulang)",
+   "dramatic_function": "Satu rig untuk semua figuran dan karakter utama; skin menentukan pakaian dan wajah.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "17 tulang, 22 bagian; skin: mate, companion, keeper, crew, keeper_aide",
+   "object_behavior": "layer type rig, rig_id sailor",
+   "camera_behavior": "",
+   "motion_behavior": "aksi: hold_line, carry_prop, walk_steps, stop_settle, head_turn",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "scene_ops.add_extra(scene, 'sailor', <skin>, position, scale, facing, enter_time)",
+   "keywords": [
+    "figuran",
+    "sailor"
+   ],
+   "engine_ref": {
+    "type": "rig",
+    "key": "sailor"
+   },
+   "category_label": "Figuran · rig"
+  },
+  {
+   "id": "FIGURAN_SKIN_CREW_002",
+   "category": "figuran_skin",
+   "group": "figuran",
+   "name": "Awak Dei Gratia",
+   "dramatic_function": "Mengisi dunia cerita di belakang karakter utama tanpa merebut fokus.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Sweter rajut hijau zaitun, topi kupluk merah tua, celana kelabu",
+   "object_behavior": "skin crew untuk rig sailor",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "side view 2D cut-out background extra, Sweter rajut hijau zaitun, topi kupluk merah tua, celana kelabu, 2D layered illustration, cinematic documentary, muted palette, vertical 9:16",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "Cerita: mary_celeste",
+   "keywords": [
+    "figuran",
+    "crew",
+    "mary_celeste"
+   ],
+   "engine_ref": {
+    "type": "skin",
+    "rig": "sailor",
+    "key": "crew"
+   },
+   "category_label": "Figuran · skin"
+  },
+  {
+   "id": "FIGURAN_SKIN_KEEPER_AIDE_003",
+   "category": "figuran_skin",
+   "group": "figuran",
+   "name": "Penjaga mercusuar (figuran)",
+   "dramatic_function": "Mengisi dunia cerita di belakang karakter utama tanpa merebut fokus.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Mantel kelabu gelap, topi pet, cambang",
+   "object_behavior": "skin keeper_aide untuk rig sailor",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "side view 2D cut-out background extra, Mantel kelabu gelap, topi pet, cambang, 2D layered illustration, cinematic documentary, muted palette, vertical 9:16",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "Cerita: flannan",
+   "keywords": [
+    "figuran",
+    "keeper_aide",
+    "flannan"
+   ],
+   "engine_ref": {
+    "type": "skin",
+    "rig": "sailor",
+    "key": "keeper_aide"
+   },
+   "category_label": "Figuran · skin"
+  },
+  {
+   "id": "FIGURAN_ACTION_HOLD_LINE_004",
+   "category": "figuran_action",
+   "group": "figuran",
+   "name": "Menahan tali (figuran)",
+   "dramatic_function": "Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+   "object_behavior": "aksi rig (mha/rig_actions.py)",
+   "camera_behavior": "",
+   "motion_behavior": "parameter: grip = [[x, y] tangan dekat, [x, y] tangan jauh] titik di tali; lean = derajat condong ke belakang; tug = {\"period\": dtk, \"amp\": derajat} sentakan berirama; weight = 0..1 berat ke kaki belakang",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.actions[] figuran; atur start/end setelah enter_time.",
+   "keywords": [
+    "figuran",
+    "hold_line"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "hold_line",
+    "defaults": {
+     "grip": null,
+     "lean": 12.0,
+     "tug": {
+      "period": 1.6,
+      "amp": 3.0
+     },
+     "weight": 0.35
+    },
+    "duration": 3.0
+   },
+   "category_label": "Figuran · aksi"
+  },
+  {
+   "id": "FIGURAN_ACTION_CARRY_PROP_005",
+   "category": "figuran_action",
+   "group": "figuran",
+   "name": "Membawa properti di tangan (figuran)",
+   "dramatic_function": "Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+   "object_behavior": "aksi rig (mha/rig_actions.py)",
+   "camera_behavior": "",
+   "motion_behavior": "parameter: arm = \"R\" atau \"L\"; prop = id lampiran (layer.attach[].id) yang berayun; hold = [derajat lengan atas, derajat lengan bawah]; swing = kekuatan ayun (0 = diam)",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.actions[] figuran; atur start/end setelah enter_time.",
+   "keywords": [
+    "figuran",
+    "carry_prop"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "carry_prop",
+    "defaults": {
+     "arm": "R",
+     "prop": "lantern",
+     "hold": [
+      -12.0,
+      -38.0
+     ],
+     "swing": 1.0
+    },
+    "duration": 3.0
+   },
+   "category_label": "Figuran · aksi"
+  },
+  {
+   "id": "FIGURAN_ACTION_WALK_STEPS_006",
+   "category": "figuran_action",
+   "group": "figuran",
+   "name": "Berjalan beberapa langkah (kaki terkunci)",
+   "dramatic_function": "Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+   "object_behavior": "aksi rig (mha/rig_actions.py)",
+   "camera_behavior": "",
+   "motion_behavior": "parameter: steps = jumlah langkah; to = [x, y] titik pijak langkah terakhir; footfalls = daftar [x, y] titik pijak (menggantikan steps/to); lift = tinggi ayunan kaki (lebar frame); swing = bagian langkah di udara (0..1); bob = naik-turun pinggul; arm_swing = ayunan lengan (derajat)",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.actions[] figuran; atur start/end setelah enter_time.",
+   "keywords": [
+    "figuran",
+    "walk_steps"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "walk_steps",
+    "defaults": {
+     "steps": 2,
+     "to": [
+      0.6,
+      0.705
+     ]
+    },
+    "duration": 1.2
+   },
+   "category_label": "Figuran · aksi"
+  },
+  {
+   "id": "FIGURAN_ACTION_STOP_SETTLE_007",
+   "category": "figuran_action",
+   "group": "figuran",
+   "name": "Berhenti dan menahan berat",
+   "dramatic_function": "Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+   "object_behavior": "aksi rig (mha/rig_actions.py)",
+   "camera_behavior": "",
+   "motion_behavior": "parameter: weight = 0 = berat di kaki belakang, 1 = kaki depan; notice = [x, y] benda yang dilirik; overshoot = dorongan maju sebelum diam",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.actions[] figuran; atur start/end setelah enter_time.",
+   "keywords": [
+    "figuran",
+    "stop_settle"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "stop_settle",
+    "defaults": {
+     "weight": 0.6,
+     "overshoot": 0.008
+    },
+    "duration": 0.6
+   },
+   "category_label": "Figuran · aksi"
+  },
+  {
+   "id": "FIGURAN_ACTION_HEAD_TURN_008",
+   "category": "figuran_action",
+   "group": "figuran",
+   "name": "Menoleh ke target pandang",
+   "dramatic_function": "Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+   "object_behavior": "aksi rig (mha/rig_actions.py)",
+   "camera_behavior": "",
+   "motion_behavior": "parameter: target = [x, y] atau \"camera\"; turn = bagian durasi untuk menoleh (0..1); gesture = {\"arm\": \"R\", \"toward\": [x, y]}",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.actions[] figuran; atur start/end setelah enter_time.",
+   "keywords": [
+    "figuran",
+    "head_turn"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "head_turn",
+    "defaults": {
+     "target": "camera"
+    },
+    "duration": 0.7
+   },
+   "category_label": "Figuran · aksi"
+  },
+  {
+   "id": "FIGURAN_PROP_LANTERN_009",
+   "category": "figuran_prop",
+   "group": "figuran",
+   "name": "Lentera badai di tangan",
+   "dramatic_function": "Properti yang dibawa/dipakai figuran.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lentera badai di tangan",
+   "object_behavior": "layer.attach (dipegang tulang hand_R)",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "layer.attach (dipegang tulang hand_R)",
+   "keywords": [
+    "figuran",
+    "lantern"
+   ],
+   "engine_ref": {
+    "type": "attach",
+    "key": "lantern",
+    "asset": "props/lantern_hand.png"
+   },
+   "category_label": "Figuran · properti"
+  },
+  {
+   "id": "FIGURAN_PROP_LINE_TAUT_010",
+   "category": "figuran_prop",
+   "group": "figuran",
+   "name": "Tali tegang di antara dua titik",
+   "dramatic_function": "Properti yang dibawa/dipakai figuran.",
+   "suitable_for": [
+    "figuran"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tali tegang di antara dua titik",
+   "object_behavior": "scene_ops.add_line(scene, a, b)",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Jangan jadikan focal point; figuran tanpa dialog; skala maks 85% karakter utama.",
+   "example_scene_usage": "scene_ops.add_line(scene, a, b)",
+   "keywords": [
+    "figuran",
+    "line_taut"
+   ],
+   "engine_ref": {
+    "type": "line",
+    "key": "line_taut",
+    "asset": "props/line_taut.png"
+   },
+   "category_label": "Figuran · properti"
+  }
+ ]
+}

@@ -1,0 +1,1992 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_04",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04",
+     "image_prompt": "1870s wooden ship hold, curved timber ribs, low overhead beams and lashed casks in perspective, amber lantern, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/film_grain.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/film_grain.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/fog_front.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_front.png"
+  },
+  {
+   "path": "assets/placeholder/sea_day.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_day.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/ship_hull.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_hull.png"
+  },
+  {
+   "path": "assets/placeholder/ship_rigging.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_rigging.png"
+  },
+  {
+   "path": "assets/placeholder/sky_overcast.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_overcast.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_04",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/props/line_taut.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "props/line_taut.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02"
+   ],
+   "placeholder": false,
+   "exists": false,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/map_route/base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/base.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_a.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_a.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_b.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_b.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_found.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_found.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_0ebb00f2fc.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_0ebb00f2fc.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_124501a6f4.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_124501a6f4.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_1d9f9b44ac.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "1870s wooden ship hold, curved timber ribs, low overhead beams and lashed casks in perspective, amber lantern, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_1d9f9b44ac.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_7b9ee3f59d.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_7b9ee3f59d.png"
+  },
+  {
+   "path": "assets/scenes/map_route/route_plan.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/route_plan.png"
+  },
+  {
+   "path": "assets/scenes/map_route/route_track.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/route_track.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/background.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/background.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/boat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/boat.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/chocks.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/chocks.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/foreground.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/foreground.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/sailor_3q.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/sailor_3q.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/shadows.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/shadows.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_0.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_0.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_1.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_1.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_2.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_2.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_3.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_3.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_4.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_4.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_5.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_5.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_6.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_6.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_7.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_7.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_8.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_8.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_9.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_06_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06_pre",
+     "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_9.png"
+  },
+  {
+   "path": "assets/scenes/ship_hold/hold.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "1870s wooden ship hold, curved timber ribs, low overhead beams and lashed casks in perspective, amber lantern, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_hold/hold.png"
+  },
+  {
+   "path": "assets/scenes/ship_hold/light_pool.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "1870s wooden ship hold, curved timber ribs, low overhead beams and lashed casks in perspective, amber lantern, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_hold/light_pool.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/deck.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/deck.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/discovery_boat.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/discovery_boat.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/fore_props.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/fore_props.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lifeboat_cradle_empty.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/rigging.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/rigging.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sea.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sea.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sky.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sky.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/waves.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_06_pre",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/waves.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "drone_cold_sea",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 55,
+    "chord": [
+     1,
+     1.5,
+     2.0
+    ],
+    "lfo": 0.05
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "footsteps_wood",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "steps",
+    "f": 120
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "metal_hatch_clank",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "metal",
+    "f": 300,
+    "hits": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_hull_lap",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_page_turn",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_rustle",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "thunder_distant",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "thunder"
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/mary-celeste-kapal-yang-berlayar-sendirian/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 93,
+  "placeholder_images": 10,
+  "missing": [
+   "scenes/collage/dim.png"
+  ],
+  "audio": 10
+ }
+}

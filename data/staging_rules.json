@@ -1,0 +1,101 @@
+{
+ "fields": [
+  "focal_point",
+  "visual_question",
+  "eye_path",
+  "foreground_shape",
+  "background_depth",
+  "primary_motion",
+  "secondary_motion",
+  "emotional_pause"
+ ],
+ "rules": [
+  {
+   "id": "ST01",
+   "rule": "Satu focal point utama per scene.",
+   "check": "focal_point_set"
+  },
+  {
+   "id": "ST02",
+   "rule": "Kamera bergerak menuju focal point.",
+   "check": "camera_toward_focus"
+  },
+  {
+   "id": "ST03",
+   "rule": "Gerakan utama terjadi lebih dulu.",
+   "check": "primary_first"
+  },
+  {
+   "id": "ST04",
+   "rule": "Gerakan sekunder terlambat 100–400 ms.",
+   "check": "secondary_delay",
+   "min": 0.1,
+   "max": 0.4
+  },
+  {
+   "id": "ST05",
+   "rule": "Atmosfer bergerak paling lambat.",
+   "check": "atmosphere_slowest"
+  },
+  {
+   "id": "ST06",
+   "rule": "Foreground bergerak paling sedikit (selain parallax kamera).",
+   "check": "foreground_least"
+  },
+  {
+   "id": "ST07",
+   "rule": "Sisakan ruang kosong untuk subtitle (y 0.72–0.9).",
+   "check": "subtitle_zone_clear",
+   "zone": [
+    0.72,
+    0.9
+   ]
+  },
+  {
+   "id": "ST08",
+   "rule": "Jangan menaruh objek penting di belakang teks.",
+   "check": "focal_not_under_subtitle"
+  },
+  {
+   "id": "ST09",
+   "rule": "Tidak semua scene zoom; maksimal 2 scene berturut-turut dengan preset zoom.",
+   "check": "zoom_streak",
+   "max": 2
+  },
+  {
+   "id": "ST10",
+   "rule": "Satu gerakan kamera per scene.",
+   "check": "single_camera_move"
+  }
+ ],
+ "pacing": {
+  "hook": "cepat dan kuat",
+  "context": "stabil dan mudah dibaca",
+  "evidence": "perlahan, beri ruang mengamati",
+  "theory": "ambigu dan berkabut",
+  "climax": "kurangi gerakan",
+  "open_ending": "tahan frame, jangan buru-buru cut"
+ },
+ "emotion_curve_10": [
+  7,
+  4,
+  5,
+  6,
+  8,
+  7,
+  5,
+  8,
+  9,
+  8
+ ],
+ "layer_order": [
+  "background",
+  "midground",
+  "subject",
+  "foreground",
+  "atmosphere",
+  "light",
+  "camera",
+  "subtitle"
+ ]
+}

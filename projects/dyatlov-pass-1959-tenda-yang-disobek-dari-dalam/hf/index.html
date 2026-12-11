@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d1620; }
+      #root { position: absolute; inset: 0; font-family: Montserrat, sans-serif; }
+      .cap { position: absolute; left: 150px; right: 150px; top: 1390px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; background: rgba(10,15,22,.78); color: #f2efe6; font: 600 44px/1.25 Montserrat, sans-serif; padding: 12px 26px; border-radius: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.43" data-width="1080" data-height="1920">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.00" data-duration="7.50" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="6.70" data-duration="6.95" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="12.85" data-duration="6.45" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="18.50" data-duration="9.86" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="27.56" data-duration="5.87" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div class="clip cap" data-start="0.00" data-duration="2.00" data-track-index="2"><span>Februari 1959,</span></div>
+      <div class="clip cap" data-start="3.18" data-duration="2.00" data-track-index="2"><span>pencari menemukan tenda kosong,</span></div>
+      <div class="clip cap" data-start="5.62" data-duration="0.98" data-track-index="2"><span>disobek dari dalam.</span></div>
+      <div class="clip cap" data-start="7.00" data-duration="0.92" data-track-index="2"><span>Sebelumnya,</span></div>
+      <div class="clip cap" data-start="8.36" data-duration="2.66" data-track-index="2"><span>9 pendaki berski menuju Gunung Otorten,</span></div>
+      <div class="clip cap" data-start="11.26" data-duration="1.54" data-track-index="2"><span>lalu berkemah di lereng.</span></div>
+      <div class="clip cap" data-start="13.14" data-duration="1.42" data-track-index="2"><span>Malam 1 Februari,</span></div>
+      <div class="clip cap" data-start="14.96" data-duration="1.42" data-track-index="2"><span>mereka keluar dari tenda,</span></div>
+      <div class="clip cap" data-start="16.78" data-duration="1.50" data-track-index="2"><span>sebagian tanpa sepatu.</span></div>
+      <div class="clip cap" data-start="18.80" data-duration="0.98" data-track-index="2"><span>Tahun 2020,</span></div>
+      <div class="clip cap" data-start="20.64" data-duration="4.28" data-track-index="2"><span>jaksa Rusia dan studi Gaume-Puzrin 2021 menduga</span></div>
+      <div class="clip cap" data-start="24.92" data-duration="2.28" data-track-index="2"><span>longsoran salju memaksa mereka keluar.</span></div>
+      <div class="clip cap" data-start="27.86" data-duration="1.56" data-track-index="2"><span>9 orang tak kembali.</span></div>
+      <div class="clip cap" data-start="30.00" data-duration="2.98" data-track-index="2"><span>Apakah longsoran kecil cukup menjelaskan malam itu?</span></div>
+      <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="33.43" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

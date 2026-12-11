@@ -1,0 +1,2414 @@
+{
+ "title": "Carroll A. Deering — Kapal Kandas, Awak Hilang",
+ "aspect": "9:16",
+ "scenes": [
+  {
+   "n": 1,
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 12.78,
+   "duration": 12.78,
+   "beat": "hook",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Januari 1921. Seorang petugas penjaga pantai melihat kapal layar bertiang lima kandas di Diamond Shoals. Layarnya masih terbentang.",
+   "subtitle": [
+    "Januari 1921.",
+    "Seorang petugas penjaga pantai melihat kapal layar",
+    "bertiang lima kandas di Diamond Shoals.",
+    "Layarnya masih terbentang."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Ilustrasi AI dianimasikan (lapisan air, cuaca)"
+   },
+   "focal_point": "as_full",
+   "visual_question": "Apa yang terjadi di sini?",
+   "staging": {
+    "focal_point": "as_full",
+    "visual_question": "Apa yang terjadi di sini?",
+    "eye_path": "Laut siang mendung + kapal → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "gambar mendekat pelan; air, kabut, hujan bergerak sendiri",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Fokus pada CARROLL A. DEERING."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [
+    "sea_mist_horizon"
+   ],
+   "grade": {
+    "saturation": 0.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "as_full",
+     "role": "background",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_water",
+     "role": "midground",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full_water.png",
+     "depth": 0.2,
+     "motion": [
+      "water_heave",
+      "water_sway"
+     ],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_fog",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.3,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_rain",
+     "role": "atmosphere",
+     "asset": "placeholder/rain_streaks.png",
+     "depth": 0.8,
+     "motion": [
+      "rain_fall",
+      "rain_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_lightning_0",
+     "role": "light",
+     "asset": "placeholder/moon_glow.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_lightning_1",
+     "role": "light",
+     "asset": "placeholder/moon_glow.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_grain",
+     "role": "atmosphere",
+     "asset": "placeholder/film_grain.png",
+     "depth": 0.9,
+     "motion": [
+      "grain"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "overlay",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "subtitle_place",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_label_ai",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_carroll-a-deering-kap-31e2c6_thumb",
+     "role": "overlay",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_thumb_full.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_shade",
+     "role": "overlay",
+     "asset": "scenes/collage/thumb_shade.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_lbl",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "thunder_distant",
+    "thunder_distant",
+    "impact_low_hit",
+    "tension_riser"
+   ],
+   "ambience": [
+    "ocean_hull_lap",
+    "wind_rigging_whistle"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera cinematic push toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_sea_mist_horizon_fog: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 2,
+   "id": "sc_02",
+   "start": 12.78,
+   "end": 23.22,
+   "duration": 10.44,
+   "beat": "context",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Dua hari sebelumnya, seorang awak Deering melapor kepada kapal suar bahwa jangkar mereka hilang. Kapal meneruskan perjalanan menuju Hampton Roads.",
+   "subtitle": [
+    "Dua hari sebelumnya,",
+    "seorang awak Deering melapor kepada kapal suar",
+    "bahwa jangkar mereka hilang.",
+    "Kapal meneruskan perjalanan menuju Hampton Roads."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship_0",
+   "visual_question": "Ke mana kapal ini berlayar?",
+   "staging": {
+    "focal_point": "ship_0",
+    "visual_question": "Ke mana kapal ini berlayar?",
+    "eye_path": "Peta di meja (overhead) → anchor_345b",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kapal bergerak mengikuti rute ilustrasi",
+    "secondary_motion": "compass_spin, map_route_trace",
+    "emotional_pause": "",
+    "visual_note": "Fokus pada Laporan dari kapal suar."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [
+    "fog_light"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9eb3cc",
+    "tint_opacity": 0.2
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 4,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/fd75b059ce_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "track_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_7.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_10.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_12.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_14.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_16.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_end.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship_0",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 25,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_place_0",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_aa1dfadc44.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_d9b20f2ec0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_b624758192.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "paper_rustle",
+    "metal_chain"
+   ],
+   "ambience": [
+    "silence_room_tone"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera map trace (overhead) toward anchor_345b; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; a_fog_light_fog: atmospheric_drift, breathing_fog; Rute: map_route_trace; Jarum kompas: compass_spin; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 3,
+   "id": "sc_03",
+   "start": 23.22,
+   "end": 33.36,
+   "duration": 10.14,
+   "beat": "context",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Gelombang menghalangi tim penyelamat. Mereka baru bisa naik pada 4 Februari. Begitu sampai di geladak, mereka tidak menemukan awak.",
+   "subtitle": [
+    "Gelombang menghalangi tim penyelamat.",
+    "Mereka baru bisa naik pada 4 Februari.",
+    "Begitu sampai di geladak,",
+    "mereka tidak menemukan awak."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta lokasi dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship",
+   "visual_question": "Di mana ini terjadi?",
+   "staging": {
+    "focal_point": "ship",
+    "visual_question": "Di mana ini terjadi?",
+    "eye_path": "Laut lepas kosong → fog_back",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "peristiwa di lokasi itu dimainkan di peta",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "",
+    "visual_note": "Fokus pada 4 Februari · Tim naik."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "fog_light"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 6,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/9ae3c4d2d1_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "rough_sea",
+     "role": "atmosphere",
+     "asset": "placeholder/sea_waves_mid.png",
+     "depth": 0.2,
+     "motion": [
+      "wave_motion",
+      "rolling_wave"
+     ],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "spot",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [
+      "ship_rock"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "rescue_boat",
+     "role": "subject",
+     "asset": "scenes/geomap/lifeboat.png",
+     "depth": 0.05,
+     "motion": [
+      "boat_pitch",
+      "boat_heave"
+     ],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_ev_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_5c71ea6bd1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_ev_2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_3f94905090.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_date",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_2d52227153.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_spot",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_aece96ea8c.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ev_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ev_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_date",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_spot",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_dim_carroll-a-deering-kap-31e2c6_sc_03",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_carroll-a-deering-kap-31e2c6_sc_03",
+     "role": "overlay",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_03_card.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ai_carroll-a-deering-kap-31e2c6_sc_03",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit",
+    "ocean_hull_lap",
+    "thunder_distant"
+   ],
+   "ambience": [
+    "ocean_calm_night",
+    "ocean_hull_lap"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera slow pull out toward k_fog_back; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; k_waves_front: wave_motion, rolling_wave; k_fog_front: fog_depth_motion, breathing_fog; a_fog_light_fog: atmospheric_drift, breathing_fog; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 4,
+   "id": "sc_04_pre",
+   "start": 33.36,
+   "end": 34.91,
+   "duration": 1.55,
+   "beat": "evidence",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "",
+   "subtitle": [
+    "Di geladak,"
+   ],
+   "background": {
+    "dict_id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "focal_point": "char_mate",
+   "visual_question": "Ke mana dia berjalan?",
+   "staging": {
+    "focal_point": "char_mate",
+    "visual_question": "Ke mana dia berjalan?",
+    "eye_path": "",
+    "foreground_shape": "",
+    "background_depth": "",
+    "primary_motion": "",
+    "secondary_motion": "",
+    "emotional_pause": ""
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_mist_far",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.12,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "depth": 0.3,
+     "motion": [
+      "wave_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "discovery_boat",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/discovery_boat.png",
+     "depth": 0.3,
+     "motion": [
+      "boat_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "k_shrouds",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "depth": 0.45,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_deck",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_davits",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_line",
+     "role": "midground",
+     "asset": "props/line_taut.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "extra_crew",
+     "role": "character",
+     "asset": null,
+     "depth": 0.45,
+     "motion": [
+      "secondary_drift",
+      "breathing",
+      "head_micro"
+     ],
+     "keyframes": 19,
+     "visibility": "clear"
+    },
+    {
+     "id": "char_mate",
+     "role": "character",
+     "asset": null,
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "head_micro"
+     ],
+     "keyframes": 79,
+     "visibility": "clear"
+    },
+    {
+     "id": "k_rail",
+     "role": "foreground",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "depth": 1.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_glow",
+     "role": "light",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "depth": 0.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "footsteps_wood"
+   ],
+   "ambience": [
+    "ocean_hull_lap"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward k_davits; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_dust_far: floating_dust; k_waves_mid: wave_motion; a_dust_motes_beam_beam: light_flicker; a_dust_motes_beam_dust: dust_motion; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 5,
+   "id": "sc_04",
+   "start": 34.91,
+   "end": 40.28,
+   "duration": 5.37,
+   "beat": "evidence",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Di geladak, tim penyelamat melihat dudukan sekoci kosong. Sekoci kapal tidak ada.",
+   "subtitle": [
+    "tim penyelamat melihat dudukan sekoci kosong.",
+    "Sekoci kapal tidak ada."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Dek senja, tiga perempat (ilustrasi key frame)"
+   },
+   "focal_point": "q_chocks",
+   "visual_question": "Sekocinya ke mana?",
+   "staging": {
+    "focal_point": "q_chocks",
+    "visual_question": "Sekocinya ke mana?",
+    "eye_path": "Dek kapal kosong (kartun, tampak samping) → davits",
+    "foreground_shape": "rail",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Overhead evidence",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Fokus pada Sekoci dan alat navigasi hilang."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "match_cut",
+   "transition_out": "paper_texture",
+   "atmosphere": [
+    "dust_motes_beam"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 8,
+   "layers": [
+    {
+     "id": "q_bg",
+     "role": "background",
+     "asset": "scenes/mary_celeste_3q_dusk/background.png",
+     "depth": 1.0,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_boat",
+     "role": "subject",
+     "asset": "scenes/mary_celeste_3q_dusk/boat.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "q_shadows",
+     "role": "midground",
+     "asset": "scenes/mary_celeste_3q_dusk/shadows.png",
+     "depth": 1.0,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_chocks",
+     "role": "evidence",
+     "asset": "scenes/mary_celeste_3q_dusk/chocks.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "q_sailor",
+     "role": "character",
+     "asset": "scenes/mary_celeste_3q_dusk/sailor_3q.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "q_fore",
+     "role": "foreground",
+     "asset": "scenes/mary_celeste_3q_dusk/foreground.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_lantern_glow",
+     "role": "light",
+     "asset": "scenes/mary_celeste_3q_dusk/lantern_glow.png",
+     "depth": 1.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "ocean_hull_lap"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward k_davits; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_dust_far: floating_dust; k_waves_mid: wave_motion; a_dust_motes_beam_beam: light_flicker; a_dust_motes_beam_dust: dust_motion; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 6,
+   "id": "sc_05",
+   "start": 40.28,
+   "end": 50.94,
+   "duration": 10.66,
+   "beat": "contradiction",
+   "validity": "myth",
+   "on_screen_label": "MITOS / FIKSI",
+   "evidence_level": "fictional",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Belakangan, muncul cerita populer tentang bajak laut. Petunjuknya berupa surat dalam botol yang ternyata ditulis oleh orang yang mengaku menemukannya.",
+   "subtitle": [
+    "Belakangan,",
+    "muncul cerita populer tentang bajak laut.",
+    "Petunjuknya berupa surat dalam botol yang ternyata",
+    "ditulis oleh orang yang mengaku menemukannya."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": "newspaper_desk",
+    "description": "Koran di meja"
+   },
+   "focal_point": "stamp",
+   "visual_question": "Benarkah dibajak?",
+   "staging": {
+    "focal_point": "stamp",
+    "visual_question": "Benarkah dibajak?",
+    "eye_path": "Koran di meja → letter_6623",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera Slow push in",
+    "secondary_motion": "debris_float, paper_flutter",
+    "emotional_pause": "",
+    "visual_note": "Fokus pada Surat dalam botol."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "paper_overlay_myth"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "palette": [
+    "#3b2a18",
+    "#8a6a43",
+    "#d8c39a"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "k_table",
+     "role": "background",
+     "asset": "placeholder/table_wood.png",
+     "depth": 0.05,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_shadow_drift",
+     "role": "light",
+     "asset": "placeholder/shadow_shape.png",
+     "depth": 0.25,
+     "motion": [
+      "moving_shadow"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "newspaper",
+     "role": "evidence",
+     "asset": "scenes/mc_docs/newspaper.png",
+     "depth": 0.6,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "stamp",
+     "role": "overlay",
+     "asset": "scenes/mc_docs/stamp_myth.png",
+     "depth": 0.6,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "src1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "src2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "validity_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [
+      "slow_reveal"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "ink_pen_scratch"
+   ],
+   "ambience": [
+    "archive_crackle"
+   ],
+   "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera slow push in toward letter_6623; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; Koran: paper_flutter; Surat: paper_flutter; Botol pesan: debris_float"
+  },
+  {
+   "n": 7,
+   "id": "sc_06",
+   "start": 50.94,
+   "end": 62.12,
+   "duration": 11.18,
+   "beat": "theory",
+   "validity": "theory",
+   "on_screen_label": "TEORI · BELUM TERBUKTI",
+   "evidence_level": "speculative",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Kapten Ballance dari penjaga pantai menduga awak meninggalkan kapal, lalu kapal sengaja diarahkan ke beting. Penyelidikan tidak memastikan urutan peristiwanya.",
+   "subtitle": [
+    "Kapten Ballance dari penjaga pantai",
+    "menduga awak meninggalkan kapal,",
+    "lalu kapal sengaja diarahkan ke beting.",
+    "Penyelidikan tidak memastikan urutan peristiwanya."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta dugaan dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "ship",
+   "visual_question": "Apa yang terjadi lebih dulu?",
+   "staging": {
+    "focal_point": "ship",
+    "visual_question": "Apa yang terjadi lebih dulu?",
+    "eye_path": "Laut malam + kapal → ship_hull",
+    "foreground_shape": "rope, rail",
+    "background_depth": "sky, moon, sea",
+    "primary_motion": "sekoci menjauh, lalu kapal kosong bergerak ke beting (dugaan)",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Fokus pada Dugaan Kapten Ballance.",
+    "note": "dugaan Kapten Ballance; urutan tidak dipastikan penyelidikan"
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "fog_dense_low"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "tint": "#3a2a2a",
+    "tint_opacity": 0.08
+   },
+   "palette": [
+    "#0e1730",
+    "#2c3f66",
+    "#7f93b8"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/00d68d953b_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "known_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "known_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_tk2_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_th2_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_th2_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_th2_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "guess_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/00d68d953b_th2_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "abandon_zone",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_lost.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "lifeboat",
+     "role": "subject",
+     "asset": "scenes/geomap/lifeboat.png",
+     "depth": 0.05,
+     "motion": [
+      "boat_bob"
+     ],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "aground",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "clear"
+    },
+    {
+     "id": "stamp_unsure",
+     "role": "overlay",
+     "asset": "scenes/generic/stamp_4b2839c3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_theory",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_b558d4d384.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_g1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_182c19c3ad.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_g2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_9b3e875050.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_theory",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_g1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_g2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "validity_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [
+      "slow_reveal"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "ocean_hull_lap",
+    "impact_low_hit",
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "tension_pulse",
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera parallax drift toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_moon_glow: light_flicker; k_fog_back: atmospheric_drift, breathing_fog; k_moon_reflection: light_flicker; k_waves_mid: wave_motion, rolling_wave; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway"
+  },
+  {
+   "n": 8,
+   "id": "sc_07",
+   "start": 62.12,
+   "end": 70.72,
+   "duration": 8.6,
+   "beat": "evidence",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_1"
+   ],
+   "narration": "Bangkainya akhirnya disingkirkan. Kapal sudah ditemukan, tetapi penyelidikan tidak menemukan jejak awaknya.",
+   "subtitle": [
+    "Bangkainya akhirnya disingkirkan.",
+    "Kapal sudah ditemukan,",
+    "tetapi penyelidikan tidak menemukan jejak awaknya."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Ilustrasi AI dianimasikan (lapisan air, cuaca)"
+   },
+   "focal_point": "as_full",
+   "visual_question": "Apa yang terjadi di sini?",
+   "staging": {
+    "focal_point": "as_full",
+    "visual_question": "Apa yang terjadi di sini?",
+    "eye_path": "Ruang arsip → footprints_f688",
+    "foreground_shape": "shelf_fg",
+    "background_depth": "wall",
+    "primary_motion": "gambar mendekat pelan; air, kabut, hujan bergerak sendiri",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Fokus pada Bangkai ditemukan · Awak hilang."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "dust_motes_beam"
+   ],
+   "grade": {
+    "saturation": 0.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 9,
+   "layers": [
+    {
+     "id": "as_full",
+     "role": "background",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_water",
+     "role": "midground",
+     "asset": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full_water.png",
+     "depth": 0.2,
+     "motion": [
+      "water_heave",
+      "water_sway"
+     ],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_fog",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.3,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_smoke",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_front.png",
+     "depth": 0.3,
+     "motion": [
+      "smoke_drift"
+     ],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_smoke_2",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.3,
+     "motion": [
+      "smoke_drift"
+     ],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_flash",
+     "role": "light",
+     "asset": "placeholder/warm_glow.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_dim",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_grain",
+     "role": "atmosphere",
+     "asset": "placeholder/film_grain.png",
+     "depth": 0.9,
+     "motion": [
+      "grain"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "overlay",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_as_label",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_376d46c866.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "as_label_ai",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit",
+    "thunder_distant"
+   ],
+   "ambience": [
+    "archive_crackle"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward footprints_f688; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; k_light_shaft: light_flicker; k_dust: dust_motion; a_dust_motes_beam_beam: light_flicker; a_dust_motes_beam_dust: dust_motion; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 9,
+   "id": "sc_08",
+   "start": 70.72,
+   "end": 77.95,
+   "duration": 7.23,
+   "beat": "open_ending",
+   "validity": "question",
+   "on_screen_label": "",
+   "evidence_level": "unknown",
+   "sources": [],
+   "narration": "Kapalnya ditemukan. Tapi kapan para awak meninggalkan Deering, dan ke mana mereka pergi setelahnya?",
+   "subtitle": [
+    "Kapalnya ditemukan.",
+    "Tapi kapan para awak meninggalkan Deering,",
+    "dan ke mana mereka pergi setelahnya?"
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "stamp_lost",
+   "visual_question": "Ke mana mereka pergi?",
+   "staging": {
+    "focal_point": "stamp_lost",
+    "visual_question": "Ke mana mereka pergi?",
+    "eye_path": "Ruang hampa (pertanyaan) → single_light",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "void",
+    "primary_motion": "kapal menjauh ke cakrawala dan hilang di kabut",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Tahan pada kapal yang kandas dan dek kosong. Nasib awak tetap tidak diketahui.",
+    "note": "posisi hilang / posisi awak tidak diketahui; ikon orang simbolis"
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "single_light_void"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "tint": "#9fb7bd",
+    "tint_opacity": 0.18
+   },
+   "palette": [
+    "#0b141a",
+    "#22404a",
+    "#9fb7bd"
+   ],
+   "intensity": 8,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/geomap/fd75b059ce_base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "map_haze",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "track_0_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_1.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_3.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_5.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_7.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "track_0_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_t0_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_6.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_8.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_10.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_12.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_14.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "plan_1_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/fd75b059ce_p1_16.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_stop.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_aground.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "place_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_end.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "ship_0",
+     "role": "subject",
+     "asset": "scenes/geomap/ship_r.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 25,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_place_0",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_aa1dfadc44.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_1",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_d9b20f2ec0.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_place_2",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_b624758192.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_place_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "crew_0",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_1",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_2",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_3",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_4",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_5",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_6",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_7",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_8",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_9",
+     "role": "evidence",
+     "asset": "scenes/geomap/person.png",
+     "depth": 0.05,
+     "motion": [
+      "crew_bob"
+     ],
+     "keyframes": 4,
+     "visibility": "clear"
+    },
+    {
+     "id": "lost_mark",
+     "role": "evidence",
+     "asset": "scenes/geomap/marker_lost.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "stamp_lost",
+     "role": "overlay",
+     "asset": "scenes/generic/stamp_29494e88.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_close",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_69a74c03c2.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_people",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_34bfbb0f0f.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_close",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_people",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "radio_signal_lost",
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "low_drone_sea"
+   ],
+   "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces",
+   "animation_prompt": "camera locked off toward k_single_light; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_fog_back: atmospheric_drift, breathing_fog; k_single_light: distant_light; k_fog_front: fog_depth_motion, breathing_fog; a_single_light_void_single: distant_light; no fast zoom, no linear camera, hold the last beat"
+  }
+ ]
+}

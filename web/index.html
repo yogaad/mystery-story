@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystery History Animator</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Mystery History Animator</div>
+  <nav id="nav">
+    <button data-view="dashboard" class="active">Dashboard</button>
+    <button data-view="research">Riset &amp; Naskah</button>
+    <button data-view="studio">Produksi</button>
+    <button data-view="editor">Editor</button>
+    <button data-view="footage">Footage</button>
+    <button data-view="dictionary">Kamus visual</button>
+    <button data-view="render">Validasi &amp; Export</button>
+    <button data-view="settings">Pengaturan</button>
+  </nav>
+  <div class="proj" id="projName">Belum ada project</div>
+  <div class="save" id="saveState"></div>
+</header>
+<main id="app"></main>
+<div id="toast"></div>
+<script src="/web/engine.js"></script>
+<script src="/web/player.js"></script>
+<script src="/web/app.js"></script>
+<script src="/web/research.js"></script>
+<script src="/web/export.js"></script>
+<script src="/web/studio.js"></script>
+<script src="/web/footage.js"></script>
+</body>
+</html>

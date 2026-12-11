@@ -1,0 +1,355 @@
+{
+ "duration": 93.55,
+ "narration": {
+  "file": "projects/k-benhavn-kapal-latih-yang-hilang-setelah-pesan-semua-baik/narasi.wav",
+  "volume": 1.0,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.0,
+    2.68
+   ],
+   [
+    3.04,
+    6.42
+   ],
+   [
+    6.42,
+    8.8
+   ],
+   [
+    9.1,
+    10.94
+   ],
+   [
+    11.7,
+    15.06
+   ],
+   [
+    15.88,
+    18.88
+   ],
+   [
+    18.88,
+    20.3
+   ],
+   [
+    20.6,
+    22.04
+   ],
+   [
+    22.72,
+    23.5
+   ],
+   [
+    23.96,
+    25.86
+   ],
+   [
+    25.86,
+    27.9
+   ],
+   [
+    28.28,
+    30.84
+   ],
+   [
+    31.34,
+    35.18
+   ],
+   [
+    35.88,
+    39.02
+   ],
+   [
+    39.74,
+    42.48
+   ],
+   [
+    43.12,
+    44.58
+   ],
+   [
+    44.82,
+    46.68
+   ],
+   [
+    47.04,
+    48.08
+   ],
+   [
+    48.56,
+    49.88
+   ],
+   [
+    50.34,
+    52.62
+   ],
+   [
+    52.62,
+    55.64
+   ],
+   [
+    56.3,
+    59.0
+   ],
+   [
+    59.22,
+    60.96
+   ],
+   [
+    60.96,
+    62.72
+   ],
+   [
+    62.94,
+    64.4
+   ],
+   [
+    64.4,
+    66.86
+   ],
+   [
+    66.86,
+    68.04
+   ],
+   [
+    68.6,
+    71.92
+   ],
+   [
+    72.18,
+    74.98
+   ],
+   [
+    74.98,
+    75.84
+   ],
+   [
+    75.84,
+    78.82
+   ],
+   [
+    78.82,
+    80.16
+   ],
+   [
+    80.4,
+    82.2
+   ],
+   [
+    82.36,
+    85.84
+   ],
+   [
+    85.84,
+    89.56
+   ],
+   [
+    89.56,
+    92.08
+   ],
+   [
+    92.08,
+    93.1
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "pulse_investigation",
+   "start": 0.0,
+   "end": 85.89,
+   "volume": 0.3,
+   "label": "Denyut investigasi"
+  },
+  {
+   "track_id": "ending_suspended",
+   "start": 85.89,
+   "end": 93.55,
+   "volume": 0.3,
+   "label": "Akhir menggantung"
+  }
+ ],
+ "silence_drops": [
+  {
+   "time": 78.87,
+   "duration": 0.6,
+   "music_to": 0.0,
+   "scene": "sc_09"
+  }
+ ],
+ "ambience": [
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 0.0,
+   "end": 11.4,
+   "volume": 0.22,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "wind_rigging_whistle",
+   "start": 0.0,
+   "end": 11.4,
+   "volume": 0.15,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 11.4,
+   "end": 22.42,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 22.42,
+   "end": 31.04,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 31.04,
+   "end": 42.82,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 42.82,
+   "end": 50.04,
+   "volume": 0.2,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 50.04,
+   "end": 61.01,
+   "volume": 0.2,
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "tension_pulse",
+   "start": 61.01,
+   "end": 68.3,
+   "volume": 0.18,
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 61.01,
+   "end": 68.3,
+   "volume": 0.15,
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 68.3,
+   "end": 78.87,
+   "volume": 0.2,
+   "scene": "sc_08"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 78.87,
+   "end": 85.89,
+   "volume": 0.2,
+   "scene": "sc_09"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 85.89,
+   "end": 93.55,
+   "volume": 0.2,
+   "scene": "sc_10"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "thunder_distant",
+   "time": 1.85,
+   "volume": 0.4,
+   "role": "secondary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 7.32,
+   "volume": 0.4,
+   "role": "secondary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 50.54,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 50.54,
+   "volume": 0.35,
+   "role": "secondary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "time": 64.8,
+   "volume": 0.3,
+   "role": "secondary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 68.46,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 67.5,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 79.17,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_09"
+  },
+  {
+   "sound_id": "radio_signal_lost",
+   "time": 89.11,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_10"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 90.21,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_10"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

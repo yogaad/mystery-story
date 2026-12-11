@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d1620; }
+      #root { position: absolute; inset: 0; font-family: Montserrat, sans-serif; }
+      .cap { position: absolute; left: 150px; right: 150px; top: 1390px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; background: rgba(10,15,22,.78); color: #f2efe6; font: 600 44px/1.25 Montserrat, sans-serif; padding: 12px 26px; border-radius: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30.83" data-width="1080" data-height="1920">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.00" data-duration="7.72" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="6.92" data-duration="6.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="12.30" data-duration="8.69" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="20.19" data-duration="6.60" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="25.99" data-duration="4.84" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div class="clip cap" data-start="0.00" data-duration="2.46" data-track-index="2"><span>2 Juli 1937,</span></div>
+      <div class="clip cap" data-start="3.06" data-duration="2.24" data-track-index="2"><span>Amelia Earhart dan Fred Noonan</span></div>
+      <div class="clip cap" data-start="5.30" data-duration="1.48" data-track-index="2"><span>lenyap di atas Pasifik.</span></div>
+      <div class="clip cap" data-start="7.22" data-duration="0.80" data-track-index="2"><span>Sebelumnya,</span></div>
+      <div class="clip cap" data-start="8.40" data-duration="2.72" data-track-index="2"><span>pesawat Electra terbang dari Lae menuju Pulau</span></div>
+      <div class="clip cap" data-start="11.12" data-duration="1.04" data-track-index="2"><span>Howland yang mungil.</span></div>
+      <div class="clip cap" data-start="12.60" data-duration="0.68" data-track-index="2"><span>Pagi itu,</span></div>
+      <div class="clip cap" data-start="13.74" data-duration="3.54" data-track-index="2"><span>kapal Itasca mendengar pesan radio: bensin menipis,</span></div>
+      <div class="clip cap" data-start="17.56" data-duration="1.16" data-track-index="2"><span>pulau tak terlihat.</span></div>
+      <div class="clip cap" data-start="18.98" data-duration="1.16" data-track-index="2"><span>Lalu sunyi.</span></div>
+      <div class="clip cap" data-start="20.46" data-duration="1.08" data-track-index="2"><span>Usai pencarian,</span></div>
+      <div class="clip cap" data-start="21.92" data-duration="2.24" data-track-index="2"><span>Angkatan Laut AS menduga pesawat</span></div>
+      <div class="clip cap" data-start="24.16" data-duration="1.78" data-track-index="2"><span>kehabisan bensin dan tenggelam.</span></div>
+      <div class="clip cap" data-start="26.18" data-duration="0.94" data-track-index="2"><span>Hingga kini,</span></div>
+      <div class="clip cap" data-start="27.58" data-duration="1.46" data-track-index="2"><span>pesawat tak pernah ditemukan.</span></div>
+      <div class="clip cap" data-start="29.04" data-duration="1.34" data-track-index="2"><span>Ke mana mereka?</span></div>
+      <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="30.83" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

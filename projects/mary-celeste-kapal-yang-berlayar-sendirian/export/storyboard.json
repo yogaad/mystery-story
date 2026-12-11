@@ -1,0 +1,1725 @@
+{
+ "title": "Mary Celeste — Kapal yang Berlayar Sendirian",
+ "aspect": "9:16",
+ "scenes": [
+  {
+   "n": 1,
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 17.81,
+   "duration": 17.81,
+   "beat": "hook",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_ha",
+    "src_rmg"
+   ],
+   "narration": "Desember seribu delapan ratus tujuh puluh dua. Di Atlantik, antara Azores dan Portugal, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian. Sebagian layarnya masih terbentang, tapi arahnya tak menentu.",
+   "subtitle": [
+    "Desember seribu delapan ratus tujuh puluh dua.",
+    "Di Atlantik,",
+    "antara Azores dan Portugal,",
+    "awak kapal Dei Gratia melihat",
+    "sebuah kapal berlayar sendirian.",
+    "Sebagian layarnya masih terbentang,",
+    "tapi arahnya tak menentu."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": "sea_day_ship",
+    "description": "Laut siang mendung + kapal"
+   },
+   "focal_point": "k_ship_hull",
+   "visual_question": "Apa yang salah dari gambar ini?",
+   "staging": {
+    "focal_point": "k_ship_hull",
+    "visual_question": "Apa yang salah dari gambar ini?",
+    "eye_path": "Laut siang mendung + kapal → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Cinematic push",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Figuran melihat ke laut. Kapal lawan bergerak sendiri. Awak penemu tetap terpisah."
+   },
+   "camera": "cinematic_push",
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [
+    "sea_mist_horizon"
+   ],
+   "grade": {
+    "saturation": 0.75,
+    "tint": "#a9b8ba",
+    "tint_opacity": 0.15
+   },
+   "palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "placeholder/sky_overcast.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_fog_back",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "placeholder/sea_day.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "placeholder/sea_waves_mid.png",
+     "depth": 0.4,
+     "motion": [
+      "wave_motion",
+      "rolling_wave"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_ship_rigging",
+     "role": "subject",
+     "asset": "placeholder/ship_rigging.png",
+     "depth": 0.55,
+     "motion": [
+      "gentle_ship_roll",
+      "cloth_sway"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_ship_hull",
+     "role": "subject",
+     "asset": "placeholder/ship_hull.png",
+     "depth": 0.55,
+     "motion": [
+      "gentle_ship_roll"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_front",
+     "role": "midground",
+     "asset": "placeholder/sea_waves_mid.png",
+     "depth": 0.62,
+     "motion": [
+      "wave_motion",
+      "rolling_wave"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_fog_front",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_front.png",
+     "depth": 0.8,
+     "motion": [
+      "fog_depth_motion",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_dim_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": "scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_card.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "subtitle_place",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": "scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_full.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_shade",
+     "role": "overlay",
+     "asset": "scenes/collage/thumb_shade.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_1",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_txt_2",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "thumb_lbl",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ai_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Brigantine under overcast late afternoon light, readable sails and hull, viewed from Dei Gratia, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera cinematic push toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_sea_mist_horizon_fog: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 2,
+   "id": "sc_02",
+   "start": 17.81,
+   "end": 30.09,
+   "duration": 12.28,
+   "beat": "context",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_rmg"
+   ],
+   "narration": "Dua awak mendekat dengan perahu kecil. Mereka naik ke geladak dan memeriksa kapal itu. Tak ada seorang pun. Nama kapal itu Mary Celeste.",
+   "subtitle": [
+    "Dua awak mendekat dengan perahu kecil.",
+    "Mereka naik ke geladak dan",
+    "memeriksa kapal itu.",
+    "Tak ada seorang pun.",
+    "Nama kapal itu Mary Celeste."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "focal_point": "k_davits",
+   "visual_question": "Di mana dan kapan?",
+   "staging": {
+    "focal_point": "k_davits",
+    "visual_question": "Di mana dan kapan?",
+    "eye_path": "Laut lepas kosong → fog_back",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Map trace (overhead)",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "",
+    "visual_note": "Pakai gerak naik dan dua langkah dari rig jika tersedia. Mary Celeste kosong sebelum tim penemu naik."
+   },
+   "camera": "locked_off",
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [
+    "fog_light",
+    "sea_mist_horizon"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_mist_far",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.12,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "depth": 0.3,
+     "motion": [
+      "wave_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_shrouds",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "depth": 0.45,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_deck",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_davits",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "a_fog_light_fog",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.3,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_rail",
+     "role": "foreground",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "depth": 1.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "a_sea_mist_horizon_fog",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.15,
+     "motion": [
+      "atmospheric_drift",
+      "breathing_fog"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_dim_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": "scenes/collage/dim.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "ai_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": "scenes/collage/mary-celeste-kapal-yang-berlayar-sendiri_card.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 4,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_glow",
+     "role": "light",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "depth": 0.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "llm_text_0",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_ai_mary-celeste-kapal-yang-berlayar-sendiri",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "paper_rustle"
+   ],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Three-quarter ship deck at blue hour, two visitors step aboard from a wooden rowing boat, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera map trace (overhead) toward k_fog_back; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; k_waves_front: wave_motion, rolling_wave; k_fog_front: fog_depth_motion, breathing_fog; a_fog_light_fog: atmospheric_drift, breathing_fog; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 3,
+   "id": "sc_03",
+   "start": 30.09,
+   "end": 43.75,
+   "duration": 13.66,
+   "beat": "context",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_ha",
+    "src_rmg"
+   ],
+   "narration": "Sekitar sebulan sebelumnya, Mary Celeste berangkat dari New York menuju Genoa. Ada sepuluh orang di atasnya, termasuk Kapten Benjamin Briggs, istrinya, dan putri mereka.",
+   "subtitle": [
+    "Sekitar sebulan sebelumnya,",
+    "Mary Celeste berangkat dari New",
+    "York menuju Genoa.",
+    "Ada sepuluh orang di atasnya,",
+    "termasuk Kapten Benjamin Briggs, istrinya,",
+    "dan putri mereka."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Peta rute dari data OpenStreetMap (ODbL)"
+   },
+   "focal_point": "route_track",
+   "visual_question": "Ke mana kapal ini berlayar?",
+   "staging": {
+    "focal_point": "route_track",
+    "visual_question": "Ke mana kapal ini berlayar?",
+    "eye_path": "Peta di meja (overhead) → route",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera Slow pull out",
+    "secondary_motion": "compass_spin, map_route_trace",
+    "emotional_pause": "",
+    "visual_note": "Gunakan data garis pantai OSM beratribusi. Tandai area penemuan antara Azores dan Portugal. Rute ilustrasi jika tidak terverifikasi."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "fog_light",
+    "dust_motes_beam",
+    "film_grain"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 8,
+   "layers": [
+    {
+     "id": "map_base",
+     "role": "background",
+     "asset": "scenes/map_route/base.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "a_film_grain_grain",
+     "role": "atmosphere",
+     "asset": "placeholder/film_grain.png",
+     "depth": 0.0,
+     "motion": [
+      "grain_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "route_track",
+     "role": "evidence",
+     "asset": "scenes/map_route/route_track.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "route_plan",
+     "role": "evidence",
+     "asset": "scenes/map_route/route_plan.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "clear"
+    },
+    {
+     "id": "marker_a",
+     "role": "evidence",
+     "asset": "scenes/map_route/marker_a.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "marker_found",
+     "role": "evidence",
+     "asset": "scenes/map_route/marker_found.png",
+     "depth": 0.05,
+     "motion": [
+      "marker_pulse"
+     ],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "marker_b",
+     "role": "evidence",
+     "asset": "scenes/map_route/marker_b.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "clear"
+    },
+    {
+     "id": "bg_lbl_a",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_7b9ee3f59d.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_found",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_0ebb00f2fc.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_b",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_124501a6f4.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_a",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_found",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_b",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_title",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_osm",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "paper_rustle"
+   ],
+   "ambience": [
+    "silence_room_tone"
+   ],
+   "image_prompt": "Dark nautical chart desk with room for clear vector map and editable labels, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera slow pull out toward k_route; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; a_fog_light_fog: atmospheric_drift, breathing_fog; Rute: map_route_trace; Jarum kompas: compass_spin; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 4,
+   "id": "sc_04",
+   "start": 43.75,
+   "end": 56.48,
+   "duration": 12.73,
+   "beat": "evidence",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_ha",
+    "src_rmg"
+   ],
+   "narration": "Di bawah geladak, tong-tong berisi alkohol industri masih ada. Mary Celeste masih bisa berlayar. Namun ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang.",
+   "subtitle": [
+    "Di bawah geladak,",
+    "tong-tong berisi alkohol industri masih ada.",
+    "Mary Celeste masih bisa berlayar.",
+    "Namun ada satu benda penting yang tidak",
+    "ditemukan di kapal itu."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Palka kapal kayu: rusuk lambung, balok rendah, tong terikat"
+   },
+   "focal_point": "lantern_pool",
+   "visual_question": "Apa yang masih ada di palka?",
+   "staging": {
+    "focal_point": "lantern_pool",
+    "visual_question": "Apa yang masih ada di palka?",
+    "eye_path": "Palka kapal, tong muatan → barrel_front",
+    "foreground_shape": "beam_fg",
+    "background_depth": "wall",
+    "primary_motion": "kamera Overhead evidence",
+    "secondary_motion": "gentle_ship_roll",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Palka lalu insert penyangga sekoci kosong sesuai kata narator. Perahu tim penemu adalah properti terpisah."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "fog_wipe",
+   "atmosphere": [
+    "dust_motes_beam",
+    "lantern_warm"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "tint": "#d9b27f",
+    "tint_opacity": 0.12
+   },
+   "palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "intensity": 7,
+   "layers": [
+    {
+     "id": "hold",
+     "role": "background",
+     "asset": "scenes/ship_hold/hold.png",
+     "depth": 0.5,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_pool",
+     "role": "light",
+     "asset": "scenes/ship_hold/light_pool.png",
+     "depth": 0.6,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "dust",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.5,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "overlay",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "bg_lbl_casks",
+     "role": "overlay",
+     "asset": "scenes/map_route/pill_1d9f9b44ac.png",
+     "depth": 0.05,
+     "motion": [],
+     "keyframes": 1,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_casks",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "paper_page_turn",
+    "metal_hatch_clank"
+   ],
+   "ambience": [
+    "ocean_hull_lap"
+   ],
+   "image_prompt": "1870s wooden ship hold, curved timber ribs, low overhead beams and lashed casks in perspective, amber lantern, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera overhead evidence toward k_barrel_front; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; a_dust_motes_beam_beam: light_flicker; Tong alkohol: gentle_ship_roll; Lentera gantung: rope_sway; k_beam_fg: swaying_rope; k_light_shaft: light_flicker; k_dust: dust_motion; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 5,
+   "id": "sc_05_pre",
+   "start": 56.48,
+   "end": 58.03,
+   "duration": 1.55,
+   "beat": "theory",
+   "validity": "theory",
+   "on_screen_label": "TEORI · BELUM TERBUKTI",
+   "evidence_level": "unknown",
+   "sources": [
+    "src_rmg"
+   ],
+   "narration": "",
+   "subtitle": [
+    "ditemukan di kapal itu.",
+    "Sekocinya hilang."
+   ],
+   "background": {
+    "dict_id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "focal_point": "char_mate",
+   "visual_question": "Ke mana dia berjalan?",
+   "staging": {
+    "focal_point": "char_mate",
+    "visual_question": "Ke mana dia berjalan?",
+    "eye_path": "",
+    "foreground_shape": "",
+    "background_depth": "",
+    "primary_motion": "",
+    "secondary_motion": "",
+    "emotional_pause": ""
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_mist_far",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.12,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "depth": 0.3,
+     "motion": [
+      "wave_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "discovery_boat",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/discovery_boat.png",
+     "depth": 0.3,
+     "motion": [
+      "boat_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "k_shrouds",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "depth": 0.45,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_deck",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_davits",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "crew_line",
+     "role": "midground",
+     "asset": "props/line_taut.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "extra_crew",
+     "role": "character",
+     "asset": null,
+     "depth": 0.45,
+     "motion": [
+      "secondary_drift",
+      "breathing",
+      "head_micro"
+     ],
+     "keyframes": 19,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "char_mate",
+     "role": "character",
+     "asset": null,
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "head_micro"
+     ],
+     "keyframes": 79,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_rail",
+     "role": "foreground",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "depth": 1.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_glow",
+     "role": "light",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "depth": 0.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "validity_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [
+      "slow_reveal"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "footsteps_wood"
+   ],
+   "ambience": [
+    "ocean_hull_lap"
+   ],
+   "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces",
+   "animation_prompt": "camera parallax drift toward k_lifeboat; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Sekoci: boat_drift; k_waves_front: wave_motion, rolling_wave; k_fog_front: fog_depth_motion, breathing_fog"
+  },
+  {
+   "n": 6,
+   "id": "sc_05",
+   "start": 58.03,
+   "end": 69.74,
+   "duration": 11.71,
+   "beat": "theory",
+   "validity": "theory",
+   "on_screen_label": "TEORI · BELUM TERBUKTI",
+   "evidence_level": "speculative",
+   "sources": [
+    "src_rmg"
+   ],
+   "narration": "Sekoci yang hilang memberi petunjuk. Mungkin mereka meninggalkan kapal. Tapi petunjuk itu tidak menjawab kapan mereka pergi atau apa yang membuat mereka pergi.",
+   "subtitle": [
+    "Sekocinya hilang.",
+    "Sekoci yang hilang memberi petunjuk.",
+    "Mungkin mereka meninggalkan kapal.",
+    "Tapi petunjuk itu tidak menjawab kapan mereka",
+    "pergi atau apa yang membuat mereka pergi."
+   ],
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Dek senja, tiga perempat (ilustrasi key frame)"
+   },
+   "focal_point": "q_chocks",
+   "visual_question": "Sekocinya ke mana?",
+   "staging": {
+    "focal_point": "q_chocks",
+    "visual_question": "Sekocinya ke mana?",
+    "eye_path": "Sekoci di laut lepas → lifeboat",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Parallax drift",
+    "secondary_motion": "boat_drift",
+    "emotional_pause": "",
+    "visual_note": "Tahan pada ruang kosong. Hindari reka peristiwa yang memastikan mereka turun ke sekoci."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "match_cut",
+   "transition_out": "silence_drop",
+   "atmosphere": [
+    "fog_dense_low",
+    "lantern_warm"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#0e1730",
+    "#2c3f66",
+    "#7f93b8"
+   ],
+   "intensity": 8,
+   "layers": [
+    {
+     "id": "q_bg",
+     "role": "background",
+     "asset": "scenes/mary_celeste_3q_dusk/background.png",
+     "depth": 1.0,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_boat",
+     "role": "subject",
+     "asset": "scenes/mary_celeste_3q_dusk/boat.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "q_shadows",
+     "role": "midground",
+     "asset": "scenes/mary_celeste_3q_dusk/shadows.png",
+     "depth": 1.0,
+     "motion": [
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_chocks",
+     "role": "evidence",
+     "asset": "scenes/mary_celeste_3q_dusk/chocks.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "q_sailor",
+     "role": "character",
+     "asset": "scenes/mary_celeste_3q_dusk/sailor_3q.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 3,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_fore",
+     "role": "foreground",
+     "asset": "scenes/mary_celeste_3q_dusk/foreground.png",
+     "depth": 1.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "q_lantern_glow",
+     "role": "light",
+     "asset": "scenes/mary_celeste_3q_dusk/lantern_glow.png",
+     "depth": 1.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "validity_label",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [
+      "slow_reveal"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "thunder_distant"
+   ],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Blue-hour deck seen through cabin doorway with empty lifeboat stowage lit by lantern, 2D layered illustration, cinematic documentary, muted palette, possible, unconfirmed, no faces",
+   "animation_prompt": "camera parallax drift toward k_lifeboat; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Sekoci: boat_drift; k_waves_front: wave_motion, rolling_wave; k_fog_front: fog_depth_motion, breathing_fog"
+  },
+  {
+   "n": 7,
+   "id": "sc_06_pre",
+   "start": 69.74,
+   "end": 71.34,
+   "duration": 1.6,
+   "beat": "climax",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_rmg"
+   ],
+   "narration": "",
+   "subtitle": [],
+   "background": {
+    "dict_id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "focal_point": "k_davits",
+   "visual_question": "Siapa saja yang ada di kapal?",
+   "staging": {
+    "focal_point": "k_davits",
+    "visual_question": "Siapa saja yang ada di kapal?",
+    "eye_path": "",
+    "foreground_shape": "",
+    "background_depth": "",
+    "primary_motion": "",
+    "secondary_motion": "",
+    "emotional_pause": "",
+    "note": "simbolis; tidak menggambarkan mereka lenyap, tenggelam, atau naik perahu"
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "cut",
+   "transition_out": "match_cut",
+   "atmosphere": [],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 5,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_mist_far",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.12,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "depth": 0.3,
+     "motion": [
+      "wave_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_shrouds",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "depth": 0.45,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_deck",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_davits",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "person_0",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_0.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_1",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_1.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_2",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_2.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_3",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_3.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_4",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_4.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_5",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_5.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_6",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_6.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_7",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_7.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_8",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_8.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "person_9",
+     "role": "character",
+     "asset": "scenes/mc_docs/people_9.png",
+     "depth": 0.5,
+     "motion": [
+      "breathing",
+      "secondary_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_rail",
+     "role": "foreground",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "depth": 1.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_glow",
+     "role": "light",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "depth": 0.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera locked off toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_fog_light_fog: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat"
+  },
+  {
+   "n": 8,
+   "id": "sc_06",
+   "start": 71.34,
+   "end": 79.65,
+   "duration": 8.31,
+   "beat": "climax",
+   "validity": "fact",
+   "on_screen_label": "FAKTA",
+   "evidence_level": "documented",
+   "sources": [
+    "src_rmg"
+   ],
+   "narration": "Kesepuluh orang itu tak pernah ditemukan. Lalu apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+   "subtitle": [
+    "Kesepuluh orang itu tak pernah ditemukan.",
+    "Lalu apa yang membuat mereka meninggalkan kapal",
+    "yang masih bisa berlayar?"
+   ],
+   "background": {
+    "dict_id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "focal_point": "k_davits",
+   "visual_question": "Ke mana mereka pergi?",
+   "staging": {
+    "focal_point": "k_davits",
+    "visual_question": "Ke mana mereka pergi?",
+    "eye_path": "Laut siang mendung + kapal → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, sea",
+    "primary_motion": "kamera Locked off",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Match cut simbolis dari sepuluh siluet ke dek kosong, beri label Ilustrasi. Tahan horizon hingga pertanyaan selesai."
+   },
+   "camera": null,
+   "camera_intensity": 1.0,
+   "transition_in": "match_cut",
+   "transition_out": "cut",
+   "atmosphere": [
+    "fog_light",
+    "sea_mist_horizon"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "intensity": 8,
+   "layers": [
+    {
+     "id": "k_sky",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "depth": 0.02,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_sea",
+     "role": "background",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "depth": 0.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_mist_far",
+     "role": "atmosphere",
+     "asset": "placeholder/fog_back.png",
+     "depth": 0.12,
+     "motion": [
+      "atmospheric_drift"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_dust_far",
+     "role": "atmosphere",
+     "asset": "placeholder/dust_particles.png",
+     "depth": 0.3,
+     "motion": [
+      "floating_dust"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_waves_mid",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "depth": 0.3,
+     "motion": [
+      "wave_motion"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_shrouds",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "depth": 0.45,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_deck",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_davits",
+     "role": "midground",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "depth": 0.5,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "clear"
+    },
+    {
+     "id": "k_rail",
+     "role": "foreground",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "depth": 1.2,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lantern_glow",
+     "role": "light",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "depth": 0.0,
+     "motion": [
+      "lantern_flicker"
+     ],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "k_vignette",
+     "role": "light",
+     "asset": "placeholder/vignette.png",
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_illus",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 0,
+     "visibility": "silhouette"
+    },
+    {
+     "id": "lbl_none",
+     "role": "overlay",
+     "asset": null,
+     "depth": 0.0,
+     "motion": [],
+     "keyframes": 2,
+     "visibility": "silhouette"
+    }
+   ],
+   "sound_effects": [
+    "impact_low_hit"
+   ],
+   "ambience": [
+    "ocean_calm_night"
+   ],
+   "image_prompt": "Restrained 2D Atlantic dusk as seen from a wooden brigantine deck, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera locked off toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; k_waves_mid: wave_motion, rolling_wave; a_fog_light_fog: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_waves_front: wave_motion, rolling_wave; no fast zoom, no linear camera, hold the last beat"
+  }
+ ]
+}

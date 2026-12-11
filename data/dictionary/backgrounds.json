@@ -1,0 +1,1485 @@
+{
+ "group": "backgrounds",
+ "label": "Background berlapis",
+ "count": 30,
+ "entries": [
+  {
+   "id": "BACKGROUND_SEA_NIGHT_SHIP_001",
+   "category": "background",
+   "group": "background",
+   "name": "Laut malam + kapal",
+   "dramatic_function": "Membuka misteri laut dengan kapal sunyi di malam hari.",
+   "suitable_for": [
+    "kapal_hilang",
+    "legenda"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Laut malam + kapal. Layer: sky, moon, moon_glow, fog_back, sea, moon_reflection, waves_mid, ship_rigging, ship_hull, waves_front, fog_front, dust, rope, rail, vignette.",
+   "object_behavior": "Layer bergerak: moon_glow, fog_back, moon_reflection, waves_mid, ship_rigging, ship_hull, waves_front, fog_front, dust, rope, rail.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "bulan kanan atas",
+   "color_palette": [
+    "#0b141a",
+    "#22404a",
+    "#9fb7bd"
+   ],
+   "atmosphere": "sunyi, dingin",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, laut malam + kapal, separate layers (atmosphere, background, foreground, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, moon_glow, fog_back, moon_reflection, waves_mid, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Waktu kejadian tercatat siang hari dan scene ditandai fakta.",
+   "example_scene_usage": "Hook interpretasi: kapal berlayar sendiri di bawah bulan.",
+   "keywords": [
+    "kapal",
+    "laut",
+    "malam",
+    "ship",
+    "sea"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "sea_night_ship"
+   }
+  },
+  {
+   "id": "BACKGROUND_SEA_DAY_SHIP_002",
+   "category": "background",
+   "group": "background",
+   "name": "Laut siang mendung + kapal",
+   "dramatic_function": "Menampilkan kapal apa adanya, fakta penemuan.",
+   "suitable_for": [
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Laut siang mendung + kapal. Layer: sky, fog_back, sea, waves_mid, ship_rigging, ship_hull, waves_front, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_mid, ship_rigging, ship_hull, waves_front, fog_front.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "siang mendung merata",
+   "color_palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "atmosphere": "tenang tapi salah",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, laut siang mendung + kapal, separate layers (atmosphere, background, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_mid, ship_rigging, ship_hull, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene teori yang butuh kabut tebal.",
+   "example_scene_usage": "Dei Gratia melihat Mary Celeste, 4 Desember 1872, siang.",
+   "keywords": [
+    "kapal",
+    "laut",
+    "siang",
+    "atlantik",
+    "ship",
+    "sea"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "sea_day_ship"
+   }
+  },
+  {
+   "id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+   "category": "background",
+   "group": "background",
+   "name": "Dek kapal kosong (kartun, tampak samping)",
+   "dramatic_function": "Ketidakhadiran manusia sebagai bukti.",
+   "suitable_for": [
+    "kapal_hilang",
+    "ekspedisi_gagal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Dek kapal kosong (kartun, tampak samping). Layer: sky, sea, mist_far, dust_far, waves_mid, shrouds, deck, davits, rail, vignette.",
+   "object_behavior": "Layer bergerak: mist_far, dust_far, waves_mid.",
+   "camera_behavior": "Disarankan: locked_off, slow_push_in, lateral_tracking",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "matahari sore dari kanan, bayangan pagar di dek",
+   "color_palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "atmosphere": "kosong di siang terang",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, dek kapal kosong (kartun, tampak samping), separate layers (atmosphere, background, foreground, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, mist_far, dust_far, waves_mid, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Narasi menyebut awak masih ada.",
+   "example_scene_usage": "Dek kosong, dudukan sekoci tanpa sekoci.",
+   "keywords": [
+    "dek",
+    "sekoci",
+    "kosong",
+    "deck",
+    "lifeboat",
+    "kartun"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "ship_deck_empty"
+   }
+  },
+  {
+   "id": "BACKGROUND_OPEN_SEA_EMPTY_004",
+   "category": "background",
+   "group": "background",
+   "name": "Laut lepas kosong",
+   "dramatic_function": "Skala dan isolasi; ruang kosong untuk pertanyaan.",
+   "suitable_for": [
+    "kapal_hilang",
+    "pesawat_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Laut lepas kosong. Layer: sky, fog_back, sea, waves_mid, waves_front, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_mid, waves_front, fog_front.",
+   "camera_behavior": "Disarankan: slow_pull_out, parallax_drift, locked_off",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "hampa",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, laut lepas kosong, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_mid, waves_front, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Butuh bukti konkret.",
+   "example_scene_usage": "Laut lepas setelah kalimat 'tak satu pun ditemukan'.",
+   "keywords": [
+    "laut",
+    "kosong",
+    "horizon",
+    "sea"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "open_sea_empty"
+   }
+  },
+  {
+   "id": "BACKGROUND_OPEN_SEA_LIFEBOAT_005",
+   "category": "background",
+   "group": "background",
+   "name": "Sekoci di laut lepas",
+   "dramatic_function": "Visualisasi kemungkinan meninggalkan kapal.",
+   "suitable_for": [
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation",
+    "myth",
+    "question"
+   ],
+   "visual_description": "Sekoci di laut lepas. Layer: sky, fog_back, sea, waves_mid, lifeboat, waves_front, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_mid, lifeboat, waves_front, fog_front.",
+   "camera_behavior": "Disarankan: extreme_pull_out, slow_push_in",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "terombang-ambing",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, sekoci di laut lepas, separate layers (atmosphere, background, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_mid, lifeboat, waves_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene fakta (nasib sekoci tidak diketahui).",
+   "example_scene_usage": "Teori: sekoci kecil menjauh di kabut.",
+   "keywords": [
+    "sekoci",
+    "lifeboat",
+    "laut",
+    "meninggalkan kapal"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "open_sea_lifeboat"
+   }
+  },
+  {
+   "id": "BACKGROUND_STORM_SEA_006",
+   "category": "background",
+   "group": "background",
+   "name": "Laut badai",
+   "dramatic_function": "Teori cuaca ekstrem.",
+   "suitable_for": [
+    "kapal_hilang",
+    "pesawat_hilang"
+   ],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation",
+    "myth",
+    "question"
+   ],
+   "visual_description": "Laut badai. Layer: sky, lightning, fog_back, sea, waves_mid, ship_rigging, ship_hull, waves_front, rain, vignette.",
+   "object_behavior": "Layer bergerak: lightning, fog_back, waves_mid, ship_rigging, ship_hull, waves_front, rain.",
+   "camera_behavior": "Disarankan: restrained_handheld, handheld_shake",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "kacau",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, laut badai, separate layers (atmosphere, background, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, lightning, fog_back, waves_mid, ship_rigging, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Fakta: cuaca tidak tercatat badai.",
+   "example_scene_usage": "Teori waterspout, dibungkus label TEORI.",
+   "keywords": [
+    "badai",
+    "storm",
+    "hujan",
+    "waterspout"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "storm_sea"
+   }
+  },
+  {
+   "id": "BACKGROUND_CABIN_LANTERN_007",
+   "category": "background",
+   "group": "background",
+   "name": "Kabin kapal, lampu minyak",
+   "dramatic_function": "Ruang pribadi yang ditinggalkan.",
+   "suitable_for": [
+    "kapal_hilang",
+    "rumah_terbengkalai"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabin kapal, lampu minyak. Layer: wall, window_view, window, shadow, table, lantern, lantern_glow, dust, door, vignette.",
+   "object_behavior": "Layer bergerak: shadow, lantern, lantern_glow, dust.",
+   "camera_behavior": "Disarankan: cinematic_push, hidden_observer_camera, rack_focus",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "lampu minyak berkedip",
+   "color_palette": [
+    "#2b1e14",
+    "#6b4a2c",
+    "#e0b070"
+   ],
+   "atmosphere": "ditinggalkan",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabin kapal, lampu minyak, separate layers (atmosphere, background, foreground, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow, lantern, lantern_glow, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene luar ruangan.",
+   "example_scene_usage": "Kabin kapten, barang pribadi masih tertata.",
+   "keywords": [
+    "kabin",
+    "cabin",
+    "interior",
+    "barang pribadi",
+    "meja"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "cabin_lantern"
+   }
+  },
+  {
+   "id": "BACKGROUND_CABIN_DOORWAY_DARK_008",
+   "category": "background",
+   "group": "background",
+   "name": "Pintu kabin gelap",
+   "dramatic_function": "Ambang antara diketahui dan tidak.",
+   "suitable_for": [
+    "rumah_terbengkalai",
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Pintu kabin gelap. Layer: wall, shadow_drift, lantern_glow, dust, door, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, lantern_glow, dust, door.",
+   "camera_behavior": "Disarankan: reveal_from_behind_object, first_person_flashlight",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, pintu kabin gelap, separate layers (atmosphere, background, foreground, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, lantern_glow, dust, door, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Fakta klinis.",
+   "example_scene_usage": "Kamera mengintip dari balik pintu kabin.",
+   "keywords": [
+    "pintu",
+    "door",
+    "kabin",
+    "masuk"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "cabin_doorway_dark"
+   }
+  },
+  {
+   "id": "BACKGROUND_SHIP_HOLD_BARRELS_009",
+   "category": "background",
+   "group": "background",
+   "name": "Palka kapal, tong muatan",
+   "dramatic_function": "Muatan sebagai petunjuk.",
+   "suitable_for": [
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Palka kapal, tong muatan. Layer: wall, barrel_0, barrel_1, barrel_2, barrel_3, barrel_front, lantern, beam_fg, light_shaft, dust, vignette.",
+   "object_behavior": "Layer bergerak: barrel_front, lantern, beam_fg, light_shaft, dust.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "pengap",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, palka kapal, tong muatan, separate layers (atmosphere, background, foreground, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, barrel_front, lantern, beam_fg, light_shaft, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Muatan tidak relevan.",
+   "example_scene_usage": "1.701 tong alkohol; sembilan kosong.",
+   "keywords": [
+    "palka",
+    "tong",
+    "alkohol",
+    "muatan",
+    "barrel",
+    "cargo"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "ship_hold_barrels"
+   }
+  },
+  {
+   "id": "BACKGROUND_EVIDENCE_TABLE_OVERHEAD_010",
+   "category": "background",
+   "group": "background",
+   "name": "Meja bukti (overhead)",
+   "dramatic_function": "Meja forensik: bukti dibaca satu per satu.",
+   "suitable_for": [
+    "semua"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Meja bukti (overhead). Layer: table, shadow_drift, dust_far, paper_tex, lamp_glow, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, lamp_glow, dust.",
+   "camera_behavior": "Disarankan: overhead_evidence_camera, push_to_detail, rack_focus",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, meja bukti (overhead), separate layers (atmosphere, background, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, lamp_glow, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Hook yang butuh energi.",
+   "example_scene_usage": "Papan log, sekstan hilang, dokumen.",
+   "keywords": [
+    "bukti",
+    "evidence",
+    "meja",
+    "overhead"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "evidence_table_overhead"
+   }
+  },
+  {
+   "id": "BACKGROUND_MAP_TABLE_OVERHEAD_011",
+   "category": "background",
+   "group": "background",
+   "name": "Peta di meja (overhead)",
+   "dramatic_function": "Rute dan lokasi sebagai konteks.",
+   "suitable_for": [
+    "kapal_hilang",
+    "pesawat_hilang",
+    "ekspedisi_gagal",
+    "harta_karun"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Peta di meja (overhead). Layer: table, shadow_drift, dust_far, map, route, compass, compass_needle, lamp_glow, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, route, compass_needle.",
+   "camera_behavior": "Disarankan: map_trace_camera, overhead_evidence_camera",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, peta di meja (overhead), separate layers (atmosphere, background, evidence, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, route, compass_needle, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Lokasi tidak relevan.",
+   "example_scene_usage": "Rute New York → Genoa, posisi terakhir dekat Azores.",
+   "keywords": [
+    "peta",
+    "map",
+    "rute",
+    "route",
+    "azores",
+    "navigasi",
+    "menuju",
+    "berangkat",
+    "pelayaran",
+    "jalur"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "map_table_overhead"
+   }
+  },
+  {
+   "id": "BACKGROUND_ARCHIVE_ROOM_012",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang arsip",
+   "dramatic_function": "Sejarah tersimpan dan penyelidikan.",
+   "suitable_for": [
+    "sejarah",
+    "saksi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang arsip. Layer: wall, shadow_drift, dust_far, light_shaft, dust, shelf_fg, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, light_shaft, dust.",
+   "camera_behavior": "Disarankan: lateral_tracking, pan_right, slow_push_in",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang arsip, separate layers (atmosphere, background, foreground, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, light_shaft, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene aksi.",
+   "example_scene_usage": "Sidang salvage di Gibraltar.",
+   "keywords": [
+    "arsip",
+    "archive",
+    "dokumen",
+    "penyelidikan",
+    "inquiry"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "archive_room"
+   }
+  },
+  {
+   "id": "BACKGROUND_NEWSPAPER_DESK_013",
+   "category": "background",
+   "group": "background",
+   "name": "Koran di meja",
+   "dramatic_function": "Cerita populer/media, sering memisahkan mitos.",
+   "suitable_for": [
+    "semua"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Koran di meja. Layer: table, shadow_drift, dust_far, newspaper, paper_tex, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, newspaper.",
+   "camera_behavior": "Disarankan: push_to_detail, overhead_evidence_camera",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, koran di meja, separate layers (atmosphere, background, evidence, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, newspaper, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene fakta murni tanpa sumber media.",
+   "example_scene_usage": "Cerpen Conan Doyle 1884 yang melahirkan mitos sarapan hangat.",
+   "keywords": [
+    "koran",
+    "newspaper",
+    "cerita",
+    "fiksi",
+    "laporan"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "newspaper_desk"
+   }
+  },
+  {
+   "id": "BACKGROUND_RADIO_ROOM_014",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang radio",
+   "dramatic_function": "Transmisi dan pesan terakhir.",
+   "suitable_for": [
+    "pesan_radio",
+    "pesawat_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang radio. Layer: wall, shadow_drift, dust_far, panel, dial_glow, signal, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, dial_glow, signal, dust.",
+   "camera_behavior": "Disarankan: slow_push_in, rack_focus, locked_off",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang radio, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, dial_glow, signal, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Era sebelum radio.",
+   "example_scene_usage": "Pesan SOS Ourang Medan (laporan belum terverifikasi).",
+   "keywords": [
+    "radio",
+    "sinyal",
+    "pesan",
+    "sos",
+    "transmisi"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "radio_room"
+   }
+  },
+  {
+   "id": "BACKGROUND_LIGHTHOUSE_ISLAND_015",
+   "category": "background",
+   "group": "background",
+   "name": "Mercusuar di pulau",
+   "dramatic_function": "Isolasi dan penjagaan.",
+   "suitable_for": [
+    "pulau_terlarang",
+    "orang_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Mercusuar di pulau. Layer: sky, fog_back, sea, island, beam, waves_front, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, beam, waves_front, fog_front.",
+   "camera_behavior": "Disarankan: slow_push_in, extreme_pull_out, locked_off",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "sepi, terisolasi",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, mercusuar di pulau, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, beam, waves_front, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Laut terbuka tanpa daratan.",
+   "example_scene_usage": "Flannan Isles, Desember 1900.",
+   "keywords": [
+    "mercusuar",
+    "lighthouse",
+    "penjaga",
+    "penjaga mercusuar"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "lighthouse_island"
+   }
+  },
+  {
+   "id": "BACKGROUND_LIGHTHOUSE_STAIRS_016",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang dalam mercusuar",
+   "dramatic_function": "Interior penjaga, benda tertinggal.",
+   "suitable_for": [
+    "orang_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang dalam mercusuar. Layer: wall, shadow_drift, glow, pegs, coat, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, glow, coat, dust.",
+   "camera_behavior": "Disarankan: slow_push_in, rack_focus, locked_off",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang dalam mercusuar, separate layers (atmosphere, background, evidence, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, glow, coat, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene luar.",
+   "example_scene_usage": "Satu jas hujan masih tergantung.",
+   "keywords": [
+    "mercusuar",
+    "interior",
+    "jas",
+    "penjaga"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "lighthouse_stairs"
+   }
+  },
+  {
+   "id": "BACKGROUND_HARBOR_FOG_017",
+   "category": "background",
+   "group": "background",
+   "name": "Pelabuhan berkabut",
+   "dramatic_function": "Keberangkatan atau kedatangan.",
+   "suitable_for": [
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Pelabuhan berkabut. Layer: sky, fog_back, sea, pier, waves_front, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_front, fog_front.",
+   "camera_behavior": "Disarankan: lateral_tracking, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, pelabuhan berkabut, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_front, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene tengah laut.",
+   "example_scene_usage": "Mary Celeste berangkat dari New York, November 1872.",
+   "keywords": [
+    "pelabuhan",
+    "harbor",
+    "dermaga",
+    "berangkat",
+    "new york",
+    "gibraltar"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "harbor_fog"
+   }
+  },
+  {
+   "id": "BACKGROUND_FOREST_FOG_018",
+   "category": "background",
+   "group": "background",
+   "name": "Hutan berkabut",
+   "dramatic_function": "Kehilangan arah, ruang tak terbaca.",
+   "suitable_for": [
+    "orang_hilang",
+    "desa_lenyap"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Hutan berkabut. Layer: sky, fog_back, forest_back, fog_mid, forest_mid, fog_front, dust, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, fog_mid, fog_front, dust.",
+   "camera_behavior": "Disarankan: parallax_drift, lateral_tracking, hidden_observer_camera",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, hutan berkabut, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, fog_mid, fog_front, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Lokasi laut.",
+   "example_scene_usage": "Jejak terakhir sebelum hutan.",
+   "keywords": [
+    "hutan",
+    "forest",
+    "kabut",
+    "jalan setapak"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "forest_fog"
+   }
+  },
+  {
+   "id": "BACKGROUND_VILLAGE_EMPTY_019",
+   "category": "background",
+   "group": "background",
+   "name": "Desa kosong",
+   "dramatic_function": "Komunitas yang lenyap.",
+   "suitable_for": [
+    "desa_lenyap",
+    "legenda"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Desa kosong. Layer: sky, fog_back, village, fog_front, dust, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, fog_front, dust.",
+   "camera_behavior": "Disarankan: slow_push_in, pan_right",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, desa kosong, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, fog_front, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Kota besar.",
+   "example_scene_usage": "Desa utuh tanpa penduduk.",
+   "keywords": [
+    "desa",
+    "village",
+    "kosong",
+    "penduduk"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "village_empty"
+   }
+  },
+  {
+   "id": "BACKGROUND_CAVE_MOUTH_020",
+   "category": "background",
+   "group": "background",
+   "name": "Mulut gua",
+   "dramatic_function": "Masuk ke yang tersembunyi.",
+   "suitable_for": [
+    "harta_karun",
+    "makam_tersembunyi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Mulut gua. Layer: wall, mist_far, dust_far, glow, dust, mouth, vignette.",
+   "object_behavior": "Layer bergerak: mist_far, dust_far, glow, dust.",
+   "camera_behavior": "Disarankan: first_person_flashlight, slow_push_in",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, mulut gua, separate layers (atmosphere, background, foreground, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, mist_far, dust_far, glow, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Fakta tanpa gua.",
+   "example_scene_usage": "Pencarian harta di gua.",
+   "keywords": [
+    "gua",
+    "cave",
+    "lorong"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "cave_mouth"
+   }
+  },
+  {
+   "id": "BACKGROUND_BASEMENT_CELLAR_021",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang bawah tanah",
+   "dramatic_function": "Rahasia di bawah tanah.",
+   "suitable_for": [
+    "rumah_terbengkalai",
+    "kota_bawah_tanah"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang bawah tanah. Layer: wall, shadow_drift, dust_far, glow, shadow, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, glow, shadow, dust.",
+   "camera_behavior": "Disarankan: hidden_observer_camera, slow_push_in",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang bawah tanah, separate layers (atmosphere, background, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, glow, shadow, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Lokasi terbuka.",
+   "example_scene_usage": "Ruang bawah rumah terbengkalai.",
+   "keywords": [
+    "ruang bawah tanah",
+    "basement",
+    "gudang"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "basement_cellar"
+   }
+  },
+  {
+   "id": "BACKGROUND_SNOW_SLOPE_TENT_022",
+   "category": "background",
+   "group": "background",
+   "name": "Lereng salju + tenda",
+   "dramatic_function": "Ekstrem dingin dan bukti di salju.",
+   "suitable_for": [
+    "ekspedisi_gagal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lereng salju + tenda. Layer: sky, mountains, mist_far, fog_back, slope, tent, footprints, snow, vignette.",
+   "object_behavior": "Layer bergerak: mist_far, fog_back, snow.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, lereng salju + tenda, separate layers (atmosphere, background, evidence, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, mist_far, fog_back, snow, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Iklim tropis.",
+   "example_scene_usage": "Tenda Dyatlov dirobek dari dalam (catatan penyelidikan 1959).",
+   "keywords": [
+    "salju",
+    "snow",
+    "gunung",
+    "tenda",
+    "tent",
+    "pendaki",
+    "ural",
+    "dyatlov"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "snow_slope_tent"
+   }
+  },
+  {
+   "id": "BACKGROUND_ARCTIC_ICE_SHIPS_023",
+   "category": "background",
+   "group": "background",
+   "name": "Es Arktik + kapal terjebak",
+   "dramatic_function": "Ekspedisi terjebak es.",
+   "suitable_for": [
+    "ekspedisi_gagal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Es Arktik + kapal terjebak. Layer: sky, fog_back, ice, ship_rigging, ship_hull, snow, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, ship_rigging, ship_hull, snow.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, es arktik + kapal terjebak, separate layers (atmosphere, background, light, midground, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, ship_rigging, ship_hull, snow, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Laut hangat.",
+   "example_scene_usage": "HMS Erebus dan Terror terjebak es (Franklin, 1846–48).",
+   "keywords": [
+    "es",
+    "ice",
+    "arktik",
+    "arctic",
+    "ekspedisi",
+    "franklin",
+    "erebus",
+    "terror"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "arctic_ice_ships"
+   }
+  },
+  {
+   "id": "BACKGROUND_BEACH_SOUTH_SEA_024",
+   "category": "background",
+   "group": "background",
+   "name": "Pantai laut selatan",
+   "dramatic_function": "Legenda pesisir dan tradisi.",
+   "suitable_for": [
+    "legenda"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Pantai laut selatan. Layer: sky, fog_back, sea, waves_mid, beach, jungle, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_mid, jungle, fog_front.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, pantai laut selatan, separate layers (atmosphere, background, foreground, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_mid, jungle, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Fakta laut lepas.",
+   "example_scene_usage": "Pantai selatan Jawa, legenda Nyi Roro Kidul.",
+   "keywords": [
+    "pantai",
+    "beach",
+    "laut selatan",
+    "ombak",
+    "legenda",
+    "jawa"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "beach_south_sea"
+   }
+  },
+  {
+   "id": "BACKGROUND_UNDERWATER_WRECK_025",
+   "category": "background",
+   "group": "background",
+   "name": "Bangkai kapal bawah air",
+   "dramatic_function": "Penemuan modern di dasar laut.",
+   "suitable_for": [
+    "ekspedisi_gagal",
+    "kapal_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Bangkai kapal bawah air. Layer: deep, light_shaft, ship_rigging, ship_hull, particles, vignette.",
+   "object_behavior": "Layer bergerak: light_shaft, ship_rigging, ship_hull, particles.",
+   "camera_behavior": "Disarankan: underwater_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, bangkai kapal bawah air, separate layers (atmosphere, background, light, subject), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, light_shaft, ship_rigging, ship_hull, particles, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Kapal belum ditemukan.",
+   "example_scene_usage": "Bangkai HMS Erebus ditemukan 2014.",
+   "keywords": [
+    "bawah air",
+    "underwater",
+    "karam",
+    "wreck",
+    "tenggelam"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "underwater_wreck"
+   }
+  },
+  {
+   "id": "BACKGROUND_EMPTY_HORIZON_DUSK_026",
+   "category": "background",
+   "group": "background",
+   "name": "Cakrawala senja kosong",
+   "dramatic_function": "Penutup tenang, cakrawala tanpa jawaban.",
+   "suitable_for": [
+    "semua"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Cakrawala senja kosong. Layer: sky, fog_back, sea, waves_mid, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: fog_back, waves_mid, fog_front.",
+   "camera_behavior": "Disarankan: locked_off, subtle_camera_breathing, cinematic_pull",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cakrawala senja kosong, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, fog_back, waves_mid, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Hook.",
+   "example_scene_usage": "Ending: 'Tak satu pun dari mereka ditemukan.'",
+   "keywords": [
+    "cakrawala",
+    "horizon",
+    "akhir",
+    "ending",
+    "senja"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "empty_horizon_dusk"
+   }
+  },
+  {
+   "id": "BACKGROUND_OFFICE_LAMP_027",
+   "category": "background",
+   "group": "background",
+   "name": "Meja penyelidik + lampu",
+   "dramatic_function": "Penyelidik dan laporan resmi.",
+   "suitable_for": [
+    "saksi",
+    "sejarah"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Meja penyelidik + lampu. Layer: wall, shadow_drift, dust_far, glow, desk, letter, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, glow, letter.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, meja penyelidik + lampu, separate layers (atmosphere, background, evidence, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, glow, letter, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene di lokasi kejadian.",
+   "example_scene_usage": "Laporan penyelidik Muirhead, Flannan Isles.",
+   "keywords": [
+    "penyelidik",
+    "investigator",
+    "laporan",
+    "sidang",
+    "inquiry",
+    "kantor"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "office_lamp"
+   }
+  },
+  {
+   "id": "BACKGROUND_DARK_ROOM_PHOTO_028",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang gelap + foto lama",
+   "dramatic_function": "Wajah tanpa wajah: foto sebagai saksi.",
+   "suitable_for": [
+    "orang_hilang",
+    "foto"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang gelap + foto lama. Layer: black, shadow_drift, dust_far, photo, glow, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, photo, dust.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang gelap + foto lama, separate layers (atmosphere, background, evidence, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, photo, dust, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Gaya tanpa foto.",
+   "example_scene_usage": "Foto keluarga kapten (tanpa memperlihatkan wajah jelas).",
+   "keywords": [
+    "foto",
+    "photo",
+    "keluarga",
+    "kenangan",
+    "korban"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "dark_room_photo"
+   }
+  },
+  {
+   "id": "BACKGROUND_NIGHT_WINDOW_RAIN_029",
+   "category": "background",
+   "group": "background",
+   "name": "Jendela malam berhujan",
+   "dramatic_function": "Ingatan dan penantian.",
+   "suitable_for": [
+    "orang_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Jendela malam berhujan. Layer: view, shadow_drift, dust_far, rain, frame, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, rain.",
+   "camera_behavior": "Disarankan: cinematic_push, slow_pull_out, parallax_drift",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, jendela malam berhujan, separate layers (atmosphere, background, foreground, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, rain, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Fakta lokasi.",
+   "example_scene_usage": "Keluarga menunggu kabar.",
+   "keywords": [
+    "jendela",
+    "hujan",
+    "malam",
+    "window",
+    "rain"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "night_window_rain"
+   }
+  },
+  {
+   "id": "BACKGROUND_ABSTRACT_VOID_QUESTION_030",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang hampa (pertanyaan)",
+   "dramatic_function": "Ruang hampa untuk pertanyaan terbuka.",
+   "suitable_for": [
+    "semua"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang hampa (pertanyaan). Layer: void, mist_far, fog_back, single_light, fog_front, vignette.",
+   "object_behavior": "Layer bergerak: mist_far, fog_back, single_light, fog_front.",
+   "camera_behavior": "Disarankan: locked_off, camera_stops_before_object, subtle_camera_breathing",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang hampa (pertanyaan), separate layers (atmosphere, background, light), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, mist_far, fog_back, single_light, fog_front, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Scene fakta yang butuh lokasi.",
+   "example_scene_usage": "Kalimat penutup yang masih mengganggu.",
+   "keywords": [
+    "pertanyaan",
+    "question",
+    "akhir",
+    "ending",
+    "tidak terjawab"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "abstract_void_question"
+   }
+  }
+ ]
+}

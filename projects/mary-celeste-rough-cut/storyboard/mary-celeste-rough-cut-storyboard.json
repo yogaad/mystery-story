@@ -1,0 +1,428 @@
+{
+ "project": "mary-celeste-rough-cut",
+ "title": "Mary Celeste (rough cut v2, tujuh catatan)",
+ "duration": 63.145,
+ "narration_wav": "projects/mary-celeste-rough-cut/narasi.wav",
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 8.298,
+   "duration": 8.298,
+   "validity": "fact",
+   "narration": "Desember 1872, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian di Atlantik, antara Azores dan Portugal.",
+   "subtitles": [
+    {
+     "text": "Desember 1872,",
+     "start": 0.6,
+     "end": 2.56
+    },
+    {
+     "text": "awak kapal Dei Gratia melihat sebuah kapal",
+     "start": 2.66,
+     "end": 4.812
+    },
+    {
+     "text": "berlayar sendirian di Atlantik,",
+     "start": 4.912,
+     "end": 6.409
+    },
+    {
+     "text": "antara Azores dan Portugal.",
+     "start": 6.509,
+     "end": 7.848
+    }
+   ],
+   "on_screen_text": [
+    "MARY CELESTE",
+    "Atlantik Utara · 1872",
+    "Ilustrasi AI",
+    "Ilustrasi AI",
+    "Ilustrasi AI",
+    "KAPAL UTUH.",
+    "10 ORANG HILANG",
+    "KE MANA?",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: discovery",
+    "Kolase ilustrasi AI: demo-engine_sc_01",
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_01"
+   ],
+   "focal_point": "k_ship_hull",
+   "transition_out": "match_cut",
+   "frames": [
+    0.6,
+    3.61,
+    8.05
+   ]
+  },
+  {
+   "id": "sc_02",
+   "start": 8.298,
+   "end": 16.752,
+   "duration": 8.454,
+   "validity": "fact",
+   "narration": "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa dengan sepuluh orang di dalamnya, termasuk istri dan putri kapten Benjamin Briggs.",
+   "subtitles": [
+    {
+     "text": "Namanya Mary Celeste.",
+     "start": 0.3,
+     "end": 1.328
+    },
+    {
+     "text": "Kapal itu berangkat dari New York",
+     "start": 1.568,
+     "end": 3.089
+    },
+    {
+     "text": "menuju Genoa",
+     "start": 3.189,
+     "end": 3.786
+    },
+    {
+     "text": "dengan sepuluh orang di dalamnya,",
+     "start": 3.886,
+     "end": 5.377
+    },
+    {
+     "text": "termasuk istri dan putri kapten Benjamin Briggs.",
+     "start": 5.477,
+     "end": 8.004
+    }
+   ],
+   "on_screen_text": [
+    "A — New York",
+    "Ditemukan · 4 Des 1872",
+    "B — Genoa (tujuan)",
+    "Rute ilustrasi",
+    "Rute Mary Celeste, November 1872",
+    "Peta: © kontributor OpenStreetMap (ODbL)",
+    "Ilustrasi AI",
+    "Ilustrasi AI",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: demo-engine_sc_02",
+    "Kolase ilustrasi AI: demo-engine_sc_03",
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_02"
+   ],
+   "focal_point": "route_track",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.25,
+    8.2
+   ]
+  },
+  {
+   "id": "sc_03",
+   "start": 16.752,
+   "end": 23.529,
+   "duration": 6.777,
+   "validity": "fact",
+   "narration": "Muatannya, 1.701 tong alkohol, hampir utuh. Persediaan makanan dan air cukup untuk enam bulan.",
+   "subtitles": [
+    {
+     "text": "Muatannya,",
+     "start": 0.3,
+     "end": 0.793
+    },
+    {
+     "text": "1.701 tong alkohol, hampir utuh.",
+     "start": 0.893,
+     "end": 3.508
+    },
+    {
+     "text": "Persediaan makanan dan air cukup",
+     "start": 3.748,
+     "end": 5.329
+    },
+    {
+     "text": "untuk enam bulan.",
+     "start": 5.429,
+     "end": 6.327
+    }
+   ],
+   "on_screen_text": [
+    "1.701 tong alkohol",
+    "Makanan & air · ±6 bulan",
+    "Ilustrasi AI",
+    "Ilustrasi AI",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: demo-engine_sc_02",
+    "Kolase ilustrasi AI: demo-engine_sc_03",
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_03"
+   ],
+   "focal_point": "lantern_pool",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.25,
+    6.53
+   ]
+  },
+  {
+   "id": "sc_04a",
+   "start": 23.529,
+   "end": 25.079,
+   "duration": 1.55,
+   "validity": "fact",
+   "narration": "",
+   "subtitles": [],
+   "on_screen_text": [
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_04a"
+   ],
+   "focal_point": "char_mate",
+   "transition_out": "match_cut",
+   "frames": [
+    0.31,
+    1.05,
+    1.3
+   ]
+  },
+  {
+   "id": "sc_04b",
+   "start": 25.079,
+   "end": 32.626,
+   "duration": 7.547,
+   "validity": "fact",
+   "narration": "Satu-satunya sekoci hilang. Di palka ada air setinggi kira-kira satu meter, dan satu pompa ditemukan terbongkar.",
+   "subtitles": [
+    {
+     "text": "Satu-satunya sekoci hilang.",
+     "start": 1.2,
+     "end": 2.555
+    },
+    {
+     "text": "Di palka ada air setinggi",
+     "start": 2.795,
+     "end": 4.053
+    },
+    {
+     "text": "kira-kira satu meter,",
+     "start": 4.153,
+     "end": 5.179
+    },
+    {
+     "text": "dan satu pompa ditemukan terbongkar.",
+     "start": 5.279,
+     "end": 7.097
+    }
+   ],
+   "on_screen_text": [
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_04b"
+   ],
+   "focal_point": "q_chocks",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.25,
+    7.3
+   ]
+  },
+  {
+   "id": "sc_05",
+   "start": 32.626,
+   "end": 42.308,
+   "duration": 9.682,
+   "validity": "myth",
+   "narration": "Makanan yang masih hangat di meja? Itu rekaan, bukan catatan sidang. Cerpen fiksi Conan Doyle tahun 1884 membuat kisah ini terkenal.",
+   "subtitles": [
+    {
+     "text": "Makanan yang masih hangat di meja?",
+     "start": 0.3,
+     "end": 1.899
+    },
+    {
+     "text": "Itu rekaan, bukan catatan sidang.",
+     "start": 2.139,
+     "end": 4.038
+    },
+    {
+     "text": "Cerpen fiksi Conan Doyle tahun 1884",
+     "start": 4.278,
+     "end": 7.705
+    },
+    {
+     "text": "membuat kisah ini terkenal.",
+     "start": 7.805,
+     "end": 9.232
+    }
+   ],
+   "on_screen_text": [
+    "Sarapan masih hangat?",
+    "ILUSTRASI · bukan arsip asli",
+    "Fiksi: A. Conan Doyle, “J. Habakuk Jephson's Statement”",
+    "Cornhill Magazine, Januari 1884 (terbit tanpa nama)",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_05"
+   ],
+   "focal_point": "stamp",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.25,
+    9.43
+   ]
+  },
+  {
+   "id": "sc_06",
+   "start": 42.308,
+   "end": 49.493,
+   "duration": 7.185,
+   "validity": "theory",
+   "narration": "Ada yang menduga uap alkohol dari tong yang bocor membuat kapten takut kapal akan meledak, lalu semua turun ke sekoci.",
+   "subtitles": [
+    {
+     "text": "Ada yang menduga uap alkohol dari tong",
+     "start": 0.3,
+     "end": 2.092
+    },
+    {
+     "text": "yang bocor membuat kapten takut",
+     "start": 2.192,
+     "end": 3.836
+    },
+    {
+     "text": "kapal akan meledak,",
+     "start": 3.936,
+     "end": 4.815
+    },
+    {
+     "text": "lalu semua turun ke sekoci.",
+     "start": 4.915,
+     "end": 6.28
+    }
+   ],
+   "on_screen_text": [
+    "TEORI · BELUM TERBUKTI",
+    "Ilustrasi AI",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: opening",
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_06"
+   ],
+   "focal_point": "k_ship_hull",
+   "transition_out": "silence_drop",
+   "frames": [
+    0.6,
+    1.2,
+    6.93
+   ]
+  },
+  {
+   "id": "sc_07",
+   "start": 49.493,
+   "end": 55.064,
+   "duration": 5.571,
+   "validity": "fact",
+   "narration": "Catatan terakhir di buku log ditulis 25 November, dekat pulau Santa Maria di Azores.",
+   "subtitles": [
+    {
+     "text": "Catatan terakhir di buku log",
+     "start": 0.3,
+     "end": 1.692
+    },
+    {
+     "text": "ditulis 25 November,",
+     "start": 1.792,
+     "end": 3.391
+    },
+    {
+     "text": "dekat pulau Santa Maria di Azores.",
+     "start": 3.491,
+     "end": 5.121
+    }
+   ],
+   "on_screen_text": [
+    "Catatan terakhir · 25 November 1872",
+    "Rekonstruksi ilustrasi · bukan halaman asli",
+    "Ilustrasi AI",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: logbook",
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_07"
+   ],
+   "focal_point": "log_highlight",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.15,
+    5.32
+   ]
+  },
+  {
+   "id": "sc_08a",
+   "start": 55.064,
+   "end": 56.664,
+   "duration": 1.6,
+   "validity": "question",
+   "narration": "",
+   "subtitles": [],
+   "on_screen_text": [
+    "Ilustrasi simbolis"
+   ],
+   "ai_inserts": [],
+   "focal_point": "person_4",
+   "transition_out": "match_cut",
+   "frames": [
+    0.32,
+    0.8,
+    1.35
+   ]
+  },
+  {
+   "id": "sc_08b",
+   "start": 56.664,
+   "end": 63.145,
+   "duration": 6.481,
+   "validity": "question",
+   "narration": "Sepuluh orang itu tidak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+   "subtitles": [
+    {
+     "text": "Sepuluh orang itu tidak pernah ditemukan.",
+     "start": 0.3,
+     "end": 2.364
+    },
+    {
+     "text": "Apa yang membuat mereka meninggalkan kapal",
+     "start": 2.604,
+     "end": 4.682
+    },
+    {
+     "text": "yang masih bisa berlayar?",
+     "start": 4.782,
+     "end": 6.031
+    }
+   ],
+   "on_screen_text": [
+    "Ilustrasi simbolis",
+    "Tak satu pun ditemukan.",
+    "Ilustrasi AI"
+   ],
+   "ai_inserts": [
+    "Kolase ilustrasi AI: mary-celeste-rough-cut_sc_08b"
+   ],
+   "focal_point": "k_davits",
+   "transition_out": "cut",
+   "frames": [
+    0.6,
+    1.25,
+    6.23
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "duration": 79.65,
+ "fps": 30,
+ "frames": 2390,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 17.81,
+   "duration": 17.81,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": "cinematic_push",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Desember seribu delapan ratus tujuh puluh dua.",
+     "start": 0.0,
+     "end": 2.84
+    },
+    {
+     "text": "Di Atlantik,",
+     "start": 3.2,
+     "end": 4.6
+    },
+    {
+     "text": "antara Azores dan Portugal,",
+     "start": 4.76,
+     "end": 6.84
+    },
+    {
+     "text": "awak kapal Dei Gratia melihat",
+     "start": 7.88,
+     "end": 9.88
+    },
+    {
+     "text": "sebuah kapal berlayar sendirian.",
+     "start": 9.88,
+     "end": 11.88
+    },
+    {
+     "text": "Sebagian layarnya masih terbentang,",
+     "start": 12.68,
+     "end": 14.98
+    },
+    {
+     "text": "tapi arahnya tak menentu.",
+     "start": 15.32,
+     "end": 17.0
+    }
+   ],
+   "keyframes": 20,
+   "layers": 20
+  },
+  {
+   "id": "sc_02",
+   "start": 17.81,
+   "end": 30.09,
+   "duration": 12.28,
+   "beat": "context",
+   "validity": "fact",
+   "camera": "locked_off",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 17.81,
+    "end": 17.81
+   },
+   "subtitles": [
+    {
+     "text": "Dua awak mendekat dengan perahu kecil.",
+     "start": 18.11,
+     "end": 20.7
+    },
+    {
+     "text": "Mereka naik ke geladak dan",
+     "start": 21.16,
+     "end": 23.36
+    },
+    {
+     "text": "memeriksa kapal itu.",
+     "start": 23.36,
+     "end": 24.5
+    },
+    {
+     "text": "Tak ada seorang pun.",
+     "start": 25.44,
+     "end": 26.46
+    },
+    {
+     "text": "Nama kapal itu Mary Celeste.",
+     "start": 26.46,
+     "end": 30.04
+    }
+   ],
+   "keyframes": 8,
+   "layers": 17
+  },
+  {
+   "id": "sc_03",
+   "start": 30.09,
+   "end": 43.75,
+   "duration": 13.66,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 30.09,
+    "end": 30.09
+   },
+   "subtitles": [
+    {
+     "text": "Sekitar sebulan sebelumnya,",
+     "start": 30.04,
+     "end": 32.82
+    },
+    {
+     "text": "Mary Celeste berangkat dari New",
+     "start": 33.06,
+     "end": 35.12
+    },
+    {
+     "text": "York menuju Genoa.",
+     "start": 35.12,
+     "end": 36.38
+    },
+    {
+     "text": "Ada sepuluh orang di atasnya,",
+     "start": 36.38,
+     "end": 38.9
+    },
+    {
+     "text": "termasuk Kapten Benjamin Briggs, istrinya,",
+     "start": 39.16,
+     "end": 42.34
+    },
+    {
+     "text": "dan putri mereka.",
+     "start": 42.54,
+     "end": 43.7
+    }
+   ],
+   "keyframes": 17,
+   "layers": 16
+  },
+  {
+   "id": "sc_04",
+   "start": 43.75,
+   "end": 56.48,
+   "duration": 12.73,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 43.75,
+    "end": 43.75
+   },
+   "subtitles": [
+    {
+     "text": "Di bawah geladak,",
+     "start": 43.7,
+     "end": 46.12
+    },
+    {
+     "text": "tong-tong berisi alkohol industri masih ada.",
+     "start": 46.58,
+     "end": 49.0
+    },
+    {
+     "text": "Mary Celeste masih bisa berlayar.",
+     "start": 49.0,
+     "end": 51.9
+    },
+    {
+     "text": "Namun ada satu benda penting yang tidak",
+     "start": 51.9,
+     "end": 55.32
+    },
+    {
+     "text": "ditemukan di kapal itu.",
+     "start": 55.32,
+     "end": 56.48
+    }
+   ],
+   "keyframes": 7,
+   "layers": 6
+  },
+  {
+   "id": "sc_05_pre",
+   "start": 56.48,
+   "end": 58.03,
+   "duration": 1.55,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 56.48,
+    "end": 56.48
+   },
+   "subtitles": [
+    {
+     "text": "ditemukan di kapal itu.",
+     "start": 56.48,
+     "end": 56.6
+    },
+    {
+     "text": "Sekocinya hilang.",
+     "start": 56.6,
+     "end": 58.03
+    }
+   ],
+   "keyframes": 100,
+   "layers": 16
+  },
+  {
+   "id": "sc_05",
+   "start": 58.03,
+   "end": 69.74,
+   "duration": 11.71,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 58.03,
+    "end": 58.03
+   },
+   "subtitles": [
+    {
+     "text": "Sekocinya hilang.",
+     "start": 58.03,
+     "end": 58.52
+    },
+    {
+     "text": "Sekoci yang hilang memberi petunjuk.",
+     "start": 59.48,
+     "end": 62.0
+    },
+    {
+     "text": "Mungkin mereka meninggalkan kapal.",
+     "start": 62.0,
+     "end": 64.6
+    },
+    {
+     "text": "Tapi petunjuk itu tidak menjawab kapan mereka",
+     "start": 64.6,
+     "end": 67.88
+    },
+    {
+     "text": "pergi atau apa yang membuat mereka pergi.",
+     "start": 67.88,
+     "end": 70.8
+    }
+   ],
+   "keyframes": 5,
+   "layers": 8
+  },
+  {
+   "id": "sc_06_pre",
+   "start": 69.74,
+   "end": 71.34,
+   "duration": 1.6,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 69.74,
+    "end": 69.74
+   },
+   "subtitles": [],
+   "keyframes": 0,
+   "layers": 22
+  },
+  {
+   "id": "sc_06",
+   "start": 71.34,
+   "end": 79.65,
+   "duration": 8.31,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 71.34,
+    "end": 71.34
+   },
+   "subtitles": [
+    {
+     "text": "Kesepuluh orang itu tak pernah ditemukan.",
+     "start": 71.64,
+     "end": 74.16
+    },
+    {
+     "text": "Lalu apa yang membuat mereka meninggalkan kapal",
+     "start": 74.16,
+     "end": 77.8
+    },
+    {
+     "text": "yang masih bisa berlayar?",
+     "start": 77.8,
+     "end": 79.18
+    }
+   ],
+   "keyframes": 3,
+   "layers": 13
+  }
+ ]
+}

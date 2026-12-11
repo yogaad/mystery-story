@@ -1,0 +1,1309 @@
+{
+ "group": "transitions",
+ "label": "Transisi berdasarkan makna",
+ "count": 30,
+ "entries": [
+  {
+   "id": "TRANSITION_CUT_001",
+   "category": "transition",
+   "group": "transition",
+   "name": "Cut",
+   "dramatic_function": "Default. Informasi berganti tanpa ornamen.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: cut",
+   "avoid_when": "",
+   "example_scene_usage": "Default. Informasi berganti tanpa ornamen.",
+   "keywords": [
+    "cut"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "cut"
+   }
+  },
+  {
+   "id": "TRANSITION_MATCH_CUT_002",
+   "category": "transition",
+   "group": "transition",
+   "name": "Match cut",
+   "dramatic_function": "Bentuk/posisi sama di dua scene (peta→laut, roda→kompas).",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "match_cut",
+   "transition_out": "match_cut",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: match cut",
+   "avoid_when": "",
+   "example_scene_usage": "bentuk serupa",
+   "keywords": [
+    "match_cut"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "match_cut"
+   }
+  },
+  {
+   "id": "TRANSITION_SOUND_BRIDGE_003",
+   "category": "transition",
+   "group": "transition",
+   "name": "Sound bridge",
+   "dramatic_function": "Suara scene berikut masuk 0,5–1 dtk sebelum gambar berganti.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "sound_bridge",
+   "transition_out": "sound_bridge",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "lead_in",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: sound bridge",
+   "avoid_when": "",
+   "example_scene_usage": "suara memimpin",
+   "keywords": [
+    "sound_bridge"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "sound_bridge"
+   }
+  },
+  {
+   "id": "TRANSITION_PULL_OUT_004",
+   "category": "transition",
+   "group": "transition",
+   "name": "Pull out (movement)",
+   "dramatic_function": "Close-up benda → lokasi luas: scene berikut dibuka kamera mundur.",
+   "suitable_for": [
+    "movement"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "pull_out",
+   "transition_out": "pull_out",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: pull out (movement)",
+   "avoid_when": "",
+   "example_scene_usage": "detail→konteks",
+   "keywords": [
+    "pull_out"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "pull_out"
+   }
+  },
+  {
+   "id": "TRANSITION_IMPACT_CUT_005",
+   "category": "transition",
+   "group": "transition",
+   "name": "Impact cut",
+   "dramatic_function": "Fakta penting jatuh di beat musik; satu kali.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "impact_cut",
+   "transition_out": "impact_cut",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "bass_hit",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: impact cut",
+   "avoid_when": "Lebih dari 1 kali per video.",
+   "example_scene_usage": "Fakta penting jatuh di beat musik; satu kali.",
+   "keywords": [
+    "impact_cut"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "impact_cut"
+   }
+  },
+  {
+   "id": "TRANSITION_SILENCE_DROP_006",
+   "category": "transition",
+   "group": "transition",
+   "name": "Silence drop",
+   "dramatic_function": "Semua suara hilang sesaat sebelum fakta penting.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "silence_drop",
+   "transition_out": "silence_drop",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "silence",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: silence drop",
+   "avoid_when": "",
+   "example_scene_usage": "Semua suara hilang sesaat sebelum fakta penting.",
+   "keywords": [
+    "silence_drop"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "silence_drop"
+   }
+  },
+  {
+   "id": "TRANSITION_REVERSE_REVEAL_007",
+   "category": "transition",
+   "group": "transition",
+   "name": "Reverse reveal",
+   "dramatic_function": "Scene berikut dibuka dari sudut yang membalik asumsi.",
+   "suitable_for": [
+    "movement"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "reverse_reveal",
+   "transition_out": "reverse_reveal",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: reverse reveal",
+   "avoid_when": "",
+   "example_scene_usage": "Scene berikut dibuka dari sudut yang membalik asumsi.",
+   "keywords": [
+    "reverse_reveal"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "reverse_reveal"
+   }
+  },
+  {
+   "id": "TRANSITION_FREEZE_FRAME_008",
+   "category": "transition",
+   "group": "transition",
+   "name": "Freeze frame",
+   "dramatic_function": "Tahan frame terakhir (atur kamera locked_off di akhir scene).",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "freeze_frame",
+   "transition_out": "freeze_frame",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: freeze frame",
+   "avoid_when": "",
+   "example_scene_usage": "Tahan frame terakhir (atur kamera locked_off di akhir scene).",
+   "keywords": [
+    "freeze_frame"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "freeze_frame"
+   }
+  },
+  {
+   "id": "TRANSITION_EVIDENCE_MONTAGE_009",
+   "category": "transition",
+   "group": "transition",
+   "name": "Evidence montage",
+   "dramatic_function": "Rangkaian bukti pendek 1–1,5 dtk per scene.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "evidence_montage",
+   "transition_out": "evidence_montage",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: evidence montage",
+   "avoid_when": "",
+   "example_scene_usage": "Rangkaian bukti pendek 1–1,5 dtk per scene.",
+   "keywords": [
+    "evidence_montage"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "evidence_montage"
+   }
+  },
+  {
+   "id": "TRANSITION_DISSOLVE_010",
+   "category": "transition",
+   "group": "transition",
+   "name": "Dissolve",
+   "dramatic_function": "Perubahan waktu yang memang perlu dilembutkan.",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: dissolve.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "dissolve",
+   "transition_out": "dissolve",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: dissolve",
+   "avoid_when": "Lebih dari 2 kali per video.",
+   "example_scene_usage": "Perubahan waktu yang memang perlu dilembutkan.",
+   "keywords": [
+    "dissolve"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "dissolve"
+   }
+  },
+  {
+   "id": "TRANSITION_DIP_011",
+   "category": "transition",
+   "group": "transition",
+   "name": "Dip to black",
+   "dramatic_function": "Pergantian bab/waktu besar.",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: dip.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "dip",
+   "transition_out": "dip",
+   "lighting": "",
+   "color_palette": [
+    "#000000"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: dip to black",
+   "avoid_when": "",
+   "example_scene_usage": "Pergantian bab/waktu besar.",
+   "keywords": [
+    "dip"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "dip"
+   }
+  },
+  {
+   "id": "TRANSITION_TIME_JUMP_012",
+   "category": "transition",
+   "group": "transition",
+   "name": "Time jump",
+   "dramatic_function": "Lompat tahun/tanggal; kombinasikan dengan label tanggal.",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: dip.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 1.00s",
+   "transition_in": "time_jump",
+   "transition_out": "time_jump",
+   "lighting": "",
+   "color_palette": [
+    "#000000"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.0,
+    1.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: time jump",
+   "avoid_when": "",
+   "example_scene_usage": "Lompat tahun/tanggal; kombinasikan dengan label tanggal.",
+   "keywords": [
+    "time_jump"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "time_jump"
+   }
+  },
+  {
+   "id": "TRANSITION_LIGHT_FADE_013",
+   "category": "transition",
+   "group": "transition",
+   "name": "Light fade",
+   "dramatic_function": "Kabin gelap → arsip terang; masuk ke ingatan.",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: light_fade.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "light_fade",
+   "transition_out": "light_fade",
+   "lighting": "",
+   "color_palette": [
+    "#f3e6c8"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: light fade",
+   "avoid_when": "",
+   "example_scene_usage": "Kabin gelap → arsip terang; masuk ke ingatan.",
+   "keywords": [
+    "light_fade"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "light_fade"
+   }
+  },
+  {
+   "id": "TRANSITION_FLASHBACK_014",
+   "category": "transition",
+   "group": "transition",
+   "name": "Flashback",
+   "dramatic_function": "Masuk ke masa lalu (cahaya hangat).",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Render: light_fade.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "flashback",
+   "transition_out": "flashback",
+   "lighting": "",
+   "color_palette": [
+    "#e9d4ae"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: flashback",
+   "avoid_when": "",
+   "example_scene_usage": "Masuk ke masa lalu (cahaya hangat).",
+   "keywords": [
+    "flashback"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "flashback"
+   }
+  },
+  {
+   "id": "TRANSITION_FLASH_FORWARD_015",
+   "category": "transition",
+   "group": "transition",
+   "name": "Flash forward",
+   "dramatic_function": "Lompat ke masa depan (cahaya dingin).",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: light_fade.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.70s",
+   "transition_in": "flash_forward",
+   "transition_out": "flash_forward",
+   "lighting": "",
+   "color_palette": [
+    "#cfdbe0"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.7,
+    0.7
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: flash forward",
+   "avoid_when": "",
+   "example_scene_usage": "Lompat ke masa depan (cahaya dingin).",
+   "keywords": [
+    "flash_forward"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "flash_forward"
+   }
+  },
+  {
+   "id": "TRANSITION_LIGHT_WIPE_016",
+   "category": "transition",
+   "group": "transition",
+   "name": "Light wipe",
+   "dramatic_function": "Sapuan cahaya dari atas, berpindah lokasi terang.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_light.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "light_wipe",
+   "transition_out": "light_wipe",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: light wipe",
+   "avoid_when": "",
+   "example_scene_usage": "Sapuan cahaya dari atas, berpindah lokasi terang.",
+   "keywords": [
+    "light_wipe"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "light_wipe"
+   }
+  },
+  {
+   "id": "TRANSITION_FOG_WIPE_017",
+   "category": "transition",
+   "group": "transition",
+   "name": "Fog wipe",
+   "dramatic_function": "Pindah lokasi melalui kabut; radio noise → kabut.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_fog_wipe.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "fog_wipe",
+   "transition_out": "fog_wipe",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: fog wipe",
+   "avoid_when": "",
+   "example_scene_usage": "kabut ada di kedua scene",
+   "keywords": [
+    "fog_wipe"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "fog_wipe"
+   }
+  },
+  {
+   "id": "TRANSITION_FOG_REVEAL_018",
+   "category": "transition",
+   "group": "transition",
+   "name": "Fog reveal",
+   "dramatic_function": "Teori → pertanyaan: kabut membuka scene berikut.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "theory",
+    "question",
+    "interpretation"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_fog_wipe.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 1.10s",
+   "transition_in": "fog_reveal",
+   "transition_out": "fog_reveal",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.1,
+    1.1
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: fog reveal",
+   "avoid_when": "",
+   "example_scene_usage": "Teori → pertanyaan: kabut membuka scene berikut.",
+   "keywords": [
+    "fog_reveal"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "fog_reveal"
+   }
+  },
+  {
+   "id": "TRANSITION_PAGE_TURN_019",
+   "category": "transition",
+   "group": "transition",
+   "name": "Page turn",
+   "dramatic_function": "Halaman buku → adegan sejarah; perpindahan waktu.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_page_turn.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.70s",
+   "transition_in": "page_turn",
+   "transition_out": "page_turn",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.7,
+    0.7
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: page turn",
+   "avoid_when": "",
+   "example_scene_usage": "buku/kertas",
+   "keywords": [
+    "page_turn"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "page_turn"
+   }
+  },
+  {
+   "id": "TRANSITION_PAPER_TEXTURE_020",
+   "category": "transition",
+   "group": "transition",
+   "name": "Paper texture",
+   "dramatic_function": "Fakta → mitos: dunia berubah jadi kertas cetak.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "myth"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_page_turn.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "paper_texture",
+   "transition_out": "paper_texture",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: paper texture",
+   "avoid_when": "",
+   "example_scene_usage": "Fakta → mitos: dunia berubah jadi kertas cetak.",
+   "keywords": [
+    "paper_texture"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "paper_texture"
+   }
+  },
+  {
+   "id": "TRANSITION_INK_021",
+   "category": "transition",
+   "group": "transition",
+   "name": "Ink bleed",
+   "dramatic_function": "Noda tinta → peta / tulisan.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "myth",
+    "fact"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_ink.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "ink",
+   "transition_out": "ink",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: ink bleed",
+   "avoid_when": "",
+   "example_scene_usage": "Noda tinta → peta / tulisan.",
+   "keywords": [
+    "ink"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "ink"
+   }
+  },
+  {
+   "id": "TRANSITION_RADIO_INTERFERENCE_022",
+   "category": "transition",
+   "group": "transition",
+   "name": "Radio interference",
+   "dramatic_function": "Berpindah kesaksian / transmisi.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_radio.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.50s",
+   "transition_in": "radio_interference",
+   "transition_out": "radio_interference",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.5,
+    0.5
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: radio interference",
+   "avoid_when": "",
+   "example_scene_usage": "radio",
+   "keywords": [
+    "radio_interference"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "radio_interference"
+   }
+  },
+  {
+   "id": "TRANSITION_SHADOW_023",
+   "category": "transition",
+   "group": "transition",
+   "name": "Shadow pass",
+   "dramatic_function": "Bayangan melintas menutup frame lalu membuka scene baru.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_shadow.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "shadow",
+   "transition_out": "shadow",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: shadow pass",
+   "avoid_when": "",
+   "example_scene_usage": "Bayangan melintas menutup frame lalu membuka scene baru.",
+   "keywords": [
+    "shadow"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "shadow"
+   }
+  },
+  {
+   "id": "TRANSITION_OBJECT_WIPE_024",
+   "category": "transition",
+   "group": "transition",
+   "name": "Object wipe",
+   "dramatic_function": "Objek foreground menutup frame (tiang, pintu).",
+   "suitable_for": [
+    "movement"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_shadow.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.60s",
+   "transition_in": "object_wipe",
+   "transition_out": "object_wipe",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.6,
+    0.6
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: object wipe",
+   "avoid_when": "",
+   "example_scene_usage": "Objek foreground menutup frame (tiang, pintu).",
+   "keywords": [
+    "object_wipe"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "object_wipe"
+   }
+  },
+  {
+   "id": "TRANSITION_SILHOUETTE_REVEAL_025",
+   "category": "transition",
+   "group": "transition",
+   "name": "Silhouette reveal",
+   "dramatic_function": "Siluet terungkap dari gelap.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "interpretation",
+    "myth"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_shadow.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 1.00s",
+   "transition_in": "silhouette_reveal",
+   "transition_out": "silhouette_reveal",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.0,
+    1.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: silhouette reveal",
+   "avoid_when": "",
+   "example_scene_usage": "Siluet terungkap dari gelap.",
+   "keywords": [
+    "silhouette_reveal"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "silhouette_reveal"
+   }
+  },
+  {
+   "id": "TRANSITION_WATER_RIPPLE_026",
+   "category": "transition",
+   "group": "transition",
+   "name": "Water ripple",
+   "dramatic_function": "Permukaan air → kenangan / bawah air.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_ripple.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "water_ripple",
+   "transition_out": "water_ripple",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: water ripple",
+   "avoid_when": "",
+   "example_scene_usage": "Permukaan air → kenangan / bawah air.",
+   "keywords": [
+    "water_ripple"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "water_ripple"
+   }
+  },
+  {
+   "id": "TRANSITION_KEYHOLE_027",
+   "category": "transition",
+   "group": "transition",
+   "name": "Keyhole / iris",
+   "dramatic_function": "Lubang kunci menjadi ruangan baru.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_ink.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.80s",
+   "transition_in": "keyhole",
+   "transition_out": "keyhole",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.8,
+    0.8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: keyhole / iris",
+   "avoid_when": "",
+   "example_scene_usage": "Lubang kunci menjadi ruangan baru.",
+   "keywords": [
+    "keyhole"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "keyhole"
+   }
+  },
+  {
+   "id": "TRANSITION_FOCUS_DISSOLVE_028",
+   "category": "transition",
+   "group": "transition",
+   "name": "Focus dissolve",
+   "dramatic_function": "Blur keluar dari satu objek dan masuk ke objek berikut.",
+   "suitable_for": [
+    "soft"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: dissolve.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.60s",
+   "transition_in": "focus_dissolve",
+   "transition_out": "focus_dissolve",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.6,
+    0.6
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: focus dissolve",
+   "avoid_when": "",
+   "example_scene_usage": "Blur keluar dari satu objek dan masuk ke objek berikut.",
+   "keywords": [
+    "focus_dissolve"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "focus_dissolve"
+   }
+  },
+  {
+   "id": "TRANSITION_SMASH_TO_BLACK_029",
+   "category": "transition",
+   "group": "transition",
+   "name": "Smash to black",
+   "dramatic_function": "Akhir cerita mendadak sebelum kalimat terakhir.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "question"
+   ],
+   "visual_description": "Render: dip.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.30s",
+   "transition_in": "smash_to_black",
+   "transition_out": "smash_to_black",
+   "lighting": "",
+   "color_palette": [
+    "#000000"
+   ],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.3,
+    0.3
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: smash to black",
+   "avoid_when": "",
+   "example_scene_usage": "Akhir cerita mendadak sebelum kalimat terakhir.",
+   "keywords": [
+    "smash_to_black"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "smash_to_black"
+   }
+  },
+  {
+   "id": "TRANSITION_ENDING_HOLD_030",
+   "category": "transition",
+   "group": "transition",
+   "name": "Ending hold",
+   "dramatic_function": "Akhiri dengan frame tertahan dan suara yang tetap berbunyi.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "ending_hold",
+   "transition_out": "ending_hold",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: ending hold",
+   "avoid_when": "",
+   "example_scene_usage": "Akhiri dengan frame tertahan dan suara yang tetap berbunyi.",
+   "keywords": [
+    "ending_hold"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "ending_hold"
+   }
+  }
+ ]
+}

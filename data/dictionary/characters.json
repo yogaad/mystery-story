@@ -1,0 +1,136 @@
+{
+ "group": "characters",
+ "label": "Karakter (rig)",
+ "count": 3,
+ "entries": [
+  {
+   "id": "CHARACTER_SAILOR_MATE_001",
+   "category": "character",
+   "group": "character",
+   "name": "Mualim",
+   "dramatic_function": "Tokoh berangka (rig) yang bisa berjalan, berhenti, dan menoleh dengan kaki terkunci.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Mualim: mantel kapal biru tua dua baris kancing, syal merah, topi pet hitam, celana cokelat, sepatu bot",
+   "object_behavior": "rig RIG_SAILOR (17 tulang, 22 bagian), skin mate",
+   "camera_behavior": "",
+   "motion_behavior": "aksi: MOTION_WALK_STEPS_061, MOTION_STOP_SETTLE_062, MOTION_HEAD_TURN_063",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "side view 2D cut-out character, Mualim: mantel kapal biru tua dua baris kancing, syal merah, topi pet hitam, celana cokelat, sepatu bot, 2D layered illustration, cinematic documentary, muted palette, vertical 9:16",
+   "animation_prompt": "",
+   "avoid_when": "Scene mitos/teori: tampilkan sebagai siluet.",
+   "example_scene_usage": "Pakai di scene, lalu tambahkan aksi.",
+   "keywords": [
+    "sailor",
+    "mate"
+   ],
+   "engine_ref": {
+    "type": "rig",
+    "key": "sailor",
+    "skin": "mate"
+   }
+  },
+  {
+   "id": "CHARACTER_SAILOR_COMPANION_002",
+   "category": "character",
+   "group": "character",
+   "name": "Rekan",
+   "dramatic_function": "Tokoh berangka (rig) yang bisa berjalan, berhenti, dan menoleh dengan kaki terkunci.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Rekan: jaket cokelat, janggut, topi pet",
+   "object_behavior": "rig RIG_SAILOR (17 tulang, 22 bagian), skin companion",
+   "camera_behavior": "",
+   "motion_behavior": "aksi: MOTION_WALK_STEPS_061, MOTION_STOP_SETTLE_062, MOTION_HEAD_TURN_063",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "side view 2D cut-out character, Rekan: jaket cokelat, janggut, topi pet, 2D layered illustration, cinematic documentary, muted palette, vertical 9:16",
+   "animation_prompt": "",
+   "avoid_when": "Scene mitos/teori: tampilkan sebagai siluet.",
+   "example_scene_usage": "Pakai di scene, lalu tambahkan aksi.",
+   "keywords": [
+    "sailor",
+    "companion"
+   ],
+   "engine_ref": {
+    "type": "rig",
+    "key": "sailor",
+    "skin": "companion"
+   }
+  },
+  {
+   "id": "CHARACTER_LIGHTHOUSE_KEEPER_003",
+   "category": "character",
+   "group": "character",
+   "name": "Penjaga mercusuar pengganti",
+   "dramatic_function": "Tokoh berangka (rig) yang bisa berjalan, berhenti, dan menoleh dengan kaki terkunci.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Penjaga mercusuar pengganti: sweter rajut abu, janggut abu, topi pet",
+   "object_behavior": "rig RIG_SAILOR (17 tulang, 22 bagian), skin keeper",
+   "camera_behavior": "",
+   "motion_behavior": "aksi: MOTION_WALK_STEPS_061, MOTION_STOP_SETTLE_062, MOTION_HEAD_TURN_063",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "side view 2D cut-out character, Penjaga mercusuar pengganti: sweter rajut abu, janggut abu, topi pet, 2D layered illustration, cinematic documentary, muted palette, vertical 9:16",
+   "animation_prompt": "",
+   "avoid_when": "Scene mitos/teori: tampilkan sebagai siluet.",
+   "example_scene_usage": "Pakai di scene, lalu tambahkan aksi.",
+   "keywords": [
+    "sailor",
+    "keeper"
+   ],
+   "engine_ref": {
+    "type": "rig",
+    "key": "sailor",
+    "skin": "keeper"
+   }
+  }
+ ]
+}

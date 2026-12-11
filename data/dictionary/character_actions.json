@@ -1,0 +1,320 @@
+{
+ "group": "character_actions",
+ "label": "Aksi karakter (rig)",
+ "count": 6,
+ "entries": [
+  {
+   "id": "MOTION_CLIMB_ABOARD_060",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Naik ke dek melewati pagar",
+   "dramatic_function": "Tokoh naik dari perahu/tangga lambung ke dek: tangan bertumpu di pagar, satu lutut naik, lalu turun ke dek.",
+   "suitable_for": [
+    "character",
+    "kapal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tokoh naik dari perahu/tangga lambung ke dek: tangan bertumpu di pagar, satu lutut naik, lalu turun ke dek.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: rail = [x, y] puncak pagar tempat tangan bertumpu; deck_y = garis pijak dek; land_x = x kaki pertama mendarat; until = full = sampai di dek, hands_on_rail = berhenti dengan tangan di pagar; occluder = id layer salinan pagar yang menutupi tubuh selama di balik pagar",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.8,
+    3.6
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "naik ke dek melewati pagar: Tokoh naik dari perahu/tangga lambung ke dek: tangan bertumpu di pagar, satu lutut naik, lalu turun ke dek.",
+   "avoid_when": "Hanya untuk adegan kapal.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "climb_aboard"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "climb_aboard",
+    "defaults": {
+     "rail": [
+      0.32,
+      0.535
+     ],
+     "deck_y": 0.705,
+     "land_x": 0.38,
+     "until": "full",
+     "occluder": "rail_front"
+    },
+    "duration": 1.8
+   }
+  },
+  {
+   "id": "MOTION_WALK_STEPS_061",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Berjalan beberapa langkah (kaki terkunci)",
+   "dramatic_function": "Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: steps = jumlah langkah; to = [x, y] titik pijak langkah terakhir; footfalls = daftar [x, y] titik pijak (menggantikan steps/to); lift = tinggi ayunan kaki (lebar frame); swing = bagian langkah di udara (0..1); bob = naik-turun pinggul; arm_swing = ayunan lengan (derajat)",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.2,
+    2.4
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "berjalan beberapa langkah (kaki terkunci): Langkah dengan titik pijak tetap: telapak tidak meluncur, pinggul pindah ke atas kaki tumpu, kepala naik-turun.",
+   "avoid_when": "Karakter tanpa rig.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "walk_steps"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "walk_steps",
+    "defaults": {
+     "steps": 2,
+     "to": [
+      0.6,
+      0.705
+     ]
+    },
+    "duration": 1.2
+   }
+  },
+  {
+   "id": "MOTION_STOP_SETTLE_062",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Berhenti dan menahan berat",
+   "dramatic_function": "Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: weight = 0 = berat di kaki belakang, 1 = kaki depan; notice = [x, y] benda yang dilirik; overshoot = dorongan maju sebelum diam",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.6,
+    1.2
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "berhenti dan menahan berat: Tubuh sedikit terdorong maju lalu mengendap di atas kaki; kepala bisa melirik ke benda yang ditemukan.",
+   "avoid_when": "Karakter tanpa rig.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "stop_settle"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "stop_settle",
+    "defaults": {
+     "weight": 0.6,
+     "overshoot": 0.008
+    },
+    "duration": 0.6
+   }
+  },
+  {
+   "id": "MOTION_HEAD_TURN_063",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Menoleh ke target pandang",
+   "dramatic_function": "Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: target = [x, y] atau \"camera\"; turn = bagian durasi untuk menoleh (0..1); gesture = {\"arm\": \"R\", \"toward\": [x, y]}",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.7,
+    1.4
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "menoleh ke target pandang: Kepala berganti gambar (samping, depan, belakang) menuju target, dada sedikit ikut berputar; boleh disertai isyarat tangan.",
+   "avoid_when": "Karakter tanpa rig.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "head_turn"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "head_turn",
+    "defaults": {
+     "target": "camera"
+    },
+    "duration": 0.7
+   }
+  },
+  {
+   "id": "MOTION_HOLD_LINE_064",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Menahan tali (figuran)",
+   "dramatic_function": "Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: grip = [[x, y] tangan dekat, [x, y] tangan jauh] titik di tali; lean = derajat condong ke belakang; tug = {\"period\": dtk, \"amp\": derajat} sentakan berirama; weight = 0..1 berat ke kaki belakang",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3.0,
+    6.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "menahan tali (figuran): Kedua tangan terkunci di tali, badan condong ke belakang melawan tarikan, sesekali menyentak kecil. Cocok untuk figuran yang sibuk tanpa merebut fokus.",
+   "avoid_when": "Karakter tanpa rig.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "hold_line"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "hold_line",
+    "defaults": {
+     "grip": null,
+     "lean": 12.0,
+     "tug": {
+      "period": 1.6,
+      "amp": 3.0
+     },
+     "weight": 0.35
+    },
+    "duration": 3.0
+   }
+  },
+  {
+   "id": "MOTION_CARRY_PROP_065",
+   "category": "motion",
+   "group": "character_action",
+   "name": "Membawa properti di tangan (figuran)",
+   "dramatic_function": "Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+   "suitable_for": [
+    "character"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+   "object_behavior": "aksi rig karakter (mha/rig_actions.py)",
+   "camera_behavior": "uji dengan kamera diam",
+   "motion_behavior": "parameter: arm = \"R\" atau \"L\"; prop = id lampiran (layer.attach[].id) yang berayun; hold = [derajat lengan atas, derajat lengan bawah]; swing = kekuatan ayun (0 = diam)",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3.0,
+    6.0
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "membawa properti di tangan (figuran): Berjalan paralel dengan aksi lain: satu lengan menahan pose membawa (tidak berayun), properti yang dilampirkan berayun mengikuti gerak badan.",
+   "avoid_when": "Karakter tanpa rig.",
+   "example_scene_usage": "Tambahkan ke daftar aksi layer karakter; atur start/end dan params.",
+   "keywords": [
+    "carry_prop"
+   ],
+   "engine_ref": {
+    "type": "rig_action",
+    "key": "carry_prop",
+    "defaults": {
+     "arm": "R",
+     "prop": "lantern",
+     "hold": [
+      -12.0,
+      -38.0
+     ],
+     "swing": 1.0
+    },
+    "duration": 3.0
+   }
+  }
+ ]
+}

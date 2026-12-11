@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d1620; }
+      #root { position: absolute; inset: 0; font-family: Montserrat, sans-serif; }
+      .cap { position: absolute; left: 150px; right: 150px; top: 1390px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; background: rgba(10,15,22,.78); color: #f2efe6; font: 600 44px/1.25 Montserrat, sans-serif; padding: 12px 26px; border-radius: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.29" data-width="1080" data-height="1920">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.00" data-duration="5.54" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="4.74" data-duration="8.12" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="12.06" data-duration="5.96" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="17.22" data-duration="10.31" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="26.73" data-duration="5.56" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div class="clip cap" data-start="0.00" data-duration="1.98" data-track-index="2"><span>Satu keluarga berlima naik mobil,</span></div>
+      <div class="clip cap" data-start="2.26" data-duration="1.98" data-track-index="2"><span>lalu lenyap bersama mobilnya.</span></div>
+      <div class="clip cap" data-start="5.04" data-duration="2.34" data-track-index="2"><span>7 Desember 1958,</span></div>
+      <div class="clip cap" data-start="8.38" data-duration="2.24" data-track-index="2"><span>keluarga Martin berangkat dari Portland</span></div>
+      <div class="clip cap" data-start="10.62" data-duration="1.30" data-track-index="2"><span>menuju Ngarai Columbia.</span></div>
+      <div class="clip cap" data-start="12.36" data-duration="1.84" data-track-index="2"><span>Mereka tak pernah pulang.</span></div>
+      <div class="clip cap" data-start="14.72" data-duration="2.18" data-track-index="2"><span>Ford station wagon mereka lenyap.</span></div>
+      <div class="clip cap" data-start="17.52" data-duration="1.74" data-track-index="2"><span>Mei 1959,</span></div>
+      <div class="clip cap" data-start="20.60" data-duration="2.50" data-track-index="2"><span>jasad 2 putri ditemukan di Sungai Columbia.</span></div>
+      <div class="clip cap" data-start="23.62" data-duration="3.06" data-track-index="2"><span>Penyelidik menduga mobil itu tercebur ke sungai.</span></div>
+      <div class="clip cap" data-start="26.68" data-duration="3.40" data-track-index="2"><span>Mobil dan 3 lainnya tak pernah ditemukan.</span></div>
+      <div class="clip cap" data-start="30.08" data-duration="1.76" data-track-index="2"><span>Ke mana mereka sebenarnya?</span></div>
+      <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="32.29" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

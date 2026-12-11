@@ -1,0 +1,1658 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/basement_wall.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/basement_wall.png"
+  },
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/film_grain.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/film_grain.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_04",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/light_beam.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/light_beam.png"
+  },
+  {
+   "path": "assets/placeholder/moon_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon_glow.png"
+  },
+  {
+   "path": "assets/placeholder/radio_panel.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/radio_panel.png"
+  },
+  {
+   "path": "assets/placeholder/radio_set.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/radio_set.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/shadow_shape.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/shadow_shape.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/placeholder/warm_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/warm_glow.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full_water.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_01_full_water.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_03_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Medium over-the-shoulder shot of a radio operator in a dark 1920s wool coat, seen from behind, tapping a Morse key inside the cramped radio cabin of the same barque København. Valve radio set and headphones fill the frame, a handwritten message slip on the desk, warm amber glow, dark porthole showing grey dusk, documentary, 1928, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_03_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_04_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-lima--6c13d2_sc_04_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-lima--6c13d2_thumb_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-lima--6c13d2_thumb_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_29494e88.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_29494e88.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_4b2839c3.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_4b2839c3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_th2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_th2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_th2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_th2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_th2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_th2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_th2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_th2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_th2_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_th2_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/4a5217bf35_tk2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/4a5217bf35_tk2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/a90f3a800b_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/a90f3a800b_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_12.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_12.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_14.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_14.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_16.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_16.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_18.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_18.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_p0_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_p0_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fadc72d167_t0_x6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fadc72d167_t0_x6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/lifeboat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/lifeboat.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_aground.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_aground.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_end.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_end.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_lost.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_lost.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_stop.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_stop.png"
+  },
+  {
+   "path": "assets/scenes/geomap/person.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/person.png"
+  },
+  {
+   "path": "assets/scenes/geomap/ship_r.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_04",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/ship_r.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_45d4b51a02.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_45d4b51a02.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_46f467f945.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_46f467f945.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_55196a35a9.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_55196a35a9.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_605d8f4000.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_605d8f4000.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_a7888bf5b4.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_a7888bf5b4.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_b526603917.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Medium shot from the deck of a 1929 search steamer, two officers in dark coats seen from behind holding binoculars toward the steep volcanic cliffs of Tristan da Cunha. Wet railing and coiled rope in the foreground, grey swell below, cold overcast light, a change of place from the same South Atlantic, documentary, 1929, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_b526603917.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_c3bf46ff76.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_c3bf46ff76.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_cc95f8daf0.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Close-up of a yellowed 1920s nautical chart of the South Atlantic and Southern Ocean on a chart table, a pencilled route line leaving Buenos Aires eastward toward Australia, brass dividers and a cadet's cap at the edge. Warm lamp light, the same København era, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_cc95f8daf0.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_d607122de7.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Medium shot of an empty grey South Atlantic at dusk where the same barque København was last heard, a faint five-masted silhouette fading into sea mist, long swell across the lower third. Dim cold light, symbolic, quiet, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_d607122de7.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_ea9efe4128.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_ea9efe4128.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_eacdea70de.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Wide-medium opening shot of the five-masted barque København under full white sails on a heavy grey South Atlantic swell, long black hull with a thin white band filling the middle of the vertical frame, dark rolling water across the lower third. Low overcast dusk light, faint sea mist on the horizon, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_eacdea70de.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_f5ddfd2d17.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Medium shot of the same five-masted barque København at night approaching a towering pale iceberg in a grey South Atlantic swell, sails against dark sky, iceberg filling the right of the frame, mist on the water. Cold moonlight, possible, unconfirmed, silhouettes only, documentary 2D layered illustration, 1928, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_f5ddfd2d17.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "archive_crackle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "crackle"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ending_suspended",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 73.4,
+    "chord": [
+     1,
+     1.414,
+     2.0
+    ],
+    "lfo": 0.03
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_hull_lap",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_rustle",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "pulse_investigation",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pulse_pad",
+    "root": 65.4,
+    "chord": [
+     1,
+     1.2,
+     1.5
+    ],
+    "bpm": 72
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "radio_signal_lost",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "beep_cut",
+    "f": 1000
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "tension_pulse",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pulse",
+    "f": 55,
+    "bpm": 72
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/k-benhavn-kapal-lima-tiang-yang-lenyap-setelah-pesan-semua-b/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 72,
+  "placeholder_images": 12,
+  "missing": [],
+  "audio": 10
+ }
+}

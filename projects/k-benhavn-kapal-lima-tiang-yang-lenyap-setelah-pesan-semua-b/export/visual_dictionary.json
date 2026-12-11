@@ -1,0 +1,1406 @@
+{
+ "count": 32,
+ "entries": [
+  {
+   "id": "TRANSITION_CUT_001",
+   "category": "transition",
+   "group": "transition",
+   "name": "Cut",
+   "dramatic_function": "Default. Informasi berganti tanpa ornamen.",
+   "suitable_for": [
+    "cut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: cut.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.00s",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.0,
+    0.0
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "transition: cut",
+   "avoid_when": "",
+   "example_scene_usage": "Default. Informasi berganti tanpa ornamen.",
+   "keywords": [
+    "cut"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "cut"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SEA_MIST_HORIZON_004",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut cakrawala",
+   "dramatic_function": "Memisahkan laut dan langit.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog.",
+   "object_behavior": "atmospheric_drift, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "jauh",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut cakrawala",
+   "animation_prompt": "kabut cakrawala drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Memisahkan laut dan langit.",
+   "keywords": [
+    "sea_mist_horizon"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "sea_mist_horizon"
+   }
+  },
+  {
+   "id": "MOTION_ATMOSPHERIC_DRIFT_009",
+   "category": "motion",
+   "group": "motion",
+   "name": "Atmospheric drift",
+   "dramatic_function": "Kabut/partikel bergerak paling lambat, linear.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabut/partikel bergerak paling lambat, linear.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "atmospheric drift: Kabut/partikel bergerak paling lambat, linear.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "atmospheric_drift"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "atmospheric_drift"
+   }
+  },
+  {
+   "id": "MOTION_BREATHING_FOG_028",
+   "category": "motion",
+   "group": "motion",
+   "name": "Breathing fog",
+   "dramatic_function": "Kabut menebal dan menipis.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Kabut menebal dan menipis.",
+   "object_behavior": "tipe oscillate, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "breathing fog: Kabut menebal dan menipis.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "breathing_fog"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "breathing_fog"
+   }
+  },
+  {
+   "id": "SFX_SILENCE_ROOM_TONE_029",
+   "category": "sound",
+   "group": "sound",
+   "name": "Room tone (hampir sunyi)",
+   "dramatic_function": "Suara silence untuk silence drop, pertanyaan.",
+   "suitable_for": [
+    "silence drop, pertanyaan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/silence/silence_room_tone.wav · vol 0.06 · fade 0.3/0.3 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    6,
+    6
+   ],
+   "intensity": 2,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "silence drop, pertanyaan",
+   "keywords": [
+    "silence_room_tone",
+    "silence"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "silence_room_tone"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FOG_LIGHT_001",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut tipis",
+   "dramatic_function": "Lokasi terbuka, rasa sunyi.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog.",
+   "object_behavior": "atmospheric_drift, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "sunyi",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut tipis",
+   "animation_prompt": "kabut tipis drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Lokasi terbuka, rasa sunyi.",
+   "keywords": [
+    "fog_light"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "fog_light"
+   }
+  },
+  {
+   "id": "SFX_PAPER_RUSTLE_016",
+   "category": "sound",
+   "group": "sound",
+   "name": "Kertas berdesir",
+   "dramatic_function": "Suara paper untuk surat, peta.",
+   "suitable_for": [
+    "surat, peta"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/paper/paper_rustle.wav · vol 0.30 · fade 0.1/0.4 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "surat, peta",
+   "keywords": [
+    "paper_rustle",
+    "paper"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "paper_rustle"
+   }
+  },
+  {
+   "id": "BACKGROUND_RADIO_ROOM_014",
+   "category": "background",
+   "group": "background",
+   "name": "Ruang radio",
+   "dramatic_function": "Transmisi dan pesan terakhir.",
+   "suitable_for": [
+    "pesan_radio",
+    "pesawat_hilang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ruang radio. Layer: wall, shadow_drift, dust_far, panel, dial_glow, signal, dust, vignette.",
+   "object_behavior": "Layer bergerak: shadow_drift, dust_far, dial_glow, signal, dust.",
+   "camera_behavior": "Disarankan: slow_push_in, rack_focus, locked_off",
+   "motion_behavior": "Atmosfer paling lambat, foreground paling sedikit; subjek mengikuti preset kit.",
+   "transition_in": "cut / match_cut",
+   "transition_out": "cut / fog_wipe",
+   "lighting": "mengikuti kit",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Ambience sesuai lokasi (lihat SOUND_*).",
+   "music_design": "Drone rendah, volume <= 35% narasi.",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, ruang radio, separate layers (atmosphere, background, light, midground), empty lower third for subtitles",
+   "animation_prompt": "layered parallax, shadow_drift, dust_far, dial_glow, signal, secondary motion delayed 0.1-0.4s",
+   "avoid_when": "Era sebelum radio.",
+   "example_scene_usage": "Pesan SOS Ourang Medan (laporan belum terverifikasi).",
+   "keywords": [
+    "radio",
+    "sinyal",
+    "pesan",
+    "sos",
+    "transmisi"
+   ],
+   "engine_ref": {
+    "type": "kit",
+    "key": "radio_room"
+   }
+  },
+  {
+   "id": "CAMERA_PUSH_TO_DETAIL_029",
+   "category": "camera",
+   "group": "camera",
+   "name": "Push to detail",
+   "dramatic_function": "Detail kecil sebagai bukti.",
+   "suitable_for": [
+    "teliti"
+   ],
+   "evidence_compatibility": [
+    "fact"
+   ],
+   "visual_description": "Arah: masuk ke detail kecil.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.03→1.12, menuju focal 55%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.50s, bagian gerak 70%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: push to detail (masuk ke detail kecil), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Masuk ke angka di papan log.",
+   "keywords": [
+    "push_to_detail"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "push_to_detail"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_DUST_MOTES_BEAM_008",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Debu di berkas cahaya",
+   "dramatic_function": "Arsip, ruang tua; bukti.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Layer: beam, dust.",
+   "object_behavior": "light_flicker, dust_motion",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "beam",
+   "color_palette": [],
+   "atmosphere": "Debu di berkas cahaya",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, debu di berkas cahaya",
+   "animation_prompt": "debu di berkas cahaya drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Arsip, ruang tua; bukti.",
+   "keywords": [
+    "dust_motes_beam"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "dust_motes_beam"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_RADIO_GLOW_020",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Cahaya radio",
+   "dramatic_function": "Ruang radio, transmisi.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: radio_glow.",
+   "object_behavior": "flickering_radio",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "radio_glow",
+   "color_palette": [],
+   "atmosphere": "Cahaya radio",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cahaya radio",
+   "animation_prompt": "cahaya radio drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ruang radio, transmisi.",
+   "keywords": [
+    "radio_glow"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "radio_glow"
+   }
+  },
+  {
+   "id": "MOTION_MOVING_SHADOW_032",
+   "category": "motion",
+   "group": "motion",
+   "name": "Moving shadow",
+   "dramatic_function": "Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "object_behavior": "tipe oscillate, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "moving shadow: Bayangan bergeser perlahan mengikuti ayunan lampu.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "moving_shadow"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "moving_shadow"
+   }
+  },
+  {
+   "id": "MOTION_FLOATING_DUST_026",
+   "category": "motion",
+   "group": "motion",
+   "name": "Floating dust",
+   "dramatic_function": "Partikel debu di sinar cahaya.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Partikel debu di sinar cahaya.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "floating dust: Partikel debu di sinar cahaya.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "floating_dust"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "floating_dust"
+   }
+  },
+  {
+   "id": "MOTION_LANTERN_FLICKER_015",
+   "category": "motion",
+   "group": "motion",
+   "name": "Lantern flicker",
+   "dramatic_function": "Lampu minyak berkedip tidak beraturan.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lampu minyak berkedip tidak beraturan.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "lantern flicker: Lampu minyak berkedip tidak beraturan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "lantern_flicker"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "lantern_flicker"
+   }
+  },
+  {
+   "id": "MOTION_FLICKERING_RADIO_033",
+   "category": "motion",
+   "group": "motion",
+   "name": "Flickering radio",
+   "dramatic_function": "Lampu radio tidak stabil.",
+   "suitable_for": [
+    "light",
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Lampu radio tidak stabil.",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "flickering radio: Lampu radio tidak stabil.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light, evidence.",
+   "keywords": [
+    "flickering_radio"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "flickering_radio"
+   }
+  },
+  {
+   "id": "MOTION_SIGNAL_PULSE_039",
+   "category": "motion",
+   "group": "motion",
+   "name": "Signal pulse",
+   "dramatic_function": "Denyut sinyal radio/mercusuar.",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Denyut sinyal radio/mercusuar.",
+   "object_behavior": "tipe oscillate, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "signal pulse: Denyut sinyal radio/mercusuar.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "signal_pulse"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "signal_pulse"
+   }
+  },
+  {
+   "id": "MOTION_DUST_MOTION_019",
+   "category": "motion",
+   "group": "motion",
+   "name": "Dust motion",
+   "dramatic_function": "Debu melayang pelan.",
+   "suitable_for": [
+    "atmosphere"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Debu melayang pelan.",
+   "object_behavior": "tipe drift, kategori atmosphere",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "dust motion: Debu melayang pelan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer atmosphere.",
+   "keywords": [
+    "dust_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "dust_motion"
+   }
+  },
+  {
+   "id": "MOTION_LIGHT_FLICKER_021",
+   "category": "motion",
+   "group": "motion",
+   "name": "Light flicker",
+   "dramatic_function": "Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "suitable_for": [
+    "light"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "object_behavior": "tipe flicker, kategori light",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "light flicker: Cahaya berkedip lembut (bulan di balik awan, listrik).",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer light.",
+   "keywords": [
+    "light_flicker"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "light_flicker"
+   }
+  },
+  {
+   "id": "MOTION_OBJECT_REVEAL_042",
+   "category": "motion",
+   "group": "motion",
+   "name": "Object reveal",
+   "dramatic_function": "Objek muncul perlahan dari bayangan.",
+   "suitable_for": [
+    "evidence",
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek muncul perlahan dari bayangan.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi 1.6, delay 0.0, easing easeOutQuint, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.6,
+    1.6
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "object reveal: Objek muncul perlahan dari bayangan.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer evidence, subject.",
+   "keywords": [
+    "object_reveal"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "object_reveal"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_LANTERN_WARM_016",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Cahaya lampu minyak",
+   "dramatic_function": "Interior malam.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: lantern_glow.",
+   "object_behavior": "lantern_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "lantern_glow",
+   "color_palette": [],
+   "atmosphere": "Cahaya lampu minyak",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cahaya lampu minyak",
+   "animation_prompt": "cahaya lampu minyak drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Interior malam.",
+   "keywords": [
+    "lantern_warm"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "lantern_warm"
+   }
+  },
+  {
+   "id": "MOTION_WAVE_MOTION_018",
+   "category": "motion",
+   "group": "motion",
+   "name": "Wave motion",
+   "dramatic_function": "Ombak bergerak konstan dan mengayun.",
+   "suitable_for": [
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ombak bergerak konstan dan mengayun.",
+   "object_behavior": "tipe drift, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing linear, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "wave motion: Ombak bergerak konstan dan mengayun.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground.",
+   "keywords": [
+    "wave_motion"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "wave_motion"
+   }
+  },
+  {
+   "id": "MOTION_ROLLING_WAVE_029",
+   "category": "motion",
+   "group": "motion",
+   "name": "Rolling wave",
+   "dramatic_function": "Ombak mengayun naik-turun.",
+   "suitable_for": [
+    "midground"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Ombak mengayun naik-turun.",
+   "object_behavior": "tipe oscillate, kategori water",
+   "camera_behavior": "",
+   "motion_behavior": "start {} → end {}, durasi loop, delay 0.0, easing easeInOutSine, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "rolling wave: Ombak mengayun naik-turun.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer midground.",
+   "keywords": [
+    "rolling_wave"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "rolling_wave"
+   }
+  },
+  {
+   "id": "SFX_IMPACT_LOW_HIT_025",
+   "category": "sound",
+   "group": "sound",
+   "name": "Bass hit",
+   "dramatic_function": "Suara impact untuk fakta penting, hook.",
+   "suitable_for": [
+    "fakta penting, hook"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/impact/impact_low_hit.wav · vol 0.55 · fade 0.0/1.8 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "fakta penting, hook",
+   "keywords": [
+    "impact_low_hit",
+    "impact"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "impact_low_hit"
+   }
+  },
+  {
+   "id": "SFX_OCEAN_HULL_LAP_003",
+   "category": "sound",
+   "group": "sound",
+   "name": "Air menampar lambung",
+   "dramatic_function": "Suara ocean untuk dek, sekoci.",
+   "suitable_for": [
+    "dek, sekoci"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ocean/ocean_hull_lap.wav · vol 0.25 · fade 0.5/1.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    12,
+    12
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "dek, sekoci",
+   "keywords": [
+    "ocean_hull_lap",
+    "ocean"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ocean_hull_lap"
+   }
+  },
+  {
+   "id": "SFX_OCEAN_CALM_NIGHT_001",
+   "category": "sound",
+   "group": "sound",
+   "name": "Ombak tenang malam",
+   "dramatic_function": "Suara ocean untuk laut malam, dek.",
+   "suitable_for": [
+    "laut malam, dek"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ocean/ocean_calm_night.wav · vol 0.20 · fade 1.5/1.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    20,
+    20
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "laut malam, dek",
+   "keywords": [
+    "ocean_calm_night",
+    "ocean"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ocean_calm_night"
+   }
+  },
+  {
+   "id": "TRANSITION_FOG_WIPE_017",
+   "category": "transition",
+   "group": "transition",
+   "name": "Fog wipe",
+   "dramatic_function": "Pindah lokasi melalui kabut; radio noise → kabut.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_fog_wipe.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 0.90s",
+   "transition_in": "fog_wipe",
+   "transition_out": "fog_wipe",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    0.9,
+    0.9
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: fog wipe",
+   "avoid_when": "",
+   "example_scene_usage": "kabut ada di kedua scene",
+   "keywords": [
+    "fog_wipe"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "fog_wipe"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FOG_DENSE_LOW_002",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut tebal rendah",
+   "dramatic_function": "Objek tertutup sebagian; teori.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog_low, fog_low_front.",
+   "object_behavior": "atmospheric_drift, breathing_fog, fog_depth_motion, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Kabut tebal rendah",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut tebal rendah",
+   "animation_prompt": "kabut tebal rendah drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Objek tertutup sebagian; teori.",
+   "keywords": [
+    "fog_dense_low"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "fog_dense_low"
+   }
+  },
+  {
+   "id": "MOTION_SLOW_REVEAL_004",
+   "category": "motion",
+   "group": "motion",
+   "name": "Slow reveal",
+   "dramatic_function": "Objek muncul dari gelap dan blur, tidak langsung.",
+   "suitable_for": [
+    "subject",
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Objek muncul dari gelap dan blur, tidak langsung.",
+   "object_behavior": "tipe envelope, kategori reveal",
+   "camera_behavior": "",
+   "motion_behavior": "start {'opacity': 0, 'blur': 6} → end {'opacity': 1, 'blur': 0}, durasi 2.2, delay 0.3, easing easeOutQuint, intensitas 0.6, overshoot 0.0, settle 0.0, motion blur False",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    2.2,
+    2.2
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "slow reveal: Objek muncul dari gelap dan blur, tidak langsung.",
+   "avoid_when": "Jangan dipasang di semua layer sekaligus.",
+   "example_scene_usage": "Pasang di layer subject, evidence.",
+   "keywords": [
+    "slow_reveal"
+   ],
+   "engine_ref": {
+    "type": "motion",
+    "key": "slow_reveal"
+   }
+  },
+  {
+   "id": "SFX_TENSION_PULSE_028",
+   "category": "sound",
+   "group": "sound",
+   "name": "Denyut tegang",
+   "dramatic_function": "Suara tension untuk investigasi.",
+   "suitable_for": [
+    "investigasi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/tension/tension_pulse.wav · vol 0.25 · fade 1.0/1.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    8,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "investigasi",
+   "keywords": [
+    "tension_pulse",
+    "tension"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "tension_pulse"
+   }
+  },
+  {
+   "id": "TRANSITION_FOG_REVEAL_018",
+   "category": "transition",
+   "group": "transition",
+   "name": "Fog reveal",
+   "dramatic_function": "Teori → pertanyaan: kabut membuka scene berikut.",
+   "suitable_for": [
+    "wipe"
+   ],
+   "evidence_compatibility": [
+    "theory",
+    "question",
+    "interpretation"
+   ],
+   "visual_description": "Render: mask dengan mask placeholder/mask_fog_wipe.png.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "durasi 1.10s",
+   "transition_in": "fog_reveal",
+   "transition_out": "fog_reveal",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    1.1,
+    1.1
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "transition: fog reveal",
+   "avoid_when": "",
+   "example_scene_usage": "Teori → pertanyaan: kabut membuka scene berikut.",
+   "keywords": [
+    "fog_reveal"
+   ],
+   "engine_ref": {
+    "type": "transition",
+    "key": "fog_reveal"
+   }
+  },
+  {
+   "id": "SFX_RADIO_SIGNAL_LOST_014",
+   "category": "sound",
+   "group": "sound",
+   "name": "Sinyal terputus",
+   "dramatic_function": "Suara radio untuk akhir pesan radio.",
+   "suitable_for": [
+    "akhir pesan radio"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/radio/radio_signal_lost.wav · vol 0.35 · fade 0.0/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    2
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "akhir pesan radio",
+   "keywords": [
+    "radio_signal_lost",
+    "radio"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "radio_signal_lost"
+   }
+  },
+  {
+   "id": "SFX_ARCHIVE_CRACKLE_033",
+   "category": "sound",
+   "group": "sound",
+   "name": "Crackle arsip",
+   "dramatic_function": "Suara archive_noise untuk foto, koran, mitos.",
+   "suitable_for": [
+    "foto, koran, mitos"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/archive_noise/archive_crackle.wav · vol 0.15 · fade 0.5/0.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    10,
+    10
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "foto, koran, mitos",
+   "keywords": [
+    "archive_crackle",
+    "archive_noise"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "archive_crackle"
+   }
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "project_id": "mary-celeste-rough-cut",
+ "title": "Mary Celeste (rough cut v2, tujuh catatan)",
+ "summary": {
+  "scenes": 10,
+  "duration": 63.15,
+  "word_count": 142,
+  "errors": 0,
+  "warnings": 16,
+  "info": 5,
+  "ok": true
+ },
+ "issues": [
+  {
+   "code": "MQ03",
+   "severity": "warning",
+   "scene_id": null,
+   "scene_index": null,
+   "message": "Variasi kamera rendah (4 preset untuk 10 scene).",
+   "hint": ""
+  },
+  {
+   "code": "MQ07",
+   "severity": "warning",
+   "scene_id": "sc_02",
+   "scene_index": 2,
+   "message": "Kedalaman kurang: butuh background + midground/atmosfer + foreground.",
+   "hint": ""
+  },
+  {
+   "code": "MQ02",
+   "severity": "warning",
+   "scene_id": "sc_03",
+   "scene_index": 3,
+   "message": "Preset kamera sama dengan scene sebelumnya (None).",
+   "hint": ""
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_04a",
+   "scene_index": 4,
+   "message": "Karakter 'Awak Dei Gratia (figuran) menahan tali' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "MQ01",
+   "severity": "warning",
+   "scene_id": "sc_04b",
+   "scene_index": 5,
+   "message": "Hanya 2 layer bergerak; terasa seperti gambar statis digeser.",
+   "hint": "Tambahkan atmosfer atau secondary motion."
+  },
+  {
+   "code": "MQ02",
+   "severity": "warning",
+   "scene_id": "sc_04b",
+   "scene_index": 5,
+   "message": "Preset kamera sama dengan scene sebelumnya (locked_off).",
+   "hint": ""
+  },
+  {
+   "code": "DUR04",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Scene pertanyaan sebaiknya ditahan >= 4 dtk.",
+   "hint": ""
+  },
+  {
+   "code": "MQ02",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Preset kamera sama dengan scene sebelumnya (None).",
+   "hint": ""
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Karakter 'Siluet orang ke-5 (simbolis)' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Karakter 'Siluet orang ke-6 (simbolis)' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Karakter 'Siluet orang ke-8 (simbolis)' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Karakter 'Siluet orang ke-9 (simbolis)' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "MQ06",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Karakter 'Siluet orang ke-10 (simbolis)' diam seperti cutout.",
+   "hint": "Tambahkan silhouette_hold."
+  },
+  {
+   "code": "PR01",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Prompt gambar/animasi kosong.",
+   "hint": ""
+  },
+  {
+   "code": "ST08",
+   "severity": "warning",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Focal point berada di area subtitle.",
+   "hint": "Naikkan objek di atas y 0.72."
+  },
+  {
+   "code": "MQ02",
+   "severity": "warning",
+   "scene_id": "sc_08b",
+   "scene_index": 10,
+   "message": "Preset kamera sama dengan scene sebelumnya (None).",
+   "hint": ""
+  },
+  {
+   "code": "VIS03",
+   "severity": "info",
+   "scene_id": "sc_04a",
+   "scene_index": 4,
+   "message": "Scene tanpa narasi (visual saja).",
+   "hint": ""
+  },
+  {
+   "code": "MQ11",
+   "severity": "info",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Semua elemen mulai bersamaan.",
+   "hint": ""
+  },
+  {
+   "code": "ST04",
+   "severity": "info",
+   "scene_id": "sc_08a",
+   "scene_index": 9,
+   "message": "Tidak ada gerakan sekunder yang terlambat 0.1–0.4 dtk.",
+   "hint": ""
+  },
+  {
+   "code": "MQ05",
+   "severity": "info",
+   "scene_id": "sc_08b",
+   "scene_index": 10,
+   "message": "Objek 'ai_mary-celeste-rough-cut_sc_08b' berpindah tanpa alasan tertulis (staging.primary_motion).",
+   "hint": ""
+  },
+  {
+   "code": "MQ05",
+   "severity": "info",
+   "scene_id": "sc_08b",
+   "scene_index": 10,
+   "message": "Objek 'lbl_none' berpindah tanpa alasan tertulis (staging.primary_motion).",
+   "hint": ""
+  }
+ ],
+ "checklist": [
+  {
+   "id": "MQ01",
+   "text": "Tidak ada gambar statis yang hanya digeser: tiap scene punya >= 3 layer bergerak dengan kecepatan berbeda.",
+   "pass": false
+  },
+  {
+   "id": "MQ02",
+   "text": "Zoom tidak monoton: preset kamera tidak sama di 2 scene berurutan.",
+   "pass": false
+  },
+  {
+   "id": "MQ03",
+   "text": "Animasi tidak sama di semua scene: variasi preset kamera >= 50% jumlah scene.",
+   "pass": false
+  },
+  {
+   "id": "MQ04",
+   "text": "Dissolve tidak berulang: maks 2 dissolve, >= 60% transisi cut/match cut/sound bridge/movement.",
+   "pass": true
+  },
+  {
+   "id": "MQ05",
+   "text": "Objek tidak berpindah tanpa alasan: keyframe posisi besar butuh alasan (staging.primary_motion).",
+   "pass": true
+  },
+  {
+   "id": "MQ06",
+   "text": "Karakter tidak terasa cutout: karakter punya secondary motion (silhouette_hold / follow-through).",
+   "pass": false
+  },
+  {
+   "id": "MQ07",
+   "text": "Background punya kedalaman: ada layer background + midground/atmosphere + foreground.",
+   "pass": false
+  },
+  {
+   "id": "MQ08",
+   "text": "Gerakan tidak kaku: kamera tidak pakai easing linear.",
+   "pass": true
+  },
+  {
+   "id": "MQ09",
+   "text": "Kamera punya fokus dramatis: focal point diisi.",
+   "pass": true
+  },
+  {
+   "id": "MQ10",
+   "text": "Motion tidak terlalu cepat: zoom per detik <= 0.04 kecuali sudden_zoom.",
+   "pass": true
+  },
+  {
+   "id": "MQ11",
+   "text": "Tidak semua elemen bergerak bersamaan: ada delay sekunder 0.1–0.4 dtk.",
+   "pass": true
+  },
+  {
+   "id": "MQ12",
+   "text": "Intensitas tidak datar: maksimal 30% scene di intensitas 8–9.",
+   "pass": true
+  },
+  {
+   "id": "ST01",
+   "text": "Satu focal point utama per scene.",
+   "pass": true
+  },
+  {
+   "id": "ST02",
+   "text": "Kamera bergerak menuju focal point.",
+   "pass": true
+  },
+  {
+   "id": "ST03",
+   "text": "Gerakan utama terjadi lebih dulu.",
+   "pass": true
+  },
+  {
+   "id": "ST04",
+   "text": "Gerakan sekunder terlambat 100–400 ms.",
+   "pass": true
+  },
+  {
+   "id": "ST05",
+   "text": "Atmosfer bergerak paling lambat.",
+   "pass": true
+  },
+  {
+   "id": "ST06",
+   "text": "Foreground bergerak paling sedikit (selain parallax kamera).",
+   "pass": true
+  },
+  {
+   "id": "ST07",
+   "text": "Sisakan ruang kosong untuk subtitle (y 0.72–0.9).",
+   "pass": true
+  },
+  {
+   "id": "ST08",
+   "text": "Jangan menaruh objek penting di belakang teks.",
+   "pass": false
+  },
+  {
+   "id": "ST09",
+   "text": "Tidak semua scene zoom; maksimal 2 scene berturut-turut dengan preset zoom.",
+   "pass": true
+  },
+  {
+   "id": "ST10",
+   "text": "Satu gerakan kamera per scene.",
+   "pass": true
+  }
+ ],
+ "generated_at": "2026-12-01T04:30:09+00:00"
+}

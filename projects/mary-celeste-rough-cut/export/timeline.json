@@ -1,0 +1,350 @@
+{
+ "duration": 63.145,
+ "fps": 30,
+ "frames": 1894,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 8.298,
+   "duration": 8.298,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": "cinematic_push",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Desember 1872,",
+     "start": 0.6,
+     "end": 2.56
+    },
+    {
+     "text": "awak kapal Dei Gratia melihat sebuah kapal",
+     "start": 2.66,
+     "end": 4.812
+    },
+    {
+     "text": "berlayar sendirian di Atlantik,",
+     "start": 4.912,
+     "end": 6.409
+    },
+    {
+     "text": "antara Azores dan Portugal.",
+     "start": 6.509,
+     "end": 7.848
+    }
+   ],
+   "keyframes": 28,
+   "layers": 27
+  },
+  {
+   "id": "sc_02",
+   "start": 8.298,
+   "end": 16.752,
+   "duration": 8.454,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 8.298,
+    "end": 8.298
+   },
+   "subtitles": [
+    {
+     "text": "Namanya Mary Celeste.",
+     "start": 8.598,
+     "end": 9.626
+    },
+    {
+     "text": "Kapal itu berangkat dari New York",
+     "start": 9.866,
+     "end": 11.387
+    },
+    {
+     "text": "menuju Genoa",
+     "start": 11.487,
+     "end": 12.084
+    },
+    {
+     "text": "dengan sepuluh orang di dalamnya,",
+     "start": 12.184,
+     "end": 13.675
+    },
+    {
+     "text": "termasuk istri dan putri kapten Benjamin Briggs.",
+     "start": 13.775,
+     "end": 16.302
+    }
+   ],
+   "keyframes": 30,
+   "layers": 24
+  },
+  {
+   "id": "sc_03",
+   "start": 16.752,
+   "end": 23.529,
+   "duration": 6.777,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 16.752,
+    "end": 16.752
+   },
+   "subtitles": [
+    {
+     "text": "Muatannya,",
+     "start": 17.052,
+     "end": 17.545
+    },
+    {
+     "text": "1.701 tong alkohol, hampir utuh.",
+     "start": 17.645,
+     "end": 20.26
+    },
+    {
+     "text": "Persediaan makanan dan air cukup",
+     "start": 20.5,
+     "end": 22.081
+    },
+    {
+     "text": "untuk enam bulan.",
+     "start": 22.181,
+     "end": 23.079
+    }
+   ],
+   "keyframes": 20,
+   "layers": 15
+  },
+  {
+   "id": "sc_04a",
+   "start": 23.529,
+   "end": 25.079,
+   "duration": 1.55,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": "locked_off",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 23.529,
+    "end": 23.529
+   },
+   "subtitles": [],
+   "keyframes": 103,
+   "layers": 18
+  },
+  {
+   "id": "sc_04b",
+   "start": 25.079,
+   "end": 32.626,
+   "duration": 7.547,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": "locked_off",
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 25.079,
+    "end": 25.079
+   },
+   "subtitles": [
+    {
+     "text": "Satu-satunya sekoci hilang.",
+     "start": 26.279,
+     "end": 27.634
+    },
+    {
+     "text": "Di palka ada air setinggi",
+     "start": 27.874,
+     "end": 29.132
+    },
+    {
+     "text": "kira-kira satu meter,",
+     "start": 29.232,
+     "end": 30.258
+    },
+    {
+     "text": "dan satu pompa ditemukan terbongkar.",
+     "start": 30.358,
+     "end": 32.176
+    }
+   ],
+   "keyframes": 9,
+   "layers": 10
+  },
+  {
+   "id": "sc_05",
+   "start": 32.626,
+   "end": 42.308,
+   "duration": 9.682,
+   "beat": "contradiction",
+   "validity": "myth",
+   "camera": null,
+   "transition_in": {
+    "type": "paper_texture",
+    "render_as": "mask",
+    "start": 32.626,
+    "end": 33.426
+   },
+   "subtitles": [
+    {
+     "text": "Makanan yang masih hangat di meja?",
+     "start": 32.926,
+     "end": 34.525
+    },
+    {
+     "text": "Itu rekaan, bukan catatan sidang.",
+     "start": 34.765,
+     "end": 36.664
+    },
+    {
+     "text": "Cerpen fiksi Conan Doyle tahun 1884",
+     "start": 36.904,
+     "end": 40.331
+    },
+    {
+     "text": "membuat kisah ini terkenal.",
+     "start": 40.431,
+     "end": 41.858
+    }
+   ],
+   "keyframes": 14,
+   "layers": 13
+  },
+  {
+   "id": "sc_06",
+   "start": 42.308,
+   "end": 49.493,
+   "duration": 7.185,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": "parallax_drift",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 42.308,
+    "end": 42.308
+   },
+   "subtitles": [
+    {
+     "text": "Ada yang menduga uap alkohol dari tong",
+     "start": 42.608,
+     "end": 44.4
+    },
+    {
+     "text": "yang bocor membuat kapten takut",
+     "start": 44.5,
+     "end": 46.144
+    },
+    {
+     "text": "kapal akan meledak,",
+     "start": 46.244,
+     "end": 47.123
+    },
+    {
+     "text": "lalu semua turun ke sekoci.",
+     "start": 47.223,
+     "end": 48.588
+    }
+   ],
+   "keyframes": 13,
+   "layers": 24
+  },
+  {
+   "id": "sc_07",
+   "start": 49.493,
+   "end": 55.064,
+   "duration": 5.571,
+   "beat": "climax",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "silence_drop",
+    "render_as": "cut",
+    "start": 49.493,
+    "end": 49.493
+   },
+   "subtitles": [
+    {
+     "text": "Catatan terakhir di buku log",
+     "start": 49.793,
+     "end": 51.185
+    },
+    {
+     "text": "ditulis 25 November,",
+     "start": 51.285,
+     "end": 52.884
+    },
+    {
+     "text": "dekat pulau Santa Maria di Azores.",
+     "start": 52.984,
+     "end": 54.614
+    }
+   ],
+   "keyframes": 20,
+   "layers": 16
+  },
+  {
+   "id": "sc_08a",
+   "start": 55.064,
+   "end": 56.664,
+   "duration": 1.6,
+   "beat": "ending",
+   "validity": "question",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 55.064,
+    "end": 55.064
+   },
+   "subtitles": [],
+   "keyframes": 0,
+   "layers": 22
+  },
+  {
+   "id": "sc_08b",
+   "start": 56.664,
+   "end": 63.145,
+   "duration": 6.481,
+   "beat": "ending",
+   "validity": "question",
+   "camera": null,
+   "transition_in": {
+    "type": "match_cut",
+    "render_as": "cut",
+    "start": 56.664,
+    "end": 56.664
+   },
+   "subtitles": [
+    {
+     "text": "Sepuluh orang itu tidak pernah ditemukan.",
+     "start": 56.964,
+     "end": 59.028
+    },
+    {
+     "text": "Apa yang membuat mereka meninggalkan kapal",
+     "start": 59.268,
+     "end": 61.346
+    },
+    {
+     "text": "yang masih bisa berlayar?",
+     "start": 61.446,
+     "end": 62.695
+    }
+   ],
+   "keyframes": 8,
+   "layers": 16
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "group": "props",
+ "label": "Properti adegan",
+ "count": 4,
+ "entries": [
+  {
+   "id": "PROP_LIFEBOAT_CRADLE_EMPTY_001",
+   "category": "prop",
+   "group": "prop",
+   "name": "Dua penyangga sekoci kosong",
+   "dramatic_function": "Properti bukti untuk adegan karakter.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Dua penyangga sekoci kosong (sekoci yang hilang: lifeboat)",
+   "object_behavior": "objek lifeboat_cradle_empty",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "",
+   "example_scene_usage": "Pakai di scene lalu geser posisinya di inspector.",
+   "keywords": [
+    "dudukan sekoci",
+    "sekoci hilang",
+    "chock",
+    "penyangga"
+   ],
+   "engine_ref": {
+    "type": "object",
+    "key": "lifeboat_cradle_empty"
+   }
+  },
+  {
+   "id": "PROP_DISCOVERY_BOAT_002",
+   "category": "prop",
+   "group": "prop",
+   "name": "Perahu tim penemu (perahu dayung kayu)",
+   "dramatic_function": "Properti pendukung adegan karakter.",
+   "suitable_for": [
+    "subject"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Perahu tim penemu (perahu dayung kayu)",
+   "object_behavior": "objek discovery_boat",
+   "camera_behavior": "",
+   "motion_behavior": "boat_drift",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "",
+   "example_scene_usage": "Pakai di scene lalu geser posisinya di inspector.",
+   "keywords": [
+    "perahu dayung",
+    "tim penemu",
+    "dei gratia"
+   ],
+   "engine_ref": {
+    "type": "object",
+    "key": "discovery_boat"
+   }
+  },
+  {
+   "id": "PROP_PEG_RAIL_003",
+   "category": "prop",
+   "group": "prop",
+   "name": "Gantungan jas",
+   "dramatic_function": "Properti bukti untuk adegan karakter.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Gantungan jas",
+   "object_behavior": "objek peg_rail",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "",
+   "example_scene_usage": "Pakai di scene lalu geser posisinya di inspector.",
+   "keywords": [
+    "gantungan",
+    "jas",
+    "pasak"
+   ],
+   "engine_ref": {
+    "type": "object",
+    "key": "peg_rail"
+   }
+  },
+  {
+   "id": "PROP_OILSKIN_ONE_004",
+   "category": "prop",
+   "group": "prop",
+   "name": "Jas hujan tergantung",
+   "dramatic_function": "Properti bukti untuk adegan karakter.",
+   "suitable_for": [
+    "evidence"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Jas hujan tergantung",
+   "object_behavior": "objek oilskin_one",
+   "camera_behavior": "",
+   "motion_behavior": "cloth_sway",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "",
+   "example_scene_usage": "Pakai di scene lalu geser posisinya di inspector.",
+   "keywords": [
+    "jas hujan",
+    "oilskin"
+   ],
+   "engine_ref": {
+    "type": "object",
+    "key": "oilskin_one"
+   }
+  }
+ ]
+}

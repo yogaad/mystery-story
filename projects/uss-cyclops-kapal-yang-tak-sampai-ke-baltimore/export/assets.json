@@ -1,0 +1,3222 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/basement_wall.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/basement_wall.png"
+  },
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_04",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_04",
+    "sc_06",
+    "sc_07",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/fog_front.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_front.png"
+  },
+  {
+   "path": "assets/placeholder/footprints.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/footprints.png"
+  },
+  {
+   "path": "assets/placeholder/light_beam.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/light_beam.png"
+  },
+  {
+   "path": "assets/placeholder/moon.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon.png"
+  },
+  {
+   "path": "assets/placeholder/moon_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon_glow.png"
+  },
+  {
+   "path": "assets/placeholder/moon_reflection.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon_reflection.png"
+  },
+  {
+   "path": "assets/placeholder/radio_panel.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/radio_panel.png"
+  },
+  {
+   "path": "assets/placeholder/sea_day.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_day.png"
+  },
+  {
+   "path": "assets/placeholder/sea_far.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_far.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/shadow_shape.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/shadow_shape.png"
+  },
+  {
+   "path": "assets/placeholder/ship_hull.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_hull.png"
+  },
+  {
+   "path": "assets/placeholder/ship_rigging.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_rigging.png"
+  },
+  {
+   "path": "assets/placeholder/sky_night.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_night.png"
+  },
+  {
+   "path": "assets/placeholder/sky_overcast.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_overcast.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_03",
+    "sc_04",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/placeholder/warm_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_05",
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/warm_glow.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_03",
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": false,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_01_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_01_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_03_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_03_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_05_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/uss-cyclops-kapal-yan-9e379b_sc_05_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/uss-cyclops-kapal-yan-9e379b_thumb_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a large steel naval collier leaving Barbados under a grey sky, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/uss-cyclops-kapal-yan-9e379b_thumb_full.png"
+  },
+  {
+   "path": "assets/scenes/generic/cargo_ore.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/cargo_ore.png"
+  },
+  {
+   "path": "assets/scenes/generic/hanging_lamp.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/hanging_lamp.png"
+  },
+  {
+   "path": "assets/scenes/generic/hold_steel_back.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/hold_steel_back.png"
+  },
+  {
+   "path": "assets/scenes/generic/hold_steel_girder.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/hold_steel_girder.png"
+  },
+  {
+   "path": "assets/scenes/generic/myth_eye.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/myth_eye.png"
+  },
+  {
+   "path": "assets/scenes/generic/myth_eye_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/myth_eye_glow.png"
+  },
+  {
+   "path": "assets/scenes/generic/myth_eye_iris.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/myth_eye_iris.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_01f03973.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_01f03973.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_29494e88.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_29494e88.png"
+  },
+  {
+   "path": "assets/scenes/generic/submarine_silhouette.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/submarine_silhouette.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_p1_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_p1_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_11.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_11.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_12.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_12.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_13.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_13.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_14.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_14.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_15.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_15.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_16.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_16.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_7.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_7.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t0_9.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t0_9.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t1_x0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t1_x0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t1_x1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t1_x1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t1_x2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t1_x2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/11372e0425_t1_x3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/11372e0425_t1_x3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_area.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_area.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge11.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge11.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge12.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge12.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge13.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge13.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge14.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge14.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge15.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge15.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge16.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge16.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge17.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge17.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge18.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge18.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge19.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge19.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge20.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge20.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge21.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge21.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge22.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge22.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge23.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge23.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge24.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge24.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge25.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge25.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge26.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge26.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge27.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge27.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge28.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge28.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge29.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge29.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge30.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge30.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge31.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge31.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge32.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge32.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge33.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge33.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge34.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge34.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge35.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge35.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge36.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge36.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge37.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge37.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge38.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge38.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge39.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge39.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge40.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge40.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge41.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge41.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge42.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge42.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge43.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge43.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge44.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge44.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge45.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge45.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge46.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge46.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge47.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge47.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge48.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge48.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge49.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge49.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge7.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge7.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/b84134b5e6_edge9.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/b84134b5e6_edge9.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_end.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_end.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_lost.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_lost.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_stop.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_stop.png"
+  },
+  {
+   "path": "assets/scenes/geomap/ship_l.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/ship_l.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_3a1b86720a.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_3a1b86720a.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_4291c2951a.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_4291c2951a.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_476a5fc7a5.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_476a5fc7a5.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_4b956778ff.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_4b956778ff.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_669cb17048.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of a silent maritime wireless station with headphones resting on the desk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_669cb17048.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_7326792dca.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_7326792dca.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_770279c187.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of an archive desk with naval records under a dim lamp, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_770279c187.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_bb6e7e058d.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of an Atlantic chart showing Brazil, Barbados and Baltimore with room for separate location labels, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of a cold empty Atlantic horizon fading into dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_bb6e7e058d.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_0.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_0.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_1.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_1.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_2.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_2.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_3.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_3.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_4.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_4.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_5.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_5.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_6.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_6.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_7.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_7.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_8.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_8.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_9.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_9.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/stamp_myth.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D illustration, myth, of an old illustrated maritime magazine with a triangular motif over open water, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/stamp_myth.png"
+  },
+  {
+   "path": "assets/scenes/ship_hold/light_pool.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of dark manganese ore heaped in the steel hold of an early twentieth-century collier, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_hold/light_pool.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/deck.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/deck.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/fore_props.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/fore_props.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lifeboat_cradle_empty.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/rigging.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/rigging.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sea.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sea.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sky.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sky.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/waves.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of a ship manifest on a desk beside a single empty chair, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/waves.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "archive_crackle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "crackle"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "drone_cold_sea",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 55,
+    "chord": [
+     1,
+     1.5,
+     2.0
+    ],
+    "lfo": 0.05
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ending_suspended",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 73.4,
+    "chord": [
+     1,
+     1.414,
+     2.0
+    ],
+    "lfo": 0.03
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "low_drone_sea",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "drone",
+    "f": 55
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "low_drone_sub",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "drone",
+    "f": 38
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "metal_hatch_clank",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "metal",
+    "f": 300,
+    "hits": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_page_turn",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_rustle",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "radio_signal_lost",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "beep_cut",
+    "f": 1000
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "radio_sos_morse",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "morse_sos",
+    "f": 720
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "war_distant",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "war_distant"
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 148,
+  "placeholder_images": 20,
+  "missing": [
+   "scenes/collage/dim.png"
+  ],
+  "audio": 14
+ }
+}

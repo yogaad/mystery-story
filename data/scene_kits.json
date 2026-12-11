@@ -1,0 +1,5036 @@
+{
+ "sea_night_ship": {
+  "label": "Laut malam + kapal",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "moon",
+    "role": "background",
+    "asset": "placeholder/moon.png",
+    "width": 0.17,
+    "position": [
+     0.73,
+     0.2
+    ],
+    "depth": 0.04
+   },
+   {
+    "id": "moon_glow",
+    "role": "light",
+    "asset": "placeholder/moon_glow.png",
+    "width": 0.75,
+    "position": [
+     0.73,
+     0.2
+    ],
+    "depth": 0.04,
+    "blend": "screen",
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.55,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_far.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "moon_reflection",
+    "role": "light",
+    "asset": "placeholder/moon_reflection.png",
+    "width": 0.42,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.73,
+     0.51
+    ],
+    "depth": 0.22,
+    "blend": "screen",
+    "opacity": 0.8,
+    "presets": [
+     {
+      "name": "light_flicker",
+      "intensity": 1.4
+     }
+    ]
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.85,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_rigging",
+    "role": "subject",
+    "asset": "placeholder/ship_rigging.png",
+    "name": "Layar & tali",
+    "width": 0.8,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.45,
+     0.648
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.7
+     },
+     {
+      "name": "cloth_sway",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_hull",
+    "role": "subject",
+    "asset": "placeholder/ship_hull.png",
+    "name": "Kapal",
+    "width": 0.8,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.45,
+     0.648
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.7
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.632
+    ],
+    "depth": 0.62,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.37,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.9
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.4,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.9,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "rope",
+    "role": "foreground",
+    "asset": "placeholder/foreground_rope.png",
+    "width": 0.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.09,
+     -0.02
+    ],
+    "depth": 1.15,
+    "presets": [
+     {
+      "name": "swaying_rope",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "rail",
+    "role": "foreground",
+    "asset": "placeholder/foreground_rail.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     1.03
+    ],
+    "depth": 1.2,
+    "presets": [
+     {
+      "name": "layered_parallax",
+      "intensity": 0.4
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.8,
+   "tint": "#9fb7bd",
+   "tint_opacity": 0.18
+  },
+  "focal_hint": "ship_hull",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "sunyi, dingin",
+  "lighting": "bulan kanan atas",
+  "color_palette": [
+   "#0b141a",
+   "#22404a",
+   "#9fb7bd"
+  ],
+  "tags": [
+   "kapal",
+   "laut",
+   "malam",
+   "ship",
+   "sea"
+  ],
+  "fact_safe": true
+ },
+ "sea_day_ship": {
+  "label": "Laut siang mendung + kapal",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_overcast.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.7,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_rigging",
+    "role": "subject",
+    "asset": "placeholder/ship_rigging.png",
+    "name": "Layar & tali",
+    "width": 0.72,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.52,
+     0.65
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.7
+     },
+     {
+      "name": "cloth_sway",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_hull",
+    "role": "subject",
+    "asset": "placeholder/ship_hull.png",
+    "name": "Kapal",
+    "width": 0.72,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.52,
+     0.65
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.7
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.633
+    ],
+    "depth": 0.62,
+    "tile": true,
+    "opacity": 0.9,
+    "offset": [
+     0.37,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.9
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 0.8
+   }
+  ],
+  "grade": {
+   "saturation": 0.75,
+   "tint": "#a9b8ba",
+   "tint_opacity": 0.15
+  },
+  "focal_hint": "ship_hull",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "tenang tapi salah",
+  "lighting": "siang mendung merata",
+  "color_palette": [
+   "#46525a",
+   "#8a979b",
+   "#c9cfcf"
+  ],
+  "tags": [
+   "kapal",
+   "laut",
+   "siang",
+   "atlantik",
+   "ship",
+   "sea"
+  ],
+  "fact_safe": true
+ },
+ "ship_deck_empty": {
+  "label": "Dek kapal kosong (kartun, tampak samping)",
+  "group": "kapal",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "scenes/ship_side/sky.png",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "scenes/ship_side/sea.png",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "mist_far",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.12,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.25,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "scenes/ship_side/waves.png",
+    "width": 1.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.462
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.6,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "shrouds",
+    "role": "midground",
+    "asset": "scenes/ship_side/rigging.png",
+    "name": "Layar, boom dan tali temali",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 0.45
+   },
+   {
+    "id": "deck",
+    "role": "midground",
+    "asset": "scenes/ship_side/deck.png",
+    "name": "Pagar kapal dan dek",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "davits",
+    "role": "midground",
+    "asset": "scenes/objects/lifeboat_cradle_empty.png",
+    "name": "Dua penyangga sekoci kosong",
+    "width": 0.42,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.765,
+     0.8
+    ],
+    "depth": 0.5,
+    "visibility": "clear"
+   },
+   {
+    "id": "rail",
+    "role": "foreground",
+    "asset": "scenes/ship_side/fore_props.png",
+    "name": "Gulungan tali dan tong (latar depan)",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 1.2
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 0.45
+   }
+  ],
+  "grade": {
+   "saturation": 1.0,
+   "tint": "#ffe2b0",
+   "tint_opacity": 0.05
+  },
+  "focal_hint": "davits",
+  "camera_suggestions": [
+   "locked_off",
+   "slow_push_in",
+   "lateral_tracking"
+  ],
+  "mood": "kosong di siang terang",
+  "lighting": "matahari sore dari kanan, bayangan pagar di dek",
+  "color_palette": [
+   "#5f9bd0",
+   "#c48a50",
+   "#25304f",
+   "#c8322a"
+  ],
+  "tags": [
+   "dek",
+   "sekoci",
+   "kosong",
+   "deck",
+   "lifeboat",
+   "kartun"
+  ],
+  "fact_safe": true
+ },
+ "open_sea_empty": {
+  "label": "Laut lepas kosong",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_overcast.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.8,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.62
+    ],
+    "depth": 0.65,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.4,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.0
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.75,
+   "tint": "#a9b8ba",
+   "tint_opacity": 0.15
+  },
+  "focal_hint": "fog_back",
+  "camera_suggestions": [
+   "slow_pull_out",
+   "parallax_drift",
+   "locked_off"
+  ],
+  "mood": "hampa",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "laut",
+   "kosong",
+   "horizon",
+   "sea"
+  ],
+  "fact_safe": true
+ },
+ "open_sea_lifeboat": {
+  "label": "Sekoci di laut lepas",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_overcast.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.65,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.8,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "lifeboat",
+    "role": "subject",
+    "asset": "placeholder/lifeboat.png",
+    "name": "Sekoci",
+    "width": 0.16,
+    "position": [
+     0.6,
+     0.57
+    ],
+    "depth": 0.45,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "boat_drift",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.62
+    ],
+    "depth": 0.65,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.4,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.0
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "lifeboat",
+  "camera_suggestions": [
+   "extreme_pull_out",
+   "slow_push_in"
+  ],
+  "mood": "terombang-ambing",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "sekoci",
+   "lifeboat",
+   "laut",
+   "meninggalkan kapal"
+  ],
+  "fact_safe": false
+ },
+ "storm_sea": {
+  "label": "Laut badai",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "lightning",
+    "role": "light",
+    "asset": "placeholder/moon_glow.png",
+    "width": 2.2,
+    "position": [
+     0.4,
+     0.2
+    ],
+    "depth": 0.03,
+    "blend": "screen",
+    "opacity": 0.0,
+    "presets": [
+     {
+      "name": "lightning_flash"
+     }
+    ]
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.7,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 2.0
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_far.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.95,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.5
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_rigging",
+    "role": "subject",
+    "asset": "placeholder/ship_rigging.png",
+    "name": "Layar & tali",
+    "width": 0.7,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.65
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "ship_roll",
+      "intensity": 0.9
+     },
+     {
+      "name": "cloth_sway",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_hull",
+    "role": "subject",
+    "asset": "placeholder/ship_hull.png",
+    "name": "Kapal",
+    "width": 0.7,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.65
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "ship_roll",
+      "intensity": 0.9
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.625
+    ],
+    "depth": 0.62,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.37,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.8
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "rain",
+    "role": "atmosphere",
+    "asset": "placeholder/rain_streaks.png",
+    "width": 1.3,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.95,
+    "tile": true,
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "rain_on_window"
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "ship_hull",
+  "camera_suggestions": [
+   "restrained_handheld",
+   "handheld_shake"
+  ],
+  "mood": "kacau",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "badai",
+   "storm",
+   "hujan",
+   "waterspout"
+  ],
+  "fact_safe": false
+ },
+ "cabin_lantern": {
+  "label": "Kabin kapal, lampu minyak",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/cabin_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "window_view",
+    "role": "background",
+    "asset": "placeholder/cabin_window_view.png",
+    "width": 0.3,
+    "position": [
+     0.74,
+     0.32
+    ],
+    "depth": 0.12
+   },
+   {
+    "id": "window",
+    "role": "midground",
+    "asset": "placeholder/cabin_window_frame.png",
+    "width": 0.34,
+    "position": [
+     0.74,
+     0.32
+    ],
+    "depth": 0.15
+   },
+   {
+    "id": "shadow",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.4,
+    "position": [
+     0.45,
+     0.55
+    ],
+    "depth": 0.2,
+    "blend": "multiply",
+    "opacity": 0.7,
+    "presets": [
+     {
+      "name": "moving_shadow"
+     }
+    ]
+   },
+   {
+    "id": "table",
+    "role": "midground",
+    "asset": "placeholder/table_wood.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.7
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "lantern",
+    "role": "subject",
+    "asset": "placeholder/lantern.png",
+    "name": "Lampu minyak",
+    "width": 0.22,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.3,
+     0.38
+    ],
+    "depth": 0.45,
+    "presets": [
+     {
+      "name": "swaying_rope",
+      "intensity": 0.25
+     }
+    ]
+   },
+   {
+    "id": "lantern_glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 0.9,
+    "position": [
+     0.3,
+     0.47
+    ],
+    "depth": 0.45,
+    "blend": "screen",
+    "opacity": 0.75,
+    "presets": [
+     {
+      "name": "lantern_flicker"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "door",
+    "role": "foreground",
+    "asset": "placeholder/door_frame.png",
+    "width": 1.4,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 1.2,
+    "opacity": 0.9
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "table",
+  "camera_suggestions": [
+   "cinematic_push",
+   "hidden_observer_camera",
+   "rack_focus"
+  ],
+  "mood": "ditinggalkan",
+  "lighting": "lampu minyak berkedip",
+  "color_palette": [
+   "#2b1e14",
+   "#6b4a2c",
+   "#e0b070"
+  ],
+  "tags": [
+   "kabin",
+   "cabin",
+   "interior",
+   "barang pribadi",
+   "meja"
+  ],
+  "fact_safe": true
+ },
+ "cabin_doorway_dark": {
+  "label": "Pintu kabin gelap",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/cabin_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "lantern_glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 0.7,
+    "position": [
+     0.6,
+     0.5
+    ],
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "flickering_lantern"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.6,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "door",
+    "role": "foreground",
+    "asset": "placeholder/door_frame.png",
+    "width": 1.5,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 1.25,
+    "presets": [
+     {
+      "name": "door_slow_open",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "lantern_glow",
+  "camera_suggestions": [
+   "reveal_from_behind_object",
+   "first_person_flashlight"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "pintu",
+   "door",
+   "kabin",
+   "masuk"
+  ],
+  "fact_safe": true
+ },
+ "ship_hold_barrels": {
+  "label": "Palka kapal, tong muatan",
+  "group": "kapal",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/basement_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "barrel_0",
+    "role": "midground",
+    "asset": "placeholder/barrel.png",
+    "width": 0.22,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.2,
+     0.62
+    ],
+    "depth": 0.35
+   },
+   {
+    "id": "barrel_1",
+    "role": "midground",
+    "asset": "placeholder/barrel.png",
+    "width": 0.22,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.4,
+     0.64
+    ],
+    "depth": 0.38
+   },
+   {
+    "id": "barrel_2",
+    "role": "midground",
+    "asset": "placeholder/barrel.png",
+    "width": 0.22,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.62,
+     0.63
+    ],
+    "depth": 0.36
+   },
+   {
+    "id": "barrel_3",
+    "role": "midground",
+    "asset": "placeholder/barrel.png",
+    "width": 0.22,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.82,
+     0.65
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "barrel_front",
+    "role": "subject",
+    "asset": "placeholder/barrel.png",
+    "name": "Tong alkohol",
+    "width": 0.32,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.44,
+     0.8
+    ],
+    "depth": 0.6,
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.35
+     }
+    ]
+   },
+   {
+    "id": "lantern",
+    "role": "midground",
+    "asset": "placeholder/lantern.png",
+    "name": "Lentera gantung",
+    "width": 0.12,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.7,
+     0.18
+    ],
+    "depth": 0.45,
+    "presets": [
+     {
+      "name": "rope_sway",
+      "intensity": 0.7
+     }
+    ]
+   },
+   {
+    "id": "beam_fg",
+    "role": "foreground",
+    "asset": "placeholder/foreground_rope.png",
+    "width": 0.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.1,
+     -0.02
+    ],
+    "depth": 1.15,
+    "opacity": 0.9,
+    "presets": [
+     {
+      "name": "swaying_rope",
+      "intensity": 0.25
+     }
+    ]
+   },
+   {
+    "id": "light_shaft",
+    "role": "light",
+    "asset": "placeholder/light_beam.png",
+    "width": 1.2,
+    "position": [
+     0.75,
+     0.2
+    ],
+    "rotation": 60,
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.75,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "barrel_front",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "pengap",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "palka",
+   "tong",
+   "alkohol",
+   "muatan",
+   "barrel",
+   "cargo"
+  ],
+  "fact_safe": true
+ },
+ "evidence_table_overhead": {
+  "label": "Meja bukti (overhead)",
+  "group": "arsip",
+  "layers": [
+   {
+    "id": "table",
+    "role": "background",
+    "asset": "placeholder/table_wood.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.05
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "paper_tex",
+    "role": "light",
+    "asset": "placeholder/paper_texture.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 0.25
+   },
+   {
+    "id": "lamp_glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 1.2,
+    "position": [
+     0.45,
+     0.42
+    ],
+    "depth": 0.1,
+    "blend": "screen",
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.6,
+    "tile": true,
+    "opacity": 0.25,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": null,
+  "camera_suggestions": [
+   "overhead_evidence_camera",
+   "push_to_detail",
+   "rack_focus"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "bukti",
+   "evidence",
+   "meja",
+   "overhead"
+  ],
+  "fact_safe": true
+ },
+ "map_table_overhead": {
+  "label": "Peta di meja (overhead)",
+  "group": "peta",
+  "layers": [
+   {
+    "id": "table",
+    "role": "background",
+    "asset": "placeholder/table_wood.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.05
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "map",
+    "role": "midground",
+    "asset": "placeholder/paper_map.png",
+    "width": 0.95,
+    "position": [
+     0.5,
+     0.48
+    ],
+    "rotation": -2,
+    "depth": 0.2
+   },
+   {
+    "id": "route",
+    "role": "evidence",
+    "asset": "placeholder/map_route.png",
+    "name": "Rute",
+    "width": 0.95,
+    "position": [
+     0.5,
+     0.48
+    ],
+    "rotation": -2,
+    "depth": 0.2,
+    "presets": [
+     {
+      "name": "map_route_trace"
+     }
+    ]
+   },
+   {
+    "id": "compass",
+    "role": "evidence",
+    "asset": "placeholder/compass_body.png",
+    "name": "Kompas",
+    "width": 0.24,
+    "position": [
+     0.8,
+     0.63
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "compass_needle",
+    "role": "evidence",
+    "asset": "placeholder/compass_needle.png",
+    "name": "Jarum kompas",
+    "width": 0.24,
+    "position": [
+     0.8,
+     0.63
+    ],
+    "depth": 0.4,
+    "presets": [
+     {
+      "name": "compass_spin",
+      "intensity": 0.3
+     }
+    ]
+   },
+   {
+    "id": "lamp_glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 1.3,
+    "position": [
+     0.4,
+     0.4
+    ],
+    "depth": 0.1,
+    "blend": "screen",
+    "opacity": 0.3
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "route",
+  "camera_suggestions": [
+   "map_trace_camera",
+   "overhead_evidence_camera"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "peta",
+   "map",
+   "rute",
+   "route",
+   "azores",
+   "navigasi",
+   "menuju",
+   "berangkat",
+   "pelayaran",
+   "jalur"
+  ],
+  "fact_safe": true
+ },
+ "archive_room": {
+  "label": "Ruang arsip",
+  "group": "arsip",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/archive_shelves.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "light_shaft",
+    "role": "light",
+    "asset": "placeholder/light_beam.png",
+    "width": 1.6,
+    "position": [
+     0.85,
+     0.15
+    ],
+    "rotation": 115,
+    "depth": 0.2,
+    "blend": "screen",
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.55,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "shelf_fg",
+    "role": "foreground",
+    "asset": "placeholder/door_frame.png",
+    "width": 1.6,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 1.2,
+    "opacity": 0.8
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": null,
+   "tint_opacity": 0.0
+  },
+  "focal_hint": "light_shaft",
+  "camera_suggestions": [
+   "lateral_tracking",
+   "pan_right",
+   "slow_push_in"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "arsip",
+   "archive",
+   "dokumen",
+   "penyelidikan",
+   "inquiry"
+  ],
+  "fact_safe": true
+ },
+ "newspaper_desk": {
+  "label": "Koran di meja",
+  "group": "arsip",
+  "layers": [
+   {
+    "id": "table",
+    "role": "background",
+    "asset": "placeholder/table_wood.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.05
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "newspaper",
+    "role": "evidence",
+    "asset": "placeholder/newspaper_page.png",
+    "name": "Koran",
+    "width": 0.8,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "rotation": 3,
+    "depth": 0.3,
+    "presets": [
+     {
+      "name": "paper_flutter",
+      "intensity": 0.3
+     }
+    ]
+   },
+   {
+    "id": "paper_tex",
+    "role": "light",
+    "asset": "placeholder/paper_texture.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 0.3
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "newspaper",
+  "camera_suggestions": [
+   "push_to_detail",
+   "overhead_evidence_camera"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "koran",
+   "newspaper",
+   "cerita",
+   "fiksi",
+   "laporan"
+  ],
+  "fact_safe": true
+ },
+ "radio_room": {
+  "label": "Ruang radio",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/basement_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "panel",
+    "role": "midground",
+    "asset": "placeholder/radio_panel.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "dial_glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 0.8,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.4,
+    "blend": "screen",
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "flickering_radio"
+     }
+    ]
+   },
+   {
+    "id": "signal",
+    "role": "light",
+    "asset": "placeholder/moon_glow.png",
+    "width": 0.5,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.4,
+    "blend": "screen",
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "signal_pulse"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "panel",
+  "camera_suggestions": [
+   "slow_push_in",
+   "rack_focus",
+   "locked_off"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "radio",
+   "sinyal",
+   "pesan",
+   "sos",
+   "transmisi"
+  ],
+  "fact_safe": true
+ },
+ "lighthouse_island": {
+  "label": "Mercusuar di pulau",
+  "group": "pantai",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_far.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.6
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "island",
+    "role": "midground",
+    "asset": "placeholder/lighthouse_island.png",
+    "width": 0.85,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     0.78
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "beam",
+    "role": "light",
+    "asset": "placeholder/light_beam.png",
+    "width": 1.4,
+    "position": [
+     0.53,
+     0.47
+    ],
+    "depth": 0.4,
+    "blend": "screen",
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "signal_pulse",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.72
+    ],
+    "depth": 0.6,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.0
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.7
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.8,
+   "tint": "#9fb7bd",
+   "tint_opacity": 0.18
+  },
+  "focal_hint": "island",
+  "camera_suggestions": [
+   "slow_push_in",
+   "extreme_pull_out",
+   "locked_off"
+  ],
+  "mood": "sepi, terisolasi",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "mercusuar",
+   "lighthouse",
+   "penjaga",
+   "penjaga mercusuar"
+  ],
+  "fact_safe": true
+ },
+ "lighthouse_stairs": {
+  "label": "Ruang dalam mercusuar",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "scenes/lighthouse_room/room.png",
+    "width": 1.2,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.0
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.25,
+    "presets": [
+     {
+      "name": "moving_shadow"
+     }
+    ]
+   },
+   {
+    "id": "glow",
+    "role": "light",
+    "asset": "scenes/lighthouse_room/door_light.png",
+    "width": 0.9,
+    "position": [
+     0.86,
+     0.5
+    ],
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "light_flicker",
+      "intensity": 0.4
+     }
+    ]
+   },
+   {
+    "id": "pegs",
+    "role": "evidence",
+    "asset": "scenes/objects/peg_rail.png",
+    "name": "Gantungan jas: dua kosong",
+    "width": 0.42,
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "position": [
+     0.1,
+     0.34
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "coat",
+    "role": "evidence",
+    "asset": "scenes/objects/oilskin_one.png",
+    "name": "Satu jas hujan tergantung",
+    "width": 0.12,
+    "anchor": [
+     0.5,
+     0.02
+    ],
+    "position": [
+     0.173,
+     0.383
+    ],
+    "depth": 0.5,
+    "presets": [
+     {
+      "name": "cloth_sway",
+      "intensity": 0.3
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.75,
+   "tint": "#a9b8ba",
+   "tint_opacity": 0.15
+  },
+  "focal_hint": "coat",
+  "camera_suggestions": [
+   "slow_push_in",
+   "rack_focus",
+   "locked_off"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "mercusuar",
+   "interior",
+   "jas",
+   "penjaga"
+  ],
+  "fact_safe": true
+ },
+ "harbor_fog": {
+  "label": "Pelabuhan berkabut",
+  "group": "pantai",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_overcast.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.7,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.55
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "pier",
+    "role": "midground",
+    "asset": "placeholder/harbor_pier.png",
+    "width": 1.1,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.45,
+     0.68
+    ],
+    "depth": 0.45
+   },
+   {
+    "id": "waves_front",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.6,
+    "tile": true,
+    "opacity": 1.0,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.55,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.75,
+   "tint": "#a9b8ba",
+   "tint_opacity": 0.15
+  },
+  "focal_hint": "pier",
+  "camera_suggestions": [
+   "lateral_tracking",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "pelabuhan",
+   "harbor",
+   "dermaga",
+   "berangkat",
+   "new york",
+   "gibraltar"
+  ],
+  "fact_safe": true
+ },
+ "forest_fog": {
+  "label": "Hutan berkabut",
+  "group": "darat",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_overcast.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.75,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "forest_back",
+    "role": "background",
+    "asset": "placeholder/forest_back.png",
+    "width": 1.4,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     0.9
+    ],
+    "depth": 0.25
+   },
+   {
+    "id": "fog_mid",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.6
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.4,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 1.2
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "forest_mid",
+    "role": "midground",
+    "asset": "placeholder/forest_mid.png",
+    "width": 1.6,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     1.02
+    ],
+    "depth": 0.55
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.75
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.9,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "forest_mid",
+  "camera_suggestions": [
+   "parallax_drift",
+   "lateral_tracking",
+   "hidden_observer_camera"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "hutan",
+   "forest",
+   "kabut",
+   "jalan setapak"
+  ],
+  "fact_safe": true
+ },
+ "village_empty": {
+  "label": "Desa kosong",
+  "group": "darat",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_dusk.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "village",
+    "role": "midground",
+    "asset": "placeholder/village_houses.png",
+    "width": 1.4,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     0.98
+    ],
+    "depth": 0.45
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.72
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.4,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.9,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "village",
+  "camera_suggestions": [
+   "slow_push_in",
+   "pan_right"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "desa",
+   "village",
+   "kosong",
+   "penduduk"
+  ],
+  "fact_safe": true
+ },
+ "cave_mouth": {
+  "label": "Mulut gua",
+  "group": "darat",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/cave_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "mist_far",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.12,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.25,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 0.8,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "distant_light"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.6,
+    "tile": true,
+    "opacity": 0.4,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "mouth",
+    "role": "foreground",
+    "asset": "placeholder/cave_mouth.png",
+    "width": 1.5,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 1.15
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "glow",
+  "camera_suggestions": [
+   "first_person_flashlight",
+   "slow_push_in"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "gua",
+   "cave",
+   "lorong"
+  ],
+  "fact_safe": true
+ },
+ "basement_cellar": {
+  "label": "Ruang bawah tanah",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/basement_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 0.9,
+    "position": [
+     0.35,
+     0.3
+    ],
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "flickering_lantern"
+     }
+    ]
+   },
+   {
+    "id": "shadow",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.4,
+    "position": [
+     0.6,
+     0.6
+    ],
+    "depth": 0.2,
+    "blend": "multiply",
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "shadow_pass"
+     }
+    ]
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "glow",
+  "camera_suggestions": [
+   "hidden_observer_camera",
+   "slow_push_in"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "ruang bawah tanah",
+   "basement",
+   "gudang"
+  ],
+  "fact_safe": true
+ },
+ "snow_slope_tent": {
+  "label": "Lereng salju + tenda",
+  "group": "darat",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_snow.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "mountains",
+    "role": "background",
+    "asset": "placeholder/mountains_far.png",
+    "width": 1.4,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     0.6
+    ],
+    "depth": 0.15
+   },
+   {
+    "id": "mist_far",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.12,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.52
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "slope",
+    "role": "midground",
+    "asset": "placeholder/snow_slope.png",
+    "width": 1.5,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     1.02
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "tent",
+    "role": "subject",
+    "asset": "placeholder/tent_torn.png",
+    "name": "Tenda sobek",
+    "width": 0.5,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.42,
+     0.72
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "footprints",
+    "role": "evidence",
+    "asset": "placeholder/footprints.png",
+    "name": "Jejak kaki",
+    "width": 0.25,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.62,
+     0.72
+    ],
+    "depth": 0.55,
+    "opacity": 0.8
+   },
+   {
+    "id": "snow",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.9,
+    "tile": true,
+    "opacity": 0.8,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 2.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "tent",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "salju",
+   "snow",
+   "gunung",
+   "tenda",
+   "tent",
+   "pendaki",
+   "ural",
+   "dyatlov"
+  ],
+  "fact_safe": true
+ },
+ "arctic_ice_ships": {
+  "label": "Es Arktik + kapal terjebak",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_snow.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.48
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ice",
+    "role": "midground",
+    "asset": "placeholder/ice_field.png",
+    "width": 1.5,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     1.0
+    ],
+    "depth": 0.4
+   },
+   {
+    "id": "ship_rigging",
+    "role": "subject",
+    "asset": "placeholder/ship_rigging.png",
+    "name": "Layar & tali",
+    "width": 0.55,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.6
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.15
+     },
+     {
+      "name": "cloth_sway",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ship_hull",
+    "role": "subject",
+    "asset": "placeholder/ship_hull.png",
+    "name": "Kapal",
+    "width": 0.55,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.6
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "gentle_ship_roll",
+      "intensity": 0.15
+     }
+    ]
+   },
+   {
+    "id": "snow",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.9,
+    "tile": true,
+    "opacity": 0.7,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 1.5
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "ship_hull",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "es",
+   "ice",
+   "arktik",
+   "arctic",
+   "ekspedisi",
+   "franklin",
+   "erebus",
+   "terror"
+  ],
+  "fact_safe": true
+ },
+ "beach_south_sea": {
+  "label": "Pantai laut selatan",
+  "group": "pantai",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_dusk.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.4,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.52
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.58
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.8,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 1.0
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "beach",
+    "role": "midground",
+    "asset": "placeholder/beach_sand.png",
+    "width": 1.5,
+    "anchor": [
+     0.5,
+     1.0
+    ],
+    "position": [
+     0.5,
+     1.02
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "jungle",
+    "role": "foreground",
+    "asset": "placeholder/jungle_edge.png",
+    "width": 1.2,
+    "anchor": [
+     0.0,
+     1.0
+    ],
+    "position": [
+     -0.05,
+     1.0
+    ],
+    "depth": 1.05,
+    "presets": [
+     {
+      "name": "curtain_move",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.62
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "sea",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "pantai",
+   "beach",
+   "laut selatan",
+   "ombak",
+   "legenda",
+   "jawa"
+  ],
+  "fact_safe": true
+ },
+ "underwater_wreck": {
+  "label": "Bangkai kapal bawah air",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "deep",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.25,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "light_shaft",
+    "role": "light",
+    "asset": "placeholder/light_beam.png",
+    "width": 1.8,
+    "position": [
+     0.4,
+     0.05
+    ],
+    "rotation": 80,
+    "depth": 0.1,
+    "blend": "screen",
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "ship_rigging",
+    "role": "subject",
+    "asset": "placeholder/ship_rigging.png",
+    "name": "Layar & tali",
+    "width": 0.75,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.82
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "debris_float",
+      "intensity": 0.2
+     },
+     {
+      "name": "cloth_sway",
+      "intensity": 0.6
+     }
+    ],
+    "rotation": 18
+   },
+   {
+    "id": "ship_hull",
+    "role": "subject",
+    "asset": "placeholder/ship_hull.png",
+    "name": "Kapal",
+    "width": 0.75,
+    "anchor": [
+     0.5,
+     0.78
+    ],
+    "position": [
+     0.5,
+     0.82
+    ],
+    "depth": 0.55,
+    "visibility": "silhouette",
+    "presets": [
+     {
+      "name": "debris_float",
+      "intensity": 0.2
+     }
+    ],
+    "rotation": 18
+   },
+   {
+    "id": "particles",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "debris_float"
+     },
+     {
+      "name": "dust_motion"
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "ship_hull",
+  "camera_suggestions": [
+   "underwater_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "bawah air",
+   "underwater",
+   "karam",
+   "wreck",
+   "tenggelam"
+  ],
+  "fact_safe": true
+ },
+ "empty_horizon_dusk": {
+  "label": "Cakrawala senja kosong",
+  "group": "laut",
+  "layers": [
+   {
+    "id": "sky",
+    "role": "background",
+    "asset": "placeholder/sky_dusk.png",
+    "width": 1.22,
+    "position": [
+     0.5,
+     0.36
+    ],
+    "depth": 0.02
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.47
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.45,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.8
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "sea",
+    "role": "background",
+    "asset": "placeholder/sea_day.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.505
+    ],
+    "depth": 0.2
+   },
+   {
+    "id": "waves_mid",
+    "role": "midground",
+    "asset": "placeholder/sea_waves_mid.png",
+    "width": 2.0,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.56
+    ],
+    "depth": 0.4,
+    "tile": true,
+    "opacity": 0.7,
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "presets": [
+     {
+      "name": "wave_motion",
+      "intensity": 0.4
+     },
+     {
+      "name": "rolling_wave",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.66
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 1.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "sky",
+  "camera_suggestions": [
+   "locked_off",
+   "subtle_camera_breathing",
+   "cinematic_pull"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "cakrawala",
+   "horizon",
+   "akhir",
+   "ending",
+   "senja"
+  ],
+  "fact_safe": true
+ },
+ "office_lamp": {
+  "label": "Meja penyelidik + lampu",
+  "group": "arsip",
+  "layers": [
+   {
+    "id": "wall",
+    "role": "background",
+    "asset": "placeholder/basement_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.1
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 1.0,
+    "position": [
+     0.4,
+     0.45
+    ],
+    "depth": 0.3,
+    "blend": "screen",
+    "opacity": 0.55,
+    "presets": [
+     {
+      "name": "light_flicker"
+     }
+    ]
+   },
+   {
+    "id": "desk",
+    "role": "midground",
+    "asset": "placeholder/table_wood.png",
+    "width": 1.3,
+    "anchor": [
+     0.5,
+     0.0
+    ],
+    "position": [
+     0.5,
+     0.58
+    ],
+    "depth": 0.5
+   },
+   {
+    "id": "letter",
+    "role": "evidence",
+    "asset": "placeholder/letter.png",
+    "name": "Surat/laporan",
+    "width": 0.3,
+    "position": [
+     0.55,
+     0.64
+    ],
+    "rotation": -6,
+    "depth": 0.55,
+    "presets": [
+     {
+      "name": "paper_flutter",
+      "intensity": 0.3
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "letter",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "penyelidik",
+   "investigator",
+   "laporan",
+   "sidang",
+   "inquiry",
+   "kantor"
+  ],
+  "fact_safe": true
+ },
+ "dark_room_photo": {
+  "label": "Ruang gelap + foto lama",
+  "group": "arsip",
+  "layers": [
+   {
+    "id": "black",
+    "role": "background",
+    "asset": "placeholder/basement_wall.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.05,
+    "opacity": 0.4
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "photo",
+    "role": "evidence",
+    "asset": "placeholder/photo_old.png",
+    "name": "Foto lama",
+    "width": 0.55,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "rotation": -3,
+    "depth": 0.4,
+    "presets": [
+     {
+      "name": "photograph_come_alive",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "glow",
+    "role": "light",
+    "asset": "placeholder/warm_glow.png",
+    "width": 1.1,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.35,
+    "blend": "screen",
+    "opacity": 0.3
+   },
+   {
+    "id": "dust",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.7,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "dust_motion",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.85,
+   "tint": "#d9b27f",
+   "tint_opacity": 0.12
+  },
+  "focal_hint": "photo",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "foto",
+   "photo",
+   "keluarga",
+   "kenangan",
+   "korban"
+  ],
+  "fact_safe": true
+ },
+ "night_window_rain": {
+  "label": "Jendela malam berhujan",
+  "group": "interior",
+  "layers": [
+   {
+    "id": "view",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.4
+    ],
+    "depth": 0.05
+   },
+   {
+    "id": "shadow_drift",
+    "role": "light",
+    "asset": "placeholder/shadow_shape.png",
+    "width": 1.7,
+    "position": [
+     0.42,
+     0.45
+    ],
+    "depth": 0.25,
+    "blend": "multiply",
+    "opacity": 0.28,
+    "presets": [
+     {
+      "name": "moving_shadow",
+      "intensity": 0.8
+     }
+    ]
+   },
+   {
+    "id": "dust_far",
+    "role": "atmosphere",
+    "asset": "placeholder/dust_particles.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "floating_dust",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rain",
+    "role": "atmosphere",
+    "asset": "placeholder/rain_streaks.png",
+    "width": 1.2,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.3,
+    "tile": true,
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "rain_on_window"
+     }
+    ]
+   },
+   {
+    "id": "frame",
+    "role": "foreground",
+    "asset": "placeholder/cabin_window_frame.png",
+    "width": 1.3,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.9
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.6,
+   "tint": "#9eb3cc",
+   "tint_opacity": 0.2
+  },
+  "focal_hint": "view",
+  "camera_suggestions": [
+   "cinematic_push",
+   "slow_pull_out",
+   "parallax_drift"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "jendela",
+   "hujan",
+   "malam",
+   "window",
+   "rain"
+  ],
+  "fact_safe": true
+ },
+ "abstract_void_question": {
+  "label": "Ruang hampa (pertanyaan)",
+  "group": "abstrak",
+  "layers": [
+   {
+    "id": "void",
+    "role": "background",
+    "asset": "placeholder/sky_night.png",
+    "width": 1.25,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.02,
+    "opacity": 0.6
+   },
+   {
+    "id": "mist_far",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.45
+    ],
+    "depth": 0.12,
+    "tile": true,
+    "opacity": 0.3,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.5
+     }
+    ]
+   },
+   {
+    "id": "fog_back",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_back.png",
+    "width": 2.0,
+    "position": [
+     0.5,
+     0.55
+    ],
+    "depth": 0.15,
+    "tile": true,
+    "opacity": 0.6,
+    "presets": [
+     {
+      "name": "atmospheric_drift",
+      "intensity": 0.4
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 0.6
+     }
+    ]
+   },
+   {
+    "id": "single_light",
+    "role": "light",
+    "asset": "placeholder/moon_glow.png",
+    "width": 0.6,
+    "position": [
+     0.5,
+     0.42
+    ],
+    "depth": 0.1,
+    "blend": "screen",
+    "opacity": 0.5,
+    "presets": [
+     {
+      "name": "distant_light"
+     }
+    ]
+   },
+   {
+    "id": "fog_front",
+    "role": "atmosphere",
+    "asset": "placeholder/fog_front.png",
+    "width": 2.2,
+    "position": [
+     0.5,
+     0.7
+    ],
+    "depth": 0.8,
+    "tile": true,
+    "opacity": 0.35,
+    "presets": [
+     {
+      "name": "fog_depth_motion",
+      "intensity": 0.6
+     },
+     {
+      "name": "breathing_fog",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "id": "vignette",
+    "role": "light",
+    "asset": "placeholder/vignette.png",
+    "width": 1.0,
+    "position": [
+     0.5,
+     0.5
+    ],
+    "depth": 0.0,
+    "blend": "multiply",
+    "opacity": 1.0
+   }
+  ],
+  "grade": {
+   "saturation": 0.8,
+   "tint": "#9fb7bd",
+   "tint_opacity": 0.18
+  },
+  "focal_hint": "single_light",
+  "camera_suggestions": [
+   "locked_off",
+   "camera_stops_before_object",
+   "subtle_camera_breathing"
+  ],
+  "mood": "",
+  "lighting": "",
+  "color_palette": [],
+  "tags": [
+   "pertanyaan",
+   "question",
+   "akhir",
+   "ending",
+   "tidak terjawab"
+  ],
+  "fact_safe": true
+ }
+}

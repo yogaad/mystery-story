@@ -1,0 +1,294 @@
+{
+ "duration": 73.37,
+ "narration": {
+  "file": "projects/uss-cyclops-kapal-yang-tak-sampai-ke-baltimore/narasi.wav",
+  "volume": 1,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.35,
+    1.959
+   ],
+   [
+    2.079,
+    5.992
+   ],
+   [
+    6.112,
+    7.72
+   ],
+   [
+    7.84,
+    10.601
+   ],
+   [
+    10.721,
+    12.33
+   ],
+   [
+    13.1,
+    15.14
+   ],
+   [
+    15.7,
+    17.72
+   ],
+   [
+    17.9,
+    20.12
+   ],
+   [
+    20.86,
+    23.2
+   ],
+   [
+    23.84,
+    26.04
+   ],
+   [
+    26.69,
+    29.14
+   ],
+   [
+    29.14,
+    32.06
+   ],
+   [
+    33.24,
+    35.86
+   ],
+   [
+    35.86,
+    38.04
+   ],
+   [
+    38.44,
+    41.08
+   ],
+   [
+    42.07,
+    44.2
+   ],
+   [
+    44.64,
+    47.2
+   ],
+   [
+    47.2,
+    49.2
+   ],
+   [
+    49.92,
+    51.88
+   ],
+   [
+    52.12,
+    54.5
+   ],
+   [
+    55.29,
+    57.18
+   ],
+   [
+    57.18,
+    58.74
+   ],
+   [
+    59.54,
+    60.44
+   ],
+   [
+    60.76,
+    63.86
+   ],
+   [
+    63.86,
+    65.82
+   ],
+   [
+    66.69,
+    69.32
+   ],
+   [
+    69.58,
+    72.92
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "drone_cold_sea",
+   "start": 0.0,
+   "end": 66.39,
+   "volume": 0.3,
+   "label": "Drone laut dingin"
+  },
+  {
+   "track_id": "ending_suspended",
+   "start": 66.39,
+   "end": 73.37,
+   "volume": 0.3,
+   "label": "Akhir menggantung"
+  }
+ ],
+ "silence_drops": [],
+ "ambience": [
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 0.0,
+   "end": 12.8,
+   "volume": 0.2,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 12.8,
+   "end": 23.54,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 23.54,
+   "end": 32.94,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 32.94,
+   "end": 41.77,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 41.77,
+   "end": 49.62,
+   "volume": 0.2,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 49.62,
+   "end": 59.24,
+   "volume": 0.2,
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 59.24,
+   "end": 66.39,
+   "volume": 0.2,
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "low_drone_sea",
+   "start": 66.39,
+   "end": 73.37,
+   "volume": 0.2,
+   "scene": "sc_08"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "impact_low_hit",
+   "time": 0.3,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 13.1,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 23.84,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "metal_hatch_clank",
+   "time": 24.74,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 33.24,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "radio_sos_morse",
+   "time": 41.77,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "war_distant",
+   "time": 49.92,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 57.38,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "low_drone_sub",
+   "time": 61.74,
+   "volume": 0.3,
+   "role": "secondary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 62.04,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "radio_signal_lost",
+   "time": 69.57,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_08"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 70.67,
+   "volume": 0.5,
+   "role": "primary",
+   "scene": "sc_08"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

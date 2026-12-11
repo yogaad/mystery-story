@@ -1,0 +1,121 @@
+{
+ "title": "Mary Celeste — Kapal yang Berlayar Sendirian",
+ "topic": "Penemuan Mary Celeste oleh Dei Gratia di Atlantik pada Desember 1872, target narasi 75 detik.",
+ "template_id": "ship_vanished",
+ "word_count": 144,
+ "estimated_seconds": 57.6,
+ "words_per_second": 2.5,
+ "target_words": [
+  138,
+  148
+ ],
+ "narration_text": "Desember seribu delapan ratus tujuh puluh dua. Di Atlantik, antara Azores dan Portugal, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian. Sebagian layarnya masih terbentang, tapi arahnya tak menentu. Dua awak mendekat dengan perahu kecil. Mereka naik ke geladak dan memeriksa kapal itu. Tak ada seorang pun. Nama kapal itu Mary Celeste. Sekitar sebulan sebelumnya, Mary Celeste berangkat dari New York menuju Genoa. Ada sepuluh orang di atasnya, termasuk Kapten Benjamin Briggs, istrinya, dan putri mereka. Di bawah geladak, tong-tong berisi alkohol industri masih ada. Mary Celeste masih bisa berlayar. Namun ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang. Sekoci yang hilang memberi petunjuk. Mungkin mereka meninggalkan kapal. Tapi petunjuk itu tidak menjawab kapan mereka pergi atau apa yang membuat mereka pergi. Kesepuluh orang itu tak pernah ditemukan. Lalu apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Desember seribu delapan ratus tujuh puluh dua. Di Atlantik, antara Azores dan Portugal, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian. Sebagian layarnya masih terbentang, tapi arahnya tak menentu.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 30,
+   "sources": [
+    "The Mary Celeste: the history of a mystery",
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Dua awak mendekat dengan perahu kecil. Mereka naik ke geladak dan memeriksa kapal itu. Tak ada seorang pun. Nama kapal itu Mary Celeste.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 23,
+   "sources": [
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Sekitar sebulan sebelumnya, Mary Celeste berangkat dari New York menuju Genoa. Ada sepuluh orang di atasnya, termasuk Kapten Benjamin Briggs, istrinya, dan putri mereka.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 24,
+   "sources": [
+    "The Mary Celeste: the history of a mystery",
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Di bawah geladak, tong-tong berisi alkohol industri masih ada. Mary Celeste masih bisa berlayar. Namun ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 27,
+   "sources": [
+    "The Mary Celeste: the history of a mystery",
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Sekoci yang hilang memberi petunjuk. Mungkin mereka meninggalkan kapal. Tapi petunjuk itu tidak menjawab kapan mereka pergi atau apa yang membuat mereka pergi.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 23,
+   "sources": [
+    "The mystery of the Mary Celeste"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Kesepuluh orang itu tak pernah ditemukan. Lalu apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "climax",
+   "words": 17,
+   "sources": [
+    "The mystery of the Mary Celeste"
+   ]
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Desember seribu delapan ratus tujuh puluh dua. Di Atlantik, antara Azores dan Portugal, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian. Sebagian layarnya masih terbentang, tapi arahnya tak menentu.",
+   "Dua awak mendekat dengan perahu kecil. Mereka naik ke geladak dan memeriksa kapal itu. Tak ada seorang pun. Nama kapal itu Mary Celeste.",
+   "Sekitar sebulan sebelumnya, Mary Celeste berangkat dari New York menuju Genoa. Ada sepuluh orang di atasnya, termasuk Kapten Benjamin Briggs, istrinya, dan putri mereka.",
+   "Di bawah geladak, tong-tong berisi alkohol industri masih ada. Mary Celeste masih bisa berlayar. Namun ada satu benda penting yang tidak ditemukan di kapal itu. Sekocinya hilang.",
+   "Kesepuluh orang itu tak pernah ditemukan. Lalu apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?"
+  ],
+  "myths": [],
+  "theories": [
+   "Sekoci yang hilang memberi petunjuk. Mungkin mereka meninggalkan kapal. Tapi petunjuk itu tidak menjawab kapan mereka pergi atau apa yang membuat mereka pergi."
+  ],
+  "interpretations": [],
+  "questions": []
+ },
+ "sources": [
+  {
+   "id": "src_rmg",
+   "title": "The mystery of the Mary Celeste",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+   "author": "Andrew Choong Han Lin",
+   "note": "Penemuan, tim pemeriksa, sekoci, dan nasib orang di kapal."
+  },
+  {
+   "id": "src_ha",
+   "title": "The Mary Celeste: the history of a mystery",
+   "year": 2023,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.history.org.uk/publications/resource/10590/the-mary-celeste-the-history-of-a-mystery",
+   "author": "Graham Faiella",
+   "note": "Wilayah penemuan, perjalanan, sepuluh orang, muatan dan kondisi kapal."
+  }
+ ]
+}

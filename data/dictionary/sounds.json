@@ -1,0 +1,1537 @@
+{
+ "group": "sounds",
+ "label": "Sound design",
+ "count": 34,
+ "entries": [
+  {
+   "id": "SFX_OCEAN_CALM_NIGHT_001",
+   "category": "sound",
+   "group": "sound",
+   "name": "Ombak tenang malam",
+   "dramatic_function": "Suara ocean untuk laut malam, dek.",
+   "suitable_for": [
+    "laut malam, dek"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ocean/ocean_calm_night.wav · vol 0.20 · fade 1.5/1.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    20,
+    20
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "laut malam, dek",
+   "keywords": [
+    "ocean_calm_night",
+    "ocean"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ocean_calm_night"
+   }
+  },
+  {
+   "id": "SFX_OCEAN_OPEN_DAY_002",
+   "category": "sound",
+   "group": "sound",
+   "name": "Laut lepas siang",
+   "dramatic_function": "Suara ocean untuk laut, dek siang.",
+   "suitable_for": [
+    "laut, dek siang"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ocean/ocean_open_day.wav · vol 0.22 · fade 1.5/1.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    20,
+    20
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "laut, dek siang",
+   "keywords": [
+    "ocean_open_day",
+    "ocean"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ocean_open_day"
+   }
+  },
+  {
+   "id": "SFX_OCEAN_HULL_LAP_003",
+   "category": "sound",
+   "group": "sound",
+   "name": "Air menampar lambung",
+   "dramatic_function": "Suara ocean untuk dek, sekoci.",
+   "suitable_for": [
+    "dek, sekoci"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ocean/ocean_hull_lap.wav · vol 0.25 · fade 0.5/1.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    12,
+    12
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "dek, sekoci",
+   "keywords": [
+    "ocean_hull_lap",
+    "ocean"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ocean_hull_lap"
+   }
+  },
+  {
+   "id": "SFX_WIND_LOW_004",
+   "category": "sound",
+   "group": "sound",
+   "name": "Angin rendah",
+   "dramatic_function": "Suara wind untuk laut, gunung, desa.",
+   "suitable_for": [
+    "laut, gunung, desa"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/wind/wind_low.wav · vol 0.18 · fade 2.0/2.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    20,
+    20
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "laut, gunung, desa",
+   "keywords": [
+    "wind_low",
+    "wind"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "wind_low"
+   }
+  },
+  {
+   "id": "SFX_WIND_RIGGING_WHISTLE_005",
+   "category": "sound",
+   "group": "sound",
+   "name": "Angin di tali-temali",
+   "dramatic_function": "Suara wind untuk kapal, layar.",
+   "suitable_for": [
+    "kapal, layar"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/wind/wind_rigging_whistle.wav · vol 0.15 · fade 2.0/2.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    15,
+    15
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "kapal, layar",
+   "keywords": [
+    "wind_rigging_whistle",
+    "wind"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "wind_rigging_whistle"
+   }
+  },
+  {
+   "id": "SFX_SHIP_HULL_GROAN_006",
+   "category": "sound",
+   "group": "sound",
+   "name": "Lambung kayu mengerang",
+   "dramatic_function": "Suara ship untuk kapal kosong.",
+   "suitable_for": [
+    "kapal kosong"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/ship/ship_hull_groan.wav · vol 0.40 · fade 0.2/0.8 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    4
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "kapal kosong",
+   "keywords": [
+    "ship_hull_groan",
+    "ship"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ship_hull_groan"
+   }
+  },
+  {
+   "id": "SFX_SHIP_BELL_DISTANT_007",
+   "category": "sound",
+   "group": "sound",
+   "name": "Lonceng kapal jauh",
+   "dramatic_function": "Suara bell untuk kapal, pelabuhan.",
+   "suitable_for": [
+    "kapal, pelabuhan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/bell/ship_bell_distant.wav · vol 0.30 · fade 0.0/2.0 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    5,
+    5
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "kapal, pelabuhan",
+   "keywords": [
+    "ship_bell_distant",
+    "bell"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ship_bell_distant"
+   }
+  },
+  {
+   "id": "SFX_WOOD_CREAK_01_008",
+   "category": "sound",
+   "group": "sound",
+   "name": "Kayu berderit",
+   "dramatic_function": "Suara wood untuk dek, kabin, pintu.",
+   "suitable_for": [
+    "dek, kabin, pintu"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/wood/wood_creak_01.wav · vol 0.45 · fade 0.1/0.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "dek, kabin, pintu",
+   "keywords": [
+    "wood_creak_01",
+    "wood"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "wood_creak_01"
+   }
+  },
+  {
+   "id": "SFX_WOOD_DOOR_SLOW_009",
+   "category": "sound",
+   "group": "sound",
+   "name": "Pintu perlahan terbuka",
+   "dramatic_function": "Suara wood untuk kabin, rumah.",
+   "suitable_for": [
+    "kabin, rumah"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/wood/wood_door_slow.wav · vol 0.45 · fade 0.1/0.6 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    3.5,
+    3.5
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "kabin, rumah",
+   "keywords": [
+    "wood_door_slow",
+    "wood"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "wood_door_slow"
+   }
+  },
+  {
+   "id": "SFX_METAL_CHAIN_010",
+   "category": "sound",
+   "group": "sound",
+   "name": "Rantai logam",
+   "dramatic_function": "Suara metal untuk kapal, ruang bawah.",
+   "suitable_for": [
+    "kapal, ruang bawah"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/metal/metal_chain.wav · vol 0.35 · fade 0.1/0.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "kapal, ruang bawah",
+   "keywords": [
+    "metal_chain",
+    "metal"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "metal_chain"
+   }
+  },
+  {
+   "id": "SFX_METAL_HATCH_CLANK_011",
+   "category": "sound",
+   "group": "sound",
+   "name": "Palka logam",
+   "dramatic_function": "Suara metal untuk palka, kapal.",
+   "suitable_for": [
+    "palka, kapal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/metal/metal_hatch_clank.wav · vol 0.45 · fade 0.0/0.6 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    1.5,
+    1.5
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "palka, kapal",
+   "keywords": [
+    "metal_hatch_clank",
+    "metal"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "metal_hatch_clank"
+   }
+  },
+  {
+   "id": "SFX_RADIO_STATIC_012",
+   "category": "sound",
+   "group": "sound",
+   "name": "Radio static",
+   "dramatic_function": "Suara radio untuk ruang radio, transisi.",
+   "suitable_for": [
+    "ruang radio, transisi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/radio/radio_static.wav · vol 0.25 · fade 0.2/0.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    10,
+    10
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "ruang radio, transisi",
+   "keywords": [
+    "radio_static",
+    "radio"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "radio_static"
+   }
+  },
+  {
+   "id": "SFX_RADIO_TUNING_013",
+   "category": "sound",
+   "group": "sound",
+   "name": "Frekuensi radio dicari",
+   "dramatic_function": "Suara radio untuk radio.",
+   "suitable_for": [
+    "radio"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/radio/radio_tuning.wav · vol 0.30 · fade 0.1/0.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    4
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "radio",
+   "keywords": [
+    "radio_tuning",
+    "radio"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "radio_tuning"
+   }
+  },
+  {
+   "id": "SFX_RADIO_SIGNAL_LOST_014",
+   "category": "sound",
+   "group": "sound",
+   "name": "Sinyal terputus",
+   "dramatic_function": "Suara radio untuk akhir pesan radio.",
+   "suitable_for": [
+    "akhir pesan radio"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/radio/radio_signal_lost.wav · vol 0.35 · fade 0.0/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    2
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "akhir pesan radio",
+   "keywords": [
+    "radio_signal_lost",
+    "radio"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "radio_signal_lost"
+   }
+  },
+  {
+   "id": "SFX_PAPER_PAGE_TURN_015",
+   "category": "sound",
+   "group": "sound",
+   "name": "Halaman dibalik",
+   "dramatic_function": "Suara paper untuk buku, arsip, log.",
+   "suitable_for": [
+    "buku, arsip, log"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/paper/paper_page_turn.wav · vol 0.40 · fade 0.0/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    1.2,
+    1.2
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "buku, arsip, log",
+   "keywords": [
+    "paper_page_turn",
+    "paper"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "paper_page_turn"
+   }
+  },
+  {
+   "id": "SFX_PAPER_RUSTLE_016",
+   "category": "sound",
+   "group": "sound",
+   "name": "Kertas berdesir",
+   "dramatic_function": "Suara paper untuk surat, peta.",
+   "suitable_for": [
+    "surat, peta"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/paper/paper_rustle.wav · vol 0.30 · fade 0.1/0.4 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "surat, peta",
+   "keywords": [
+    "paper_rustle",
+    "paper"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "paper_rustle"
+   }
+  },
+  {
+   "id": "SFX_INK_PEN_SCRATCH_017",
+   "category": "sound",
+   "group": "sound",
+   "name": "Pena menulis",
+   "dramatic_function": "Suara paper untuk log, surat.",
+   "suitable_for": [
+    "log, surat"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/paper/ink_pen_scratch.wav · vol 0.30 · fade 0.1/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    3
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "log, surat",
+   "keywords": [
+    "ink_pen_scratch",
+    "paper"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "ink_pen_scratch"
+   }
+  },
+  {
+   "id": "SFX_FOOTSTEPS_WOOD_018",
+   "category": "sound",
+   "group": "sound",
+   "name": "Langkah di kayu",
+   "dramatic_function": "Suara footsteps untuk dek, rumah (interpretasi).",
+   "suitable_for": [
+    "dek, rumah (interpretasi)"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/footsteps/footsteps_wood.wav · vol 0.35 · fade 0.1/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    4
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "dek, rumah (interpretasi)",
+   "keywords": [
+    "footsteps_wood",
+    "footsteps"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "footsteps_wood"
+   }
+  },
+  {
+   "id": "SFX_BREATH_SHORT_019",
+   "category": "sound",
+   "group": "sound",
+   "name": "Napas pendek",
+   "dramatic_function": "Suara breathing untuk subjektif, takut.",
+   "suitable_for": [
+    "subjektif, takut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/breathing/breath_short.wav · vol 0.25 · fade 0.2/0.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    3
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "subjektif, takut",
+   "keywords": [
+    "breath_short",
+    "breathing"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "breath_short"
+   }
+  },
+  {
+   "id": "SFX_CLOCK_TICK_020",
+   "category": "sound",
+   "group": "sound",
+   "name": "Detak jam",
+   "dramatic_function": "Suara clock untuk waktu, menunggu.",
+   "suitable_for": [
+    "waktu, menunggu"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/clock/clock_tick.wav · vol 0.30 · fade 0.1/0.4 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    8,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "waktu, menunggu",
+   "keywords": [
+    "clock_tick",
+    "clock"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "clock_tick"
+   }
+  },
+  {
+   "id": "SFX_CLOCK_STOP_021",
+   "category": "sound",
+   "group": "sound",
+   "name": "Jam berhenti",
+   "dramatic_function": "Suara clock untuk waktu berhenti.",
+   "suitable_for": [
+    "waktu berhenti"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/clock/clock_stop.wav · vol 0.35 · fade 0.0/0.2 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2,
+    2
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "waktu berhenti",
+   "keywords": [
+    "clock_stop",
+    "clock"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "clock_stop"
+   }
+  },
+  {
+   "id": "SFX_WATER_DRIP_022",
+   "category": "sound",
+   "group": "sound",
+   "name": "Tetes air",
+   "dramatic_function": "Suara water untuk gua, palka, bawah tanah.",
+   "suitable_for": [
+    "gua, palka, bawah tanah"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/water/water_drip.wav · vol 0.30 · fade 0.1/0.4 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    6,
+    6
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "gua, palka, bawah tanah",
+   "keywords": [
+    "water_drip",
+    "water"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "water_drip"
+   }
+  },
+  {
+   "id": "SFX_WATER_BILGE_SLOSH_023",
+   "category": "sound",
+   "group": "sound",
+   "name": "Air di palka",
+   "dramatic_function": "Suara water untuk palka berisi air.",
+   "suitable_for": [
+    "palka berisi air"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/water/water_bilge_slosh.wav · vol 0.30 · fade 0.5/1.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    8,
+    8
+   ],
+   "intensity": 5,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "palka berisi air",
+   "keywords": [
+    "water_bilge_slosh",
+    "water"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "water_bilge_slosh"
+   }
+  },
+  {
+   "id": "SFX_THUNDER_DISTANT_024",
+   "category": "sound",
+   "group": "sound",
+   "name": "Guntur jauh",
+   "dramatic_function": "Suara thunder untuk badai (teori).",
+   "suitable_for": [
+    "badai (teori)"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/thunder/thunder_distant.wav · vol 0.40 · fade 0.1/2.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    5,
+    5
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "badai (teori)",
+   "keywords": [
+    "thunder_distant",
+    "thunder"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "thunder_distant"
+   }
+  },
+  {
+   "id": "SFX_IMPACT_LOW_HIT_025",
+   "category": "sound",
+   "group": "sound",
+   "name": "Bass hit",
+   "dramatic_function": "Suara impact untuk fakta penting, hook.",
+   "suitable_for": [
+    "fakta penting, hook"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/impact/impact_low_hit.wav · vol 0.55 · fade 0.0/1.8 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "fakta penting, hook",
+   "keywords": [
+    "impact_low_hit",
+    "impact"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "impact_low_hit"
+   }
+  },
+  {
+   "id": "SFX_IMPACT_KNOCK_THREE_026",
+   "category": "sound",
+   "group": "sound",
+   "name": "Ketukan tiga kali",
+   "dramatic_function": "Suara impact untuk pintu, misteri.",
+   "suitable_for": [
+    "pintu, misteri"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/impact/impact_knock_three.wav · vol 0.45 · fade 0.0/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "pintu, misteri",
+   "keywords": [
+    "impact_knock_three",
+    "impact"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "impact_knock_three"
+   }
+  },
+  {
+   "id": "SFX_TENSION_RISER_027",
+   "category": "sound",
+   "group": "sound",
+   "name": "Riser tegang",
+   "dramatic_function": "Suara tension untuk menjelang klimaks.",
+   "suitable_for": [
+    "menjelang klimaks"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/tension/tension_riser.wav · vol 0.30 · fade 1.5/0.3 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    4
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "menjelang klimaks",
+   "keywords": [
+    "tension_riser",
+    "tension"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "tension_riser"
+   }
+  },
+  {
+   "id": "SFX_TENSION_PULSE_028",
+   "category": "sound",
+   "group": "sound",
+   "name": "Denyut tegang",
+   "dramatic_function": "Suara tension untuk investigasi.",
+   "suitable_for": [
+    "investigasi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/tension/tension_pulse.wav · vol 0.25 · fade 1.0/1.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    8,
+    8
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "investigasi",
+   "keywords": [
+    "tension_pulse",
+    "tension"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "tension_pulse"
+   }
+  },
+  {
+   "id": "SFX_SILENCE_ROOM_TONE_029",
+   "category": "sound",
+   "group": "sound",
+   "name": "Room tone (hampir sunyi)",
+   "dramatic_function": "Suara silence untuk silence drop, pertanyaan.",
+   "suitable_for": [
+    "silence drop, pertanyaan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/silence/silence_room_tone.wav · vol 0.06 · fade 0.3/0.3 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    6,
+    6
+   ],
+   "intensity": 2,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "silence drop, pertanyaan",
+   "keywords": [
+    "silence_room_tone",
+    "silence"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "silence_room_tone"
+   }
+  },
+  {
+   "id": "SFX_REVERSE_SWELL_030",
+   "category": "sound",
+   "group": "sound",
+   "name": "Reverse swell",
+   "dramatic_function": "Suara reverse untuk sebelum transisi / reveal.",
+   "suitable_for": [
+    "sebelum transisi / reveal"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/reverse/reverse_swell.wav · vol 0.40 · fade 2.0/0.1 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    2.5,
+    2.5
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "sebelum transisi / reveal",
+   "keywords": [
+    "reverse_swell",
+    "reverse"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "reverse_swell"
+   }
+  },
+  {
+   "id": "SFX_LOW_DRONE_SEA_031",
+   "category": "sound",
+   "group": "sound",
+   "name": "Drone rendah laut",
+   "dramatic_function": "Suara low_drone untuk laut, misteri.",
+   "suitable_for": [
+    "laut, misteri"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/low_drone/low_drone_sea.wav · vol 0.22 · fade 3.0/3.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    20,
+    20
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "laut, misteri",
+   "keywords": [
+    "low_drone_sea",
+    "low_drone"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "low_drone_sea"
+   }
+  },
+  {
+   "id": "SFX_LOW_DRONE_SUB_032",
+   "category": "sound",
+   "group": "sound",
+   "name": "Sub-bass rumble",
+   "dramatic_function": "Suara low_drone untuk klimaks, gua.",
+   "suitable_for": [
+    "klimaks, gua"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/low_drone/low_drone_sub.wav · vol 0.25 · fade 2.0/2.0 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    15,
+    15
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "klimaks, gua",
+   "keywords": [
+    "low_drone_sub",
+    "low_drone"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "low_drone_sub"
+   }
+  },
+  {
+   "id": "SFX_ARCHIVE_CRACKLE_033",
+   "category": "sound",
+   "group": "sound",
+   "name": "Crackle arsip",
+   "dramatic_function": "Suara archive_noise untuk foto, koran, mitos.",
+   "suitable_for": [
+    "foto, koran, mitos"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/archive_noise/archive_crackle.wav · vol 0.15 · fade 0.5/0.5 · loop",
+   "music_design": "",
+   "recommended_duration": [
+    10,
+    10
+   ],
+   "intensity": 3,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "foto, koran, mitos",
+   "keywords": [
+    "archive_crackle",
+    "archive_noise"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "archive_crackle"
+   }
+  },
+  {
+   "id": "SFX_DISTANT_WHISPER_WIND_034",
+   "category": "sound",
+   "group": "sound",
+   "name": "Bisik angin jauh (ambigu)",
+   "dramatic_function": "Suara wind untuk legenda, interpretasi.",
+   "suitable_for": [
+    "legenda, interpretasi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "audio/wind/distant_whisper_wind.wav · vol 0.12 · fade 1.5/1.5 · one-shot",
+   "music_design": "",
+   "recommended_duration": [
+    6,
+    6
+   ],
+   "intensity": 6,
+   "image_prompt": "",
+   "animation_prompt": "",
+   "avoid_when": "Lebih dari 3 SFX utama per scene; saat narasi kalimat kunci (duck).",
+   "example_scene_usage": "legenda, interpretasi",
+   "keywords": [
+    "distant_whisper_wind",
+    "wind"
+   ],
+   "engine_ref": {
+    "type": "sound",
+    "key": "distant_whisper_wind"
+   }
+  }
+ ]
+}

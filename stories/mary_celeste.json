@@ -1,0 +1,26 @@
+{
+  "title": "Mary Celeste 1872",
+  "topic": "Kapal ditemukan utuh tanpa awak di Atlantik, Desember 1872",
+  "mystery_type": "kapal hilang awak",
+  "template_id": "ship_vanished",
+  "sources": [
+    {"id": "src_gib", "title": "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)", "year": 1873, "type": "arsip pengadilan", "reliability": "primer", "url": ""},
+    {"id": "src_begg", "title": "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea", "year": 2005, "type": "buku", "reliability": "sekunder", "url": ""},
+    {"id": "src_hicks", "title": "Brian Hicks, Ghost Ship", "year": 2004, "type": "buku", "reliability": "sekunder", "url": ""},
+    {"id": "src_doyle", "title": "Arthur Conan Doyle, J. Habakuk Jephson's Statement (Cornhill Magazine)", "year": 1884, "type": "cerita fiksi", "reliability": "fiksi", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "n01", "validity": "fact", "beat": "hook", "text": "Desember 1872, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian di Atlantik, antara Azores dan Portugal.", "source_ids": ["src_gib", "src_begg"]},
+    {"id": "n02", "validity": "fact", "text": "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa dengan sepuluh orang di dalamnya, termasuk istri dan putri kapten Benjamin Briggs.", "source_ids": ["src_begg", "src_hicks"]},
+    {"id": "n03", "validity": "fact", "text": "Ketika didatangi, tidak ada satu orang pun di kapal.", "source_ids": ["src_gib"]},
+    {"id": "n04", "validity": "fact", "text": "Muatannya, 1.701 tong alkohol, hampir utuh. Persediaan makanan dan air cukup untuk enam bulan.", "source_ids": ["src_gib", "src_hicks"]},
+    {"id": "n05", "validity": "fact", "text": "Satu-satunya sekoci hilang. Di palka ada air setinggi kira-kira satu meter, dan satu pompa ditemukan terbongkar.", "source_ids": ["src_gib", "src_begg"]},
+    {"id": "n06", "validity": "fact", "text": "Catatan terakhir di buku log ditulis 25 November, dekat pulau Santa Maria di Azores.", "source_ids": ["src_gib"]},
+    {"id": "n07", "validity": "myth", "text": "Cerita tentang sarapan yang masih hangat di meja berasal dari cerpen fiksi Arthur Conan Doyle tahun 1884, bukan dari catatan sidang.", "source_ids": ["src_doyle", "src_begg"]},
+    {"id": "n08", "validity": "theory", "text": "Ada yang menduga uap alkohol dari tong yang bocor membuat kapten takut kapal akan meledak, lalu semua turun ke sekoci.", "source_ids": ["src_hicks"]},
+    {"id": "n09", "validity": "theory", "text": "Dugaan lain: alat ukur air di palka memberi angka keliru, sehingga kapten mengira kapal tenggelam.", "source_ids": ["src_begg"]},
+    {"id": "n10", "validity": "fact", "text": "Sidang di Gibraltar tidak menemukan bukti kekerasan atau pembajakan.", "source_ids": ["src_gib"]},
+    {"id": "n11", "validity": "interpretation", "priority": 3, "text": "Barangkali mereka mengira hanya akan menunggu sebentar di sekoci, terikat tali ke kapal.", "source_ids": []},
+    {"id": "n12", "validity": "question", "text": "Sepuluh orang itu tidak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?", "source_ids": []}
+  ]
+}

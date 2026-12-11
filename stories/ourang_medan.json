@@ -1,0 +1,24 @@
+{
+  "title": "Ourang Medan",
+  "topic": "Kapal hantu di Selat Malaka: pesan radio terakhir dan awak yang ditemukan mati. Keberadaan kapalnya sendiri tidak pernah terbukti.",
+  "mystery_type": "kapal hantu, kisah yang belum terverifikasi",
+  "template_id": "last_radio",
+  "sources": [
+    {"id": "src_uscg", "title": "Proceedings of the Merchant Marine Council (US Coast Guard), artikel tentang Ourang Medan", "year": 1952, "type": "majalah resmi", "reliability": "sekunder", "url": "", "notes": "Memuat ulang cerita, tanpa dokumen kapal"},
+    {"id": "src_lloyd", "title": "Lloyd's Register of Shipping, pencarian nama Ourang Medan", "year": 1940, "type": "arsip registrasi", "reliability": "primer", "url": "", "notes": "Tidak ada entri kapal bernama Ourang Medan"},
+    {"id": "src_folk", "title": "Versi populer di buku dan situs misteri (berbeda tahun, berbeda detail)", "year": null, "type": "cerita populer", "reliability": "tidak jelas", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "om01", "validity": "myth", "beat": "hook", "text": "Menurut cerita yang beredar, sebuah kapal di Selat Malaka mengirim pesan radio terakhir: semua perwira mati, saya juga akan mati.", "source_ids": ["src_uscg", "src_folk"]},
+    {"id": "om02", "validity": "fact", "text": "Cerita itu dimuat di majalah Penjaga Pantai Amerika Serikat pada tahun 1952.", "source_ids": ["src_uscg"]},
+    {"id": "om03", "validity": "fact", "text": "Namun tidak ada kapal bernama Ourang Medan di daftar kapal Lloyd's.", "source_ids": ["src_lloyd"]},
+    {"id": "om04", "validity": "myth", "text": "Konon kru kapal penolong naik ke dek dan menemukan seluruh awak tewas dengan wajah ketakutan, bahkan anjing kapal.", "source_ids": ["src_folk"]},
+    {"id": "om05", "validity": "myth", "priority": 3, "text": "Cerita itu juga menyebut kapal terbakar lalu tenggelam sebelum bisa ditarik, sehingga tidak ada bangkai yang tersisa.", "source_ids": ["src_folk"]},
+    {"id": "om06", "validity": "fact", "text": "Tahun kejadiannya berbeda-beda di tiap versi, dan tidak ada nama awak yang bisa dicocokkan dengan catatan resmi.", "source_ids": ["src_uscg", "src_folk"]},
+    {"id": "om07", "validity": "theory", "text": "Ada yang menduga kapal itu menyelundupkan muatan kimia beracun yang bocor di palka.", "source_ids": ["src_folk"]},
+    {"id": "om08", "validity": "theory", "text": "Dugaan lain: gas karbon monoksida dari ketel yang rusak meracuni awak tanpa disadari.", "source_ids": ["src_folk"]},
+    {"id": "om09", "validity": "theory", "text": "Kemungkinan ketiga, seluruh kisah ini hanyalah karangan yang terus disalin.", "source_ids": ["src_lloyd"]},
+    {"id": "om10", "validity": "fact", "beat": "climax", "text": "Sampai hari ini tidak ada dokumen kapal, laporan pelabuhan, atau foto yang membuktikan kapal itu pernah ada.", "source_ids": ["src_lloyd", "src_uscg"]},
+    {"id": "om11", "validity": "question", "text": "Jika kapalnya tidak pernah ada, dari mana pesan radio terakhir itu berasal?", "source_ids": []}
+  ]
+}

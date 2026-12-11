@@ -1,0 +1,24 @@
+{
+  "title": "Ekspedisi Franklin 1845",
+  "topic": "Dua kapal dan 129 orang hilang saat mencari Jalur Barat Laut di Arktik",
+  "mystery_type": "ekspedisi hilang",
+  "template_id": "failed_expedition",
+  "sources": [
+    {"id": "src_note", "title": "Catatan Victory Point (ditemukan ekspedisi McClintock)", "year": 1859, "type": "dokumen asli", "reliability": "primer", "url": ""},
+    {"id": "src_rae", "title": "Laporan John Rae kepada Admiralty berdasarkan kesaksian Inuit", "year": 1854, "type": "laporan", "reliability": "primer", "url": ""},
+    {"id": "src_pc", "title": "Parks Canada, penemuan bangkai HMS Erebus (2014) dan HMS Terror (2016)", "year": 2016, "type": "arsip resmi", "reliability": "primer", "url": ""},
+    {"id": "src_beattie", "title": "Owen Beattie & John Geiger, Frozen in Time", "year": 1987, "type": "buku", "reliability": "sekunder", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "fr01", "validity": "fact", "beat": "hook", "text": "Mei 1845, kapal HMS Erebus dan HMS Terror meninggalkan Inggris dengan 129 orang di bawah pimpinan John Franklin.", "source_ids": ["src_note"]},
+    {"id": "fr02", "validity": "fact", "text": "Tujuan mereka adalah memetakan Jalur Barat Laut melewati es Arktik.", "source_ids": ["src_note"]},
+    {"id": "fr03", "validity": "fact", "text": "Pada musim panas yang sama, kapal penangkap paus melihat mereka untuk terakhir kalinya.", "source_ids": ["src_note"]},
+    {"id": "fr04", "validity": "fact", "text": "Sebuah catatan yang ditemukan tahun 1859 menyebut Franklin meninggal pada Juni 1847.", "source_ids": ["src_note"]},
+    {"id": "fr05", "validity": "fact", "text": "Catatan yang sama menyebut kapal ditinggalkan di es pada April 1848, dan 105 orang mulai berjalan ke selatan.", "source_ids": ["src_note"]},
+    {"id": "fr06", "validity": "fact", "priority": 3, "text": "Kesaksian Inuit yang dicatat John Rae menggambarkan orang-orang kelaparan yang berjalan dan jatuh di salju.", "source_ids": ["src_rae"]},
+    {"id": "fr07", "validity": "theory", "text": "Salah satu teori menyebut keracunan timbal dari kaleng makanan melemahkan para awak.", "source_ids": ["src_beattie"]},
+    {"id": "fr08", "validity": "theory", "text": "Teori lain menduga kombinasi dingin, kelaparan, dan penyakit kudis sudah cukup menghabisi mereka.", "source_ids": ["src_beattie"]},
+    {"id": "fr09", "validity": "fact", "beat": "climax", "text": "Bangkai HMS Erebus baru ditemukan tahun 2014, dan HMS Terror tahun 2016, di dasar laut Arktik Kanada.", "source_ids": ["src_pc"]},
+    {"id": "fr10", "validity": "question", "text": "Apa yang membuat 105 orang meninggalkan kapal mereka, dan berjalan menuju daratan yang tidak pernah mereka capai?", "source_ids": []}
+  ]
+}

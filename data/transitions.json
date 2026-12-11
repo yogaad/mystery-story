@@ -1,0 +1,560 @@
+{
+ "cut": {
+  "label": "Cut",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Default. Informasi berganti tanpa ornamen.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "match_cut": {
+  "label": "Match cut",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Bentuk/posisi sama di dua scene (peta→laut, roda→kompas).",
+  "relation": "bentuk serupa",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "sound_bridge": {
+  "label": "Sound bridge",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Suara scene berikut masuk 0,5–1 dtk sebelum gambar berganti.",
+  "relation": "suara memimpin",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": "lead_in",
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "pull_out": {
+  "label": "Pull out (movement)",
+  "duration": 0.0,
+  "family": "movement",
+  "use_when": "Close-up benda → lokasi luas: scene berikut dibuka kamera mundur.",
+  "relation": "detail→konteks",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "impact_cut": {
+  "label": "Impact cut",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Fakta penting jatuh di beat musik; satu kali.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "Lebih dari 1 kali per video.",
+  "sound": "bass_hit",
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "silence_drop": {
+  "label": "Silence drop",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Semua suara hilang sesaat sebelum fakta penting.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": "silence",
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "reverse_reveal": {
+  "label": "Reverse reveal",
+  "duration": 0.0,
+  "family": "movement",
+  "use_when": "Scene berikut dibuka dari sudut yang membalik asumsi.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "freeze_frame": {
+  "label": "Freeze frame",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Tahan frame terakhir (atur kamera locked_off di akhir scene).",
+  "relation": "",
+  "validity": [
+   "fact",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "evidence_montage": {
+  "label": "Evidence montage",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Rangkaian bukti pendek 1–1,5 dtk per scene.",
+  "relation": "",
+  "validity": [
+   "fact"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ },
+ "dissolve": {
+  "label": "Dissolve",
+  "duration": 0.8,
+  "family": "soft",
+  "use_when": "Perubahan waktu yang memang perlu dilembutkan.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "Lebih dari 2 kali per video.",
+  "sound": null,
+  "engine": {
+   "render": "dissolve"
+  }
+ },
+ "dip": {
+  "label": "Dip to black",
+  "duration": 0.9,
+  "family": "soft",
+  "use_when": "Pergantian bab/waktu besar.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "dip",
+   "color": "#000000"
+  }
+ },
+ "time_jump": {
+  "label": "Time jump",
+  "duration": 1.0,
+  "family": "soft",
+  "use_when": "Lompat tahun/tanggal; kombinasikan dengan label tanggal.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "dip",
+   "color": "#000000"
+  }
+ },
+ "light_fade": {
+  "label": "Light fade",
+  "duration": 0.8,
+  "family": "soft",
+  "use_when": "Kabin gelap → arsip terang; masuk ke ingatan.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "light_fade",
+   "color": "#f3e6c8"
+  }
+ },
+ "flashback": {
+  "label": "Flashback",
+  "duration": 0.9,
+  "family": "soft",
+  "use_when": "Masuk ke masa lalu (cahaya hangat).",
+  "relation": "",
+  "validity": [
+   "fact",
+   "interpretation"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "light_fade",
+   "color": "#e9d4ae"
+  }
+ },
+ "flash_forward": {
+  "label": "Flash forward",
+  "duration": 0.7,
+  "family": "soft",
+  "use_when": "Lompat ke masa depan (cahaya dingin).",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "light_fade",
+   "color": "#cfdbe0"
+  }
+ },
+ "light_wipe": {
+  "label": "Light wipe",
+  "duration": 0.8,
+  "family": "wipe",
+  "use_when": "Sapuan cahaya dari atas, berpindah lokasi terang.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_light.png"
+  }
+ },
+ "fog_wipe": {
+  "label": "Fog wipe",
+  "duration": 0.9,
+  "family": "wipe",
+  "use_when": "Pindah lokasi melalui kabut; radio noise → kabut.",
+  "relation": "kabut ada di kedua scene",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_fog_wipe.png"
+  }
+ },
+ "fog_reveal": {
+  "label": "Fog reveal",
+  "duration": 1.1,
+  "family": "wipe",
+  "use_when": "Teori → pertanyaan: kabut membuka scene berikut.",
+  "relation": "",
+  "validity": [
+   "theory",
+   "question",
+   "interpretation"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_fog_wipe.png"
+  }
+ },
+ "page_turn": {
+  "label": "Page turn",
+  "duration": 0.7,
+  "family": "wipe",
+  "use_when": "Halaman buku → adegan sejarah; perpindahan waktu.",
+  "relation": "buku/kertas",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_page_turn.png"
+  }
+ },
+ "paper_texture": {
+  "label": "Paper texture",
+  "duration": 0.8,
+  "family": "wipe",
+  "use_when": "Fakta → mitos: dunia berubah jadi kertas cetak.",
+  "relation": "",
+  "validity": [
+   "myth"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_page_turn.png"
+  }
+ },
+ "ink": {
+  "label": "Ink bleed",
+  "duration": 0.9,
+  "family": "wipe",
+  "use_when": "Noda tinta → peta / tulisan.",
+  "relation": "",
+  "validity": [
+   "myth",
+   "fact"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_ink.png"
+  }
+ },
+ "radio_interference": {
+  "label": "Radio interference",
+  "duration": 0.5,
+  "family": "wipe",
+  "use_when": "Berpindah kesaksian / transmisi.",
+  "relation": "radio",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_radio.png"
+  }
+ },
+ "shadow": {
+  "label": "Shadow pass",
+  "duration": 0.8,
+  "family": "wipe",
+  "use_when": "Bayangan melintas menutup frame lalu membuka scene baru.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_shadow.png"
+  }
+ },
+ "object_wipe": {
+  "label": "Object wipe",
+  "duration": 0.6,
+  "family": "movement",
+  "use_when": "Objek foreground menutup frame (tiang, pintu).",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_shadow.png"
+  }
+ },
+ "silhouette_reveal": {
+  "label": "Silhouette reveal",
+  "duration": 1.0,
+  "family": "wipe",
+  "use_when": "Siluet terungkap dari gelap.",
+  "relation": "",
+  "validity": [
+   "interpretation",
+   "myth"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_shadow.png"
+  }
+ },
+ "water_ripple": {
+  "label": "Water ripple",
+  "duration": 0.9,
+  "family": "wipe",
+  "use_when": "Permukaan air → kenangan / bawah air.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_ripple.png"
+  }
+ },
+ "keyhole": {
+  "label": "Keyhole / iris",
+  "duration": 0.8,
+  "family": "wipe",
+  "use_when": "Lubang kunci menjadi ruangan baru.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "mask",
+   "mask": "placeholder/mask_ink.png"
+  }
+ },
+ "focus_dissolve": {
+  "label": "Focus dissolve",
+  "duration": 0.6,
+  "family": "soft",
+  "use_when": "Blur keluar dari satu objek dan masuk ke objek berikut.",
+  "relation": "",
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "dissolve"
+  }
+ },
+ "smash_to_black": {
+  "label": "Smash to black",
+  "duration": 0.3,
+  "family": "cut",
+  "use_when": "Akhir cerita mendadak sebelum kalimat terakhir.",
+  "relation": "",
+  "validity": [
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "dip",
+   "color": "#000000"
+  }
+ },
+ "ending_hold": {
+  "label": "Ending hold",
+  "duration": 0.0,
+  "family": "cut",
+  "use_when": "Akhiri dengan frame tertahan dan suara yang tetap berbunyi.",
+  "relation": "",
+  "validity": [
+   "question"
+  ],
+  "avoid": "",
+  "sound": null,
+  "engine": {
+   "render": "cut"
+  }
+ }
+}

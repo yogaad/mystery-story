@@ -1,0 +1,159 @@
+{
+ "title": "Mary Celeste (rough cut v2, tujuh catatan)",
+ "topic": "Kapal ditemukan utuh tanpa awak di Atlantik, Desember 1872",
+ "template_id": "ship_vanished",
+ "word_count": 142,
+ "estimated_seconds": 52.8,
+ "words_per_second": 2.69,
+ "target_words": [
+  130,
+  150
+ ],
+ "narration_text": "Desember 1872, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian di Atlantik, antara Azores dan Portugal. Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa dengan sepuluh orang di dalamnya, termasuk istri dan putri kapten Benjamin Briggs. Muatannya, 1.701 tong alkohol, hampir utuh. Persediaan makanan dan air cukup untuk enam bulan. Satu-satunya sekoci hilang. Di palka ada air setinggi kira-kira satu meter, dan satu pompa ditemukan terbongkar. Cerita tentang sarapan yang masih hangat di meja berasal dari cerpen fiksi Arthur Conan Doyle tahun 1884, bukan dari catatan sidang. Ada yang menduga uap alkohol dari tong yang bocor membuat kapten takut kapal akan meledak, lalu semua turun ke sekoci. Catatan terakhir di buku log ditulis 25 November, dekat pulau Santa Maria di Azores. Sepuluh orang itu tidak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Desember 1872, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian di Atlantik, antara Azores dan Portugal.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 17,
+   "sources": [
+    "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)",
+    "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa dengan sepuluh orang di dalamnya, termasuk istri dan putri kapten Benjamin Briggs.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 23,
+   "sources": [
+    "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea",
+    "Brian Hicks, Ghost Ship"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Muatannya, 1.701 tong alkohol, hampir utuh. Persediaan makanan dan air cukup untuk enam bulan.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 15,
+   "sources": [
+    "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)",
+    "Brian Hicks, Ghost Ship"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Satu-satunya sekoci hilang. Di palka ada air setinggi kira-kira satu meter, dan satu pompa ditemukan terbongkar.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 16,
+   "sources": [
+    "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)",
+    "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Cerita tentang sarapan yang masih hangat di meja berasal dari cerpen fiksi Arthur Conan Doyle tahun 1884, bukan dari catatan sidang.",
+   "validity": "myth",
+   "validity_label": "Mitos",
+   "beat": "contradiction",
+   "words": 21,
+   "sources": [
+    "Arthur Conan Doyle, J. Habakuk Jephson's Statement (Cornhill Magazine)",
+    "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Ada yang menduga uap alkohol dari tong yang bocor membuat kapten takut kapal akan meledak, lalu semua turun ke sekoci.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 20,
+   "sources": [
+    "Brian Hicks, Ghost Ship"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Catatan terakhir di buku log ditulis 25 November, dekat pulau Santa Maria di Azores.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "climax",
+   "words": 14,
+   "sources": [
+    "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Sepuluh orang itu tidak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?",
+   "validity": "question",
+   "validity_label": "Pertanyaan terbuka",
+   "beat": "open_ending",
+   "words": 16,
+   "sources": []
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Desember 1872, awak kapal Dei Gratia melihat sebuah kapal berlayar sendirian di Atlantik, antara Azores dan Portugal.",
+   "Namanya Mary Celeste. Kapal itu berangkat dari New York menuju Genoa dengan sepuluh orang di dalamnya, termasuk istri dan putri kapten Benjamin Briggs.",
+   "Muatannya, 1.701 tong alkohol, hampir utuh. Persediaan makanan dan air cukup untuk enam bulan.",
+   "Satu-satunya sekoci hilang. Di palka ada air setinggi kira-kira satu meter, dan satu pompa ditemukan terbongkar.",
+   "Catatan terakhir di buku log ditulis 25 November, dekat pulau Santa Maria di Azores."
+  ],
+  "myths": [
+   "Cerita tentang sarapan yang masih hangat di meja berasal dari cerpen fiksi Arthur Conan Doyle tahun 1884, bukan dari catatan sidang."
+  ],
+  "theories": [
+   "Ada yang menduga uap alkohol dari tong yang bocor membuat kapten takut kapal akan meledak, lalu semua turun ke sekoci."
+  ],
+  "interpretations": [],
+  "questions": [
+   "Sepuluh orang itu tidak pernah ditemukan. Apa yang membuat mereka meninggalkan kapal yang masih bisa berlayar?"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src_gib",
+   "title": "Berkas sidang Vice-Admiralty Court Gibraltar (salvage hearing)",
+   "year": 1873,
+   "type": "arsip pengadilan",
+   "reliability": "primer",
+   "url": ""
+  },
+  {
+   "id": "src_begg",
+   "title": "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea",
+   "year": 2005,
+   "type": "buku",
+   "reliability": "sekunder",
+   "url": ""
+  },
+  {
+   "id": "src_hicks",
+   "title": "Brian Hicks, Ghost Ship",
+   "year": 2004,
+   "type": "buku",
+   "reliability": "sekunder",
+   "url": ""
+  },
+  {
+   "id": "src_doyle",
+   "title": "Arthur Conan Doyle, J. Habakuk Jephson's Statement (Cornhill Magazine)",
+   "year": 1884,
+   "type": "cerita fiksi",
+   "reliability": "fiksi",
+   "url": ""
+  }
+ ]
+}

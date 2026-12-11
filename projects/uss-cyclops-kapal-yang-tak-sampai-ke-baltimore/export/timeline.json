@@ -1,0 +1,294 @@
+{
+ "duration": 73.37,
+ "fps": 30,
+ "frames": 2201,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 12.8,
+   "duration": 12.8,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": "cinematic_push",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Pada Maret 1918,",
+     "start": 0.35,
+     "end": 1.959
+    },
+    {
+     "text": "sebuah kapal Angkatan Laut Amerika meninggalkan Barbados.",
+     "start": 2.079,
+     "end": 5.992
+    },
+    {
+     "text": "Namanya USS Cyclops.",
+     "start": 6.112,
+     "end": 7.72
+    },
+    {
+     "text": "Kapal itu tidak pernah tiba",
+     "start": 7.84,
+     "end": 10.601
+    },
+    {
+     "text": "di pelabuhan tujuan.",
+     "start": 10.721,
+     "end": 12.33
+    }
+   ],
+   "keyframes": 20,
+   "layers": 20
+  },
+  {
+   "id": "sc_02",
+   "start": 12.8,
+   "end": 23.54,
+   "duration": 10.74,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 12.8,
+    "end": 12.8
+   },
+   "subtitles": [
+    {
+     "text": "Perjalanannya dimulai di Brasil.",
+     "start": 13.1,
+     "end": 15.14
+    },
+    {
+     "text": "Cyclops singgah di Barbados,",
+     "start": 15.7,
+     "end": 17.72
+    },
+    {
+     "text": "lalu melanjutkan pelayaran menuju Baltimore.",
+     "start": 17.9,
+     "end": 20.12
+    },
+    {
+     "text": "Itulah persinggahan terakhir yang tercatat.",
+     "start": 20.86,
+     "end": 23.2
+    }
+   ],
+   "keyframes": 120,
+   "layers": 44
+  },
+  {
+   "id": "sc_03",
+   "start": 23.54,
+   "end": 32.94,
+   "duration": 9.4,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 23.54,
+    "end": 23.54
+   },
+   "subtitles": [
+    {
+     "text": "Di palkanya ada bijih mangan.",
+     "start": 23.84,
+     "end": 26.04
+    },
+    {
+     "text": "Kapal pengangkut batu bara ini sedang membawa",
+     "start": 26.69,
+     "end": 29.14
+    },
+    {
+     "text": "muatan yang berbeda dari muatan asal rancangannya.",
+     "start": 29.14,
+     "end": 32.06
+    }
+   ],
+   "keyframes": 13,
+   "layers": 14
+  },
+  {
+   "id": "sc_04",
+   "start": 32.94,
+   "end": 41.77,
+   "duration": 8.83,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 32.94,
+    "end": 32.94
+   },
+   "subtitles": [
+    {
+     "text": "Angkatan Laut Amerika mencatat 306",
+     "start": 33.24,
+     "end": 35.86
+    },
+    {
+     "text": "orang di kapal, termasuk penumpang.",
+     "start": 35.86,
+     "end": 38.04
+    },
+    {
+     "text": "Sumber lain berbeda soal jumlah persisnya.",
+     "start": 38.44,
+     "end": 41.08
+    }
+   ],
+   "keyframes": 76,
+   "layers": 50
+  },
+  {
+   "id": "sc_05",
+   "start": 41.77,
+   "end": 49.62,
+   "duration": 7.85,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 41.77,
+    "end": 41.77
+   },
+   "subtitles": [
+    {
+     "text": "Tidak ada panggilan darurat yang tercatat.",
+     "start": 42.07,
+     "end": 44.2
+    },
+    {
+     "text": "Angkatan Laut juga tidak menemukan jejak yang",
+     "start": 44.64,
+     "end": 47.2
+    },
+    {
+     "text": "bisa menjelaskan hilangnya kapal itu.",
+     "start": 47.2,
+     "end": 49.2
+    }
+   ],
+   "keyframes": 16,
+   "layers": 17
+  },
+  {
+   "id": "sc_06",
+   "start": 49.62,
+   "end": 59.24,
+   "duration": 9.62,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 49.62,
+    "end": 49.62
+   },
+   "subtitles": [
+    {
+     "text": "Karena perang sedang berlangsung,",
+     "start": 49.92,
+     "end": 51.88
+    },
+    {
+     "text": "penyelidik sempat menduga serangan Jerman.",
+     "start": 52.12,
+     "end": 54.5
+    },
+    {
+     "text": "Catatan yang diperiksa setelah perang",
+     "start": 55.29,
+     "end": 57.18
+    },
+    {
+     "text": "tidak mendukung dugaan itu.",
+     "start": 57.18,
+     "end": 58.74
+    }
+   ],
+   "keyframes": 23,
+   "layers": 22
+  },
+  {
+   "id": "sc_07",
+   "start": 59.24,
+   "end": 66.39,
+   "duration": 7.15,
+   "beat": "contradiction",
+   "validity": "myth",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 59.24,
+    "end": 59.24
+   },
+   "subtitles": [
+    {
+     "text": "Belakangan,",
+     "start": 59.54,
+     "end": 60.44
+    },
+    {
+     "text": "mitos Segitiga Bermuda memasukkan Cyclops ke daftar",
+     "start": 60.76,
+     "end": 63.86
+    },
+    {
+     "text": "kapal yang lenyap secara misterius.",
+     "start": 63.86,
+     "end": 65.82
+    }
+   ],
+   "keyframes": 71,
+   "layers": 64
+  },
+  {
+   "id": "sc_08",
+   "start": 66.39,
+   "end": 73.37,
+   "duration": 6.98,
+   "beat": "open_ending",
+   "validity": "question",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 66.39,
+    "end": 66.39
+   },
+   "subtitles": [
+    {
+     "text": "Tanpa panggilan darurat atau petunjuk lokasi,",
+     "start": 66.69,
+     "end": 69.32
+    },
+    {
+     "text": "apa yang terjadi setelah Cyclops meninggalkan Barbados?",
+     "start": 69.58,
+     "end": 72.92
+    }
+   ],
+   "keyframes": 124,
+   "layers": 46
+  }
+ ]
+}

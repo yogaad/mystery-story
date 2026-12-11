@@ -1,0 +1,290 @@
+{
+ "duration": 79.65,
+ "narration": {
+  "file": "projects/mary-celeste-kapal-yang-berlayar-sendirian/narasi.wav",
+  "volume": 1.0,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.0,
+    2.84
+   ],
+   [
+    3.2,
+    4.6
+   ],
+   [
+    4.76,
+    6.84
+   ],
+   [
+    7.88,
+    9.88
+   ],
+   [
+    9.88,
+    11.88
+   ],
+   [
+    12.68,
+    14.98
+   ],
+   [
+    15.32,
+    17.0
+   ],
+   [
+    18.11,
+    20.7
+   ],
+   [
+    21.16,
+    23.36
+   ],
+   [
+    23.36,
+    24.5
+   ],
+   [
+    25.44,
+    26.46
+   ],
+   [
+    26.46,
+    30.04
+   ],
+   [
+    30.04,
+    32.82
+   ],
+   [
+    33.06,
+    35.12
+   ],
+   [
+    35.12,
+    36.38
+   ],
+   [
+    36.38,
+    38.9
+   ],
+   [
+    39.16,
+    42.34
+   ],
+   [
+    42.54,
+    43.7
+   ],
+   [
+    43.7,
+    46.12
+   ],
+   [
+    46.58,
+    49.0
+   ],
+   [
+    49.0,
+    51.9
+   ],
+   [
+    51.9,
+    55.32
+   ],
+   [
+    55.32,
+    56.48
+   ],
+   [
+    56.48,
+    56.6
+   ],
+   [
+    56.6,
+    58.03
+   ],
+   [
+    58.03,
+    58.52
+   ],
+   [
+    59.48,
+    62.0
+   ],
+   [
+    62.0,
+    64.6
+   ],
+   [
+    64.6,
+    67.88
+   ],
+   [
+    67.88,
+    70.8
+   ],
+   [
+    71.64,
+    74.16
+   ],
+   [
+    74.16,
+    77.8
+   ],
+   [
+    77.8,
+    79.18
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "drone_cold_sea",
+   "start": 0.0,
+   "end": 79.65,
+   "volume": 0.3,
+   "label": "Drone laut dingin"
+  }
+ ],
+ "silence_drops": [
+  {
+   "time": 71.34,
+   "duration": 0.6,
+   "music_to": 0.0,
+   "scene": "sc_06"
+  }
+ ],
+ "ambience": [
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 0.0,
+   "end": 17.81,
+   "volume": 0.2,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 17.81,
+   "end": 30.09,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 30.09,
+   "end": 43.75,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 43.75,
+   "end": 56.48,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 56.48,
+   "end": 58.03,
+   "volume": 0.2,
+   "scene": "sc_05_pre"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 58.03,
+   "end": 69.74,
+   "volume": 0.2,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 69.74,
+   "end": 71.34,
+   "volume": 0.2,
+   "scene": "sc_06_pre"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 71.34,
+   "end": 79.65,
+   "volume": 0.2,
+   "scene": "sc_06"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "impact_low_hit",
+   "time": 0.3,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 18.11,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 30.39,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 44.05,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "metal_hatch_clank",
+   "time": 44.95,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "footsteps_wood",
+   "time": 56.48,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_05_pre"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 58.33,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 71.64,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_06"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

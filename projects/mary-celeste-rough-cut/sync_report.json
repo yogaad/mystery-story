@@ -1,0 +1,286 @@
+{
+ "chunks": 31,
+ "speech_segments": 31,
+ "max_error_s": 0.136,
+ "rows": [
+  {
+   "text": "Desember 1872,",
+   "start": 0.6,
+   "end": 2.56,
+   "speech_start": 0.62,
+   "speech_end": 2.56,
+   "err_start": 0.02,
+   "err_end": 0.0
+  },
+  {
+   "text": "awak kapal Dei Gratia melihat sebuah kapal",
+   "start": 2.66,
+   "end": 4.812,
+   "speech_start": 2.67,
+   "speech_end": 4.8,
+   "err_start": 0.01,
+   "err_end": 0.012
+  },
+  {
+   "text": "berlayar sendirian di Atlantik,",
+   "start": 4.912,
+   "end": 6.409,
+   "speech_start": 4.93,
+   "speech_end": 6.36,
+   "err_start": 0.018,
+   "err_end": 0.049
+  },
+  {
+   "text": "antara Azores dan Portugal.",
+   "start": 6.509,
+   "end": 7.848,
+   "speech_start": 6.52,
+   "speech_end": 7.85,
+   "err_start": 0.011,
+   "err_end": 0.002
+  },
+  {
+   "text": "Namanya Mary Celeste.",
+   "start": 8.598,
+   "end": 9.626,
+   "speech_start": 8.63,
+   "speech_end": 9.63,
+   "err_start": 0.032,
+   "err_end": 0.004
+  },
+  {
+   "text": "Kapal itu berangkat dari New York",
+   "start": 9.866,
+   "end": 11.387,
+   "speech_start": 9.89,
+   "speech_end": 11.34,
+   "err_start": 0.024,
+   "err_end": 0.047
+  },
+  {
+   "text": "menuju Genoa",
+   "start": 11.487,
+   "end": 12.084,
+   "speech_start": 11.52,
+   "speech_end": 12.11,
+   "err_start": 0.033,
+   "err_end": 0.026
+  },
+  {
+   "text": "dengan sepuluh orang di dalamnya,",
+   "start": 12.184,
+   "end": 13.675,
+   "speech_start": 12.22,
+   "speech_end": 13.7,
+   "err_start": 0.036,
+   "err_end": 0.025
+  },
+  {
+   "text": "termasuk istri dan putri kapten Benjamin Briggs.",
+   "start": 13.775,
+   "end": 16.302,
+   "speech_start": 13.81,
+   "speech_end": 16.31,
+   "err_start": 0.035,
+   "err_end": 0.008
+  },
+  {
+   "text": "Muatannya,",
+   "start": 17.052,
+   "end": 17.545,
+   "speech_start": 17.09,
+   "speech_end": 17.58,
+   "err_start": 0.038,
+   "err_end": 0.035
+  },
+  {
+   "text": "1.701 tong alkohol, hampir utuh.",
+   "start": 17.645,
+   "end": 20.26,
+   "speech_start": 17.7,
+   "speech_end": 20.28,
+   "err_start": 0.055,
+   "err_end": 0.02
+  },
+  {
+   "text": "Persediaan makanan dan air cukup",
+   "start": 20.5,
+   "end": 22.081,
+   "speech_start": 20.55,
+   "speech_end": 22.09,
+   "err_start": 0.05,
+   "err_end": 0.009
+  },
+  {
+   "text": "untuk enam bulan.",
+   "start": 22.181,
+   "end": 23.079,
+   "speech_start": 22.23,
+   "speech_end": 23.12,
+   "err_start": 0.049,
+   "err_end": 0.041
+  },
+  {
+   "text": "Satu-satunya sekoci hilang.",
+   "start": 26.279,
+   "end": 27.634,
+   "speech_start": 26.35,
+   "speech_end": 27.67,
+   "err_start": 0.071,
+   "err_end": 0.036
+  },
+  {
+   "text": "Di palka ada air setinggi",
+   "start": 27.874,
+   "end": 29.132,
+   "speech_start": 27.95,
+   "speech_end": 29.19,
+   "err_start": 0.076,
+   "err_end": 0.058
+  },
+  {
+   "text": "kira-kira satu meter,",
+   "start": 29.232,
+   "end": 30.258,
+   "speech_start": 29.3,
+   "speech_end": 30.3,
+   "err_start": 0.068,
+   "err_end": 0.042
+  },
+  {
+   "text": "dan satu pompa ditemukan terbongkar.",
+   "start": 30.358,
+   "end": 32.176,
+   "speech_start": 30.45,
+   "speech_end": 32.22,
+   "err_start": 0.092,
+   "err_end": 0.044
+  },
+  {
+   "text": "Makanan yang masih hangat di meja?",
+   "start": 32.926,
+   "end": 34.525,
+   "speech_start": 33.0,
+   "speech_end": 34.59,
+   "err_start": 0.074,
+   "err_end": 0.065
+  },
+  {
+   "text": "Itu rekaan, bukan catatan sidang.",
+   "start": 34.765,
+   "end": 36.664,
+   "speech_start": 34.85,
+   "speech_end": 36.7,
+   "err_start": 0.085,
+   "err_end": 0.036
+  },
+  {
+   "text": "Cerpen fiksi Conan Doyle tahun 1884",
+   "start": 36.904,
+   "end": 40.331,
+   "speech_start": 37.0,
+   "speech_end": 40.34,
+   "err_start": 0.096,
+   "err_end": 0.009
+  },
+  {
+   "text": "membuat kisah ini terkenal.",
+   "start": 40.431,
+   "end": 41.858,
+   "speech_start": 40.53,
+   "speech_end": 41.94,
+   "err_start": 0.099,
+   "err_end": 0.082
+  },
+  {
+   "text": "Ada yang menduga uap alkohol dari tong",
+   "start": 42.608,
+   "end": 44.4,
+   "speech_start": 42.71,
+   "speech_end": 44.47,
+   "err_start": 0.102,
+   "err_end": 0.07
+  },
+  {
+   "text": "yang bocor membuat kapten takut",
+   "start": 44.5,
+   "end": 46.144,
+   "speech_start": 44.6,
+   "speech_end": 46.16,
+   "err_start": 0.1,
+   "err_end": 0.016
+  },
+  {
+   "text": "kapal akan meledak,",
+   "start": 46.244,
+   "end": 47.123,
+   "speech_start": 46.35,
+   "speech_end": 47.16,
+   "err_start": 0.106,
+   "err_end": 0.037
+  },
+  {
+   "text": "lalu semua turun ke sekoci.",
+   "start": 47.223,
+   "end": 48.588,
+   "speech_start": 47.33,
+   "speech_end": 48.69,
+   "err_start": 0.107,
+   "err_end": 0.102
+  },
+  {
+   "text": "Catatan terakhir di buku log",
+   "start": 49.793,
+   "end": 51.185,
+   "speech_start": 49.92,
+   "speech_end": 51.28,
+   "err_start": 0.127,
+   "err_end": 0.095
+  },
+  {
+   "text": "ditulis 25 November,",
+   "start": 51.285,
+   "end": 52.884,
+   "speech_start": 51.29,
+   "speech_end": 52.98,
+   "err_start": 0.005,
+   "err_end": 0.096
+  },
+  {
+   "text": "dekat pulau Santa Maria di Azores.",
+   "start": 52.984,
+   "end": 54.614,
+   "speech_start": 52.98,
+   "speech_end": 54.71,
+   "err_start": 0.004,
+   "err_end": 0.096
+  },
+  {
+   "text": "Sepuluh orang itu tidak pernah ditemukan.",
+   "start": 56.964,
+   "end": 59.028,
+   "speech_start": 57.1,
+   "speech_end": 59.14,
+   "err_start": 0.136,
+   "err_end": 0.112
+  },
+  {
+   "text": "Apa yang membuat mereka meninggalkan kapal",
+   "start": 59.268,
+   "end": 61.346,
+   "speech_start": 59.4,
+   "speech_end": 61.44,
+   "err_start": 0.132,
+   "err_end": 0.094
+  },
+  {
+   "text": "yang masih bisa berlayar?",
+   "start": 61.446,
+   "end": 62.695,
+   "speech_start": 61.44,
+   "speech_end": 62.82,
+   "err_start": 0.006,
+   "err_end": 0.125
+  }
+ ]
+}

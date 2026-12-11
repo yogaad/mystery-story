@@ -1,0 +1,1699 @@
+{
+ "subtle_camera_breathing": {
+  "label": "Subtle camera breathing",
+  "type": "oscillate",
+  "category": "camera",
+  "reason": "Frame terasa hidup tanpa gerak yang disadari.",
+  "use_for": [
+   "camera"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "zoom",
+    "amp": 0.004,
+    "period": 7.1,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "x",
+    "amp": 0.0015,
+    "period": 9.3,
+    "phase": 0.3,
+    "lag": 0.0
+   },
+   {
+    "prop": "y",
+    "amp": 0.002,
+    "period": 8.2,
+    "phase": 0.6,
+    "lag": 0.0
+   }
+  ]
+ },
+ "layered_parallax": {
+  "label": "Layered parallax",
+  "type": "oscillate",
+  "category": "depth",
+  "reason": "Layer bergeser sedikit berbeda sehingga kedalaman terbaca.",
+  "use_for": [
+   "midground",
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.5,
+  "delay": 0.0,
+  "ramp": 2.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "x",
+    "amp": 0.006,
+    "period": 14.0,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "foreground_occlusion": {
+  "label": "Foreground occlusion",
+  "type": "envelope",
+  "category": "depth",
+  "reason": "Benda dekat melintas dan menutup frame sebentar, memberi lapisan.",
+  "use_for": [
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 6.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {
+   "x": 0
+  },
+  "end": {
+   "x": 0.35
+  },
+  "delta": {
+   "x": 0.35
+  },
+  "mode": "out"
+ },
+ "slow_reveal": {
+  "label": "Slow reveal",
+  "type": "envelope",
+  "category": "reveal",
+  "reason": "Objek muncul dari gelap dan blur, tidak langsung.",
+  "use_for": [
+   "subject",
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeOutQuint",
+  "intensity": 0.6,
+  "delay": 0.3,
+  "ramp": 1.0,
+  "duration": 2.2,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {
+   "opacity": 0,
+   "blur": 6
+  },
+  "end": {
+   "opacity": 1,
+   "blur": 0
+  },
+  "delta": {
+   "opacity": -1.0,
+   "blur": 6.0,
+   "y": 0.008
+  },
+  "mode": "in"
+ },
+ "secondary_motion": {
+  "label": "Secondary motion",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Detail kecil yang bergerak setelah gerakan utama.",
+  "use_for": [
+   "subject",
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.25,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 0.6,
+    "period": 4.8,
+    "phase": 0,
+    "lag": 0.25
+   }
+  ]
+ },
+ "environmental_motion": {
+  "label": "Environmental motion",
+  "type": "drift",
+  "category": "environment",
+  "reason": "Dunia tetap bergerak walau subjek diam.",
+  "use_for": [
+   "atmosphere",
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.006
+   }
+  ]
+ },
+ "focus_shift": {
+  "label": "Focus shift (layer)",
+  "type": "envelope",
+  "category": "focus",
+  "reason": "Layer berpindah dari blur ke tajam saat narasi menyebutnya.",
+  "use_for": [
+   "evidence",
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.8,
+  "ramp": 1.0,
+  "duration": 1.6,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "blur": 5.0
+  },
+  "mode": "in"
+ },
+ "light_sweep": {
+  "label": "Light sweep",
+  "type": "envelope",
+  "category": "light",
+  "reason": "Sapuan cahaya membawa mata ke focal point.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 3.5,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "x": -0.6
+  },
+  "mode": "in"
+ },
+ "atmospheric_drift": {
+  "label": "Atmospheric drift",
+  "type": "drift",
+  "category": "atmosphere",
+  "reason": "Kabut/partikel bergerak paling lambat, linear.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.004
+   }
+  ]
+ },
+ "object_settle": {
+  "label": "Object settle",
+  "type": "envelope",
+  "category": "reveal",
+  "reason": "Objek mendarat dan diam dengan overshoot kecil.",
+  "use_for": [
+   "evidence",
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "gentleSpring",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 1.2,
+  "overshoot": 0.08,
+  "settle": 0.6,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "scale": 0.03,
+   "y": -0.006
+  },
+  "mode": "in"
+ },
+ "delayed_follow_through": {
+  "label": "Delayed follow-through",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Bagian lunak mengikuti gerak utama dengan terlambat.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.3,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 0.5,
+    "period": 7.2,
+    "phase": 0,
+    "lag": 0.35
+   }
+  ]
+ },
+ "gentle_ship_roll": {
+  "label": "Gentle ship roll",
+  "type": "oscillate",
+  "category": "ship",
+  "reason": "Kapal mengapung, naik-turun sangat halus.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "Jangan dipakai bersama roda kemudi berputar sendiri.",
+  "easing": "easeInOutSine",
+  "intensity": 0.7,
+  "delay": 0.0,
+  "ramp": 1.5,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 1.1,
+    "period": 7.2,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "y",
+    "amp": 0.0035,
+    "period": 5.3,
+    "phase": 0.2,
+    "lag": 0.0
+   }
+  ]
+ },
+ "cloth_sway": {
+  "label": "Cloth sway",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Layar/kain mengikuti angin dengan terlambat.",
+  "use_for": [
+   "subject",
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.3,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 1.4,
+    "period": 7.2,
+    "phase": 0,
+    "lag": 0.4
+   },
+   {
+    "prop": "x",
+    "amp": 0.002,
+    "period": 3.1,
+    "phase": 0.3,
+    "lag": 0.0
+   }
+  ]
+ },
+ "rope_sway": {
+  "label": "Rope sway",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Tali bergerak kecil, terlambat dari badan kapal.",
+  "use_for": [
+   "foreground",
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.2,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 1.8,
+    "period": 5.4,
+    "phase": 0,
+    "lag": 0.3
+   }
+  ]
+ },
+ "lantern_flicker": {
+  "label": "Lantern flicker",
+  "type": "flicker",
+  "category": "light",
+  "reason": "Lampu minyak berkedip tidak beraturan.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.35,
+  "speed": 5.0
+ },
+ "paper_flutter": {
+  "label": "Paper flutter",
+  "type": "oscillate",
+  "category": "object",
+  "reason": "Kertas bergerak oleh angin halus.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 0.8,
+    "period": 2.3,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "y",
+    "amp": 0.0015,
+    "period": 1.7,
+    "phase": 0.3,
+    "lag": 0.0
+   }
+  ]
+ },
+ "fog_depth_motion": {
+  "label": "Fog depth motion",
+  "type": "drift",
+  "category": "atmosphere",
+  "reason": "Kabut dengan kecepatan berbeda per kedalaman.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.008
+   }
+  ]
+ },
+ "wave_motion": {
+  "label": "Wave motion",
+  "type": "drift",
+  "category": "water",
+  "reason": "Ombak bergerak konstan dan mengayun.",
+  "use_for": [
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.012
+   }
+  ]
+ },
+ "dust_motion": {
+  "label": "Dust motion",
+  "type": "drift",
+  "category": "atmosphere",
+  "reason": "Debu melayang pelan.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.004
+   },
+   {
+    "prop": "y",
+    "velocity": -0.0025
+   }
+  ]
+ },
+ "shadow_pass": {
+  "label": "Shadow pass",
+  "type": "envelope",
+  "category": "light",
+  "reason": "Bayangan melintas perlahan, memberi rasa ada yang lewat.",
+  "use_for": [
+   "light",
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 5.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "x": 0.8
+  },
+  "mode": "out"
+ },
+ "light_flicker": {
+  "label": "Light flicker",
+  "type": "flicker",
+  "category": "light",
+  "reason": "Cahaya berkedip lembut (bulan di balik awan, listrik).",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.18,
+  "speed": 1.6
+ },
+ "silhouette_hold": {
+  "label": "Silhouette hold",
+  "type": "oscillate",
+  "category": "character",
+  "reason": "Siluet diam tapi bernapas.",
+  "use_for": [
+   "character"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "scale",
+    "amp": 0.004,
+    "period": 4.2,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "y",
+    "amp": -0.0008,
+    "period": 4.2,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "restrained_handheld": {
+  "label": "Restrained handheld",
+  "type": "noise",
+  "category": "camera",
+  "reason": "Getar kamera dokumenter kecil.",
+  "use_for": [
+   "camera"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "x",
+    "amp": 0.0025,
+    "speed": 0.6,
+    "seed": 1
+   },
+   {
+    "prop": "y",
+    "amp": 0.002,
+    "speed": 0.55,
+    "seed": 2
+   },
+   {
+    "prop": "rotation",
+    "amp": 0.18,
+    "speed": 0.5,
+    "seed": 3
+   }
+  ]
+ },
+ "cinematic_push": {
+  "label": "Cinematic push (layer)",
+  "type": "envelope",
+  "category": "camera",
+  "reason": "Subjek membesar halus lalu settle.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 4.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "scale": -0.04
+  },
+  "mode": "in"
+ },
+ "cinematic_pull": {
+  "label": "Cinematic pull (layer)",
+  "type": "envelope",
+  "category": "camera",
+  "reason": "Subjek mengecil halus lalu settle.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 4.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "scale": 0.04
+  },
+  "mode": "in"
+ },
+ "floating_dust": {
+  "label": "Floating dust",
+  "type": "drift",
+  "category": "atmosphere",
+  "reason": "Partikel debu di sinar cahaya.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_x",
+    "velocity": 0.003
+   },
+   {
+    "prop": "y",
+    "velocity": -0.002
+   }
+  ]
+ },
+ "flickering_lantern": {
+  "label": "Flickering lantern",
+  "type": "flicker",
+  "category": "light",
+  "reason": "Api lampu minyak.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.4,
+  "speed": 6.0
+ },
+ "breathing_fog": {
+  "label": "Breathing fog",
+  "type": "oscillate",
+  "category": "atmosphere",
+  "reason": "Kabut menebal dan menipis.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "opacity",
+    "amp": 0.15,
+    "period": 9.0,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "rolling_wave": {
+  "label": "Rolling wave",
+  "type": "oscillate",
+  "category": "water",
+  "reason": "Ombak mengayun naik-turun.",
+  "use_for": [
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "y",
+    "amp": 0.004,
+    "period": 4.6,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "offset_x",
+    "amp": 0.01,
+    "period": 9.0,
+    "phase": 0.25,
+    "lag": 0.0
+   }
+  ]
+ },
+ "swaying_rope": {
+  "label": "Swaying rope",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Tali menggantung berayun.",
+  "use_for": [
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.2,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 2.2,
+    "period": 4.4,
+    "phase": 0,
+    "lag": 0.3
+   }
+  ]
+ },
+ "turning_ship_wheel": {
+  "label": "Ship wheel drift",
+  "type": "oscillate",
+  "category": "ship",
+  "reason": "Roda kemudi bergeser sedikit mengikuti ombak (tidak berputar sendiri).",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "Jangan berputar penuh kecuali narasi menyebutnya.",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 3.0,
+    "period": 7.2,
+    "phase": 0,
+    "lag": 0.5
+   }
+  ]
+ },
+ "moving_shadow": {
+  "label": "Moving shadow",
+  "type": "oscillate",
+  "category": "light",
+  "reason": "Bayangan bergeser perlahan mengikuti ayunan lampu.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "x",
+    "amp": 0.01,
+    "period": 7.2,
+    "phase": 0,
+    "lag": 0.2
+   },
+   {
+    "prop": "rotation",
+    "amp": 1.2,
+    "period": 7.2,
+    "phase": 0,
+    "lag": 0.2
+   }
+  ]
+ },
+ "flickering_radio": {
+  "label": "Flickering radio",
+  "type": "flicker",
+  "category": "light",
+  "reason": "Lampu radio tidak stabil.",
+  "use_for": [
+   "light",
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.5,
+  "speed": 9.0
+ },
+ "ink_spread": {
+  "label": "Ink spread",
+  "type": "envelope",
+  "category": "object",
+  "reason": "Tinta menyebar sedikit.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeOutQuint",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 2.5,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "scale": -0.3,
+   "opacity": -1.0
+  },
+  "mode": "in"
+ },
+ "candle_extinguish": {
+  "label": "Candle extinguish",
+  "type": "envelope",
+  "category": "light",
+  "reason": "Cahaya padam perlahan.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 1.8,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "opacity_mul": 0.0
+  },
+  "mode": "out"
+ },
+ "clock_stop": {
+  "label": "Clock stop",
+  "type": "spin_settle",
+  "category": "object",
+  "reason": "Jarum jam berhenti dengan getar kecil.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amp": 8.0,
+  "decay": 3.0,
+  "freq": 1.4
+ },
+ "water_drip": {
+  "label": "Water drip",
+  "type": "oscillate",
+  "category": "water",
+  "reason": "Tetes air jatuh berulang.",
+  "use_for": [
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "opacity",
+    "amp": 0.4,
+    "period": 2.6,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "distant_light": {
+  "label": "Distant light",
+  "type": "flicker",
+  "category": "light",
+  "reason": "Cahaya jauh yang tidak pasti.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.45,
+  "speed": 0.9
+ },
+ "signal_pulse": {
+  "label": "Signal pulse",
+  "type": "oscillate",
+  "category": "light",
+  "reason": "Denyut sinyal radio/mercusuar.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "opacity",
+    "amp": 0.35,
+    "period": 1.8,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "scale",
+    "amp": 0.03,
+    "period": 1.8,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "grain_flicker": {
+  "label": "Grain flicker",
+  "type": "flicker",
+  "category": "texture",
+  "reason": "Butiran film berkedip.",
+  "use_for": [
+   "overlay"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amount": 0.3,
+  "speed": 14.0
+ },
+ "film_jitter": {
+  "label": "Film jitter",
+  "type": "noise",
+  "category": "texture",
+  "reason": "Gambar arsip sedikit goyah.",
+  "use_for": [
+   "evidence",
+   "background"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "x",
+    "amp": 0.0015,
+    "speed": 8.0,
+    "seed": 4
+   },
+   {
+    "prop": "y",
+    "amp": 0.0015,
+    "speed": 8.0,
+    "seed": 5
+   }
+  ]
+ },
+ "object_reveal": {
+  "label": "Object reveal",
+  "type": "envelope",
+  "category": "reveal",
+  "reason": "Objek muncul perlahan dari bayangan.",
+  "use_for": [
+   "evidence",
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeOutQuint",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 1.6,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "opacity": -1.0,
+   "blur": 3.0
+  },
+  "mode": "in"
+ },
+ "object_disappear": {
+  "label": "Object disappear",
+  "type": "envelope",
+  "category": "reveal",
+  "reason": "Objek memudar hilang.",
+  "use_for": [
+   "subject",
+   "character"
+  ],
+  "avoid": "",
+  "easing": "easeInCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 1.6,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "opacity": -1.0,
+   "blur": 4.0
+  },
+  "mode": "out"
+ },
+ "silhouette_crossing": {
+  "label": "Silhouette crossing",
+  "type": "envelope",
+  "category": "character",
+  "reason": "Siluet melintas jauh tanpa wajah.",
+  "use_for": [
+   "character"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 6.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "x": 0.5
+  },
+  "mode": "out"
+ },
+ "smoke_rise": {
+  "label": "Smoke rise",
+  "type": "drift",
+  "category": "atmosphere",
+  "reason": "Asap naik dan bergoyang.",
+  "use_for": [
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "y",
+    "velocity": -0.01
+   },
+   {
+    "prop": "offset_x",
+    "velocity": 0.003
+   }
+  ]
+ },
+ "page_turn": {
+  "label": "Page turn",
+  "type": "envelope",
+  "category": "object",
+  "reason": "Halaman berganti.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeOutCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 0.9,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "rotation": -8.0,
+   "opacity": -1.0,
+   "x": -0.05
+  },
+  "mode": "in"
+ },
+ "map_route_trace": {
+  "label": "Map route trace",
+  "type": "keyframe",
+  "category": "map",
+  "reason": "Garis rute digambar perlahan.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.5,
+  "ramp": 1.0,
+  "duration": 4.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "property": "reveal",
+  "from": 0.0,
+  "to": 1.0
+ },
+ "photograph_come_alive": {
+  "label": "Photograph come alive",
+  "type": "oscillate",
+  "category": "object",
+  "reason": "Foto lama bernapas sangat halus.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "scale",
+    "amp": 0.006,
+    "period": 6.0,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "rotation",
+    "amp": 0.3,
+    "period": 8.0,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "text_handwriting_reveal": {
+  "label": "Handwriting reveal",
+  "type": "keyframe",
+  "category": "object",
+  "reason": "Tulisan muncul seperti ditulis.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.3,
+  "ramp": 1.0,
+  "duration": 2.5,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "property": "reveal",
+  "from": 0.0,
+  "to": 1.0
+ },
+ "debris_float": {
+  "label": "Debris float",
+  "type": "oscillate",
+  "category": "water",
+  "reason": "Puing mengapung.",
+  "use_for": [
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "y",
+    "amp": 0.005,
+    "period": 5.5,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "rotation",
+    "amp": 3.0,
+    "period": 8.0,
+    "phase": 0.2,
+    "lag": 0.0
+   },
+   {
+    "prop": "x",
+    "amp": 0.004,
+    "period": 11.0,
+    "phase": 0.0,
+    "lag": 0.0
+   }
+  ]
+ },
+ "rain_on_window": {
+  "label": "Rain on window",
+  "type": "drift",
+  "category": "weather",
+  "reason": "Hujan di kaca.",
+  "use_for": [
+   "foreground",
+   "atmosphere"
+  ],
+  "avoid": "",
+  "easing": "linear",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "offset_y",
+    "velocity": 0.25
+   }
+  ]
+ },
+ "lightning_flash": {
+  "label": "Lightning flash",
+  "type": "flash",
+  "category": "weather",
+  "reason": "Kilat sekejap menerangi siluet.",
+  "use_for": [
+   "light"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "times": [
+   1.2,
+   1.45
+  ],
+  "amount": 0.9,
+  "decay": 9.0
+ },
+ "door_slow_open": {
+  "label": "Door slow open",
+  "type": "envelope",
+  "category": "object",
+  "reason": "Pintu terbuka pelan.",
+  "use_for": [
+   "foreground",
+   "midground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutCubic",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": 4.0,
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "delta": {
+   "x": -0.12
+  },
+  "mode": "out"
+ },
+ "curtain_move": {
+  "label": "Curtain move",
+  "type": "oscillate",
+  "category": "secondary",
+  "reason": "Tirai bergerak tertiup.",
+  "use_for": [
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "x",
+    "amp": 0.004,
+    "period": 5.0,
+    "phase": 0,
+    "lag": 0.3
+   },
+   {
+    "prop": "rotation",
+    "amp": 0.8,
+    "period": 5.0,
+    "phase": 0.1,
+    "lag": 0.3
+   }
+  ]
+ },
+ "boat_drift": {
+  "label": "Boat drift",
+  "type": "oscillate",
+  "category": "water",
+  "reason": "Sekoci terombang-ambing menjauh.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "y",
+    "amp": 0.004,
+    "period": 4.0,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "rotation",
+    "amp": 2.0,
+    "period": 5.5,
+    "phase": 0.2,
+    "lag": 0.0
+   }
+  ]
+ },
+ "ship_roll": {
+  "label": "Ship roll (stronger)",
+  "type": "oscillate",
+  "category": "ship",
+  "reason": "Kapal di laut berat.",
+  "use_for": [
+   "subject"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "channels": [
+   {
+    "prop": "rotation",
+    "amp": 2.4,
+    "period": 6.0,
+    "phase": 0.0,
+    "lag": 0.0
+   },
+   {
+    "prop": "y",
+    "amp": 0.006,
+    "period": 4.4,
+    "phase": 0.2,
+    "lag": 0.0
+   }
+  ]
+ },
+ "rope_snap": {
+  "label": "Rope snap",
+  "type": "spin_settle",
+  "category": "object",
+  "reason": "Tali putus lalu berayun dan diam.",
+  "use_for": [
+   "foreground"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amp": 14.0,
+  "decay": 2.5,
+  "freq": 0.9
+ },
+ "compass_spin": {
+  "label": "Compass spin",
+  "type": "spin_settle",
+  "category": "object",
+  "reason": "Jarum kompas berputar lalu tenang.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amp": 40.0,
+  "decay": 1.4,
+  "freq": 0.8
+ },
+ "needle_stop": {
+  "label": "Needle stop",
+  "type": "spin_settle",
+  "category": "object",
+  "reason": "Jarum berhenti mendadak dengan getar kecil.",
+  "use_for": [
+   "evidence"
+  ],
+  "avoid": "",
+  "easing": "easeInOutSine",
+  "intensity": 0.6,
+  "delay": 0.0,
+  "ramp": 1.0,
+  "duration": "loop",
+  "overshoot": 0.0,
+  "settle": 0.0,
+  "motion_blur": false,
+  "start": {},
+  "end": {},
+  "amp": 6.0,
+  "decay": 5.0,
+  "freq": 2.5
+ }
+}

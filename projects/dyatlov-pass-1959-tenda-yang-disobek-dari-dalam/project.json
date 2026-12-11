@@ -1,0 +1,5965 @@
+{
+ "schema_version": 1,
+ "id": "dyatlov-pass-1959-tenda-yang-disobek-dari-dalam",
+ "title": "Dyatlov Pass 1959: tenda yang disobek dari dalam",
+ "topic": "Insiden Dyatlov Pass 1959: sembilan pendaki hilang di Pegunungan Ural",
+ "mystery_type": "ekspedisi gagal",
+ "template_id": "failed_expedition",
+ "created_at": "2026-12-09T15:01:33+00:00",
+ "updated_at": "2026-12-09T15:07:19+00:00",
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "target_duration": 30.0,
+  "duration_tolerance": 2.0,
+  "word_min": 46,
+  "word_max": 58,
+  "words_per_second": 2.5,
+  "style": {
+   "name": "layered_2d_documentary",
+   "keywords": [
+    "2D layered illustration",
+    "cinematic documentary",
+    "muted palette",
+    "silhouette",
+    "vertical 9:16"
+   ],
+   "forbidden": [
+    "photorealistic",
+    "3d render",
+    "gore",
+    "monster",
+    "ghost",
+    "anime",
+    "cartoon",
+    "face close-up",
+    "jump scare"
+   ],
+   "no_faces": true
+  },
+  "duration_mode": "max"
+ },
+ "sources": [
+  {
+   "id": "src_case",
+   "title": "Berkas kasus pidana 1959 (Jaksa Lev Ivanov) — pindaian dan terjemahan dokumen, foto, buku harian kelompok",
+   "year": 1959,
+   "type": "",
+   "reliability": "primer",
+   "url": "https://dyatlovpass.com/case-files",
+   "author": "Kejaksaan Oblast Sverdlovsk (1959); kompilasi Dyatlov Pass Foundation / dyatlovpass.com",
+   "note": "kondisi tenda (disobek dari dalam), tanggal penemuan tenda 26 Februari 1959, kesimpulan 'kekuatan alam yang tak tertahankan'; versi daring adalah kompilasi pihak ketiga"
+  },
+  {
+   "id": "src_gaume",
+   "title": "Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959",
+   "year": 2021,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.nature.com/articles/s43247-020-00081-8",
+   "author": "Johan Gaume, Alexander M. Puzrin",
+   "note": "jurnal Communications Earth & Environment; model longsoran lempeng salju kecil yang tertunda setelah potongan lereng untuk tenda"
+  },
+  {
+   "id": "src_bbc2019",
+   "title": "Dyatlov Pass: Russia reopens investigation into 1959 deaths",
+   "year": 2019,
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.bbc.com/news/world-europe-47067785",
+   "author": "BBC News",
+   "note": "kejaksaan Rusia membuka kembali penyelidikan 2019, fokus pada penyebab alam"
+  },
+  {
+   "id": "src_wiki",
+   "title": "Dyatlov Pass incident",
+   "year": 2024,
+   "type": "",
+   "reliability": "tersier",
+   "url": "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident",
+   "author": "Wikipedia (rangkuman dengan rujukan)",
+   "note": "kronologi, anggota kelompok, Yuri Yudin, kesimpulan kejaksaan 2020, daftar teori dan mitos populer; dipakai sebagai peta rujukan, bukan bukti utama"
+  }
+ ],
+ "research_notes": [
+  {
+   "id": "n1",
+   "text": "Kelompok dipimpin Igor Dyatlov, sebagian besar mahasiswa/lulusan Ural Polytechnic Institute. Awalnya 10 orang; Yuri Yudin kembali karena sakit, sehingga 9 orang melanjutkan.",
+   "validity": "fact",
+   "beat": "context",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n2",
+   "text": "Tujuan perjalanan ski adalah Gunung Otorten di Ural utara.",
+   "validity": "fact",
+   "beat": "context",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "n3",
+   "text": "Tanggal keberangkatan dari desa Vizhay disebut berbeda (sekitar 27 Januari 1959) di beberapa rangkuman; naskah tidak menyebut tanggal itu dan memakai 'Sebelumnya'.",
+   "validity": "interpretation",
+   "beat": "context",
+   "source_ids": [
+    "src_wiki"
+   ],
+   "priority": 3
+  },
+  {
+   "id": "n4",
+   "text": "Kemah terakhir didirikan di lereng timur Kholat Syakhl (ejaan lain: Kholat Saykhl). Kejadian terjadi pada malam 1 ke 2 Februari 1959; naskah menyebut 'Malam 1 Februari'.",
+   "validity": "fact",
+   "beat": "escalation",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n5",
+   "text": "Tim pencari menemukan tenda pada 26 Februari 1959. Tenda itu kosong dan disobek dari dalam.",
+   "validity": "fact",
+   "beat": "hook",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n6",
+   "text": "Para pendaki meninggalkan tenda tanpa pakaian lengkap; sebagian tanpa sepatu (hanya kaus kaki). Barang-barang mereka tertinggal di tenda.",
+   "validity": "fact",
+   "beat": "escalation",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n7",
+   "text": "Penyelidikan 1959 ditutup dengan kesimpulan 'kekuatan alam yang tak tertahankan' (compelling natural force).",
+   "validity": "fact",
+   "beat": "evidence",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "n8",
+   "text": "Kejaksaan Rusia membuka kembali kasus pada 2019 dan pada 2020 menyimpulkan penyebabnya longsoran salju/lempeng salju ditambah jarak pandang buruk.",
+   "validity": "fact",
+   "beat": "theory",
+   "source_ids": [
+    "src_bbc2019",
+    "src_wiki"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n9",
+   "text": "Gaume dan Puzrin (2021) mengusulkan model longsoran lempeng salju kecil yang tertunda, dipicu potongan lereng untuk tenda dan salju tertiup angin. Ini masih dugaan ilmiah yang diperdebatkan.",
+   "validity": "theory",
+   "beat": "theory",
+   "source_ids": [
+    "src_gaume"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "n10",
+   "text": "Teori lain: infrasonik dari angin (dipopulerkan Donnie Eichar dalam buku Dead Mountain, 2013), uji senjata militer, atau serangan suku Mansi. Dugaan Mansi sempat diselidiki pada 1959 lalu ditinggalkan.",
+   "validity": "theory",
+   "beat": "theory",
+   "source_ids": [
+    "src_wiki"
+   ],
+   "priority": 3
+  },
+  {
+   "id": "n11",
+   "text": "Cerita yeti dan UFO adalah cerita populer. Kisah 'bola cahaya' berasal dari laporan pengamatan langit di wilayah itu pada Februari–Maret 1959, dan yeti dipopulerkan dokumenter televisi 2014. Tidak ada bukti yang mengaitkannya dengan kematian.",
+   "validity": "myth",
+   "beat": "myth",
+   "source_ids": [
+    "src_wiki"
+   ],
+   "priority": 3
+  },
+  {
+   "id": "n12",
+   "text": "Laporan radiasi pada sebagian pakaian sering disebut. Tafsirannya diperdebatkan, dan naskah tidak memakainya.",
+   "validity": "interpretation",
+   "beat": "contradiction",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "priority": 4
+  },
+  {
+   "id": "n13",
+   "text": "Kritik terhadap teori longsor: kemiringan lereng dinilai landai, dan tim pencari tidak melaporkan jejak longsoran yang jelas. Mengapa mereka pergi sejauh itu dari tenda?",
+   "validity": "question",
+   "beat": "open_ending",
+   "source_ids": [
+    "src_gaume",
+    "src_wiki"
+   ],
+   "priority": 2
+  }
+ ],
+ "script": {
+  "title": "Dyatlov Pass 1959: tenda yang disobek dari dalam",
+  "lines": [
+   {
+    "id": "l1",
+    "text": "Februari 1959, pencari menemukan tenda kosong, disobek dari dalam.",
+    "validity": "fact",
+    "beat": "hook",
+    "source_ids": [
+     "src_case",
+     "src_wiki"
+    ],
+    "scene": 1
+   },
+   {
+    "id": "l2",
+    "text": "Sebelumnya, 9 pendaki berski menuju Gunung Otorten, lalu berkemah di lereng.",
+    "validity": "fact",
+    "beat": "context",
+    "source_ids": [
+     "src_case",
+     "src_wiki"
+    ],
+    "scene": 2
+   },
+   {
+    "id": "l3",
+    "text": "Malam 1 Februari, mereka keluar dari tenda, sebagian tanpa sepatu.",
+    "validity": "fact",
+    "beat": "escalation",
+    "source_ids": [
+     "src_case",
+     "src_wiki"
+    ],
+    "scene": 3
+   },
+   {
+    "id": "l4",
+    "text": "Tahun 2020, jaksa Rusia dan studi Gaume-Puzrin 2021 menduga longsoran salju memaksa mereka keluar.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_bbc2019",
+     "src_gaume",
+     "src_wiki"
+    ],
+    "scene": 4
+   },
+   {
+    "id": "l5",
+    "text": "9 orang tak kembali. Apakah longsoran kecil cukup menjelaskan malam itu?",
+    "validity": "question",
+    "beat": "open_ending",
+    "source_ids": [],
+    "scene": 5
+   }
+  ],
+  "word_count": 0
+ },
+ "scenes": [
+  {
+   "id": "sc_01",
+   "beat": "hook",
+   "start_time": 0.0,
+   "end_time": 6.7,
+   "duration": 6.7,
+   "narration": "Februari 1959, pencari menemukan tenda kosong, disobek dari dalam.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "intensity": 7,
+   "background": {
+    "dict_id": null,
+    "kit": null,
+    "description": "Ilustrasi AI dianimasikan (lapisan air, cuaca)"
+   },
+   "layers": [
+    {
+     "id": "as_full",
+     "name": "Ilustrasi AI (layar penuh)",
+     "role": "background",
+     "type": "image",
+     "asset": "scenes/collage/dyatlov-pass-1959-ten-a31fd7_sc_01_full.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "scale",
+       "from": 1.04,
+       "to": 1.12,
+       "start": 0.0,
+       "end": 6.7,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.51,
+        0.5
+       ],
+       "to": [
+        0.49,
+        0.5
+       ],
+       "start": 0.0,
+       "end": 6.7,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_water",
+     "name": "Air di bawah kapal (bergerak sendiri)",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/collage/dyatlov-pass-1959-ten-a31fd7_sc_01_full_water.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "scale",
+       "from": 1.04,
+       "to": 1.12,
+       "start": 0.0,
+       "end": 6.7,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.51,
+        0.5
+       ],
+       "to": [
+        0.49,
+        0.5
+       ],
+       "start": 0.0,
+       "end": 6.7,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "water_heave",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0035,
+         "period": 3.1,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ]
+      },
+      {
+       "type": "oscillate",
+       "preset": "water_sway",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.4,
+       "channels": [
+        {
+         "prop": "x",
+         "amp": 0.002,
+         "period": 4.7,
+         "phase": 0.3,
+         "lag": 0.0
+        }
+       ]
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_fog",
+     "name": "Kabut melintas",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.62
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.32,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.0,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 1.0,
+       "ramp": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.08,
+         "period": 7.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ]
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_grain",
+     "name": "Butir film",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/film_grain.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.12,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "grain",
+       "start": 0.0,
+       "intensity": 1.0,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.4
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "overlay",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.75,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "bg_as_label",
+     "name": "Latar label Tenda ditemukan · 26 Februari 1959",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/map_route/pill_11ae2e44c8.png",
+     "width": 0.8583333333333333,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.235
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.05,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 3.48,
+       "end": 3.93,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "thumb_dyatlov-pass-1959-ten-a31fd7_thumb",
+     "name": "Thumbnail: dyatlov-pass-1959-ten-a31fd7_thumb",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/collage/dyatlov-pass-1959-ten-a31fd7_thumb_full.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      },
+      {
+       "property": "scale",
+       "from": 1.0,
+       "to": 1.025,
+       "start": 0.0,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "thumb_shade",
+     "name": "Bayangan teks thumbnail",
+     "role": "overlay",
+     "type": "image",
+     "asset": "scenes/collage/thumb_shade.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "as_label",
+     "name": "Keterangan",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.235
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 3.48,
+       "end": 3.93,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5,
+        0.243
+       ],
+       "to": [
+        0.5,
+        0.235
+       ],
+       "start": 3.48,
+       "end": 4.13,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Tenda ditemukan · 26 Februari 1959",
+     "size": 0.044,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "serif",
+     "tracking": 0.0
+    },
+    {
+     "id": "title",
+     "name": "Judul",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.105
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.0,
+       "end": 1.9,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5,
+        0.11499999999999999
+       ],
+       "to": [
+        0.5,
+        0.105
+       ],
+       "start": 1.0,
+       "end": 2.1,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "DYATLOV PASS",
+     "size": 0.074,
+     "color": "#efe6d2",
+     "align": "center",
+     "font": "serif",
+     "tracking": 0.06
+    },
+    {
+     "id": "subtitle_place",
+     "name": "Keterangan",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.165
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.5,
+       "end": 2.3,
+       "easing": "easeOutCubic"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5,
+        0.17300000000000001
+       ],
+       "to": [
+        0.5,
+        0.165
+       ],
+       "start": 1.5,
+       "end": 2.5,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Pegunungan Ural · 1959",
+     "size": 0.034,
+     "color": "#c9d3dc",
+     "align": "center",
+     "font": "serif",
+     "tracking": 0.0
+    },
+    {
+     "id": "as_label_ai",
+     "name": "Label ilustrasi AI",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.95,
+      0.035
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Ilustrasi AI",
+     "size": 0.019,
+     "color": "#e7e2d6",
+     "align": "right",
+     "font": "sans",
+     "tracking": 0.0
+    },
+    {
+     "id": "thumb_txt_0",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.11000000000000001
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "TENDA DISOBEK",
+     "size": 0.07,
+     "color": "#ffffff",
+     "align": "center",
+     "font": "sans",
+     "weight": 800,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_txt_1",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.2
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "DARI DALAM",
+     "size": 0.07,
+     "color": "#ffffff",
+     "align": "center",
+     "font": "sans",
+     "weight": 800,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_txt_2",
+     "name": "CTA thumbnail",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.29000000000000004
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "KENAPA LARI?",
+     "size": 0.092,
+     "color": "#ffd23f",
+     "align": "center",
+     "font": "sans",
+     "weight": 900,
+     "tracking": 0.0,
+     "stroke": 0.09,
+     "stroke_color": "#0b0b0b"
+    },
+    {
+     "id": "thumb_lbl",
+     "name": "Label ilustrasi AI",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.95,
+      0.035
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.28,
+       "end": 0.3,
+       "easing": "linear"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Ilustrasi AI",
+     "size": 0.019,
+     "color": "#e7e2d6",
+     "align": "right",
+     "font": "sans",
+     "tracking": 0.0
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "intensity": 1.0,
+    "keyframes": [],
+    "motions": [
+     {
+      "type": "oscillate",
+      "preset": "subtle_camera_breathing",
+      "start": 0.0,
+      "intensity": 0.3,
+      "channels": [
+       {
+        "prop": "zoom",
+        "amp": 0.003,
+        "period": 7.1,
+        "phase": 0.0,
+        "lag": 0.0
+       }
+      ],
+      "ramp": 1.0
+     }
+    ],
+    "style": "manual_ai_scene"
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "match_cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "tenang tapi salah",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "sea_mist_horizon",
+     "blizzard"
+    ]
+   },
+   "lighting": {
+    "key": "siang mendung merata",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#46525a",
+    "#8a979b",
+    "#c9cfcf"
+   ],
+   "grade": {
+    "saturation": 0.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "sound_effects": [],
+   "music": {
+    "track_id": "drone_cold_sea",
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "wind_low",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Februari 1959,",
+      "start": 0.0,
+      "end": 2.0
+     },
+     {
+      "text": "pencari menemukan tenda kosong,",
+      "start": 3.18,
+      "end": 5.18
+     },
+     {
+      "text": "disobek dari dalam.",
+      "start": 5.62,
+      "end": 6.6
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Opening wide-medium vertical shot of the same pale khaki canvas ridge tent half-buried in wind-packed snow on a bare Ural slope, one long slit cut in its side wall flapping open, snowfield filling the lower third. Grey-blue overcast dusk light, drifting snow, no people, documentary, 1959, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera cinematic push toward k_tent; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_fog_back: atmospheric_drift, breathing_fog; a_sea_mist_horizon_fog: atmospheric_drift, breathing_fog; k_snow: dust_motion; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "as_full",
+    "visual_question": "Apa yang terjadi di sini?",
+    "eye_path": "Lereng salju + tenda → tent",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, mountains",
+    "primary_motion": "gambar mendekat pelan; air, kabut, hujan bergerak sendiri",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "",
+    "visual_note": "Hook: gambar AI dianimasikan (salju melintas). Salju di sepertiga bawah menggantikan laut. Tidak ada jenazah."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l1"
+   ],
+   "order": 1,
+   "recipe": {
+    "id": "ai_scene",
+    "params": {
+     "title": "DYATLOV PASS",
+     "subtitle": "Pegunungan Ural · 1959",
+     "fx": "calm",
+     "event": "",
+     "label": "Tenda ditemukan · 26 Februari 1959",
+     "cue": "tenda"
+    }
+   },
+   "picture": true,
+   "beats": [
+    {
+     "type": "snow",
+     "cue": "Februari",
+     "for": 4
+    },
+    {
+     "type": "label",
+     "cue": "disobek",
+     "for": 2.5,
+     "text": "Disobek dari dalam",
+     "y": 0.3
+    }
+   ],
+   "stage": {
+    "kind": "image",
+    "tone": "dusk"
+   },
+   "image": {
+    "source": "ai",
+    "name": "dyatlov-pass-1959-ten-a31fd7_sc_01",
+    "provider": "cx/gpt-image-2.6-sunburst (sunburst)"
+   }
+  },
+  {
+   "id": "sc_02",
+   "beat": "context",
+   "start_time": 6.7,
+   "end_time": 12.85,
+   "duration": 6.15,
+   "narration": "Sebelumnya, 9 pendaki berski menuju Gunung Otorten, lalu berkemah di lereng.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "intensity": 5,
+   "background": {
+    "dict_id": null,
+    "kit": "snow_slope_tent",
+    "description": "Lereng salju + tenda"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sky_snow.png",
+     "width": 1.22,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.36
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mountains",
+     "name": "k_mountains",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/mountains_far.png",
+     "width": 1.4,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      0.6
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mist_far",
+     "name": "k_mist_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.12,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_back",
+     "name": "k_fog_back",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.52
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_slope",
+     "name": "k_slope",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/snow_slope.png",
+     "width": 1.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      1.02
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_tent",
+     "name": "Tenda sobek",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/tent_torn.png",
+     "width": 0.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.42,
+        0.735
+       ],
+       "to": [
+        0.42,
+        0.72
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_footprints",
+     "name": "Jejak kaki",
+     "role": "evidence",
+     "type": "image",
+     "asset": "placeholder/footprints.png",
+     "width": 0.25,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.62,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_fog_light_fog",
+     "name": "a_fog_light_fog",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.55
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.8,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.8
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_light"
+    },
+    {
+     "id": "k_snow",
+     "name": "k_snow",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 2.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 2.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_snow_light_snow",
+     "name": "a_snow_light_snow",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.6,
+     "blur": 0.0,
+     "depth": 0.85,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 1.4,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 1.4
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "snow_light"
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    }
+   ],
+   "camera": {
+    "preset": "vertical_tracking",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "center",
+      "from": [
+       0.5,
+       0.56
+      ],
+      "to": [
+       0.5,
+       0.44
+      ],
+      "start": 0.25,
+      "end": 5.658,
+      "easing": "easeInOutSine",
+      "preset": "vertical_tracking",
+      "auto": true
+     }
+    ],
+    "motions": [
+     {
+      "type": "oscillate",
+      "preset": "subtle_camera_breathing",
+      "start": 0.0,
+      "intensity": 0.35,
+      "auto": true,
+      "channels": [
+       {
+        "prop": "zoom",
+        "amp": 0.004,
+        "period": 7.1,
+        "phase": 0.0,
+        "lag": 0.0
+       },
+       {
+        "prop": "x",
+        "amp": 0.0015,
+        "period": 9.3,
+        "phase": 0.3,
+        "lag": 0.0
+       },
+       {
+        "prop": "y",
+        "amp": 0.002,
+        "period": 8.2,
+        "phase": 0.6,
+        "lag": 0.0
+       }
+      ],
+      "ramp": 1.0
+     }
+    ]
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "dissolve",
+    "duration": 0.8,
+    "mask": null,
+    "render_as": "dissolve",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "sound_bridge",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "fog_light",
+     "snow_light"
+    ]
+   },
+   "lighting": {
+    "key": "",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9eb3cc",
+    "tint_opacity": 0.2
+   },
+   "sound_effects": [],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "silence_room_tone",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Sebelumnya,",
+      "start": 0.3,
+      "end": 1.22
+     },
+     {
+      "text": "9 pendaki berski menuju Gunung Otorten,",
+      "start": 1.66,
+      "end": 4.32
+     },
+     {
+      "text": "lalu berkemah di lereng.",
+      "start": 4.56,
+      "end": 6.1
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot from behind of nine skiers in dark wool sweaters and fur caps climbing in a zigzag line up the same bare Ural slope, then pitching the same khaki ridge tent. Ski tracks and snow crust in the foreground, cold amber dusk light. Documentary, flashback to late January 1959, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera map trace (overhead) toward k_route; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_shadow_drift: moving_shadow; k_dust_far: floating_dust; a_fog_light_fog: atmospheric_drift, breathing_fog; Rute: map_route_trace; Jarum kompas: compass_spin; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "k_tent",
+    "visual_question": "Di mana dan kapan?",
+    "eye_path": "Peta di meja (overhead) → route",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "table",
+    "primary_motion": "kamera Map trace (overhead)",
+    "secondary_motion": "compass_spin, map_route_trace",
+    "emotional_pause": "",
+    "visual_note": "Kembali ke awal perjalanan: pendaki naik zigzag, lalu tenda menyala di lereng. Rute ke Otorten tidak dipetakan karena dibatasi 5 scene."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l2"
+   ],
+   "order": 2,
+   "picture": true,
+   "beats": [
+    {
+     "type": "climb",
+     "cue": "pendaki",
+     "for": 3,
+     "to": 0.7
+    },
+    {
+     "type": "camp",
+     "cue": "berkemah",
+     "for": 2,
+     "at": 0.7
+    }
+   ],
+   "stage": {
+    "kind": "mountain",
+    "tone": "dusk"
+   },
+   "image": {
+    "source": "kit"
+   }
+  },
+  {
+   "id": "sc_03",
+   "beat": "escalation",
+   "start_time": 12.85,
+   "end_time": 18.5,
+   "duration": 5.65,
+   "narration": "Malam 1 Februari, mereka keluar dari tenda, sebagian tanpa sepatu.",
+   "validity": "fact",
+   "evidence_level": "documented",
+   "source_ids": [
+    "src_case",
+    "src_wiki"
+   ],
+   "intensity": 8,
+   "background": {
+    "dict_id": null,
+    "kit": "snow_slope_tent",
+    "description": "Lereng salju + tenda"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sky_snow.png",
+     "width": 1.22,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.36
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mountains",
+     "name": "k_mountains",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/mountains_far.png",
+     "width": 1.4,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      0.6
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mist_far",
+     "name": "k_mist_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.12,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_back",
+     "name": "k_fog_back",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.52
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_slope",
+     "name": "k_slope",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/snow_slope.png",
+     "width": 1.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      1.02
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_tent",
+     "name": "Tenda sobek",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/tent_torn.png",
+     "width": 0.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.42,
+        0.735
+       ],
+       "to": [
+        0.42,
+        0.72
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_footprints",
+     "name": "Jejak kaki",
+     "role": "evidence",
+     "type": "image",
+     "asset": "placeholder/footprints.png",
+     "width": 0.25,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.62,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_lantern_warm_lantern_glow",
+     "name": "a_lantern_warm_lantern_glow",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.9,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.35,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.6,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "flicker",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "amount": 0.35,
+       "speed": 5.0,
+       "seed": 875
+      }
+     ],
+     "presets": [
+      {
+       "name": "lantern_flicker"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "lantern_warm"
+    },
+    {
+     "id": "k_snow",
+     "name": "k_snow",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 2.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 2.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_blizzard_snow",
+     "name": "a_blizzard_snow",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.9,
+     "blur": 0.0,
+     "depth": 0.95,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 3.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 3.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "blizzard"
+    },
+    {
+     "id": "a_blizzard_whiteout",
+     "name": "a_blizzard_whiteout",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_front.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.6
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.8,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "fog_depth_motion",
+       "start": 0.0,
+       "intensity": 2.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.008
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "fog_depth_motion",
+       "intensity": 2.5
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "blizzard"
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "style": "manual_lv_pull_tent",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.1,
+      "to": 1.0,
+      "start": 0.2,
+      "end": 5.55,
+      "easing": "easeInOutCubic"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.472,
+       0.542
+      ],
+      "to": [
+       0.5,
+       0.5
+      ],
+      "start": 0.2,
+      "end": 5.55,
+      "easing": "easeInOutCubic"
+     }
+    ],
+    "motions": []
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "fog_wipe",
+    "duration": 0.9,
+    "mask": "placeholder/mask_fog_wipe.png",
+    "render_as": "mask",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "lantern_warm",
+     "blizzard"
+    ]
+   },
+   "lighting": {
+    "key": "",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#3d5257",
+    "#7f9597",
+    "#c9d0cf"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9eb3cc",
+    "tint_opacity": 0.2
+   },
+   "sound_effects": [],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "wind_low",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Malam 1 Februari,",
+      "start": 0.29,
+      "end": 1.71
+     },
+     {
+      "text": "mereka keluar dari tenda,",
+      "start": 2.11,
+      "end": 3.53
+     },
+     {
+      "text": "sebagian tanpa sepatu.",
+      "start": 3.93,
+      "end": 5.43
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot from behind of dark silhouettes stepping out of the same khaki tent into blowing snow, some in only socks, a lantern glow fading inside the canvas. Snow crust and scattered skis in the foreground, deep blue night. Documentary, 1959, same slope as before, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera lateral tracking toward k_tent; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_fog_back: atmospheric_drift, breathing_fog; a_lantern_warm_lantern_glow: lantern_flicker; k_snow: dust_motion; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "k_tent",
+    "visual_question": "Detail apa yang tidak cocok?",
+    "eye_path": "Lereng salju + tenda → tent",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky, mountains",
+    "primary_motion": "kamera Lateral tracking",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "",
+    "visual_note": "Satu-satunya efek besar (whiteout). Orang hanya siluet dari belakang."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l3"
+   ],
+   "order": 3,
+   "picture": true,
+   "beats": [
+    {
+     "type": "label",
+     "cue": "Malam",
+     "for": 2.5,
+     "text": "Malam 1–2 Februari 1959",
+     "y": 0.2
+    },
+    {
+     "type": "whiteout",
+     "cue": "keluar",
+     "for": 3
+    }
+   ],
+   "stage": {
+    "kind": "mountain",
+    "tone": "night"
+   },
+   "image": {
+    "source": "kit"
+   }
+  },
+  {
+   "id": "sc_04",
+   "beat": "theory",
+   "start_time": 18.5,
+   "end_time": 27.56,
+   "duration": 9.06,
+   "narration": "Tahun 2020, jaksa Rusia dan studi Gaume-Puzrin 2021 menduga longsoran salju memaksa mereka keluar.",
+   "validity": "theory",
+   "evidence_level": "speculative",
+   "source_ids": [
+    "src_bbc2019",
+    "src_gaume",
+    "src_wiki"
+   ],
+   "intensity": 8,
+   "background": {
+    "dict_id": null,
+    "kit": "snow_slope_tent",
+    "description": "Lereng salju + tenda"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/sky_snow.png",
+     "width": 1.22,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.36
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mountains",
+     "name": "k_mountains",
+     "role": "background",
+     "type": "image",
+     "asset": "placeholder/mountains_far.png",
+     "width": 1.4,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      0.6
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mist_far",
+     "name": "k_mist_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.12,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_fog_back",
+     "name": "k_fog_back",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.52
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.15,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog",
+       "intensity": 0.6
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_slope",
+     "name": "k_slope",
+     "role": "midground",
+     "type": "image",
+     "asset": "placeholder/snow_slope.png",
+     "width": 1.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.5,
+      1.02
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.4,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_darkness_closing_vig2",
+     "name": "a_darkness_closing_vig2",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "scale",
+       "from": 1.3,
+       "to": 1.0,
+       "start": 0,
+       "end": 4,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "darkness_closing"
+    },
+    {
+     "id": "k_tent",
+     "name": "Tenda sobek",
+     "role": "subject",
+     "type": "image",
+     "asset": "placeholder/tent_torn.png",
+     "width": 0.5,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 0.85,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "scale",
+       "from": 0.93,
+       "to": 1.0,
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      },
+      {
+       "property": "position",
+       "from": [
+        0.42,
+        0.735
+       ],
+       "to": [
+        0.42,
+        0.72
+       ],
+       "start": 0.3,
+       "end": 1.3,
+       "easing": "easeOutCubic",
+       "lv": true
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "lv_opacity": 1.0
+    },
+    {
+     "id": "lv_spot",
+     "name": "Sorot cahaya ke benda utama",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/warm_glow.png",
+     "width": 0.8,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.42,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "screen",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 0.55,
+       "start": 1.0,
+       "end": 2.0,
+       "easing": "easeInOutSine",
+       "lv": true
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.05,
+         "period": 0.9,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3,
+       "lv": true
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_footprints",
+     "name": "Jejak kaki",
+     "role": "evidence",
+     "type": "image",
+     "asset": "placeholder/footprints.png",
+     "width": 0.25,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.62,
+      0.72
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.55,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "a_fog_dense_low_fog_low",
+     "name": "a_fog_dense_low_fog_low",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.7
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.6,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 1.0
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_dense_low"
+    },
+    {
+     "id": "a_fog_dense_low_fog_low_front",
+     "name": "a_fog_dense_low_fog_low_front",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_front.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.75
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.5,
+     "blur": 0.0,
+     "depth": 0.8,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "fog_depth_motion",
+       "start": 0.0,
+       "intensity": 1.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.008
+        }
+       ],
+       "ramp": 0
+      },
+      {
+       "type": "oscillate",
+       "preset": "breathing_fog",
+       "start": 0.0,
+       "intensity": 0.6,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.15,
+         "period": 9.0,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 1.0
+      }
+     ],
+     "presets": [
+      {
+       "name": "fog_depth_motion",
+       "intensity": 1.6
+      },
+      {
+       "name": "breathing_fog"
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": false,
+     "atmosphere_preset": "fog_dense_low"
+    },
+    {
+     "id": "k_snow",
+     "name": "k_snow",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.9,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "dust_motion",
+       "start": 0.0,
+       "intensity": 2.0,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        },
+        {
+         "prop": "y",
+         "velocity": -0.0025
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "dust_motion",
+       "intensity": 2.0
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "validity_label",
+     "name": "validity_label",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.07
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.85,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "envelope",
+       "preset": "slow_reveal",
+       "start": 0.2,
+       "intensity": 0.6,
+       "auto": true,
+       "duration": 2.2,
+       "delta": {
+        "opacity": -1.0,
+        "blur": 6.0,
+        "y": 0.008
+       },
+       "mode": "in",
+       "easing": "easeOutQuint"
+      }
+     ],
+     "presets": [],
+     "enter": {
+      "preset": "slow_reveal",
+      "start": 0.2
+     },
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "TEORI · BELUM TERBUKTI",
+     "size": 0.024,
+     "color": "#e7e2d6",
+     "tracking": 0.12
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "style": "manual_lv_push_tent",
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.0,
+      "to": 1.1,
+      "start": 0.2,
+      "end": 8.96,
+      "easing": "easeInOutCubic"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.5,
+       0.5
+      ],
+      "to": [
+       0.472,
+       0.542
+      ],
+      "start": 0.2,
+      "end": 8.96,
+      "easing": "easeInOutCubic"
+     }
+    ],
+    "motions": []
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "impact_cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "fog_reveal",
+    "duration": 1.1,
+    "mask": "placeholder/mask_fog_wipe.png",
+    "render_as": "mask",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "fog_dense_low",
+     "darkness_closing"
+    ]
+   },
+   "lighting": {
+    "key": "",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#0e1730",
+    "#2c3f66",
+    "#7f93b8"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "tint": "#9eb3cc",
+    "tint_opacity": 0.2
+   },
+   "sound_effects": [
+    {
+     "sound_id": "thunder_distant",
+     "start": 0.3,
+     "volume": 0.4,
+     "role": "primary"
+    }
+   ],
+   "music": {
+    "track_id": null,
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "ocean_calm_night",
+     "volume": 0.2
+    },
+    {
+     "sound_id": "tension_pulse",
+     "volume": 0.18
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "Tahun 2020,",
+      "start": 0.3,
+      "end": 1.28
+     },
+     {
+      "text": "jaksa Rusia dan studi Gaume-Puzrin 2021 menduga",
+      "start": 2.14,
+      "end": 6.42
+     },
+     {
+      "text": "longsoran salju memaksa mereka keluar.",
+      "start": 6.42,
+      "end": 8.7
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Close-up of the snow cut above the same khaki tent at night, a small slab of wind-packed snow cracking and sliding onto the tent roof. Powder spray in the foreground, cold blue storm light. Possible, unconfirmed, documentary illustration, 1959, 2D layered illustration, cinematic documentary, muted palette, no faces",
+   "animation_prompt": "camera parallax drift toward k_ship_hull; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_fog_back: atmospheric_drift, breathing_fog; a_fog_dense_low_fog_low: atmospheric_drift, breathing_fog; Layar & tali: gentle_ship_roll, cloth_sway; Kapal: gentle_ship_roll; k_snow: dust_motion; a_fog_dense_low_fog_low_front: fog_depth_motion, breathing_fog",
+   "staging": {
+    "focal_point": "k_tent",
+    "visual_question": "Mungkinkah begitu?",
+    "eye_path": "Es Arktik + kapal terjebak → ship_hull",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "sky",
+    "primary_motion": "kamera Parallax drift",
+    "secondary_motion": "cloth_sway, gentle_ship_roll",
+    "emotional_pause": "",
+    "visual_note": "Teori: kesimpulan kejaksaan 2020 dan model Gaume & Puzrin 2021, ditampilkan sebagai dugaan. Panggung gunung dipakai, bukan gambar AI."
+   },
+   "dictionary_refs": [],
+   "script_line_ids": [
+    "l4"
+   ],
+   "order": 4,
+   "beats": [
+    {
+     "type": "label",
+     "cue": "menduga",
+     "for": 2.5,
+     "text": "Dugaan: longsoran salju",
+     "y": 0.2
+    },
+    {
+     "type": "shake",
+     "cue": "longsoran",
+     "for": 2,
+     "amp": 0.6,
+     "rumble": true
+    }
+   ],
+   "stage": {
+    "kind": "mountain",
+    "tone": "storm"
+   },
+   "image": {
+    "source": "kit"
+   }
+  },
+  {
+   "id": "sc_05",
+   "beat": "open_ending",
+   "start_time": 27.56,
+   "end_time": 33.43,
+   "duration": 5.87,
+   "narration": "9 orang tak kembali. Apakah longsoran kecil cukup menjelaskan malam itu?",
+   "validity": "question",
+   "evidence_level": "unknown",
+   "source_ids": [],
+   "intensity": 8,
+   "background": {
+    "dict_id": "BACKGROUND_SHIP_DECK_EMPTY_003",
+    "kit": "ship_deck_empty",
+    "description": "Dek kapal kosong (kartun, tampak samping)"
+   },
+   "layers": [
+    {
+     "id": "k_sky",
+     "name": "k_sky",
+     "role": "background",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/sky.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.0
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.02,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_sea",
+     "name": "k_sea",
+     "role": "background",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/sea.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.0
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_mist_far",
+     "name": "k_mist_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.45
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.3,
+     "blur": 0.0,
+     "depth": 0.12,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.004
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "atmospheric_drift",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_dust_far",
+     "name": "k_dust_far",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/dust_particles.png",
+     "width": 2.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.25,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "floating_dust",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.003
+        },
+        {
+         "prop": "y",
+         "velocity": -0.002
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "floating_dust",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_waves_mid",
+     "name": "k_waves_mid",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/waves.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.462
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.6,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "wave_motion",
+       "start": 0.0,
+       "intensity": 0.5,
+       "auto": true,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.012
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [
+      {
+       "name": "wave_motion",
+       "intensity": 0.5
+      }
+     ],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_shrouds",
+     "name": "Layar, boom dan tali temali",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/rigging.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.0
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.45,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_deck",
+     "name": "Pagar kapal dan dek",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/deck.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.0
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "k_davits",
+     "name": "Dua penyangga sekoci kosong",
+     "role": "midground",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+     "width": 0.42,
+     "anchor": [
+      0.5,
+      1.0
+     ],
+     "position": [
+      0.765,
+      0.8
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "clear",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true,
+     "library_id": "lifeboat_cradle_empty"
+    },
+    {
+     "id": "person_0",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_0.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.11598930481283423,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.4,
+       "end": 0.7,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.11598930481283423,
+        0.846
+       ],
+       "to": [
+        0.11598930481283423,
+        0.834
+       ],
+       "start": 0.4,
+       "end": 0.8,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 3.1,
+         "phase": 0.0,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.3,
+         "phase": 0.0,
+         "lag": 0.15
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_1",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_7.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.20796791443850268,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.844,
+       "end": 2.144,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.20796791443850268,
+        0.846
+       ],
+       "to": [
+        0.20796791443850268,
+        0.834
+       ],
+       "start": 1.844,
+       "end": 2.244,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 3.29,
+         "phase": 0.11,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.53,
+         "phase": 0.3,
+         "lag": 0.2
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_2",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_4.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.2999465240641711,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.689,
+       "end": 0.989,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.2999465240641711,
+        0.846
+       ],
+       "to": [
+        0.2999465240641711,
+        0.834
+       ],
+       "start": 0.689,
+       "end": 1.089,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 3.48,
+         "phase": 0.22,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.76,
+         "phase": 0.6,
+         "lag": 0.25
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_3",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_1.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.39192513368983956,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.133,
+       "end": 2.433,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.39192513368983956,
+        0.846
+       ],
+       "to": [
+        0.39192513368983956,
+        0.834
+       ],
+       "start": 2.133,
+       "end": 2.533,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 3.67,
+         "phase": 0.33,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.99,
+         "phase": 0.8999999999999999,
+         "lag": 0.30000000000000004
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_4",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_8.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.48390374331550806,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.978,
+       "end": 1.278,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.48390374331550806,
+        0.846
+       ],
+       "to": [
+        0.48390374331550806,
+        0.834
+       ],
+       "start": 0.978,
+       "end": 1.378,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 3.8600000000000003,
+         "phase": 0.44,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 6.22,
+         "phase": 1.2,
+         "lag": 0.15
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_5",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_5.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.5758823529411765,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.422,
+       "end": 2.722,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.5758823529411765,
+        0.846
+       ],
+       "to": [
+        0.5758823529411765,
+        0.834
+       ],
+       "start": 2.422,
+       "end": 2.822,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 4.05,
+         "phase": 0.55,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 6.45,
+         "phase": 1.5,
+         "lag": 0.2
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_6",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_2.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.667860962566845,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.267,
+       "end": 1.567,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.667860962566845,
+        0.846
+       ],
+       "to": [
+        0.667860962566845,
+        0.834
+       ],
+       "start": 1.267,
+       "end": 1.667,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 4.24,
+         "phase": 0.66,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 6.68,
+         "phase": 1.7999999999999998,
+         "lag": 0.25
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_7",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_9.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.7598395721925135,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.711,
+       "end": 3.011,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.7598395721925135,
+        0.846
+       ],
+       "to": [
+        0.7598395721925135,
+        0.834
+       ],
+       "start": 2.711,
+       "end": 3.111,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 4.43,
+         "phase": 0.77,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.3,
+         "phase": 2.1,
+         "lag": 0.30000000000000004
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "person_8",
+     "name": "Siluet orang (simbolis)",
+     "role": "character",
+     "type": "image",
+     "asset": "scenes/mc_docs/people_6.png",
+     "width": 0.2546296296296296,
+     "anchor": [
+      0.5,
+      0.9823529411764705
+     ],
+     "position": [
+      0.8518181818181818,
+      0.834
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.5,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.556,
+       "end": 1.856,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "position",
+       "from": [
+        0.8518181818181818,
+        0.846
+       ],
+       "to": [
+        0.8518181818181818,
+        0.834
+       ],
+       "start": 1.556,
+       "end": 1.956,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "breathing",
+       "start": 0.0,
+       "intensity": 0.4,
+       "channels": [
+        {
+         "prop": "y",
+         "amp": 0.0012,
+         "period": 4.62,
+         "phase": 0.88,
+         "lag": 0.0
+        },
+        {
+         "prop": "x",
+         "amp": 0.0014,
+         "period": 5.53,
+         "phase": 2.4,
+         "lag": 0.15
+        }
+       ],
+       "ramp": 0.0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "crowd_fog",
+     "name": "Kabut tipis",
+     "role": "atmosphere",
+     "type": "image",
+     "asset": "placeholder/fog_back.png",
+     "width": 2.2,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.6
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.22,
+     "blur": 0.0,
+     "depth": 0.3,
+     "blend": "normal",
+     "tile": true,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "drift",
+       "preset": "atmospheric_drift",
+       "start": 0.0,
+       "intensity": 1.0,
+       "channels": [
+        {
+         "prop": "offset_x",
+         "velocity": 0.01
+        }
+       ],
+       "ramp": 0
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_rail",
+     "name": "Gulungan tali dan tong (latar depan)",
+     "role": "foreground",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/fore_props.png",
+     "width": 1.2,
+     "anchor": [
+      0.5,
+      0.0
+     ],
+     "position": [
+      0.5,
+      0.0
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 1.2,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "lantern_glow",
+     "name": "Lentera hangat (kanan, dari kabin)",
+     "role": "light",
+     "type": "image",
+     "asset": "scenes/ship_side_dusk/lantern_glow.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [
+      {
+       "type": "oscillate",
+       "preset": "lantern_flicker",
+       "start": 0.0,
+       "intensity": 0.5,
+       "channels": [
+        {
+         "prop": "opacity",
+         "amp": 0.06,
+         "period": 0.8,
+         "phase": 0.0,
+         "lag": 0.0
+        }
+       ],
+       "ramp": 0.3
+      }
+     ],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": []
+    },
+    {
+     "id": "k_vignette",
+     "name": "k_vignette",
+     "role": "light",
+     "type": "image",
+     "asset": "placeholder/vignette.png",
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.5
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.45,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "multiply",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "from_kit": true
+    },
+    {
+     "id": "lbl_illus",
+     "name": "Label ilustrasi",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.06
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.8,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "Ilustrasi simbolis",
+     "size": 0.022,
+     "color": "#c9d3dc",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.05
+    },
+    {
+     "id": "count_0",
+     "name": "Hitungan 1",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.4,
+       "end": 0.46,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 0.833,
+       "end": 0.893,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "1",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_1",
+     "name": "Hitungan 2",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.833,
+       "end": 0.893,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 1.267,
+       "end": 1.327,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "2",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_2",
+     "name": "Hitungan 4",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.267,
+       "end": 1.327,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 1.7,
+       "end": 1.76,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "4",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_3",
+     "name": "Hitungan 6",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 1.7,
+       "end": 1.76,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 2.133,
+       "end": 2.193,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "6",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_4",
+     "name": "Hitungan 8",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.133,
+       "end": 2.193,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "opacity",
+       "from": 1.0,
+       "to": 0.0,
+       "start": 2.567,
+       "end": 2.627,
+       "easing": "easeInOutSine"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "8",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_5",
+     "name": "Hitungan 9",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.17
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 0.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 2.567,
+       "end": 2.627,
+       "easing": "easeInOutSine"
+      },
+      {
+       "property": "scale",
+       "from": 1.15,
+       "to": 1.0,
+       "start": 2.567,
+       "end": 2.917,
+       "easing": "easeOutBack"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "9",
+     "size": 0.11,
+     "color": "#ffd9a0",
+     "align": "center",
+     "font": "sans",
+     "tracking": 0.0,
+     "weight": 800
+    },
+    {
+     "id": "count_label",
+     "name": "Keterangan jumlah",
+     "role": "overlay",
+     "type": "text",
+     "asset": null,
+     "width": 1.0,
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "position": [
+      0.5,
+      0.235
+     ],
+     "scale": 1.0,
+     "rotation": 0.0,
+     "opacity": 1.0,
+     "blur": 0.0,
+     "depth": 0.0,
+     "blend": "normal",
+     "tile": false,
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "keyframes": [
+      {
+       "property": "opacity",
+       "from": 0.0,
+       "to": 1.0,
+       "start": 0.6,
+       "end": 1.05,
+       "easing": "easeOutCubic"
+      }
+     ],
+     "motions": [],
+     "presets": [],
+     "enter": null,
+     "exit": null,
+     "visibility": "silhouette",
+     "source_ref": null,
+     "tags": [],
+     "text": "orang",
+     "size": 0.04,
+     "color": "#efe6d2",
+     "align": "center",
+     "font": "serif",
+     "tracking": 0.0
+    }
+   ],
+   "camera": {
+    "preset": null,
+    "intensity": 1.0,
+    "keyframes": [
+     {
+      "property": "zoom",
+      "from": 1.0,
+      "to": 1.06,
+      "start": 0.3,
+      "end": 5.77,
+      "easing": "easeInOutSine"
+     },
+     {
+      "property": "center",
+      "from": [
+       0.5,
+       0.5
+      ],
+      "to": [
+       0.5,
+       0.53
+      ],
+      "start": 0.3,
+      "end": 5.77,
+      "easing": "easeInOutSine"
+     }
+    ],
+    "motions": [],
+    "style": "manual_crowd_count"
+   },
+   "motion": {
+    "primary": null,
+    "secondary": []
+   },
+   "transition_in": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "transition_out": {
+    "type": "cut",
+    "duration": 0.0,
+    "mask": null,
+    "render_as": "cut",
+    "easing": "easeInOutSine"
+   },
+   "atmosphere": {
+    "mood": "kosong di siang terang",
+    "fog_density": 0.0,
+    "particles": null,
+    "weather": null,
+    "presets": [
+     "single_light_void",
+     "moonlight"
+    ]
+   },
+   "lighting": {
+    "key": "matahari sore dari kanan, bayangan pagar di dek",
+    "temperature": "cool",
+    "flicker": false
+   },
+   "color_palette": [
+    "#5f9bd0",
+    "#c48a50",
+    "#25304f",
+    "#c8322a"
+   ],
+   "grade": {
+    "saturation": 1.0,
+    "tint": null,
+    "tint_opacity": 0.0
+   },
+   "sound_effects": [
+    {
+     "sound_id": "tension_riser",
+     "start": 1.57,
+     "volume": 0.25,
+     "role": "secondary",
+     "auto_word": true
+    }
+   ],
+   "music": {
+    "track_id": "ending_suspended",
+    "volume": 0.3,
+    "silence_drop": false
+   },
+   "ambience": [
+    {
+     "sound_id": "low_drone_sea",
+     "volume": 0.2
+    },
+    {
+     "sound_id": "low_drone_sub",
+     "volume": 0.2
+    }
+   ],
+   "subtitles": {
+    "chunks": [
+     {
+      "text": "9 orang tak kembali.",
+      "start": 0.3,
+      "end": 1.86
+     },
+     {
+      "text": "Apakah longsoran kecil cukup menjelaskan malam itu?",
+      "start": 2.44,
+      "end": 5.42
+     }
+    ],
+    "y": 0.8,
+    "size": 0.042,
+    "max_width": 0.84,
+    "fade": 0.15,
+    "auto": false
+   },
+   "image_prompt": "Medium shot of the same empty khaki tent under moonlight on the quiet Ural slope, nine pairs of wooden skis standing upright in the snow beside it. Soft blowing snow in the foreground, silent blue night light. Symbolic, documentary, 1959, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces",
+   "animation_prompt": "camera locked off toward k_single_light; primary motion first, secondary motion delayed 0.1-0.4s, atmosphere slowest, foreground moves least; k_mist_far: atmospheric_drift; k_fog_back: atmospheric_drift, breathing_fog; k_single_light: distant_light; k_fog_front: fog_depth_motion, breathing_fog; a_single_light_void_single: distant_light; no fast zoom, no linear camera, hold the last beat",
+   "staging": {
+    "focal_point": "count_label",
+    "visual_question": "Berapa orang di kapal?",
+    "eye_path": "Ruang hampa (pertanyaan) → single_light",
+    "foreground_shape": "tidak ada (kedalaman dari atmosfer)",
+    "background_depth": "void",
+    "primary_motion": "kamera Locked off",
+    "secondary_motion": "atmosfer drift",
+    "emotional_pause": "tahan 1.5 dtk terakhir",
+    "visual_note": "Penutup: 9 ikon orang, lalu cap. lost_map tidak dipakai karena pengguna meminta beat people + stamp. Gambar AI ke-2 (batas maksimal). Tanpa jenazah, hanya ski simbolis.",
+    "note": "simbolis; satu siluet bukan satu orang tertentu"
+   },
+   "dictionary_refs": [
+    "BACKGROUND_SHIP_DECK_EMPTY_003"
+   ],
+   "script_line_ids": [
+    "l5"
+   ],
+   "order": 5,
+   "picture": true,
+   "beats": [
+    {
+     "type": "people",
+     "cue": "9",
+     "for": 3,
+     "n": 9
+    },
+    {
+     "type": "stamp",
+     "cue": "Apakah",
+     "for": 2,
+     "text": "BELUM TERJAWAB"
+    }
+   ],
+   "stage": {
+    "kind": "image",
+    "tone": "night"
+   },
+   "recipe": {
+    "id": "crowd_count",
+    "params": {
+     "count": 9,
+     "cue": "9",
+     "label": "orang"
+    }
+   },
+   "image": {
+    "source": "recipe"
+   }
+  }
+ ],
+ "audio": {
+  "narration": {
+   "file": "projects/dyatlov-pass-1959-tenda-yang-disobek-dari-dalam/narasi.wav",
+   "volume": 1.0,
+   "voice": "rekaman/impor: tts.mp3",
+   "locked": true,
+   "duration": 33.28,
+   "note": "satu WAV untuk preview, SRT dan MP4; timestamp dari WAV ini",
+   "sync": {
+    "source": "whisper",
+    "match_ratio": 0.945,
+    "flags": [],
+    "not_heard": [],
+    "not_in_script": [],
+    "max_error_s": 0.34
+   }
+  },
+  "music_volume": 0.3,
+  "ambience_volume": 0.2,
+  "sfx_volume": 0.6
+ },
+ "visual_bible": "A single long canvas ridge tent of 1959, pale khaki, half-buried in wind-packed snow on a bare treeless slope of the northern Ural Mountains; nine Soviet student skiers in dark wool sweaters, padded jackets, fur caps and wooden skis, always seen from behind or as distant silhouettes; deep winter cold, dusk-to-night light, blowing snow; palette slate blue, ice white, charcoal, faint amber lantern glow; documentary 2D layered illustration, 1959",
+ "thumbnail_plan": {
+  "image_prompt": "Wide-medium vertical shot of the same pale khaki tent alone on a snowy Ural slope at night, a long slit torn open in its wall from inside, faint lantern glow leaking out, footprints in socks leading away into darkness, documentary, 1959, 2D layered illustration, cinematic documentary, muted palette, no faces",
+  "cta": "TENDA DISOBEK | DARI DALAM | KENAPA LARI?"
+ },
+ "image_report": {
+  "footage": 0,
+  "generated": 0,
+  "pending": 0,
+  "kit": 3,
+  "failed": [],
+  "scenes": [
+   {
+    "scene": "sc_01",
+    "source": "pending"
+   },
+   {
+    "scene": "sc_02",
+    "source": "kit"
+   },
+   {
+    "scene": "sc_03",
+    "source": "kit"
+   },
+   {
+    "scene": "sc_04",
+    "source": "kit"
+   },
+   {
+    "scene": "sc_05",
+    "source": "recipe"
+   }
+  ]
+ },
+ "llm_import": {
+  "format": "MHA_IMPORT_V1",
+  "open_questions": [
+   "Apakah longsoran lempeng salju kecil cukup menjelaskan semua kondisi yang ditemukan, padahal kemiringan lereng dinilai landai dan tidak ada jejak longsoran jelas yang dilaporkan?",
+   "Mengapa kelompok berpengalaman meninggalkan tenda dan pergi menjauh menuruni lereng?",
+   "Penyebab dan arti laporan jejak radiasi pada sebagian pakaian masih diperdebatkan.",
+   "Tanggal keberangkatan dan ejaan Kholat Syakhl/Kholat Saykhl berbeda antar sumber.",
+   "URL dyatlovpass.com/case-files dan BBC sebaiknya dicek ulang sebelum dipublikasikan. Halaman kesimpulan kejaksaan 2020 dirujuk lewat rangkuman Wikipedia, belum lewat dokumen resminya langsung."
+  ],
+  "warnings": []
+ }
+}

@@ -1,0 +1,41 @@
+# env / secret
+.env
+.env.*
+*.pem
+*.key
+secrets*
+.mha/
+
+# python
+.venv/
+.venv-whisper/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# os / editor
+.DS_Store
+
+# node / hyperframes
+node_modules/
+.hyperframes/
+
+# render dan media besar
+*.mp4
+*.mov
+*.zip
+projects/*/render/
+projects/*/hf/renders/
+projects/*/mix.wav
+**/audio_*.wav
+
+# cache gambar yang bisa dibuat ulang
+assets/scenes/collage/
+assets/scenes/geomap/
+
+# arsip lokal
+_update/
+
+# hasil export HyperFrames, bisa dibuat ulang (python -m mha.hf_export)
+projects/*/hf/assets/

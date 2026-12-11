@@ -1,0 +1,2274 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/basement_wall.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/basement_wall.png"
+  },
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_05",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/film_grain.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/film_grain.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_03",
+    "sc_04",
+    "sc_06",
+    "sc_07",
+    "sc_09",
+    "sc_10"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/fog_front.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_09",
+     "image_prompt": "An empty grey Southern Ocean stretching to the horizon with no wreckage or boats in sight, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_front.png"
+  },
+  {
+   "path": "assets/placeholder/harbor_pier.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/harbor_pier.png"
+  },
+  {
+   "path": "assets/placeholder/light_beam.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/light_beam.png"
+  },
+  {
+   "path": "assets/placeholder/moon_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon_glow.png"
+  },
+  {
+   "path": "assets/placeholder/radio_panel.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/radio_panel.png"
+  },
+  {
+   "path": "assets/placeholder/radio_set.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/radio_set.png"
+  },
+  {
+   "path": "assets/placeholder/rain_streaks.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/rain_streaks.png"
+  },
+  {
+   "path": "assets/placeholder/sea_day.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_09",
+     "image_prompt": "An empty grey Southern Ocean stretching to the horizon with no wreckage or boats in sight, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_day.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "atmosphere",
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/shadow_shape.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "An old 1929 newspaper page with a drawing of a five-masted ship in fog, illustration, myth, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/shadow_shape.png"
+  },
+  {
+   "path": "assets/placeholder/sky_dusk.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_09",
+     "image_prompt": "An empty grey Southern Ocean stretching to the horizon with no wreckage or boats in sight, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_dusk.png"
+  },
+  {
+   "path": "assets/placeholder/sky_overcast.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_overcast.png"
+  },
+  {
+   "path": "assets/placeholder/table_wood.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "An old 1929 newspaper page with a drawing of a five-masted ship in fog, illustration, myth, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/table_wood.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_03",
+    "sc_05",
+    "sc_08",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/placeholder/warm_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "An old 1929 newspaper page with a drawing of a five-masted ship in fog, illustration, myth, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/warm_glow.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05",
+    "sc_09"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_01_full.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_01_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_01_full_water.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_01_full_water.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_02_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_02_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_05_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "A ship radio message form on a wooden desk lit by a radio set glow, the last line highlighted, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_05_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_09_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_09"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_09",
+     "image_prompt": "An empty grey Southern Ocean stretching to the horizon with no wreckage or boats in sight, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_sc_09_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/k-benhavn-kapal-latih-9d75a5_thumb_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/k-benhavn-kapal-latih-9d75a5_thumb_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_29494e88.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_29494e88.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_4b2839c3.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_4b2839c3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/0ddd8461c2_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/0ddd8461c2_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_th2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_th2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_th2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_th2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_th2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_th2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_th2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_th2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/7154605b90_tk2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/7154605b90_tk2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_12.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_12.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_14.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_14.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_16.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_16.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_p0_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_p0_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/e1a9d030bc_t0_x5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/e1a9d030bc_t0_x5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/lifeboat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/lifeboat.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_aground.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_aground.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_end.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_end.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_lost.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_07",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_lost.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_stop.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_07",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_stop.png"
+  },
+  {
+   "path": "assets/scenes/geomap/person.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/person.png"
+  },
+  {
+   "path": "assets/scenes/geomap/ship_r.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_06",
+    "sc_07",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/ship_r.png"
+  },
+  {
+   "path": "assets/scenes/map_route/lbl_0f5f560829c4.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/lbl_0f5f560829c4.png"
+  },
+  {
+   "path": "assets/scenes/map_route/lbl_56e02875f95c.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/lbl_56e02875f95c.png"
+  },
+  {
+   "path": "assets/scenes/map_route/lbl_76cb98f96ff1.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/lbl_76cb98f96ff1.png"
+  },
+  {
+   "path": "assets/scenes/map_route/lbl_96bb981e2843.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Old nautical chart of the South Atlantic and Southern Ocean with a route line from Buenos Aires heading east, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/lbl_96bb981e2843.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_50e0db0421.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_50e0db0421.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_605d8f4000.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_605d8f4000.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_6ed07fd193.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_6ed07fd193.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_6f4037eb18.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_6f4037eb18.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_8777bbab87.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_8777bbab87.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_9785aabc5b.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "A newly built five-masted steel barque moored at a Scottish shipyard quay in 1921, tall masts rising into light fog, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_9785aabc5b.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_b526603917.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_b526603917.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_c3afd92a19.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_09"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_09",
+     "image_prompt": "An empty grey Southern Ocean stretching to the horizon with no wreckage or boats in sight, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_c3afd92a19.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_c91c081328.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "A search ship approaching a remote volcanic island in the South Atlantic under grey skies in 1929, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_c91c081328.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_cb5c36f721.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_cb5c36f721.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_d607122de7.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10",
+     "image_prompt": "A faint five-masted sailing ship fading into fog on a dark ocean at night, symbolic, 2D layered illustration, documentary, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_d607122de7.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_ea9efe4128.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "A large five-masted sailing ship approaching a dark iceberg in a misty Southern Ocean night, possible, unconfirmed, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_ea9efe4128.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_eacdea70de.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "A huge five-masted steel sailing barque with reefed sails heeling in a stormy grey South Atlantic at dusk, vertical composition with rolling dark waves filling the lower third, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_eacdea70de.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/paper_5e034f881173.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "An old 1929 newspaper page with a drawing of a five-masted ship in fog, illustration, myth, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/paper_5e034f881173.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_0.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_0.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_1.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_1.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_2.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_2.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_3.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_3.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_4.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_4.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_5.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_5.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_6.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_6.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_7.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_7.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_8.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_8.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_9.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_9.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/stamp_myth.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "An old 1929 newspaper page with a drawing of a five-masted ship in fog, illustration, myth, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/stamp_myth.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/deck.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/deck.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/fore_props.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/fore_props.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lifeboat_cradle_empty.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/rigging.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/rigging.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sea.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sea.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sky.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sky.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/waves.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Rows of young cadets in sailor uniforms standing on the deck of a large sailing ship, seen from a distance, 2D layered illustration, documentary, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/waves.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "archive_crackle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "crackle"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ending_suspended",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 73.4,
+    "chord": [
+     1,
+     1.414,
+     2.0
+    ],
+    "lfo": 0.03
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_hull_lap",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "pulse_investigation",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pulse_pad",
+    "root": 65.4,
+    "chord": [
+     1,
+     1.2,
+     1.5
+    ],
+    "bpm": 72
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "radio_signal_lost",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "beep_cut",
+    "f": 1000
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "tension_pulse",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pulse",
+    "f": 55,
+    "bpm": 72
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "thunder_distant",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "thunder"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "wind_rigging_whistle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "wind",
+    "lp": 900,
+    "tone": 620
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/k-benhavn-kapal-latih-yang-hilang-setelah-pesan-semua-baik/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 102,
+  "placeholder_images": 19,
+  "missing": [],
+  "audio": 11
+ }
+}

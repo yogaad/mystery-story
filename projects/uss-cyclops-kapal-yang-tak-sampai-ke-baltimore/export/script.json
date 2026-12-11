@@ -1,0 +1,142 @@
+{
+ "title": "USS Cyclops — Kapal yang Tak Sampai ke Baltimore",
+ "topic": "USS Cyclops — Kapal yang Tak Sampai ke Baltimore",
+ "template_id": "ship_vanished",
+ "word_count": 136,
+ "estimated_seconds": 54.4,
+ "words_per_second": 2.5,
+ "target_words": [
+  121,
+  214
+ ],
+ "narration_text": "Pada Maret 1918, sebuah kapal Angkatan Laut Amerika meninggalkan Barbados. Namanya USS Cyclops. Kapal itu tidak pernah tiba di pelabuhan tujuan. Perjalanannya dimulai di Brasil. Cyclops singgah di Barbados, lalu melanjutkan pelayaran menuju Baltimore. Itulah persinggahan terakhir yang tercatat. Di palkanya ada bijih mangan. Kapal pengangkut batu bara ini sedang membawa muatan yang berbeda dari muatan asal rancangannya. Angkatan Laut Amerika mencatat 306 orang di kapal, termasuk penumpang. Sumber lain berbeda soal jumlah persisnya. Tidak ada panggilan darurat yang tercatat. Angkatan Laut juga tidak menemukan jejak yang bisa menjelaskan hilangnya kapal itu. Karena perang sedang berlangsung, penyelidik sempat menduga serangan Jerman. Catatan yang diperiksa setelah perang tidak mendukung dugaan itu. Belakangan, mitos Segitiga Bermuda memasukkan Cyclops ke daftar kapal yang lenyap secara misterius. Tanpa panggilan darurat atau petunjuk lokasi, apa yang terjadi setelah Cyclops meninggalkan Barbados?",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Pada Maret 1918, sebuah kapal Angkatan Laut Amerika meninggalkan Barbados. Namanya USS Cyclops. Kapal itu tidak pernah tiba di pelabuhan tujuan.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "hook",
+   "words": 21,
+   "sources": [
+    "Lost With All Hands"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Perjalanannya dimulai di Brasil. Cyclops singgah di Barbados, lalu melanjutkan pelayaran menuju Baltimore. Itulah persinggahan terakhir yang tercatat.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 18,
+   "sources": [
+    "Lost With All Hands"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Di palkanya ada bijih mangan. Kapal pengangkut batu bara ini sedang membawa muatan yang berbeda dari muatan asal rancangannya.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "context",
+   "words": 19,
+   "sources": [
+    "The Disappearance of USS Cyclops"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Angkatan Laut Amerika mencatat 306 orang di kapal, termasuk penumpang. Sumber lain berbeda soal jumlah persisnya.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 16,
+   "sources": [
+    "Lost With All Hands"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Tidak ada panggilan darurat yang tercatat. Angkatan Laut juga tidak menemukan jejak yang bisa menjelaskan hilangnya kapal itu.",
+   "validity": "fact",
+   "validity_label": "Fakta",
+   "beat": "evidence",
+   "words": 18,
+   "sources": [
+    "The Disappearance of USS Cyclops"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Karena perang sedang berlangsung, penyelidik sempat menduga serangan Jerman. Catatan yang diperiksa setelah perang tidak mendukung dugaan itu.",
+   "validity": "theory",
+   "validity_label": "Teori",
+   "beat": "theory",
+   "words": 18,
+   "sources": [
+    "The Disappearance of USS Cyclops"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Belakangan, mitos Segitiga Bermuda memasukkan Cyclops ke daftar kapal yang lenyap secara misterius.",
+   "validity": "myth",
+   "validity_label": "Mitos",
+   "beat": "contradiction",
+   "words": 13,
+   "sources": [
+    "Lost With All Hands"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Tanpa panggilan darurat atau petunjuk lokasi, apa yang terjadi setelah Cyclops meninggalkan Barbados?",
+   "validity": "question",
+   "validity_label": "Pertanyaan terbuka",
+   "beat": "open_ending",
+   "words": 13,
+   "sources": []
+  }
+ ],
+ "separated": {
+  "facts": [
+   "Pada Maret 1918, sebuah kapal Angkatan Laut Amerika meninggalkan Barbados. Namanya USS Cyclops. Kapal itu tidak pernah tiba di pelabuhan tujuan.",
+   "Perjalanannya dimulai di Brasil. Cyclops singgah di Barbados, lalu melanjutkan pelayaran menuju Baltimore. Itulah persinggahan terakhir yang tercatat.",
+   "Di palkanya ada bijih mangan. Kapal pengangkut batu bara ini sedang membawa muatan yang berbeda dari muatan asal rancangannya.",
+   "Angkatan Laut Amerika mencatat 306 orang di kapal, termasuk penumpang. Sumber lain berbeda soal jumlah persisnya.",
+   "Tidak ada panggilan darurat yang tercatat. Angkatan Laut juga tidak menemukan jejak yang bisa menjelaskan hilangnya kapal itu."
+  ],
+  "myths": [
+   "Belakangan, mitos Segitiga Bermuda memasukkan Cyclops ke daftar kapal yang lenyap secara misterius."
+  ],
+  "theories": [
+   "Karena perang sedang berlangsung, penyelidik sempat menduga serangan Jerman. Catatan yang diperiksa setelah perang tidak mendukung dugaan itu."
+  ],
+  "interpretations": [],
+  "questions": [
+   "Tanpa panggilan darurat atau petunjuk lokasi, apa yang terjadi setelah Cyclops meninggalkan Barbados?"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src_1",
+   "title": "Lost With All Hands",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-060/h-060-2.html",
+   "author": "",
+   "note": ""
+  },
+  {
+   "id": "src_2",
+   "title": "The Disappearance of USS Cyclops",
+   "year": "",
+   "type": "",
+   "reliability": "sekunder",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-016.html",
+   "author": "",
+   "note": ""
+  }
+ ]
+}

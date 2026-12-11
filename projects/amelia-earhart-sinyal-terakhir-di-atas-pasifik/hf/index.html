@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d1620; }
+      #root { position: absolute; inset: 0; font-family: Montserrat, sans-serif; }
+      .cap { position: absolute; left: 150px; right: 150px; top: 1390px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; background: rgba(10,15,22,.78); color: #f2efe6; font: 600 44px/1.25 Montserrat, sans-serif; padding: 12px 26px; border-radius: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.27" data-width="1080" data-height="1920">
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.00" data-duration="7.97" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="7.17" data-duration="6.09" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="12.46" data-duration="9.78" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="21.44" data-duration="9.69" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="30.33" data-duration="9.94" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div class="clip cap" data-start="0.00" data-duration="2.56" data-track-index="2"><span>2 Juli 1937,</span></div>
+      <div class="clip cap" data-start="3.08" data-duration="2.88" data-track-index="2"><span>Amelia Earhart dan Fred Noonan lenyap di</span></div>
+      <div class="clip cap" data-start="5.96" data-duration="1.16" data-track-index="2"><span>atas Samudra Pasifik.</span></div>
+      <div class="clip cap" data-start="7.42" data-duration="0.84" data-track-index="2"><span>Hari itu,</span></div>
+      <div class="clip cap" data-start="8.74" data-duration="2.20" data-track-index="2"><span>mereka terbang dari Lae, Papua Nugini,</span></div>
+      <div class="clip cap" data-start="11.22" data-duration="1.10" data-track-index="2"><span>menuju Pulau Howland.</span></div>
+      <div class="clip cap" data-start="12.76" data-duration="1.82" data-track-index="2"><span>Sekitar 20 jam kemudian,</span></div>
+      <div class="clip cap" data-start="15.06" data-duration="2.94" data-track-index="2"><span>kapal Itasca di Howland mendengar Earhart melapor</span></div>
+      <div class="clip cap" data-start="18.00" data-duration="1.30" data-track-index="2"><span>bahan bakar menipis.</span></div>
+      <div class="clip cap" data-start="19.54" data-duration="1.76" data-track-index="2"><span>Lalu sinyalnya hilang.</span></div>
+      <div class="clip cap" data-start="21.74" data-duration="3.18" data-track-index="2"><span>Angkatan Laut AS menduga pesawat kehabisan bahan</span></div>
+      <div class="clip cap" data-start="24.92" data-duration="1.54" data-track-index="2"><span>bakar dan jatuh ke laut.</span></div>
+      <div class="clip cap" data-start="26.46" data-duration="3.82" data-track-index="2"><span>Kelompok TIGHAR menduga mereka mendarat di Nikumaroro.</span></div>
+      <div class="clip cap" data-start="30.50" data-duration="2.42" data-track-index="2"><span>Hampir 90 tahun berlalu,</span></div>
+      <div class="clip cap" data-start="33.30" data-duration="1.70" data-track-index="2"><span>pesawatnya belum ditemukan.</span></div>
+      <div class="clip cap" data-start="35.52" data-duration="0.42" data-track-index="2"><span>Jadi,</span></div>
+      <div class="clip cap" data-start="36.20" data-duration="1.86" data-track-index="2"><span>di mana sebenarnya Earhart dan</span></div>
+      <div class="clip cap" data-start="38.06" data-duration="1.76" data-track-index="2"><span>Noonan mengakhiri penerbangan itu?</span></div>
+      <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="40.27" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

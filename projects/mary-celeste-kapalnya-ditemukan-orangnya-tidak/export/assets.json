@@ -1,0 +1,2341 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/archive_shelves.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D illustration of an anonymous nineteenth-century investigator seen from behind at an archive desk with a maritime case file, possible, unconfirmed, without readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/archive_shelves.png"
+  },
+  {
+   "path": "assets/placeholder/basement_wall.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/basement_wall.png"
+  },
+  {
+   "path": "assets/placeholder/door_frame.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D illustration of an anonymous nineteenth-century investigator seen from behind at an archive desk with a maritime case file, possible, unconfirmed, without readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/door_frame.png"
+  },
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_04",
+    "sc_05_pre",
+    "sc_06",
+    "sc_07",
+    "sc_08",
+    "sc_09",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of tightly lashed wooden casks inside a brigantine hold framed by curved timber ribs and low beams, with an amber lantern illuminating the cargo, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/film_grain.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/film_grain.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_05_pre",
+    "sc_08",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/fog_front.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D illustration of an anonymous nineteenth-century investigator seen from behind at an archive desk with a maritime case file, possible, unconfirmed, without readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_front.png"
+  },
+  {
+   "path": "assets/placeholder/letter.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/letter.png"
+  },
+  {
+   "path": "assets/placeholder/light_beam.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D illustration of an anonymous nineteenth-century investigator seen from behind at an archive desk with a maritime case file, possible, unconfirmed, without readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/light_beam.png"
+  },
+  {
+   "path": "assets/placeholder/sea_day.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_day.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/shadow_shape.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_07",
+    "sc_08",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D archival illustration, myth and fiction presented as an unlettered Victorian magazine page under warm light, showing a small engraved brigantine vignette without readable text, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/shadow_shape.png"
+  },
+  {
+   "path": "assets/placeholder/ship_hull.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_hull.png"
+  },
+  {
+   "path": "assets/placeholder/ship_rigging.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/ship_rigging.png"
+  },
+  {
+   "path": "assets/placeholder/sky_overcast.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sky_overcast.png"
+  },
+  {
+   "path": "assets/placeholder/table_wood.png",
+   "roles": [
+    "background",
+    "midground"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_07",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D archival illustration, myth and fiction presented as an unlettered Victorian magazine page under warm light, showing a small engraved brigantine vignette without readable text, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/table_wood.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_04",
+    "sc_05_pre",
+    "sc_06",
+    "sc_07",
+    "sc_08",
+    "sc_09",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/placeholder/warm_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06",
+    "sc_09"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/warm_glow.png"
+  },
+  {
+   "path": "assets/props/line_taut.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "props/line_taut.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": false,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapalnya-d68d29_sc_01_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapalnya-d68d29_sc_01_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapalnya-d68d29_sc_02_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapalnya-d68d29_sc_02_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapalnya-d68d29_sc_06_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D documentary illustration of an 1870s maritime survey dossier lying under a desk lamp beside a brass ruler and a simple brigantine hull sketch, without legible writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapalnya-d68d29_sc_06_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapalnya-d68d29_sc_08_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D illustration of an anonymous nineteenth-century investigator seen from behind at an archive desk with a maritime case file, possible, unconfirmed, without readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapalnya-d68d29_sc_08_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/mary-celeste-kapalnya-d68d29_thumb_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/mary-celeste-kapalnya-d68d29_thumb_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a lone nineteenth-century brigantine with partly set sails crossing a grey Atlantic swell under late-afternoon mist, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/map_route/base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/base.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_a.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_a.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_b.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_b.png"
+  },
+  {
+   "path": "assets/scenes/map_route/marker_found.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/marker_found.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_0170d9c93b.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of tightly lashed wooden casks inside a brigantine hold framed by curved timber ribs and low beams, with an amber lantern illuminating the cargo, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_0170d9c93b.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_124501a6f4.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_124501a6f4.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_6d3ac3dad7.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of tightly lashed wooden casks inside a brigantine hold framed by curved timber ribs and low beams, with an amber lantern illuminating the cargo, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_6d3ac3dad7.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_75da06b4ce.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_75da06b4ce.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_7b9ee3f59d.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_7b9ee3f59d.png"
+  },
+  {
+   "path": "assets/scenes/map_route/route_plan.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/route_plan.png"
+  },
+  {
+   "path": "assets/scenes/map_route/route_track.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of an overhead North Atlantic nautical chart with muted blue water, restrained parchment texture and clear space for separate map overlays, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/route_track.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/background.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/background.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/boat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/boat.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/chocks.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/chocks.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/foreground.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/foreground.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/sailor_3q.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/sailor_3q.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/shadows.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/shadows.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/log_highlight.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_09"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_09",
+     "image_prompt": "Layered 2D documentary illustration of a reconstructed nineteenth-century ship log beside a small chart of the Azores, with lantern light across the final entry area and no readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/log_highlight.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/logbook.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_09"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_09",
+     "image_prompt": "Layered 2D documentary illustration of a reconstructed nineteenth-century ship log beside a small chart of the Azores, with lantern light across the final entry area and no readable writing, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/logbook.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/newspaper.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D archival illustration, myth and fiction presented as an unlettered Victorian magazine page under warm light, showing a small engraved brigantine vignette without readable text, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/newspaper.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_0.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_0.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_1.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_1.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_2.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_2.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_3.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_3.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_4.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_4.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_5.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_5.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_6.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_6.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_7.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_7.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_8.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_8.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/people_9.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_10_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_10_pre",
+     "image_prompt": "Layered 2D documentary illustration of ten symbolic silhouettes on a brigantine deck at blue hour framed for a match cut to the same deck empty, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/people_9.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/stamp_myth.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D archival illustration, myth and fiction presented as an unlettered Victorian magazine page under warm light, showing a small engraved brigantine vignette without readable text, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/stamp_myth.png"
+  },
+  {
+   "path": "assets/scenes/ship_hold/hold.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of tightly lashed wooden casks inside a brigantine hold framed by curved timber ribs and low beams, with an amber lantern illuminating the cargo, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_hold/hold.png"
+  },
+  {
+   "path": "assets/scenes/ship_hold/light_pool.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of tightly lashed wooden casks inside a brigantine hold framed by curved timber ribs and low beams, with an amber lantern illuminating the cargo, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_hold/light_pool.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/deck.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/deck.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/discovery_boat.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_05_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/discovery_boat.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/fore_props.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/fore_props.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lifeboat_cradle_empty.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/rigging.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/rigging.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sea.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sea.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sky.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sky.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/waves.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_05_pre",
+    "sc_10_pre",
+    "sc_10"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of two Dei Gratia sailors seen from behind, one steadying a wooden rowing boat while the other grips the rail of an empty brigantine to climb aboard at dusk, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05_pre",
+     "image_prompt": "Layered 2D documentary illustration of an empty boat stowage above the main hatch of a wooden brigantine at blue hour, with lantern light picking out the empty supports, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/waves.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "archive_crackle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "crackle"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "drone_cold_sea",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 55,
+    "chord": [
+     1,
+     1.5,
+     2.0
+    ],
+    "lfo": 0.05
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "footsteps_wood",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "steps",
+    "f": 120
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "metal_hatch_clank",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "metal",
+    "f": 300,
+    "hits": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_hull_lap",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_page_turn",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 1
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_rustle",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "thunder_distant",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "thunder"
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/mary-celeste-kapalnya-ditemukan-orangnya-tidak/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 109,
+  "placeholder_images": 18,
+  "missing": [
+   "scenes/collage/dim.png"
+  ],
+  "audio": 11
+ }
+}

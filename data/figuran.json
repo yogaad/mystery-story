@@ -1,0 +1,63 @@
+{
+ "note": "Figuran (extras): rig, skin, aksi dan properti dipisah supaya bisa dikombinasikan di scene JSON (layer type rig, cast extra). Figuran tanpa dialog dan tidak boleh merebut fokus dari karakter utama.",
+ "rigs": {
+  "sailor": {
+   "label": "Rig manusia dewasa (17 tulang)",
+   "note": "Satu rig untuk semua figuran dan karakter utama; skin menentukan pakaian dan wajah."
+  }
+ },
+ "skins": {
+  "crew": {
+   "rig": "sailor",
+   "label": "Awak Dei Gratia",
+   "description": "Sweter rajut hijau zaitun, topi kupluk merah tua, celana kelabu",
+   "story": [
+    "mary_celeste"
+   ]
+  },
+  "keeper_aide": {
+   "rig": "sailor",
+   "label": "Penjaga mercusuar (figuran)",
+   "description": "Mantel kelabu gelap, topi pet, cambang",
+   "story": [
+    "flannan"
+   ]
+  }
+ },
+ "actions": [
+  "hold_line",
+  "carry_prop",
+  "walk_steps",
+  "stop_settle",
+  "head_turn"
+ ],
+ "props": {
+  "lantern": {
+   "label": "Lentera badai di tangan",
+   "asset": "props/lantern_hand.png",
+   "attach": {
+    "bone": "hand_R",
+    "width": 0.042,
+    "pivot": [
+     0.5,
+     0.04
+    ],
+    "z": 20,
+    "orient": "world",
+    "angle": 90.0,
+    "at": 1.0
+   }
+  },
+  "line_taut": {
+   "label": "Tali tegang di antara dua titik",
+   "asset": "props/line_taut.png",
+   "scene_line": true,
+   "length_px": 1600
+  }
+ },
+ "rules": {
+  "max_scale_ratio": 0.85,
+  "no_dialogue": true,
+  "not_focal": true
+ }
+}

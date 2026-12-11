@@ -1,0 +1,361 @@
+{
+ "duration": 86.15,
+ "narration": {
+  "file": "projects/mary-celeste-kapalnya-ditemukan-orangnya-tidak/narasi.wav",
+  "volume": 1.0,
+  "role": "primary",
+  "words_per_second": 2.5,
+  "speech_windows": [
+   [
+    0.0,
+    2.18
+   ],
+   [
+    2.18,
+    3.96
+   ],
+   [
+    4.12,
+    6.18
+   ],
+   [
+    7.02,
+    9.44
+   ],
+   [
+    9.44,
+    11.06
+   ],
+   [
+    11.68,
+    13.38
+   ],
+   [
+    13.94,
+    16.36
+   ],
+   [
+    16.36,
+    17.44
+   ],
+   [
+    17.92,
+    19.68
+   ],
+   [
+    20.1,
+    22.24
+   ],
+   [
+    22.7,
+    24.56
+   ],
+   [
+    24.56,
+    25.98
+   ],
+   [
+    25.98,
+    30.52
+   ],
+   [
+    30.68,
+    31.8
+   ],
+   [
+    32.44,
+    33.72
+   ],
+   [
+    34.2,
+    38.06
+   ],
+   [
+    38.8,
+    40.94
+   ],
+   [
+    41.42,
+    44.04
+   ],
+   [
+    44.04,
+    44.72
+   ],
+   [
+    45.24,
+    46.76
+   ],
+   [
+    47.14,
+    48.26
+   ],
+   [
+    48.76,
+    51.04
+   ],
+   [
+    51.04,
+    53.06
+   ],
+   [
+    53.52,
+    55.86
+   ],
+   [
+    55.98,
+    58.9
+   ],
+   [
+    58.9,
+    60.3
+   ],
+   [
+    60.76,
+    62.38
+   ],
+   [
+    62.64,
+    63.64
+   ],
+   [
+    64.08,
+    65.3
+   ],
+   [
+    66.0,
+    68.3
+   ],
+   [
+    68.3,
+    69.28
+   ],
+   [
+    70.16,
+    72.42
+   ],
+   [
+    72.42,
+    74.42
+   ],
+   [
+    75.1,
+    77.82
+   ],
+   [
+    78.68,
+    81.18
+   ],
+   [
+    81.56,
+    84.58
+   ],
+   [
+    84.58,
+    85.7
+   ]
+  ],
+  "note": "Tanpa file narasi: render memakai subtitle saja; rekam VO lalu isi audio.narration.file."
+ },
+ "music": [
+  {
+   "track_id": "drone_cold_sea",
+   "start": 0.0,
+   "end": 86.15,
+   "volume": 0.3,
+   "label": "Drone laut dingin"
+  }
+ ],
+ "silence_drops": [
+  {
+   "time": 69.86,
+   "duration": 0.6,
+   "music_to": 0.0,
+   "scene": "sc_09"
+  },
+  {
+   "time": 78.38,
+   "duration": 0.6,
+   "music_to": 0.0,
+   "scene": "sc_10"
+  }
+ ],
+ "ambience": [
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 0.0,
+   "end": 13.64,
+   "volume": 0.2,
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 13.64,
+   "end": 19.8,
+   "volume": 0.2,
+   "scene": "sc_02"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 19.8,
+   "end": 32.14,
+   "volume": 0.2,
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 32.14,
+   "end": 39.57,
+   "volume": 0.2,
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 39.57,
+   "end": 41.12,
+   "volume": 0.2,
+   "scene": "sc_05_pre"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 41.12,
+   "end": 46.84,
+   "volume": 0.2,
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 46.84,
+   "end": 53.22,
+   "volume": 0.2,
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 53.22,
+   "end": 60.46,
+   "volume": 0.2,
+   "scene": "sc_07"
+  },
+  {
+   "sound_id": "archive_crackle",
+   "start": 60.46,
+   "end": 69.86,
+   "volume": 0.2,
+   "scene": "sc_08"
+  },
+  {
+   "sound_id": "silence_room_tone",
+   "start": 69.86,
+   "end": 76.78,
+   "volume": 0.2,
+   "scene": "sc_09"
+  },
+  {
+   "sound_id": "ocean_calm_night",
+   "start": 76.78,
+   "end": 78.38,
+   "volume": 0.2,
+   "scene": "sc_10_pre"
+  },
+  {
+   "sound_id": "ocean_hull_lap",
+   "start": 78.38,
+   "end": 86.15,
+   "volume": 0.2,
+   "scene": "sc_10"
+  }
+ ],
+ "sfx": [
+  {
+   "sound_id": "impact_low_hit",
+   "time": 0.3,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_01"
+  },
+  {
+   "sound_id": "paper_rustle",
+   "time": 20.1,
+   "volume": 0.3,
+   "role": "primary",
+   "scene": "sc_03"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 32.44,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "metal_hatch_clank",
+   "time": 33.34,
+   "volume": 0.45,
+   "role": "primary",
+   "scene": "sc_04"
+  },
+  {
+   "sound_id": "footsteps_wood",
+   "time": 39.57,
+   "volume": 0.35,
+   "role": "primary",
+   "scene": "sc_05_pre"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 41.42,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_05"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 47.14,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_06"
+  },
+  {
+   "sound_id": "thunder_distant",
+   "time": 60.76,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_08"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 70.16,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_09"
+  },
+  {
+   "sound_id": "paper_page_turn",
+   "time": 71.06,
+   "volume": 0.4,
+   "role": "primary",
+   "scene": "sc_09"
+  },
+  {
+   "sound_id": "impact_low_hit",
+   "time": 78.68,
+   "volume": 0.55,
+   "role": "primary",
+   "scene": "sc_10"
+  }
+ ],
+ "mix_rules": {
+  "music_ratio": [
+   0.25,
+   0.35
+  ],
+  "ambience_ratio": [
+   0.15,
+   0.25
+  ],
+  "max_primary_sfx_per_scene": 3,
+  "duck_db_under_narration": -8,
+  "sfx_peak_max": 0.8
+ }
+}

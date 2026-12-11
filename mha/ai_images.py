@@ -1,0 +1,166 @@
+"""AI still images for scenes (vintage collage cards) from the 9ai gateway (model cx/gpt-image-2.6-sunburst).
+
+The key comes from mha.relay (keychain `aikeys set imeiji_api_key`) and is sent only to that API. Each image is
+written to assets/scenes/collage/:
+  raw/<name>.<ext>   the untouched download
+  <name>.png         cropped to 1080x1920 (full screen)
+  <name>_card.png    the picture part only (models often leave a blank paper strip), for a centred photo card
+  manifest.json      provider, model, prompt, time per image (no keys)
+Needs internet from the computer running the app.
+"""
+import base64
+import io
+import json
+import os
+import time
+import urllib.request
+
+from . import relay
+from .library import ASSETS
+
+OUT = os.path.join(ASSETS, "scenes", "collage")
+W, H = 1080, 1920
+IMG_URL = "https://9ai.imeijistudio.org/v1/images/generations"
+IMG_MODEL = "cx/gpt-image-2.6-sunburst"
+STYLE = ("vintage newspaper halftone collage, grainy black and white photo print with coarse dot screen, torn paper edges "
+         "with a few strips of faded red paper, muted sepia and cold grey palette, moody documentary atmosphere, period "
+         "details, vertical 9:16 composition, no text, no letters, no watermark, no people injured, no blood, no bodies")
+
+
+class ImageError(Exception):
+    pass
+
+
+def _post_sse(body):
+    """PNG bytes from one gateway call; it answers with server-sent events whose last `done` event carries b64_json."""
+    req = urllib.request.Request(IMG_URL, json.dumps(body).encode(), {
+        "Content-Type": "application/json", "Authorization": "Bearer " + relay.key("imeiji_api_key"), "Accept": "text/event-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            raw = r.read().decode("utf-8")
+    except Exception as e:
+        raise ImageError("gateway gambar: %s" % e) from None
+    for line in reversed(raw.splitlines()):
+        if line.startswith("data:") and "b64_json" in line:
+            return base64.b64decode(json.loads(line[5:])["data"][0]["b64_json"])
+    raise ImageError("gateway gambar tidak mengirim gambar: %s" % raw[-200:])
+
+
+def ref_data_uri(name):
+    """Earlier picture `name` as a small JPEG data URI (the reference the next picture is drawn from), or None."""
+    from PIL import Image
+    d = os.path.join(OUT, "raw")
+    raw = [f for f in os.listdir(d) if f.rsplit(".", 1)[0] == name] if os.path.isdir(d) else []
+    if not raw:
+        return None
+    im = Image.open(os.path.join(d, raw[0])).convert("RGB")
+    im.thumbnail((768, 768))
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=85)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def fetch(prompt, ref=None):
+    """Sunburst 2.6 first (auto size/quality, high detail, and the earlier picture as `image` so this one relates to it);
+    if that call fails, the plain call this app always made. Returns (png bytes, "sunburst" | "plain")."""
+    new = {"model": IMG_MODEL, "prompt": prompt, "n": 1, "size": "auto", "quality": "auto", "background": "auto", "image_detail": "high",
+           "output_format": "png", "watermark": False, "prompt_extend": True}
+    if ref:
+        new["image"] = ref
+    try:
+        return _post_sse(new), "sunburst"
+    except ImageError:
+        pass
+    return _post_sse({"model": IMG_MODEL, "prompt": prompt, "n": 1, "size": "1024x1536", "quality": "medium", "output_format": "png"}), "plain"
+
+
+def fit(data):
+    from PIL import Image
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    s = max(W / im.width, H / im.height)
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((x, y, x + W, y + H))
+
+
+def card(data, pad=12):
+    """Crop away the blank paper strip a model may leave at the bottom; width 1080."""
+    import numpy as np
+    from PIL import Image
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    a = np.asarray(im.convert("L"), np.float32)
+    h, w = a.shape
+    m = a[:, w // 4: 3 * w // 4].mean(1)
+    sd = a[:, w // 4: 3 * w // 4].std(1)
+    paper = np.median(m[-max(1, h // 20):])
+    cut = h
+    for y in range(h // 2, h - 20):
+        if (np.abs(m[y:y + 20] - paper) < 14).all() and (sd[y:y + 20] < 16).all():
+            cut = y
+            break
+    im = im.crop((0, 0, w, min(h, cut + pad)))
+    return im.resize((1080, round(im.height * 1080 / im.width)), Image.LANCZOS)
+
+
+def full(data, inset=0.055):
+    """Full-bleed 9:16 frame (for the thumbnail): blank paper strip and torn paper edges cropped away, then cover-fit."""
+    from PIL import Image
+    c = card(data)
+    dx, dy = int(c.width * inset), int(c.height * inset * 0.6)
+    c = c.crop((dx, dy, c.width - dx, c.height - int(dy * 0.7)))
+    s = max(W / c.width, H / c.height)
+    c = c.resize((round(c.width * s), round(c.height * s)), Image.LANCZOS)
+    x, y = (c.width - W) // 2, (c.height - H) // 2
+    return c.crop((x, y, x + W, y + H))
+
+
+def ensure_full(name):
+    """assets/scenes/collage/<name>_full.png, built from raw/ when missing. Returns its asset path."""
+    out = os.path.join(OUT, name + "_full.png")
+    if not os.path.exists(out):
+        raw = [f for f in os.listdir(os.path.join(OUT, "raw")) if f.rsplit(".", 1)[0] == name] if os.path.isdir(os.path.join(OUT, "raw")) else []
+        if not raw:
+            raise FileNotFoundError("gambar '%s' belum ada di raw/" % name)
+        with open(os.path.join(OUT, "raw", raw[0]), "rb") as fh:
+            full(fh.read()).save(out, optimize=True)
+    return "scenes/collage/%s_full.png" % name
+
+
+def save(name, data, model, prompt):
+    os.makedirs(os.path.join(OUT, "raw"), exist_ok=True)
+    ext = "png" if data[:4] == b"\x89PNG" else "jpg"
+    with open(os.path.join(OUT, "raw", "%s.%s" % (name, ext)), "wb") as fh:
+        fh.write(data)
+    fit(data).save(os.path.join(OUT, name + ".png"), optimize=True)
+    card(data).save(os.path.join(OUT, name + "_card.png"), optimize=True)
+    full(data).save(os.path.join(OUT, name + "_full.png"), optimize=True)
+    mp = os.path.join(OUT, "manifest.json")
+    try:
+        man = json.load(open(mp, encoding="utf-8"))
+    except (OSError, ValueError):
+        man = {}
+    man[name] = {"provider": model, "prompt": prompt, "created": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    with open(mp, "w", encoding="utf-8") as fh:
+        json.dump(man, fh, indent=1, ensure_ascii=False)
+    return {"name": name, "provider": model, "asset": "scenes/collage/%s.png" % name, "card": "scenes/collage/%s_card.png" % name}
+
+
+def generate(name, subject, provider=None, seed=1872, style=True, ref=None):   # provider/seed kept for the callers; one gateway only
+    """`ref` = name of an earlier picture to draw this one from (continuity between scenes)."""
+    prompt = subject + (", " + STYLE if style else "")
+    data, mode = fetch(prompt, ref_data_uri(ref) if ref else None)
+    return save(name, data, "%s (%s%s)" % (IMG_MODEL, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt)
+
+
+def recrop_all():
+    """Rebuild <name>.png and <name>_card.png from raw/ (e.g. after copying raw files from another computer)."""
+    done = []
+    for f in sorted(os.listdir(os.path.join(OUT, "raw"))):
+        name = f.rsplit(".", 1)[0]
+        with open(os.path.join(OUT, "raw", f), "rb") as fh:
+            data = fh.read()
+        fit(data).save(os.path.join(OUT, name + ".png"), optimize=True)
+        card(data).save(os.path.join(OUT, name + "_card.png"), optimize=True)
+        full(data).save(os.path.join(OUT, name + "_full.png"), optimize=True)
+        done.append(name)
+    return done

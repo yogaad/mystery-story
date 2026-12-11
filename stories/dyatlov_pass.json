@@ -1,0 +1,25 @@
+{
+  "title": "Insiden Celah Dyatlov 1959",
+  "topic": "Sembilan pendaki ski tewas di Pegunungan Ural setelah meninggalkan tenda yang dirobek dari dalam",
+  "mystery_type": "ekspedisi gagal",
+  "template_id": "failed_expedition",
+  "sources": [
+    {"id": "src_case", "title": "Berkas penyelidikan kejaksaan Sverdlovsk", "year": 1959, "type": "arsip penyelidikan", "reliability": "primer", "url": ""},
+    {"id": "src_2020", "title": "Kesimpulan peninjauan ulang Kejaksaan Federasi Rusia", "year": 2020, "type": "pernyataan resmi", "reliability": "primer", "url": ""},
+    {"id": "src_gaume", "title": "Gaume & Puzrin, Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident, Communications Earth & Environment", "year": 2021, "type": "jurnal ilmiah", "reliability": "sekunder", "url": ""},
+    {"id": "src_pop", "title": "Teori populer di media dan film (alien, yeti, uji senjata)", "year": null, "type": "cerita populer", "reliability": "tidak jelas", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "dy01", "validity": "fact", "beat": "hook", "text": "Februari 1959, sembilan pendaki ski berpengalaman tewas di lereng gunung Kholat Syakhl, Pegunungan Ural.", "source_ids": ["src_case"]},
+    {"id": "dy02", "validity": "fact", "text": "Tim pencari menemukan tenda mereka dirobek dari dalam.", "source_ids": ["src_case"]},
+    {"id": "dy03", "validity": "fact", "text": "Jejak kaki menunjukkan mereka berjalan menjauh di tengah suhu jauh di bawah nol, sebagian tanpa sepatu.", "source_ids": ["src_case"]},
+    {"id": "dy04", "validity": "fact", "text": "Jenazah ditemukan bertahap sampai Mei. Beberapa mengalami patah tulang tengkorak dan dada yang parah.", "source_ids": ["src_case"]},
+    {"id": "dy05", "validity": "fact", "priority": 3, "text": "Pada pakaian beberapa korban ditemukan jejak radioaktif.", "source_ids": ["src_case"]},
+    {"id": "dy06", "validity": "fact", "text": "Penyelidik tahun 1959 hanya menulis penyebabnya sebagai kekuatan alam yang tak tertahankan.", "source_ids": ["src_case"]},
+    {"id": "dy07", "validity": "myth", "text": "Cerita populer menyalahkan alien, yeti, atau uji senjata rahasia, tanpa bukti yang mendukung.", "source_ids": ["src_pop"]},
+    {"id": "dy08", "validity": "theory", "text": "Teori yang paling didukung saat ini adalah longsoran salju lempengan kecil yang menimpa tenda.", "source_ids": ["src_2020", "src_gaume"]},
+    {"id": "dy09", "validity": "theory", "priority": 3, "text": "Ada juga dugaan angin katabatik yang sangat kencang membuat mereka panik.", "source_ids": ["src_pop"]},
+    {"id": "dy10", "validity": "fact", "beat": "climax", "text": "Tahun 2020 kejaksaan Rusia menyimpulkan longsoran salju, tetapi sebagian keluarga korban menolak kesimpulan itu.", "source_ids": ["src_2020"]},
+    {"id": "dy11", "validity": "question", "text": "Apa yang terjadi di dalam tenda itu, sampai sembilan orang memilih lari ke dalam gelap?", "source_ids": []}
+  ]
+}

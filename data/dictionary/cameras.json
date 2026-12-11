@@ -1,0 +1,1305 @@
+{
+ "group": "cameras",
+ "label": "Gerakan kamera",
+ "count": 30,
+ "entries": [
+  {
+   "id": "CAMERA_SLOW_PUSH_IN_001",
+   "category": "camera",
+   "group": "camera",
+   "name": "Slow push in",
+   "dramatic_function": "Mengarahkan perhatian ke satu detail yang akan penting.",
+   "suitable_for": [
+    "curiga",
+    "fokus",
+    "firasat"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question",
+    "interpretation"
+   ],
+   "visual_description": "Arah: masuk menuju focal point.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.07, menuju focal 30%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: slow push in (masuk menuju focal point), easeInOutCubic easing",
+   "avoid_when": "Jangan dipakai berturut-turut di dua scene.",
+   "example_scene_usage": "Kamera mendekat pelan ke buku log saat narasi menyebut catatan terakhir.",
+   "keywords": [
+    "slow_push_in"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "slow_push_in"
+   }
+  },
+  {
+   "id": "CAMERA_SLOW_PULL_OUT_002",
+   "category": "camera",
+   "group": "camera",
+   "name": "Slow pull out",
+   "dramatic_function": "Membuka konteks setelah detail diperlihatkan.",
+   "suitable_for": [
+    "sepi",
+    "kehilangan",
+    "skala"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: mundur dari detail ke konteks.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.08→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: slow pull out (mundur dari detail ke konteks), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Dari sekoci yang hilang, mundur memperlihatkan laut kosong.",
+   "keywords": [
+    "slow_pull_out"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "slow_pull_out"
+   }
+  },
+  {
+   "id": "CAMERA_EXTREME_PULL_OUT_003",
+   "category": "camera",
+   "group": "camera",
+   "name": "Extreme pull out",
+   "dramatic_function": "Menegaskan skala dan isolasi.",
+   "suitable_for": [
+    "kecil",
+    "terisolasi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Arah: mundur jauh.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.35→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeOutQuint, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 7,
+   "image_prompt": "",
+   "animation_prompt": "camera: extreme pull out (mundur jauh), easeOutQuint easing",
+   "avoid_when": "Hanya sekali per video.",
+   "example_scene_usage": "Kapal mengecil di tengah samudra.",
+   "keywords": [
+    "extreme_pull_out"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "extreme_pull_out"
+   }
+  },
+  {
+   "id": "CAMERA_PAN_LEFT_004",
+   "category": "camera",
+   "group": "camera",
+   "name": "Pan kiri",
+   "dramatic_function": "Membaca ruang secara berurutan.",
+   "suitable_for": [
+    "mengamati",
+    "mundur ke masa lalu"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: kanan ke kiri.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0.04, 0], [-0.04, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: pan kiri (kanan ke kiri), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Menyusuri dek kosong.",
+   "keywords": [
+    "pan_left"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "pan_left"
+   }
+  },
+  {
+   "id": "CAMERA_PAN_RIGHT_005",
+   "category": "camera",
+   "group": "camera",
+   "name": "Pan kanan",
+   "dramatic_function": "Membaca ruang secara berurutan.",
+   "suitable_for": [
+    "mengamati",
+    "maju"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: kiri ke kanan.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[-0.04, 0], [0.04, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: pan kanan (kiri ke kanan), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Menyusuri rak arsip.",
+   "keywords": [
+    "pan_right"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "pan_right"
+   }
+  },
+  {
+   "id": "CAMERA_TILT_UP_006",
+   "category": "camera",
+   "group": "camera",
+   "name": "Tilt ke atas",
+   "dramatic_function": "Mengungkap tinggi/skala.",
+   "suitable_for": [
+    "kagum",
+    "ancaman di atas"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: bawah ke atas.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0.05], [0, -0.04]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: tilt ke atas (bawah ke atas), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Dari geladak naik ke tiang dan layar kosong.",
+   "keywords": [
+    "tilt_up"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "tilt_up"
+   }
+  },
+  {
+   "id": "CAMERA_TILT_DOWN_007",
+   "category": "camera",
+   "group": "camera",
+   "name": "Tilt ke bawah",
+   "dramatic_function": "Mengantar mata ke bawah, ke bukti.",
+   "suitable_for": [
+    "turun",
+    "menemukan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: atas ke bawah.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, -0.04], [0, 0.05]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: tilt ke bawah (atas ke bawah), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Dari langit ke air yang gelap.",
+   "keywords": [
+    "tilt_down"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "tilt_down"
+   }
+  },
+  {
+   "id": "CAMERA_LATERAL_TRACKING_008",
+   "category": "camera",
+   "group": "camera",
+   "name": "Lateral tracking",
+   "dramatic_function": "Parallax kuat memberi kedalaman.",
+   "suitable_for": [
+    "mengikuti",
+    "perjalanan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: menyamping.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[-0.05, 0], [0.05, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.20, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: lateral tracking (menyamping), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mengikuti siluet berjalan di dermaga.",
+   "keywords": [
+    "lateral_tracking"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "lateral_tracking"
+   }
+  },
+  {
+   "id": "CAMERA_VERTICAL_TRACKING_009",
+   "category": "camera",
+   "group": "camera",
+   "name": "Vertical tracking",
+   "dramatic_function": "Ruang vertikal 9:16 dimanfaatkan.",
+   "suitable_for": [
+    "naik",
+    "turun ke kedalaman"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: vertikal.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0.06], [0, -0.06]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: vertical tracking (vertikal), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Turun di tangga mercusuar.",
+   "keywords": [
+    "vertical_tracking"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "vertical_tracking"
+   }
+  },
+  {
+   "id": "CAMERA_ORBITAL_CAMERA_010",
+   "category": "camera",
+   "group": "camera",
+   "name": "Orbit perlahan",
+   "dramatic_function": "Satu objek dilihat dari sudut yang bergeser.",
+   "suitable_for": [
+    "menimbang",
+    "teka-teki"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Arah: mengitari subjek.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[-0.03, 0], [0.03, 0]], rotasi [-1.2, 1.2], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: orbit perlahan (mengitari subjek), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mengitari meja berisi bukti.",
+   "keywords": [
+    "orbital_camera"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "orbital_camera"
+   }
+  },
+  {
+   "id": "CAMERA_HANDHELD_SHAKE_011",
+   "category": "camera",
+   "group": "camera",
+   "name": "Handheld shake",
+   "dramatic_function": "Kekacauan subjektif.",
+   "suitable_for": [
+    "panik",
+    "kacau"
+   ],
+   "evidence_compatibility": [
+    "interpretation",
+    "myth"
+   ],
+   "visual_description": "Arah: acak.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.00, handheld 1.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 8,
+   "image_prompt": "",
+   "animation_prompt": "camera: handheld shake (acak), easeInOutCubic easing",
+   "avoid_when": "Jangan untuk fakta atau scene bacaan.",
+   "example_scene_usage": "Momen badai yang dibayangkan.",
+   "keywords": [
+    "handheld_shake"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "handheld_shake"
+   }
+  },
+  {
+   "id": "CAMERA_SUBTLE_CAMERA_BREATHING_012",
+   "category": "camera",
+   "group": "camera",
+   "name": "Subtle camera breathing",
+   "dramatic_function": "Frame hidup tanpa terasa bergerak.",
+   "suitable_for": [
+    "tenang",
+    "waspada"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: napas halus.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 0%",
+   "motion_behavior": "easing easeInOutCubic, breathing 1.00, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: subtle camera breathing (napas halus), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Hold pada lokasi kosong.",
+   "keywords": [
+    "subtle_camera_breathing"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "subtle_camera_breathing"
+   }
+  },
+  {
+   "id": "CAMERA_LOCKED_OFF_013",
+   "category": "camera",
+   "group": "camera",
+   "name": "Locked off",
+   "dramatic_function": "Diam total memberi bobot pada informasi.",
+   "suitable_for": [
+    "dingin",
+    "klinis",
+    "pertanyaan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Arah: diam.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 0%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.00, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 1,
+   "image_prompt": "",
+   "animation_prompt": "camera: locked off (diam), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Dokumen resmi ditahan diam.",
+   "keywords": [
+    "locked_off"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "locked_off"
+   }
+  },
+  {
+   "id": "CAMERA_HIDDEN_OBSERVER_CAMERA_014",
+   "category": "camera",
+   "group": "camera",
+   "name": "Kamera pengintip",
+   "dramatic_function": "Penonton merasa sedang mengamati diam-diam.",
+   "suitable_for": [
+    "diawasi",
+    "curiga"
+   ],
+   "evidence_compatibility": [
+    "interpretation",
+    "theory"
+   ],
+   "visual_description": "Arah: mengintip dari balik objek.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.05→1.08, menuju focal 0%, pan [[0.02, 0.01], [0.01, 0.0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.30, handheld 0.25",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: kamera pengintip (mengintip dari balik objek), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mengintip kabin dari balik pintu.",
+   "keywords": [
+    "hidden_observer_camera"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "hidden_observer_camera"
+   }
+  },
+  {
+   "id": "CAMERA_REVEAL_FROM_BEHIND_OBJECT_015",
+   "category": "camera",
+   "group": "camera",
+   "name": "Reveal dari balik objek",
+   "dramatic_function": "Foreground obstruction membuka informasi secara bertahap.",
+   "suitable_for": [
+    "penemuan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: bergeser keluar dari foreground.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.04→1.0, menuju focal 0%, pan [[0.06, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeOutQuint, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: reveal dari balik objek (bergeser keluar dari foreground), easeOutQuint easing",
+   "avoid_when": "",
+   "example_scene_usage": "Kamera keluar dari balik tiang, memperlihatkan dek.",
+   "keywords": [
+    "reveal_from_behind_object"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "reveal_from_behind_object"
+   }
+  },
+  {
+   "id": "CAMERA_RACK_FOCUS_016",
+   "category": "camera",
+   "group": "camera",
+   "name": "Rack focus",
+   "dramatic_function": "Mengarahkan mata tanpa menggerakkan kamera.",
+   "suitable_for": [
+    "menyadari",
+    "petunjuk"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Arah: fokus pindah dekat→jauh.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.80s, bagian gerak 60%, rack focus",
+   "motion_behavior": "easing easeInOutSine, breathing 0.30, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: rack focus (fokus pindah dekat→jauh), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Fokus pindah dari tali ke sekoci yang hilang.",
+   "keywords": [
+    "rack_focus"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "rack_focus"
+   }
+  },
+  {
+   "id": "CAMERA_SUDDEN_ZOOM_017",
+   "category": "camera",
+   "group": "camera",
+   "name": "Zoom mendadak",
+   "dramatic_function": "Aksen ritme di hook.",
+   "suitable_for": [
+    "kejut"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Arah: masuk cepat.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.16, menuju focal 40%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.30s, bagian gerak 12%",
+   "motion_behavior": "easing easeOutQuint, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 9,
+   "image_prompt": "",
+   "animation_prompt": "camera: zoom mendadak (masuk cepat), easeOutQuint easing",
+   "avoid_when": "Maksimal satu kali per video.",
+   "example_scene_usage": "Satu kali pada hook.",
+   "keywords": [
+    "sudden_zoom"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "sudden_zoom"
+   }
+  },
+  {
+   "id": "CAMERA_PARALLAX_DRIFT_018",
+   "category": "camera",
+   "group": "camera",
+   "name": "Parallax drift",
+   "dramatic_function": "Kedalaman terbaca dari beda kecepatan layer.",
+   "suitable_for": [
+    "melayang",
+    "kenangan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: menyamping halus.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[-0.025, 0.005], [0.025, -0.005]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.25, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: parallax drift (menyamping halus), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Lanskap kabut berlapis.",
+   "keywords": [
+    "parallax_drift"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "parallax_drift"
+   }
+  },
+  {
+   "id": "CAMERA_MAP_TRACE_CAMERA_019",
+   "category": "camera",
+   "group": "camera",
+   "name": "Map trace (overhead)",
+   "dramatic_function": "Kamera ikut garis yang sedang digambar.",
+   "suitable_for": [
+    "investigasi"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "theory"
+   ],
+   "visual_description": "Arah: mengikuti rute di peta.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.12→1.18, menuju focal 60%, pan [[-0.06, 0.04], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: map trace (overhead) (mengikuti rute di peta), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mengikuti garis rute New York → Azores.",
+   "keywords": [
+    "map_trace_camera"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "map_trace_camera"
+   }
+  },
+  {
+   "id": "CAMERA_FIRST_PERSON_FLASHLIGHT_020",
+   "category": "camera",
+   "group": "camera",
+   "name": "First-person flashlight",
+   "dramatic_function": "Penonton menjadi pencari.",
+   "suitable_for": [
+    "takut",
+    "mencari"
+   ],
+   "evidence_compatibility": [
+    "interpretation"
+   ],
+   "visual_description": "Arah: subjektif.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.04→1.06, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.40, handheld 0.45",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: first-person flashlight (subjektif), easeInOutCubic easing",
+   "avoid_when": "Jangan untuk fakta yang tidak punya saksi.",
+   "example_scene_usage": "Menyusuri lorong kapal dengan senter.",
+   "keywords": [
+    "first_person_flashlight"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "first_person_flashlight"
+   }
+  },
+  {
+   "id": "CAMERA_OVERHEAD_EVIDENCE_CAMERA_021",
+   "category": "camera",
+   "group": "camera",
+   "name": "Overhead evidence",
+   "dramatic_function": "Sudut forensik, rapi dan terbaca.",
+   "suitable_for": [
+    "analitis"
+   ],
+   "evidence_compatibility": [
+    "fact"
+   ],
+   "visual_description": "Arah: tegak lurus dari atas.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.02→1.06, menuju focal 35%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.20, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: overhead evidence (tegak lurus dari atas), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Meja bukti: log, kompas, foto.",
+   "keywords": [
+    "overhead_evidence_camera"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "overhead_evidence_camera"
+   }
+  },
+  {
+   "id": "CAMERA_UNDERWATER_DRIFT_022",
+   "category": "camera",
+   "group": "camera",
+   "name": "Underwater drift",
+   "dramatic_function": "Gerak lambat seperti arus.",
+   "suitable_for": [
+    "tenggelam",
+    "sunyi"
+   ],
+   "evidence_compatibility": [
+    "interpretation",
+    "theory"
+   ],
+   "visual_description": "Arah: melayang.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[-0.02, 0.02], [0.02, -0.01]], rotasi [-0.8, 0.8], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.80, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: underwater drift (melayang), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Kapal karam di dasar.",
+   "keywords": [
+    "underwater_drift"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "underwater_drift"
+   }
+  },
+  {
+   "id": "CAMERA_CINEMATIC_PUSH_023",
+   "category": "camera",
+   "group": "camera",
+   "name": "Cinematic push",
+   "dramatic_function": "Push pendek yang berhenti sebelum scene selesai, memberi ruang tahan.",
+   "suitable_for": [
+    "fokus"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: masuk halus lalu settle.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.05, menuju focal 25%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.40s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.30, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: cinematic push (masuk halus lalu settle), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mendekati kapal di kabut.",
+   "keywords": [
+    "cinematic_push"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "cinematic_push"
+   }
+  },
+  {
+   "id": "CAMERA_CINEMATIC_PULL_024",
+   "category": "camera",
+   "group": "camera",
+   "name": "Cinematic pull",
+   "dramatic_function": "Penutup yang tenang.",
+   "suitable_for": [
+    "melepas",
+    "kesimpulan"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: mundur halus.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.06→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.30s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.30, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: cinematic pull (mundur halus), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Mundur dari pertanyaan terakhir.",
+   "keywords": [
+    "cinematic_pull"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "cinematic_pull"
+   }
+  },
+  {
+   "id": "CAMERA_RESTRAINED_HANDHELD_025",
+   "category": "camera",
+   "group": "camera",
+   "name": "Restrained handheld",
+   "dramatic_function": "Kesan kamera dokumenter tanpa kacau.",
+   "suitable_for": [
+    "tegang",
+    "dokumenter"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "interpretation"
+   ],
+   "visual_description": "Arah: getar kecil.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 0%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.20, handheld 0.35",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: restrained handheld (getar kecil), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Kesaksian awak Dei Gratia.",
+   "keywords": [
+    "restrained_handheld"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "restrained_handheld"
+   }
+  },
+  {
+   "id": "CAMERA_FOCUS_SHIFT_026",
+   "category": "camera",
+   "group": "camera",
+   "name": "Focus shift",
+   "dramatic_function": "Fokus mengikuti kalimat narasi.",
+   "suitable_for": [
+    "menyadari"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: fokus jauh→dekat.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 0%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 1.00s, bagian gerak 50%, rack focus",
+   "motion_behavior": "easing easeInOutSine, breathing 0.30, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: focus shift (fokus jauh→dekat), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Fokus berpindah dari laut ke tali di foreground.",
+   "keywords": [
+    "focus_shift"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "focus_shift"
+   }
+  },
+  {
+   "id": "CAMERA_CAMERA_STOPS_BEFORE_OBJECT_027",
+   "category": "camera",
+   "group": "camera",
+   "name": "Berhenti sebelum objek",
+   "dramatic_function": "Menahan jawaban dari penonton.",
+   "suitable_for": [
+    "ragu",
+    "tertahan"
+   ],
+   "evidence_compatibility": [
+    "question",
+    "theory"
+   ],
+   "visual_description": "Arah: masuk lalu berhenti.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.06, menuju focal 18%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 55%",
+   "motion_behavior": "easing easeOutQuint, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: berhenti sebelum objek (masuk lalu berhenti), easeOutQuint easing",
+   "avoid_when": "",
+   "example_scene_usage": "Kamera berhenti sebelum pintu kabin terbuka.",
+   "keywords": [
+    "camera_stops_before_object"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "camera_stops_before_object"
+   }
+  },
+  {
+   "id": "CAMERA_FOLLOW_LIGHT_028",
+   "category": "camera",
+   "group": "camera",
+   "name": "Kamera mengikuti cahaya",
+   "dramatic_function": "Cahaya dan kamera membawa mata ke tempat yang sama.",
+   "suitable_for": [
+    "harapan",
+    "petunjuk"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: mengikuti sapuan cahaya.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.0→1.0, menuju focal 30%, pan [[-0.03, 0.02], [0.02, -0.01]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeInOutSine, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: kamera mengikuti cahaya (mengikuti sapuan cahaya), easeInOutSine easing",
+   "avoid_when": "",
+   "example_scene_usage": "Sapuan cahaya mercusuar.",
+   "keywords": [
+    "follow_light"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "follow_light"
+   }
+  },
+  {
+   "id": "CAMERA_PUSH_TO_DETAIL_029",
+   "category": "camera",
+   "group": "camera",
+   "name": "Push to detail",
+   "dramatic_function": "Detail kecil sebagai bukti.",
+   "suitable_for": [
+    "teliti"
+   ],
+   "evidence_compatibility": [
+    "fact"
+   ],
+   "visual_description": "Arah: masuk ke detail kecil.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.03→1.12, menuju focal 55%, pan [[0, 0], [0, 0]], rotasi [0, 0], delay 0.50s, bagian gerak 70%",
+   "motion_behavior": "easing easeInOutCubic, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: push to detail (masuk ke detail kecil), easeInOutCubic easing",
+   "avoid_when": "",
+   "example_scene_usage": "Masuk ke angka di papan log.",
+   "keywords": [
+    "push_to_detail"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "push_to_detail"
+   }
+  },
+  {
+   "id": "CAMERA_SLOW_REVEAL_DRIFT_030",
+   "category": "camera",
+   "group": "camera",
+   "name": "Slow reveal drift",
+   "dramatic_function": "Reveal tanpa zoom.",
+   "suitable_for": [
+    "misteri terbuka"
+   ],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Arah: turun pelan membuka frame.",
+   "object_behavior": "Objek tetap; kamera yang bergerak.",
+   "camera_behavior": "zoom 1.03→1.0, menuju focal 0%, pan [[0, 0.03], [0, 0]], rotasi [0, 0], delay 0.25s, bagian gerak 92%",
+   "motion_behavior": "easing easeOutQuint, breathing 0.35, handheld 0.00",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "lighting": "tidak berubah",
+   "color_palette": [],
+   "atmosphere": "",
+   "sound_design": "Tidak ada SFX gerak kamera (hindari whoosh).",
+   "music_design": "",
+   "recommended_duration": [
+    4,
+    8
+   ],
+   "intensity": 4,
+   "image_prompt": "",
+   "animation_prompt": "camera: slow reveal drift (turun pelan membuka frame), easeOutQuint easing",
+   "avoid_when": "",
+   "example_scene_usage": "Kabut membuka, kamera turun sedikit.",
+   "keywords": [
+    "slow_reveal_drift"
+   ],
+   "engine_ref": {
+    "type": "camera",
+    "key": "slow_reveal_drift"
+   }
+  }
+ ]
+}

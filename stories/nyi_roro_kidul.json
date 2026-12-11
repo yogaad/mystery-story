@@ -1,0 +1,23 @@
+{
+  "title": "Nyi Roro Kidul, Ratu Laut Selatan",
+  "topic": "Legenda Jawa tentang penguasa Samudra Hindia di selatan Jawa: apa yang tercatat, apa yang dipercaya, dan apa yang bisa dijelaskan",
+  "mystery_type": "legenda lokal Indonesia",
+  "template_id": "local_legend",
+  "sources": [
+    {"id": "src_babad", "title": "Babad Tanah Jawi (kronik Jawa)", "year": null, "type": "naskah kronik", "reliability": "tersier", "url": "", "notes": "Kisah Panembahan Senopati dan Ratu Kidul; teks sastra-sejarah, bukan catatan faktual"},
+    {"id": "src_kraton", "title": "Upacara Labuhan Kraton Yogyakarta di Pantai Parangkusumo", "year": null, "type": "tradisi yang terdokumentasi", "reliability": "primer", "url": ""},
+    {"id": "src_hotel", "title": "Kamar 308 Hotel Samudra Beach, Pelabuhan Ratu", "year": 1966, "type": "tempat", "reliability": "sekunder", "url": ""},
+    {"id": "src_bmkg", "title": "Peringatan arus balik (rip current) di pantai selatan Jawa oleh BMKG dan tim SAR", "year": null, "type": "keterangan ilmiah", "reliability": "sekunder", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "nk01", "validity": "myth", "beat": "hook", "text": "Menurut legenda Jawa, Samudra Hindia di selatan Jawa dikuasai seorang ratu: Nyi Roro Kidul.", "source_ids": ["src_babad"]},
+    {"id": "nk02", "validity": "myth", "text": "Dalam kronik Babad Tanah Jawi, pendiri Mataram, Panembahan Senopati, dikisahkan bertemu sang ratu di laut selatan.", "source_ids": ["src_babad"]},
+    {"id": "nk03", "validity": "fact", "text": "Kraton Yogyakarta masih menggelar upacara Labuhan, menyerahkan sesaji ke laut di Pantai Parangkusumo.", "source_ids": ["src_kraton"]},
+    {"id": "nk04", "validity": "fact", "text": "Di Pelabuhan Ratu, kamar 308 sebuah hotel tepi pantai disediakan khusus untuk sang ratu.", "source_ids": ["src_hotel"]},
+    {"id": "nk05", "validity": "myth", "text": "Banyak orang percaya pengunjung berbaju hijau bisa diambil ombak, karena hijau adalah warna sang ratu.", "source_ids": ["src_babad"]},
+    {"id": "nk06", "validity": "fact", "text": "Pantai selatan Jawa menghadap langsung Samudra Hindia, dengan ombak besar dan arus balik yang kuat.", "source_ids": ["src_bmkg"]},
+    {"id": "nk07", "validity": "interpretation", "text": "Barangkali legenda itu menjadi cara leluhur memperingatkan bahaya laut yang tidak terlihat dari tepi pantai.", "source_ids": ["src_bmkg"]},
+    {"id": "nk08", "validity": "fact", "beat": "climax", "text": "Arus balik bisa menyeret perenang ke tengah laut hanya dalam hitungan detik, bahkan saat permukaan air tampak tenang.", "source_ids": ["src_bmkg"]},
+    {"id": "nk09", "validity": "question", "text": "Apakah ratu laut selatan hanya cerita, atau cara sebuah budaya mengingat lautan yang berbahaya?", "source_ids": []}
+  ]
+}

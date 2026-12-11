@@ -1,0 +1,1516 @@
+{
+ "slow_push_in": {
+  "label": "Slow push in",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "masuk menuju focal point",
+  "emotions": [
+   "curiga",
+   "fokus",
+   "firasat"
+  ],
+  "validity": [
+   "fact",
+   "question",
+   "interpretation"
+  ],
+  "example": "Kamera mendekat pelan ke buku log saat narasi menyebut catatan terakhir.",
+  "reason": "Mengarahkan perhatian ke satu detail yang akan penting.",
+  "avoid": "Jangan dipakai berturut-turut di dua scene.",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "toward_focus": 0.3,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "slow_pull_out": {
+  "label": "Slow pull out",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "mundur dari detail ke konteks",
+  "emotions": [
+   "sepi",
+   "kehilangan",
+   "skala"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Dari sekoci yang hilang, mundur memperlihatkan laut kosong.",
+  "reason": "Membuka konteks setelah detail diperlihatkan.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "extreme_pull_out": {
+  "label": "Extreme pull out",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.7,
+  "easing": "easeOutQuint",
+  "focus": "focal_point",
+  "direction": "mundur jauh",
+  "emotions": [
+   "kecil",
+   "terisolasi"
+  ],
+  "validity": [
+   "fact",
+   "question"
+  ],
+  "example": "Kapal mengecil di tengah samudra.",
+  "reason": "Menegaskan skala dan isolasi.",
+  "avoid": "Hanya sekali per video.",
+  "engine": {
+   "zoom": [
+    1.35,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "pan_left": {
+  "label": "Pan kiri",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "kanan ke kiri",
+  "emotions": [
+   "mengamati",
+   "mundur ke masa lalu"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Menyusuri dek kosong.",
+  "reason": "Membaca ruang secara berurutan.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0.04,
+     0
+    ],
+    [
+     -0.04,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "pan_right": {
+  "label": "Pan kanan",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "kiri ke kanan",
+  "emotions": [
+   "mengamati",
+   "maju"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Menyusuri rak arsip.",
+  "reason": "Membaca ruang secara berurutan.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     -0.04,
+     0
+    ],
+    [
+     0.04,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "tilt_up": {
+  "label": "Tilt ke atas",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "bawah ke atas",
+  "emotions": [
+   "kagum",
+   "ancaman di atas"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Dari geladak naik ke tiang dan layar kosong.",
+  "reason": "Mengungkap tinggi/skala.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0.05
+    ],
+    [
+     0,
+     -0.04
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "tilt_down": {
+  "label": "Tilt ke bawah",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "atas ke bawah",
+  "emotions": [
+   "turun",
+   "menemukan"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Dari langit ke air yang gelap.",
+  "reason": "Mengantar mata ke bawah, ke bukti.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     -0.04
+    ],
+    [
+     0,
+     0.05
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "lateral_tracking": {
+  "label": "Lateral tracking",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "menyamping",
+  "emotions": [
+   "mengikuti",
+   "perjalanan"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Mengikuti siluet berjalan di dermaga.",
+  "reason": "Parallax kuat memberi kedalaman.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     -0.05,
+     0
+    ],
+    [
+     0.05,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.2,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "vertical_tracking": {
+  "label": "Vertical tracking",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "vertikal",
+  "emotions": [
+   "naik",
+   "turun ke kedalaman"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Turun di tangga mercusuar.",
+  "reason": "Ruang vertikal 9:16 dimanfaatkan.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0.06
+    ],
+    [
+     0,
+     -0.06
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "orbital_camera": {
+  "label": "Orbit perlahan",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "mengitari subjek",
+  "emotions": [
+   "menimbang",
+   "teka-teki"
+  ],
+  "validity": [
+   "fact",
+   "interpretation"
+  ],
+  "example": "Mengitari meja berisi bukti.",
+  "reason": "Satu objek dilihat dari sudut yang bergeser.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "rotation": [
+    -1.2,
+    1.2
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "handheld_shake": {
+  "label": "Handheld shake",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.8,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "acak",
+  "emotions": [
+   "panik",
+   "kacau"
+  ],
+  "validity": [
+   "interpretation",
+   "myth"
+  ],
+  "example": "Momen badai yang dibayangkan.",
+  "reason": "Kekacauan subjektif.",
+  "avoid": "Jangan untuk fakta atau scene bacaan.",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.0,
+   "handheld": 1.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "subtle_camera_breathing": {
+  "label": "Subtle camera breathing",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "napas halus",
+  "emotions": [
+   "tenang",
+   "waspada"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Hold pada lokasi kosong.",
+  "reason": "Frame hidup tanpa terasa bergerak.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 1.0,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.0
+  }
+ },
+ "locked_off": {
+  "label": "Locked off",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.1,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "diam",
+  "emotions": [
+   "dingin",
+   "klinis",
+   "pertanyaan"
+  ],
+  "validity": [
+   "fact",
+   "question"
+  ],
+  "example": "Dokumen resmi ditahan diam.",
+  "reason": "Diam total memberi bobot pada informasi.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.0,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.0
+  }
+ },
+ "hidden_observer_camera": {
+  "label": "Kamera pengintip",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "mengintip dari balik objek",
+  "emotions": [
+   "diawasi",
+   "curiga"
+  ],
+  "validity": [
+   "interpretation",
+   "theory"
+  ],
+  "example": "Mengintip kabin dari balik pintu.",
+  "reason": "Penonton merasa sedang mengamati diam-diam.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0.02,
+     0.01
+    ],
+    [
+     0.01,
+     0.0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.3,
+   "handheld": 0.25,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "reveal_from_behind_object": {
+  "label": "Reveal dari balik objek",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeOutQuint",
+  "focus": "focal_point",
+  "direction": "bergeser keluar dari foreground",
+  "emotions": [
+   "penemuan"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Kamera keluar dari balik tiang, memperlihatkan dek.",
+  "reason": "Foreground obstruction membuka informasi secara bertahap.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0.06,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "rack_focus": {
+  "label": "Rack focus",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "fokus pindah dekat→jauh",
+  "emotions": [
+   "menyadari",
+   "petunjuk"
+  ],
+  "validity": [
+   "fact",
+   "question"
+  ],
+  "example": "Fokus pindah dari tali ke sekoci yang hilang.",
+  "reason": "Mengarahkan mata tanpa menggerakkan kamera.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": [
+    0.95,
+    0.55
+   ],
+   "dof": 0.9,
+   "breathing": 0.3,
+   "handheld": 0.0,
+   "delay": 0.8,
+   "move_fraction": 0.6
+  }
+ },
+ "sudden_zoom": {
+  "label": "Zoom mendadak",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.9,
+  "easing": "easeOutQuint",
+  "focus": "focal_point",
+  "direction": "masuk cepat",
+  "emotions": [
+   "kejut"
+  ],
+  "validity": [
+   "fact",
+   "question"
+  ],
+  "example": "Satu kali pada hook.",
+  "reason": "Aksen ritme di hook.",
+  "avoid": "Maksimal satu kali per video.",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "toward_focus": 0.4,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.3,
+   "move_fraction": 0.12
+  }
+ },
+ "parallax_drift": {
+  "label": "Parallax drift",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "menyamping halus",
+  "emotions": [
+   "melayang",
+   "kenangan"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Lanskap kabut berlapis.",
+  "reason": "Kedalaman terbaca dari beda kecepatan layer.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     -0.025,
+     0.005
+    ],
+    [
+     0.025,
+     -0.005
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.25,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "map_trace_camera": {
+  "label": "Map trace (overhead)",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "mengikuti rute di peta",
+  "emotions": [
+   "investigasi"
+  ],
+  "validity": [
+   "fact",
+   "theory"
+  ],
+  "example": "Mengikuti garis rute New York → Azores.",
+  "reason": "Kamera ikut garis yang sedang digambar.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "toward_focus": 0.6,
+   "pan": [
+    [
+     -0.06,
+     0.04
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "first_person_flashlight": {
+  "label": "First-person flashlight",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "subjektif",
+  "emotions": [
+   "takut",
+   "mencari"
+  ],
+  "validity": [
+   "interpretation"
+  ],
+  "example": "Menyusuri lorong kapal dengan senter.",
+  "reason": "Penonton menjadi pencari.",
+  "avoid": "Jangan untuk fakta yang tidak punya saksi.",
+  "engine": {
+   "zoom": [
+    1.04,
+    1.06
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.4,
+   "handheld": 0.45,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "overhead_evidence_camera": {
+  "label": "Overhead evidence",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "tegak lurus dari atas",
+  "emotions": [
+   "analitis"
+  ],
+  "validity": [
+   "fact"
+  ],
+  "example": "Meja bukti: log, kompas, foto.",
+  "reason": "Sudut forensik, rapi dan terbaca.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.02,
+    1.06
+   ],
+   "toward_focus": 0.35,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.2,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "underwater_drift": {
+  "label": "Underwater drift",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "melayang",
+  "emotions": [
+   "tenggelam",
+   "sunyi"
+  ],
+  "validity": [
+   "interpretation",
+   "theory"
+  ],
+  "example": "Kapal karam di dasar.",
+  "reason": "Gerak lambat seperti arus.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     -0.02,
+     0.02
+    ],
+    [
+     0.02,
+     -0.01
+    ]
+   ],
+   "rotation": [
+    -0.8,
+    0.8
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.8,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "cinematic_push": {
+  "label": "Cinematic push",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "masuk halus lalu settle",
+  "emotions": [
+   "fokus"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Mendekati kapal di kabut.",
+  "reason": "Push pendek yang berhenti sebelum scene selesai, memberi ruang tahan.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "toward_focus": 0.25,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.3,
+   "handheld": 0.0,
+   "delay": 0.4,
+   "move_fraction": 0.92
+  }
+ },
+ "cinematic_pull": {
+  "label": "Cinematic pull",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "mundur halus",
+  "emotions": [
+   "melepas",
+   "kesimpulan"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Mundur dari pertanyaan terakhir.",
+  "reason": "Penutup yang tenang.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.3,
+   "handheld": 0.0,
+   "delay": 0.3,
+   "move_fraction": 0.92
+  }
+ },
+ "restrained_handheld": {
+  "label": "Restrained handheld",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "getar kecil",
+  "emotions": [
+   "tegang",
+   "dokumenter"
+  ],
+  "validity": [
+   "fact",
+   "interpretation"
+  ],
+  "example": "Kesaksian awak Dei Gratia.",
+  "reason": "Kesan kamera dokumenter tanpa kacau.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.2,
+   "handheld": 0.35,
+   "delay": 0.25,
+   "move_fraction": 0.0
+  }
+ },
+ "focus_shift": {
+  "label": "Focus shift",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "fokus jauh→dekat",
+  "emotions": [
+   "menyadari"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Fokus berpindah dari laut ke tali di foreground.",
+  "reason": "Fokus mengikuti kalimat narasi.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": [
+    0.3,
+    0.75
+   ],
+   "dof": 0.7,
+   "breathing": 0.3,
+   "handheld": 0.0,
+   "delay": 1.0,
+   "move_fraction": 0.5
+  }
+ },
+ "camera_stops_before_object": {
+  "label": "Berhenti sebelum objek",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeOutQuint",
+  "focus": "focal_point",
+  "direction": "masuk lalu berhenti",
+  "emotions": [
+   "ragu",
+   "tertahan"
+  ],
+  "validity": [
+   "question",
+   "theory"
+  ],
+  "example": "Kamera berhenti sebelum pintu kabin terbuka.",
+  "reason": "Menahan jawaban dari penonton.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "toward_focus": 0.18,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.55
+  }
+ },
+ "follow_light": {
+  "label": "Kamera mengikuti cahaya",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutSine",
+  "focus": "focal_point",
+  "direction": "mengikuti sapuan cahaya",
+  "emotions": [
+   "harapan",
+   "petunjuk"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Sapuan cahaya mercusuar.",
+  "reason": "Cahaya dan kamera membawa mata ke tempat yang sama.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "toward_focus": 0.3,
+   "pan": [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     0.02,
+     -0.01
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ },
+ "push_to_detail": {
+  "label": "Push to detail",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeInOutCubic",
+  "focus": "focal_point",
+  "direction": "masuk ke detail kecil",
+  "emotions": [
+   "teliti"
+  ],
+  "validity": [
+   "fact"
+  ],
+  "example": "Masuk ke angka di papan log.",
+  "reason": "Detail kecil sebagai bukti.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.03,
+    1.12
+   ],
+   "toward_focus": 0.55,
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.5,
+   "move_fraction": 0.7
+  }
+ },
+ "slow_reveal_drift": {
+  "label": "Slow reveal drift",
+  "duration": [
+   4,
+   8
+  ],
+  "intensity": 0.4,
+  "easing": "easeOutQuint",
+  "focus": "focal_point",
+  "direction": "turun pelan membuka frame",
+  "emotions": [
+   "misteri terbuka"
+  ],
+  "validity": [
+   "fact",
+   "myth",
+   "theory",
+   "interpretation",
+   "question"
+  ],
+  "example": "Kabut membuka, kamera turun sedikit.",
+  "reason": "Reveal tanpa zoom.",
+  "avoid": "",
+  "engine": {
+   "zoom": [
+    1.03,
+    1.0
+   ],
+   "toward_focus": 0.0,
+   "pan": [
+    [
+     0,
+     0.03
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "focus_depth": null,
+   "dof": 0.0,
+   "breathing": 0.35,
+   "handheld": 0.0,
+   "delay": 0.25,
+   "move_fraction": 0.92
+  }
+ }
+}

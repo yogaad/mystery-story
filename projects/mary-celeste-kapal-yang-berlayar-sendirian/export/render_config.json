@@ -1,0 +1,35 @@
+{
+ "project_id": "mary-celeste-kapal-yang-berlayar-sendirian",
+ "project_file": "projects/mary-celeste-kapal-yang-berlayar-sendirian/project.json",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 79.65,
+ "frames": 2390,
+ "video": {
+  "codec": "libx264",
+  "crf": 18,
+  "preset": "medium",
+  "pix_fmt": "yuv420p"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "mix": "audio_plan.json"
+ },
+ "output": "projects/mary-celeste-kapal-yang-berlayar-sendirian/render/mary-celeste-kapal-yang-berlayar-sendirian-1080x1920.mp4",
+ "preview": {
+  "scale": 0.5,
+  "fps": 15,
+  "scenes": "1-5"
+ },
+ "font": null,
+ "workers": "auto",
+ "commands": {
+  "full": "./render.sh mary-celeste-kapal-yang-berlayar-sendirian",
+  "preview_5_scenes": "./render.sh mary-celeste-kapal-yang-berlayar-sendirian --preview",
+  "python": "python -m mha.render projects/mary-celeste-kapal-yang-berlayar-sendirian/project.json"
+ },
+ "note": "Render dijalankan lokal di Mac. Engine render membaca scene JSON yang sama dengan preview browser."
+}

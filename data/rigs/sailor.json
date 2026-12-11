@@ -1,0 +1,545 @@
+{
+ "id": "RIG_SAILOR",
+ "label": "Pelaut abad 19 (tampak samping)",
+ "version": 2,
+ "note": "Satu rig untuk banyak pelaut: ganti skin. Panjang dalam satuan lebar frame. Sudut 0 = arah hadap, 90 = bawah.",
+ "skins": {
+  "mate": "Mualim: mantel kapal biru tua dua baris kancing, syal merah, topi pet hitam, celana cokelat, sepatu bot",
+  "companion": "Rekan: jaket cokelat, janggut, topi pet",
+  "keeper": "Penjaga mercusuar pengganti: sweter rajut abu, janggut abu, topi pet",
+  "crew": "Figuran awak Dei Gratia: sweter rajut hijau zaitun, topi kupluk merah tua",
+  "keeper_aide": "Figuran penjaga mercusuar: mantel kelabu gelap, topi pet",
+  "mate_dusk": "Mualim (senja, lentera): mantel kapal biru tua dua baris kancing, syal merah, topi pet hitam, celana cokelat, sepatu bot",
+  "crew_dusk": "Figuran awak Dei Gratia (senja, lentera): sweter rajut hijau zaitun, topi kupluk merah tua"
+ },
+ "channels": [
+  "head_turn",
+  "alert",
+  "torso_turn"
+ ],
+ "bones": [
+  {
+   "id": "pelvis",
+   "parent": null,
+   "rest": -90,
+   "length": 0.062
+  },
+  {
+   "id": "chest",
+   "parent": "pelvis",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.104
+  },
+  {
+   "id": "neck",
+   "parent": "chest",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.02
+  },
+  {
+   "id": "head",
+   "parent": "neck",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.07
+  },
+  {
+   "id": "coat",
+   "parent": "pelvis",
+   "at": 0.35,
+   "rest": 180,
+   "length": 0.1
+  },
+  {
+   "id": "upper_arm_L",
+   "parent": "chest",
+   "at": 0.9,
+   "offset": [
+    0,
+    0.004
+   ],
+   "rest": 180,
+   "length": 0.084
+  },
+  {
+   "id": "forearm_L",
+   "parent": "upper_arm_L",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.077
+  },
+  {
+   "id": "hand_L",
+   "parent": "forearm_L",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.03
+  },
+  {
+   "id": "upper_arm_R",
+   "parent": "chest",
+   "at": 0.9,
+   "offset": [
+    0,
+    -0.004
+   ],
+   "rest": 180,
+   "length": 0.084
+  },
+  {
+   "id": "forearm_R",
+   "parent": "upper_arm_R",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.077
+  },
+  {
+   "id": "hand_R",
+   "parent": "forearm_R",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.03
+  },
+  {
+   "id": "thigh_L",
+   "parent": "pelvis",
+   "at": 0.0,
+   "offset": [
+    0,
+    0.003
+   ],
+   "rest": 180,
+   "length": 0.115
+  },
+  {
+   "id": "shin_L",
+   "parent": "thigh_L",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.112
+  },
+  {
+   "id": "foot_L",
+   "parent": "shin_L",
+   "at": 1.0,
+   "rest": -90,
+   "length": 0.05
+  },
+  {
+   "id": "thigh_R",
+   "parent": "pelvis",
+   "at": 0.0,
+   "offset": [
+    0,
+    -0.003
+   ],
+   "rest": 180,
+   "length": 0.115
+  },
+  {
+   "id": "shin_R",
+   "parent": "thigh_R",
+   "at": 1.0,
+   "rest": 0,
+   "length": 0.112
+  },
+  {
+   "id": "foot_R",
+   "parent": "shin_R",
+   "at": 1.0,
+   "rest": -90,
+   "length": 0.05
+  }
+ ],
+ "limbs": {
+  "leg_L": {
+   "bones": [
+    "thigh_L",
+    "shin_L"
+   ],
+   "effector": "foot_L",
+   "bend": 1
+  },
+  "leg_R": {
+   "bones": [
+    "thigh_R",
+    "shin_R"
+   ],
+   "effector": "foot_R",
+   "bend": 1
+  },
+  "arm_L": {
+   "bones": [
+    "upper_arm_L",
+    "forearm_L"
+   ],
+   "effector": "hand_L",
+   "bend": -1
+  },
+  "arm_R": {
+   "bones": [
+    "upper_arm_R",
+    "forearm_R"
+   ],
+   "effector": "hand_R",
+   "bend": -1
+  }
+ },
+ "parts": [
+  {
+   "id": "upper_arm_L",
+   "bone": "upper_arm_L",
+   "asset": "rigs/sailor/{skin}/upper_arm_back.png",
+   "axis": "down",
+   "z": 1,
+   "pivot": [
+    0.5,
+    0.1912
+   ],
+   "width": 0.052
+  },
+  {
+   "id": "forearm_L",
+   "bone": "forearm_L",
+   "asset": "rigs/sailor/{skin}/forearm_back.png",
+   "axis": "down",
+   "z": 2,
+   "pivot": [
+    0.5,
+    0.187
+   ],
+   "width": 0.046
+  },
+  {
+   "id": "hand_L",
+   "bone": "hand_L",
+   "asset": "rigs/sailor/{skin}/hand_back.png",
+   "axis": "down",
+   "z": 3,
+   "pivot": [
+    0.4545,
+    0.1333
+   ],
+   "width": 0.044
+  },
+  {
+   "id": "thigh_L",
+   "bone": "thigh_L",
+   "asset": "rigs/sailor/{skin}/thigh_back.png",
+   "axis": "down",
+   "z": 4,
+   "pivot": [
+    0.5,
+    0.1714
+   ],
+   "width": 0.06
+  },
+  {
+   "id": "shin_L",
+   "bone": "shin_L",
+   "asset": "rigs/sailor/{skin}/shin_back.png",
+   "axis": "down",
+   "z": 5,
+   "pivot": [
+    0.5,
+    0.1562
+   ],
+   "width": 0.05
+  },
+  {
+   "id": "foot_L",
+   "bone": "foot_L",
+   "asset": "rigs/sailor/{skin}/boot_back.png",
+   "axis": "right",
+   "z": 6,
+   "pivot": [
+    0.2857,
+    0.625
+   ],
+   "width": 0.098
+  },
+  {
+   "id": "thigh_R",
+   "bone": "thigh_R",
+   "asset": "rigs/sailor/{skin}/thigh.png",
+   "axis": "down",
+   "z": 7,
+   "pivot": [
+    0.5,
+    0.1714
+   ],
+   "width": 0.06
+  },
+  {
+   "id": "shin_R",
+   "bone": "shin_R",
+   "asset": "rigs/sailor/{skin}/shin.png",
+   "axis": "down",
+   "z": 8,
+   "pivot": [
+    0.5,
+    0.1562
+   ],
+   "width": 0.05
+  },
+  {
+   "id": "foot_R",
+   "bone": "foot_R",
+   "asset": "rigs/sailor/{skin}/boot.png",
+   "axis": "right",
+   "z": 9,
+   "pivot": [
+    0.2857,
+    0.625
+   ],
+   "width": 0.098
+  },
+  {
+   "id": "coat",
+   "bone": "coat",
+   "asset": "rigs/sailor/{skin}/coat_skirt.png",
+   "axis": "down",
+   "z": 10,
+   "pivot": [
+    0.5,
+    0.2222
+   ],
+   "width": 0.11
+  },
+  {
+   "id": "pelvis",
+   "bone": "pelvis",
+   "asset": "rigs/sailor/{skin}/pelvis.png",
+   "axis": "up",
+   "z": 11,
+   "pivot": [
+    0.5,
+    0.7917
+   ],
+   "width": 0.096
+  },
+  {
+   "id": "chest",
+   "bone": "chest",
+   "asset": "rigs/sailor/{skin}/chest.png",
+   "axis": "up",
+   "z": 12,
+   "show": [
+    {
+     "channel": "torso_turn",
+     "center": 0.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.4909,
+    0.8986
+   ],
+   "width": 0.11
+  },
+  {
+   "id": "chest_front",
+   "bone": "chest",
+   "asset": "rigs/sailor/{skin}/chest_front.png",
+   "axis": "up",
+   "z": 12,
+   "show": [
+    {
+     "channel": "torso_turn",
+     "center": 1.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.5,
+    0.8986
+   ],
+   "width": 0.116
+  },
+  {
+   "id": "neck",
+   "bone": "neck",
+   "asset": "rigs/sailor/{skin}/neck.png",
+   "axis": "up",
+   "z": 13,
+   "pivot": [
+    0.4688,
+    0.7391
+   ],
+   "width": 0.064
+  },
+  {
+   "id": "head_side",
+   "bone": "head",
+   "asset": "rigs/sailor/{skin}/head_side.png",
+   "axis": "up",
+   "z": 14,
+   "show": [
+    {
+     "channel": "head_turn",
+     "center": 0.0,
+     "width": 0.5,
+     "mode": "swap"
+    },
+    {
+     "channel": "alert",
+     "center": 0.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.4386,
+    0.8678
+   ],
+   "width": 0.114
+  },
+  {
+   "id": "head_side_alert",
+   "bone": "head",
+   "asset": "rigs/sailor/{skin}/head_side_alert.png",
+   "axis": "up",
+   "z": 14,
+   "show": [
+    {
+     "channel": "head_turn",
+     "center": 0.0,
+     "width": 0.5,
+     "mode": "swap"
+    },
+    {
+     "channel": "alert",
+     "center": 1.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.4386,
+    0.8678
+   ],
+   "width": 0.114
+  },
+  {
+   "id": "head_front",
+   "bone": "head",
+   "asset": "rigs/sailor/{skin}/head_front.png",
+   "axis": "up",
+   "z": 15,
+   "show": [
+    {
+     "channel": "head_turn",
+     "center": 0.5,
+     "width": 0.5,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.5,
+    0.8689
+   ],
+   "width": 0.104
+  },
+  {
+   "id": "head_back",
+   "bone": "head",
+   "asset": "rigs/sailor/{skin}/head_side.png",
+   "axis": "up",
+   "z": 16,
+   "flip": true,
+   "show": [
+    {
+     "channel": "head_turn",
+     "center": 1.0,
+     "width": 0.5,
+     "mode": "swap"
+    },
+    {
+     "channel": "alert",
+     "center": 0.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.4386,
+    0.8678
+   ],
+   "width": 0.114
+  },
+  {
+   "id": "head_back_alert",
+   "bone": "head",
+   "asset": "rigs/sailor/{skin}/head_side_alert.png",
+   "axis": "up",
+   "z": 16,
+   "flip": true,
+   "show": [
+    {
+     "channel": "head_turn",
+     "center": 1.0,
+     "width": 0.5,
+     "mode": "swap"
+    },
+    {
+     "channel": "alert",
+     "center": 1.0,
+     "width": 1.0,
+     "mode": "swap"
+    }
+   ],
+   "pivot": [
+    0.4386,
+    0.8678
+   ],
+   "width": 0.114
+  },
+  {
+   "id": "upper_arm_R",
+   "bone": "upper_arm_R",
+   "asset": "rigs/sailor/{skin}/upper_arm.png",
+   "axis": "down",
+   "z": 17,
+   "pivot": [
+    0.5,
+    0.1912
+   ],
+   "width": 0.052
+  },
+  {
+   "id": "forearm_R",
+   "bone": "forearm_R",
+   "asset": "rigs/sailor/{skin}/forearm.png",
+   "axis": "down",
+   "z": 18,
+   "pivot": [
+    0.5,
+    0.187
+   ],
+   "width": 0.046
+  },
+  {
+   "id": "hand_R",
+   "bone": "hand_R",
+   "asset": "rigs/sailor/{skin}/hand.png",
+   "axis": "down",
+   "z": 19,
+   "pivot": [
+    0.4545,
+    0.1333
+   ],
+   "width": 0.044
+  }
+ ],
+ "ankle_height": 0.012,
+ "stand_ratio": 0.985,
+ "skin_ids": {
+  "mate": "sailor_mate",
+  "companion": "sailor_companion",
+  "keeper": "lighthouse_keeper"
+ }
+}

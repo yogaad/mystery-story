@@ -1,0 +1,216 @@
+{
+ "duration": 47.67,
+ "fps": 30,
+ "frames": 1430,
+ "scenes": [
+  {
+   "id": "sc_01",
+   "start": 0.0,
+   "end": 10.26,
+   "duration": 10.26,
+   "beat": "hook",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 0.0,
+    "end": 0.0
+   },
+   "subtitles": [
+    {
+     "text": "Desember 1928.",
+     "start": 0.0,
+     "end": 2.52
+    },
+    {
+     "text": "Kapal lima tiang Denmark, København,",
+     "start": 3.02,
+     "end": 5.78
+    },
+    {
+     "text": "mengirim pesan radio terakhir.",
+     "start": 6.06,
+     "end": 7.94
+    },
+    {
+     "text": "Lalu, sunyi.",
+     "start": 8.16,
+     "end": 9.92
+    }
+   ],
+   "keyframes": 18,
+   "layers": 16
+  },
+  {
+   "id": "sc_02",
+   "start": 10.26,
+   "end": 21.14,
+   "duration": 10.88,
+   "beat": "context",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 10.26,
+    "end": 10.26
+   },
+   "subtitles": [
+    {
+     "text": "Pada 14 Desember 1928,",
+     "start": 10.56,
+     "end": 14.0
+    },
+    {
+     "text": "kapal latih itu berangkat dari",
+     "start": 14.86,
+     "end": 16.5
+    },
+    {
+     "text": "Buenos Aires menuju Australia,",
+     "start": 16.5,
+     "end": 18.42
+    },
+    {
+     "text": "membawa sekitar 75 orang.",
+     "start": 18.74,
+     "end": 20.88
+    }
+   ],
+   "keyframes": 41,
+   "layers": 30
+  },
+  {
+   "id": "sc_03",
+   "start": 21.14,
+   "end": 27.14,
+   "duration": 6.0,
+   "beat": "evidence",
+   "validity": "fact",
+   "camera": "push_to_detail",
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 21.14,
+    "end": 21.14
+   },
+   "subtitles": [
+    {
+     "text": "Sekitar sepekan kemudian,",
+     "start": 21.44,
+     "end": 23.06
+    },
+    {
+     "text": "datang pesan radio terakhir:",
+     "start": 23.44,
+     "end": 25.02
+    },
+    {
+     "text": "semua baik di kapal.",
+     "start": 25.32,
+     "end": 26.88
+    }
+   ],
+   "keyframes": 13,
+   "layers": 16
+  },
+  {
+   "id": "sc_04",
+   "start": 27.14,
+   "end": 36.49,
+   "duration": 9.35,
+   "beat": "escalation",
+   "validity": "fact",
+   "camera": null,
+   "transition_in": {
+    "type": "cut",
+    "render_as": "cut",
+    "start": 27.14,
+    "end": 27.14
+   },
+   "subtitles": [
+    {
+     "text": "Kapal itu tak pernah tiba.",
+     "start": 27.44,
+     "end": 29.48
+    },
+    {
+     "text": "Pada 1929,",
+     "start": 30.0,
+     "end": 32.44
+    },
+    {
+     "text": "kapal pencari menyisir pulau seperti",
+     "start": 33.06,
+     "end": 35.34
+    },
+    {
+     "text": "Tristan da Cunha.",
+     "start": 35.34,
+     "end": 36.44
+    }
+   ],
+   "keyframes": 45,
+   "layers": 18
+  },
+  {
+   "id": "sc_05",
+   "start": 36.49,
+   "end": 41.29,
+   "duration": 4.8,
+   "beat": "theory",
+   "validity": "theory",
+   "camera": null,
+   "transition_in": {
+    "type": "fog_wipe",
+    "render_as": "mask",
+    "start": 36.49,
+    "end": 37.39
+   },
+   "subtitles": [
+    {
+     "text": "Karena tak ada jejak,",
+     "start": 36.76,
+     "end": 38.1
+    },
+    {
+     "text": "banyak pihak menduga kapal menabrak gunung es.",
+     "start": 38.3,
+     "end": 41.24
+    }
+   ],
+   "keyframes": 67,
+   "layers": 29
+  },
+  {
+   "id": "sc_06",
+   "start": 41.29,
+   "end": 47.67,
+   "duration": 6.38,
+   "beat": "open_ending",
+   "validity": "question",
+   "camera": null,
+   "transition_in": {
+    "type": "fog_reveal",
+    "render_as": "mask",
+    "start": 41.29,
+    "end": 42.39
+   },
+   "subtitles": [
+    {
+     "text": "Sekitar 75 orang lenyap.",
+     "start": 41.52,
+     "end": 44.1
+    },
+    {
+     "text": "Apa yang terjadi setelah pesan terakhir itu?",
+     "start": 44.5,
+     "end": 47.22
+    }
+   ],
+   "keyframes": 95,
+   "layers": 46
+  }
+ ]
+}

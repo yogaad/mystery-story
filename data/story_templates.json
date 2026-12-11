@@ -1,0 +1,3067 @@
+{
+ "ship_vanished": {
+  "label": "Kapal hilang / ditemukan kosong",
+  "mystery_type": "kapal_hilang",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Kapal ditemukan berlayar tanpa awak",
+   "escalation": "Kondisi kapal normal, orang hilang",
+   "evidence": "Log, sekoci hilang, muatan",
+   "contradiction": "Mitos populer vs catatan resmi",
+   "theory": "Uap muatan, cuaca, pompa",
+   "climax": "Satu fakta yang tidak cocok",
+   "open_ending": "Ke mana mereka pergi?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cabin_lantern"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "abstract_void_question",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "sea_day_ship",
+   "ship_deck_empty",
+   "slate_log",
+   "map_table_overhead",
+   "fog_wipe",
+   "low_drone_sea"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ },
+ "plane_vanished": {
+  "label": "Pesawat hilang",
+  "mystery_type": "pesawat_hilang",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Pesan radio terakhir",
+   "escalation": "Jejak radar/radio menghilang",
+   "evidence": "Rute, cuaca, sinyal",
+   "contradiction": "Laporan saksi bertentangan",
+   "theory": "Kerusakan, navigasi, cuaca",
+   "climax": "Pencarian tanpa hasil",
+   "open_ending": "Sinyal yang tidak pernah dijawab"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "radio_room"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "radio_room"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "empty_horizon_dusk",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "radio_room",
+   "map_table_overhead",
+   "radio_interference",
+   "radio_static"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ },
+ "person_missing": {
+  "label": "Orang hilang",
+  "mystery_type": "orang_hilang",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Benda terakhir yang ditinggalkan",
+   "escalation": "Jejak terakhir",
+   "evidence": "Saksi terakhir, foto",
+   "contradiction": "Kesaksian berbeda",
+   "theory": "Kecelakaan, pergi sendiri",
+   "climax": "Detail yang hilang",
+   "open_ending": "Benda masih menunggu pemiliknya"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "village_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "night_window_rain"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "dark_room_photo",
+   "photo_old",
+   "silhouette_back_far"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "village_empty": {
+  "label": "Desa kosong",
+  "mystery_type": "desa_lenyap",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Desa utuh tanpa penduduk",
+   "escalation": "Rumah masih berisi",
+   "evidence": "Catatan penduduk, arsip",
+   "contradiction": "Cerita lokal vs arsip",
+   "theory": "Wabah, migrasi, konflik",
+   "climax": "Lokasi masih kosong",
+   "open_ending": "Siapa yang terakhir pergi?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "village_empty"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "village_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "basement_cellar"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "abstract_void_question",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "village_empty",
+   "forest_fog",
+   "archive_room"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ },
+ "last_radio": {
+  "label": "Pesan radio terakhir",
+  "mystery_type": "pesan_radio",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Kutipan pesan terakhir",
+   "escalation": "Transmisi terputus",
+   "evidence": "Log radio, koordinat",
+   "contradiction": "Tidak ada catatan registrasi",
+   "theory": "Gas beracun, kebakaran, hoaks",
+   "climax": "Pesan terakhir diulang",
+   "open_ending": "Siapa pengirimnya?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "radio_room"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "radio_room"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "radio_room"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "radio_room",
+   "radio_interference",
+   "radio_signal_lost"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "failed_expedition": {
+  "label": "Ekspedisi gagal",
+  "mystery_type": "ekspedisi_gagal",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Benda ekspedisi ditemukan",
+   "escalation": "Rute ke tempat ekstrem",
+   "evidence": "Catatan terakhir, peta",
+   "contradiction": "Kesaksian penduduk lokal",
+   "theory": "Penyakit, cuaca, salah navigasi",
+   "climax": "Penemuan modern",
+   "open_ending": "Apa yang terjadi di hari-hari terakhir?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "arctic_ice_ships"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "map_table_overhead",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "snow_slope_tent"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "arctic_ice_ships"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "abstract_void_question",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "arctic_ice_ships",
+   "snow_slope_tent",
+   "letter"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ },
+ "treasure": {
+  "label": "Harta karun",
+  "mystery_type": "harta_karun",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Peta dengan tanda",
+   "escalation": "Pencarian berulang",
+   "evidence": "Dokumen, koin, catatan",
+   "contradiction": "Klaim vs bukti",
+   "theory": "Lokasi alternatif",
+   "climax": "Penggalian terakhir",
+   "open_ending": "Masih di bawah sana?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "map_table_overhead"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cave_mouth"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "map_table_overhead",
+   "cave_mouth",
+   "key_old"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "forbidden_island": {
+  "label": "Pulau terlarang",
+  "mystery_type": "pulau_terlarang",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Pulau dari kejauhan",
+   "escalation": "Larangan berkunjung",
+   "evidence": "Catatan kunjungan",
+   "contradiction": "Legenda lokal vs catatan",
+   "theory": "Alasan ekologis/politik",
+   "climax": "Kapal yang kembali",
+   "open_ending": "Apa yang dijaga di sana?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "lighthouse_island"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "harbor_fog",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cabin_lantern"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "lighthouse_island",
+   "harbor_fog"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "abandoned_house": {
+  "label": "Rumah terbengkalai",
+  "mystery_type": "rumah_terbengkalai",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Pintu yang terbuka",
+   "escalation": "Ruangan yang ditinggal",
+   "evidence": "Benda pribadi",
+   "contradiction": "Cerita tetangga",
+   "theory": "Penjelasan rasional",
+   "climax": "Satu ruangan terkunci",
+   "open_ending": "Mengapa tidak ada yang kembali?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "cabin_doorway_dark"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "basement_cellar"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "cabin_doorway_dark",
+   "basement_cellar",
+   "door_slow_open"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "local_legend": {
+  "label": "Legenda lokal",
+  "mystery_type": "legenda",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Larangan atau pantangan",
+   "escalation": "Asal-usul cerita",
+   "evidence": "Fakta tempat dan tradisi",
+   "contradiction": "Versi cerita berbeda",
+   "theory": "Penjelasan alam/sosial",
+   "climax": "Tradisi yang masih hidup",
+   "open_ending": "Apa yang membuat cerita bertahan?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "beach_south_sea"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "beach_south_sea",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cabin_lantern"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "abstract_void_question",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "beach_south_sea",
+   "paper_texture",
+   "silhouette_robed_far"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ },
+ "mysterious_artifact": {
+  "label": "Artefak misterius",
+  "mystery_type": "benda_terkutuk",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Benda di vitrin",
+   "escalation": "Asal-usul",
+   "evidence": "Analisis, catatan museum",
+   "contradiction": "Klaim kutukan vs data",
+   "theory": "Pemalsuan, salah identifikasi",
+   "climax": "Satu detail yang tidak terjelaskan",
+   "open_ending": "Benda itu masih di sana"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "evidence_table_overhead",
+   "object_reveal"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "impossible_photo": {
+  "label": "Foto yang tidak masuk akal",
+  "mystery_type": "foto",
+  "recommended_scene_count": 8,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Foto diperbesar",
+   "escalation": "Konteks foto",
+   "evidence": "Metadata, saksi",
+   "contradiction": "Interpretasi berbeda",
+   "theory": "Paparan ganda, editing",
+   "climax": "Detail di sudut foto",
+   "open_ending": "Siapa di foto itu?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cabin_lantern"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "dark_room_photo"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "dark_room_photo",
+   "push_to_detail",
+   "rack_focus"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8
+  ]
+ },
+ "last_witness": {
+  "label": "Saksi terakhir",
+  "mystery_type": "saksi",
+  "recommended_scene_count": 9,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Kalimat saksi",
+   "escalation": "Siapa saksi itu",
+   "evidence": "Catatan sidang",
+   "contradiction": "Kesaksian berubah",
+   "theory": "Salah ingat, tekanan",
+   "climax": "Saksi menghilang",
+   "open_ending": "Apa yang sebenarnya ia lihat?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "office_lamp"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "office_lamp"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "archive_room"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "office_lamp",
+   "silhouette_seated_writing"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9
+  ]
+ },
+ "found_object": {
+  "label": "Benda yang ditemukan",
+  "mystery_type": "benda_ditemukan",
+  "recommended_scene_count": 8,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Benda di tempat yang salah",
+   "escalation": "Penemuan",
+   "evidence": "Analisis benda",
+   "contradiction": "Asal tidak cocok",
+   "theory": "Hanyut, dibuang, ditanam",
+   "climax": "Pemilik tidak ditemukan",
+   "open_ending": "Bagaimana benda itu sampai di sana?"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "beach_south_sea"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "open_sea_empty",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "bottle_message",
+   "beach_south_sea"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8
+  ]
+ },
+ "unsolved_history": {
+  "label": "Misteri sejarah belum terpecahkan",
+  "mystery_type": "sejarah",
+  "recommended_scene_count": 10,
+  "recommended_pacing": "hook 3–5 dtk, bukti 6–8 dtk, ending 6–8 dtk",
+  "structure": {
+   "hook": "Tanggal dan tempat",
+   "escalation": "Kejadian utama",
+   "evidence": "Dokumen resmi",
+   "contradiction": "Versi yang dihapus/berbeda",
+   "theory": "Teori sejarawan",
+   "climax": "Bukti modern",
+   "open_ending": "Satu pertanyaan tersisa"
+  },
+  "beats": [
+   {
+    "beat": "hook",
+    "share": 0.08,
+    "validity": "fact",
+    "kits": [
+     "archive_room"
+    ],
+    "camera": [
+     "cinematic_push",
+     "sudden_zoom"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "sea_mist_horizon",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Gambar paling aneh dulu; 1 kalimat."
+   },
+   {
+    "beat": "context",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "map_table_overhead",
+     "map_table_overhead"
+    ],
+    "camera": [
+     "map_trace_camera",
+     "slow_pull_out"
+    ],
+    "transition_in": "match_cut",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "paper_rustle"
+    ],
+    "note": "Siapa, kapan, di mana."
+   },
+   {
+    "beat": "escalation",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "cabin_lantern"
+    ],
+    "camera": [
+     "hidden_observer_camera",
+     "lateral_tracking"
+    ],
+    "transition_in": "sound_bridge",
+    "atmosphere": "lantern_warm",
+    "sfx": [
+     "wood_creak_01"
+    ],
+    "note": "Detail yang tidak cocok."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.12,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead"
+    ],
+    "camera": [
+     "overhead_evidence_camera",
+     "rack_focus"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "dust_motes_beam",
+    "sfx": [
+     "paper_page_turn"
+    ],
+    "note": "Bukti perlahan, tahan frame."
+   },
+   {
+    "beat": "evidence",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "evidence_table_overhead",
+     "archive_room"
+    ],
+    "camera": [
+     "push_to_detail",
+     "locked_off"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "heat_shimmer_none",
+    "sfx": [
+     "clock_tick"
+    ],
+    "note": "Bukti kedua / yang hilang."
+   },
+   {
+    "beat": "contradiction",
+    "share": 0.1,
+    "validity": "myth",
+    "kits": [
+     "newspaper_desk"
+    ],
+    "camera": [
+     "slow_push_in",
+     "parallax_drift"
+    ],
+    "transition_in": "paper_texture",
+    "atmosphere": "paper_overlay_myth",
+    "sfx": [
+     "archive_crackle"
+    ],
+    "note": "Mitos populer vs catatan."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea"
+    ],
+    "camera": [
+     "parallax_drift",
+     "camera_stops_before_object"
+    ],
+    "transition_in": "fog_wipe",
+    "atmosphere": "fog_dense_low",
+    "sfx": [
+     "thunder_distant"
+    ],
+    "note": "Teori 1, ditandai belum terbukti."
+   },
+   {
+    "beat": "theory",
+    "share": 0.1,
+    "validity": "theory",
+    "kits": [
+     "storm_sea",
+     "open_sea_lifeboat"
+    ],
+    "camera": [
+     "slow_pull_out",
+     "underwater_drift"
+    ],
+    "transition_in": "cut",
+    "atmosphere": "fog_bank_front",
+    "sfx": [
+     "low_drone_sea"
+    ],
+    "note": "Teori 2."
+   },
+   {
+    "beat": "climax",
+    "share": 0.1,
+    "validity": "fact",
+    "kits": [
+     "sea_day_ship",
+     "ship_deck_empty"
+    ],
+    "camera": [
+     "locked_off",
+     "cinematic_pull"
+    ],
+    "transition_in": "silence_drop",
+    "atmosphere": "fog_light",
+    "sfx": [
+     "impact_low_hit"
+    ],
+    "note": "Fakta yang tetap mengganggu; kurangi gerak."
+   },
+   {
+    "beat": "open_ending",
+    "share": 0.1,
+    "validity": "question",
+    "kits": [
+     "abstract_void_question",
+     "empty_horizon_dusk"
+    ],
+    "camera": [
+     "locked_off",
+     "subtle_camera_breathing"
+    ],
+    "transition_in": "fog_reveal",
+    "atmosphere": "single_light_void",
+    "sfx": [
+     "silence_room_tone"
+    ],
+    "note": "Pertanyaan; tahan frame."
+   }
+  ],
+  "recommended_visual_vocabulary": [
+   "archive_room",
+   "newspaper_desk",
+   "time_jump"
+  ],
+  "emotion_curve": [
+   7,
+   4,
+   5,
+   6,
+   8,
+   7,
+   5,
+   8,
+   9,
+   8
+  ]
+ }
+}

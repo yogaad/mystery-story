@@ -1,0 +1,2892 @@
+{
+ "images": [
+  {
+   "path": "assets/placeholder/dust_particles.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_04_pre",
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/dust_particles.png"
+  },
+  {
+   "path": "assets/placeholder/film_grain.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_07"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/film_grain.png"
+  },
+  {
+   "path": "assets/placeholder/fog_back.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_02",
+    "sc_03",
+    "sc_04_pre",
+    "sc_06",
+    "sc_07",
+    "sc_08"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_back.png"
+  },
+  {
+   "path": "assets/placeholder/fog_front.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/fog_front.png"
+  },
+  {
+   "path": "assets/placeholder/moon_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/moon_glow.png"
+  },
+  {
+   "path": "assets/placeholder/rain_streaks.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/rain_streaks.png"
+  },
+  {
+   "path": "assets/placeholder/sea_waves_mid.png",
+   "roles": [
+    "atmosphere"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/sea_waves_mid.png"
+  },
+  {
+   "path": "assets/placeholder/shadow_shape.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/shadow_shape.png"
+  },
+  {
+   "path": "assets/placeholder/table_wood.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/table_wood.png"
+  },
+  {
+   "path": "assets/placeholder/vignette.png",
+   "roles": [
+    "light",
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01",
+    "sc_04_pre",
+    "sc_05",
+    "sc_07"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/vignette.png"
+  },
+  {
+   "path": "assets/placeholder/warm_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": true,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": true,
+   "id": "placeholder/warm_glow.png"
+  },
+  {
+   "path": "assets/props/line_taut.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "props/line_taut.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/crew_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/crew_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/boot_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/boot_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/chest_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/chest_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/coat_skirt.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/coat_skirt.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/forearm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/forearm_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/hand_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/hand_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_front.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_front.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/head_side_alert.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/head_side_alert.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/neck.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/neck.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/pelvis.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/pelvis.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/shin_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/shin_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/thigh_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/thigh_back.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm.png"
+  },
+  {
+   "path": "assets/rigs/sailor/mate_dusk/upper_arm_back.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "rigs/sailor/mate_dusk/upper_arm_back.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full_water.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_01_full_water.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_sc_03_card.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_03_card.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full_water.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_sc_07_full_water.png"
+  },
+  {
+   "path": "assets/scenes/collage/carroll-a-deering-kap-31e2c6_thumb_full.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/carroll-a-deering-kap-31e2c6_thumb_full.png"
+  },
+  {
+   "path": "assets/scenes/collage/dim.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/dim.png"
+  },
+  {
+   "path": "assets/scenes/collage/thumb_shade.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_01"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_01",
+     "image_prompt": "Layered 2D documentary illustration of a five-masted schooner stranded in the surf off North Carolina, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/collage/thumb_shade.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_29494e88.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_29494e88.png"
+  },
+  {
+   "path": "assets/scenes/generic/stamp_4b2839c3.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/generic/stamp_4b2839c3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_th2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_th2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_th2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_th2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_th2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_th2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_th2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_th2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/00d68d953b_tk2_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/00d68d953b_tk2_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/9ae3c4d2d1_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/9ae3c4d2d1_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_base.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_base.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_10.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_10.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_12.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_12.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_14.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_14.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_16.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_16.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_p1_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_p1_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_0.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_0.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_1.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_1.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_2.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_2.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_3.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_3.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_4.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_4.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_5.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_5.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_6.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_6.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_7.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_7.png"
+  },
+  {
+   "path": "assets/scenes/geomap/fd75b059ce_t0_8.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/fd75b059ce_t0_8.png"
+  },
+  {
+   "path": "assets/scenes/geomap/lifeboat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_03",
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/lifeboat.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_aground.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_03",
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_aground.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_end.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_end.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_lost.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_lost.png"
+  },
+  {
+   "path": "assets/scenes/geomap/marker_stop.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/marker_stop.png"
+  },
+  {
+   "path": "assets/scenes/geomap/person.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/person.png"
+  },
+  {
+   "path": "assets/scenes/geomap/ship_r.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_03",
+    "sc_06",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/geomap/ship_r.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_182c19c3ad.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_182c19c3ad.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_2d52227153.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_2d52227153.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_34bfbb0f0f.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_34bfbb0f0f.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_376d46c866.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_07"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_07",
+     "image_prompt": "Layered 2D documentary illustration of the battered hull of a five-masted schooner on a shallow shoal, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_376d46c866.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_3f94905090.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_3f94905090.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_5c71ea6bd1.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_5c71ea6bd1.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_69a74c03c2.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_69a74c03c2.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_9b3e875050.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_9b3e875050.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_aa1dfadc44.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_aa1dfadc44.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_aece96ea8c.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_03"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_03",
+     "image_prompt": "Layered 2D documentary illustration of rescuers in period clothing boarding the stranded schooner from a rescue vessel, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_aece96ea8c.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_b558d4d384.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_06"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_06",
+     "image_prompt": "Layered 2D illustration, possible, unconfirmed, of a distant schooner approaching a shoal in a restrained diagrammatic seascape, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_b558d4d384.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_b624758192.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_b624758192.png"
+  },
+  {
+   "path": "assets/scenes/map_route/pill_d9b20f2ec0.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_02",
+    "sc_08"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_02",
+     "image_prompt": "Layered 2D documentary illustration of a schooner sailor calling across the water to a lightship, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    },
+    {
+     "scene": "sc_08",
+     "image_prompt": "Layered 2D documentary illustration of the deserted deck of a wrecked schooner against an empty coastal horizon, without lettering, 2D layered illustration, cinematic documentary, muted palette, unresolved, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/map_route/pill_d9b20f2ec0.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/background.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/background.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/boat.png",
+   "roles": [
+    "subject"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/boat.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/chocks.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/chocks.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/foreground.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/foreground.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/sailor_3q.png",
+   "roles": [
+    "character"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/sailor_3q.png"
+  },
+  {
+   "path": "assets/scenes/mary_celeste_3q_dusk/shadows.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mary_celeste_3q_dusk/shadows.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/newspaper.png",
+   "roles": [
+    "evidence"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/newspaper.png"
+  },
+  {
+   "path": "assets/scenes/mc_docs/stamp_myth.png",
+   "roles": [
+    "overlay"
+   ],
+   "scenes": [
+    "sc_05"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_05",
+     "image_prompt": "Layered 2D illustration, myth, of a glass bottle with a folded letter resting beside a weathered coastal map, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/mc_docs/stamp_myth.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/deck.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/deck.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/discovery_boat.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/discovery_boat.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/fore_props.png",
+   "roles": [
+    "foreground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/fore_props.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lantern_glow.png",
+   "roles": [
+    "light"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lantern_glow.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/lifeboat_cradle_empty.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/lifeboat_cradle_empty.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/rigging.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/rigging.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sea.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sea.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/sky.png",
+   "roles": [
+    "background"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/sky.png"
+  },
+  {
+   "path": "assets/scenes/ship_side_dusk/waves.png",
+   "roles": [
+    "midground"
+   ],
+   "scenes": [
+    "sc_04_pre"
+   ],
+   "placeholder": false,
+   "exists": true,
+   "prompts": [
+    {
+     "scene": "sc_04_pre",
+     "image_prompt": "Layered 2D documentary illustration of empty boat fittings on an abandoned five-masted schooner stranded at Diamond Shoals, without lettering, 2D layered illustration, cinematic documentary, muted palette, no faces"
+    }
+   ],
+   "final_art_needed": false,
+   "id": "scenes/ship_side_dusk/waves.png"
+  }
+ ],
+ "audio": [
+  {
+   "id": "archive_crackle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "crackle"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "drone_cold_sea",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 55,
+    "chord": [
+     1,
+     1.5,
+     2.0
+    ],
+    "lfo": 0.05
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ending_suspended",
+   "kind": "music",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pad",
+    "root": 73.4,
+    "chord": [
+     1,
+     1.414,
+     2.0
+    ],
+    "lfo": 0.03
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "footsteps_wood",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "steps",
+    "f": 120
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "impact_low_hit",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "hit",
+    "f": 48
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ink_pen_scratch",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "scratch"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "low_drone_sea",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "drone",
+    "f": 55
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "metal_chain",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "metal",
+    "f": 900,
+    "hits": 6
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_calm_night",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 700,
+    "rate": 0.12
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "ocean_hull_lap",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "noise_swell",
+    "lp": 500,
+    "rate": 0.4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "paper_rustle",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "paper",
+    "n": 4
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "radio_signal_lost",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "beep_cut",
+    "f": 1000
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "silence_room_tone",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "roomtone"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "tension_pulse",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "pulse",
+    "f": 55,
+    "bpm": 72
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "tension_riser",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "riser"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "thunder_distant",
+   "kind": "sfx",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "thunder"
+   },
+   "final_file_needed": true
+  },
+  {
+   "id": "wind_rigging_whistle",
+   "kind": "ambience",
+   "placeholder": true,
+   "synth_recipe": {
+    "type": "wind",
+    "lp": 900,
+    "tone": 620
+   },
+   "final_file_needed": true
+  }
+ ],
+ "fonts": [
+  {
+   "id": "subtitle",
+   "placeholder": true,
+   "fallback": "system sans (Helvetica/Arial/DejaVu)",
+   "note": "Ganti dengan font final di render_config.json > font"
+  }
+ ],
+ "narration": {
+  "file": "projects/carroll-a-deering-kapal-kandas-awak-hilang/narasi.wav",
+  "placeholder": false
+ },
+ "summary": {
+  "images": 132,
+  "placeholder_images": 11,
+  "missing": [],
+  "audio": 17
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Mercusuar Flannan Isles 1900",
+  "topic": "Tiga penjaga mercusuar hilang dari pulau Eilean Mòr, Skotlandia, Desember 1900",
+  "mystery_type": "misteri mercusuar",
+  "template_id": "person_missing",
+  "sources": [
+    {"id": "src_muir", "title": "Laporan Superintendent Robert Muirhead untuk Northern Lighthouse Board", "year": 1901, "type": "laporan resmi", "reliability": "primer", "url": ""},
+    {"id": "src_moore", "title": "Laporan Joseph Moore, penjaga pengganti", "year": 1900, "type": "laporan saksi", "reliability": "primer", "url": ""},
+    {"id": "src_gibson", "title": "Wilfrid Wilson Gibson, puisi Flannan Isle", "year": 1912, "type": "puisi", "reliability": "fiksi", "url": ""},
+    {"id": "src_pop", "title": "Versi populer dengan kutipan buku log palsu", "year": null, "type": "cerita populer", "reliability": "tidak jelas", "url": ""}
+  ],
+  "research_notes": [
+    {"id": "fl01", "validity": "fact", "beat": "hook", "text": "Desember 1900, lampu mercusuar di Kepulauan Flannan, Skotlandia, terlihat padam oleh kapal yang lewat.", "source_ids": ["src_muir"]},
+    {"id": "fl02", "validity": "fact", "text": "Kapal pengganti Hesperus baru bisa merapat tanggal 26 Desember karena cuaca buruk.", "source_ids": ["src_moore"]},
+    {"id": "fl03", "validity": "fact", "text": "Penjaga pengganti Joseph Moore tidak menemukan satu pun dari tiga penjaga mercusuar.", "source_ids": ["src_moore"]},
+    {"id": "fl04", "validity": "fact", "text": "Dua jas hujan hilang dari gantungan. Jas hujan ketiga masih tertinggal.", "source_ids": ["src_muir"]},
+    {"id": "fl05", "validity": "fact", "text": "Di dermaga barat, pagar besi bengkok dan kotak tali terlempar dari celah batu yang tinggi.", "source_ids": ["src_muir"]},
+    {"id": "fl06", "validity": "myth", "text": "Kutipan buku log tentang badai, tangisan, dan doa yang sering beredar adalah tambahan belakangan, bukan dari catatan asli.", "source_ids": ["src_pop", "src_muir"]},
+    {"id": "fl07", "validity": "myth", "priority": 3, "text": "Puisi tahun 1912 menambahkan meja makan yang belum disentuh dan kursi terguling.", "source_ids": ["src_gibson"]},
+    {"id": "fl08", "validity": "theory", "text": "Laporan resmi menduga ketiganya tersapu ombak besar saat mengamankan peralatan di dermaga barat.", "source_ids": ["src_muir"]},
+    {"id": "fl09", "validity": "theory", "priority": 3, "text": "Dugaan lain: satu orang berlari keluar tanpa jas hujan untuk memperingatkan yang lain.", "source_ids": ["src_muir"]},
+    {"id": "fl10", "validity": "fact", "beat": "climax", "text": "Jasad ketiga penjaga, James Ducat, Thomas Marshall, dan Donald MacArthur, tidak pernah ditemukan.", "source_ids": ["src_muir"]},
+    {"id": "fl11", "validity": "question", "text": "Mengapa satu dari mereka keluar tanpa jas hujan, ke arah laut yang sedang mengamuk?", "source_ids": []}
+  ]
+}

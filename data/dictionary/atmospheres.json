@@ -1,0 +1,1219 @@
+{
+ "group": "atmospheres",
+ "label": "Atmosfer & cahaya",
+ "count": 30,
+ "entries": [
+  {
+   "id": "ATMOSPHERE_FOG_LIGHT_001",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut tipis",
+   "dramatic_function": "Lokasi terbuka, rasa sunyi.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog.",
+   "object_behavior": "atmospheric_drift, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "sunyi",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut tipis",
+   "animation_prompt": "kabut tipis drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Lokasi terbuka, rasa sunyi.",
+   "keywords": [
+    "fog_light"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "fog_light"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FOG_DENSE_LOW_002",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut tebal rendah",
+   "dramatic_function": "Objek tertutup sebagian; teori.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog_low, fog_low_front.",
+   "object_behavior": "atmospheric_drift, breathing_fog, fog_depth_motion, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Kabut tebal rendah",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut tebal rendah",
+   "animation_prompt": "kabut tebal rendah drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Objek tertutup sebagian; teori.",
+   "keywords": [
+    "fog_dense_low"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "fog_dense_low"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FOG_BANK_FRONT_003",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Dinding kabut depan",
+   "dramatic_function": "Kabut melintas di depan subjek (occlusion).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation"
+   ],
+   "visual_description": "Layer: fog.",
+   "object_behavior": "fog_depth_motion, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Dinding kabut depan",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, dinding kabut depan",
+   "animation_prompt": "dinding kabut depan drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Kabut melintas di depan subjek (occlusion).",
+   "keywords": [
+    "fog_bank_front"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "fog_bank_front"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SEA_MIST_HORIZON_004",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kabut cakrawala",
+   "dramatic_function": "Memisahkan laut dan langit.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: fog.",
+   "object_behavior": "atmospheric_drift, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "jauh",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kabut cakrawala",
+   "animation_prompt": "kabut cakrawala drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Memisahkan laut dan langit.",
+   "keywords": [
+    "sea_mist_horizon"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "sea_mist_horizon"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_RAIN_LIGHT_005",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Hujan ringan",
+   "dramatic_function": "Murung tanpa drama.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: rain.",
+   "object_behavior": "rain_on_window",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "murung",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, hujan ringan",
+   "animation_prompt": "hujan ringan drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Murung tanpa drama.",
+   "keywords": [
+    "rain_light"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "rain_light"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_RAIN_STORM_006",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Hujan badai",
+   "dramatic_function": "Teori badai / waterspout (bukan fakta).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation",
+    "myth"
+   ],
+   "visual_description": "Layer: rain, lightning.",
+   "object_behavior": "rain_on_window, lightning_flash",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "lightning",
+   "color_palette": [],
+   "atmosphere": "Hujan badai",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 9,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, hujan badai",
+   "animation_prompt": "hujan badai drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Teori badai / waterspout (bukan fakta).",
+   "keywords": [
+    "rain_storm"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "rain_storm"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_DRIZZLE_WINDOW_007",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Gerimis di jendela",
+   "dramatic_function": "Interior, ingatan.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: drizzle.",
+   "object_behavior": "rain_on_window",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Gerimis di jendela",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, gerimis di jendela",
+   "animation_prompt": "gerimis di jendela drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Interior, ingatan.",
+   "keywords": [
+    "drizzle_window"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "drizzle_window"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_DUST_MOTES_BEAM_008",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Debu di berkas cahaya",
+   "dramatic_function": "Arsip, ruang tua; bukti.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Layer: beam, dust.",
+   "object_behavior": "light_flicker, dust_motion",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "beam",
+   "color_palette": [],
+   "atmosphere": "Debu di berkas cahaya",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, debu di berkas cahaya",
+   "animation_prompt": "debu di berkas cahaya drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Arsip, ruang tua; bukti.",
+   "keywords": [
+    "dust_motes_beam"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "dust_motes_beam"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_DUST_HEAVY_009",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Debu tebal",
+   "dramatic_function": "Ruang tertutup lama.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: dust.",
+   "object_behavior": "dust_motion",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Debu tebal",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, debu tebal",
+   "animation_prompt": "debu tebal drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ruang tertutup lama.",
+   "keywords": [
+    "dust_heavy"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "dust_heavy"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SNOW_LIGHT_010",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Salju turun ringan",
+   "dramatic_function": "Pegunungan, dingin.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: snow.",
+   "object_behavior": "dust_motion",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Salju turun ringan",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, salju turun ringan",
+   "animation_prompt": "salju turun ringan drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Pegunungan, dingin.",
+   "keywords": [
+    "snow_light"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "snow_light"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_BLIZZARD_011",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Badai salju",
+   "dramatic_function": "Kondisi ekstrem (interpretasi).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "interpretation",
+    "theory"
+   ],
+   "visual_description": "Layer: snow, whiteout.",
+   "object_behavior": "dust_motion, fog_depth_motion, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Badai salju",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 9,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, badai salju",
+   "animation_prompt": "badai salju drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Kondisi ekstrem (interpretasi).",
+   "keywords": [
+    "blizzard"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "blizzard"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SMOKE_COLUMN_012",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kolom asap",
+   "dramatic_function": "Api/asap jauh.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "theory"
+   ],
+   "visual_description": "Layer: smoke.",
+   "object_behavior": "smoke_rise",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Kolom asap",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kolom asap",
+   "animation_prompt": "kolom asap drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Api/asap jauh.",
+   "keywords": [
+    "smoke_column"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "smoke_column"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SMOKE_THIN_013",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Asap tipis",
+   "dramatic_function": "Kabin, lampu padam.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: smoke.",
+   "object_behavior": "smoke_rise",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Asap tipis",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, asap tipis",
+   "animation_prompt": "asap tipis drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Kabin, lampu padam.",
+   "keywords": [
+    "smoke_thin"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "smoke_thin"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SEA_SPRAY_014",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Percikan laut",
+   "dramatic_function": "Dek kapal, angin.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: spray.",
+   "object_behavior": "dust_motion",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Percikan laut",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, percikan laut",
+   "animation_prompt": "percikan laut drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Dek kapal, angin.",
+   "keywords": [
+    "sea_spray"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "sea_spray"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_GOD_RAYS_015",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Berkas cahaya",
+   "dramatic_function": "Mengarahkan mata ke focal point.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Layer: rays.",
+   "object_behavior": "light_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "rays",
+   "color_palette": [],
+   "atmosphere": "Berkas cahaya",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, berkas cahaya",
+   "animation_prompt": "berkas cahaya drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Mengarahkan mata ke focal point.",
+   "keywords": [
+    "god_rays"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "god_rays"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_LANTERN_WARM_016",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Cahaya lampu minyak",
+   "dramatic_function": "Interior malam.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: lantern_glow.",
+   "object_behavior": "lantern_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "lantern_glow",
+   "color_palette": [],
+   "atmosphere": "Cahaya lampu minyak",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cahaya lampu minyak",
+   "animation_prompt": "cahaya lampu minyak drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Interior malam.",
+   "keywords": [
+    "lantern_warm"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "lantern_warm"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_MOONLIGHT_017",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Cahaya bulan",
+   "dramatic_function": "Laut malam (interpretasi bila waktu tidak tercatat).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "interpretation",
+    "myth",
+    "theory"
+   ],
+   "visual_description": "Layer: moon_glow.",
+   "object_behavior": "light_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "moon_glow",
+   "color_palette": [],
+   "atmosphere": "Cahaya bulan",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cahaya bulan",
+   "animation_prompt": "cahaya bulan drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Laut malam (interpretasi bila waktu tidak tercatat).",
+   "keywords": [
+    "moonlight"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "moonlight"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_LIGHTNING_DISTANT_018",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kilat jauh",
+   "dramatic_function": "Ancaman jauh.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "theory",
+    "interpretation"
+   ],
+   "visual_description": "Layer: lightning.",
+   "object_behavior": "lightning_flash",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "lightning",
+   "color_palette": [],
+   "atmosphere": "Kilat jauh",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kilat jauh",
+   "animation_prompt": "kilat jauh drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ancaman jauh.",
+   "keywords": [
+    "lightning_distant"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "lightning_distant"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_CANDLE_FLICKER_019",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Lilin berkedip",
+   "dramatic_function": "Ruang sempit, kesaksian.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: candle.",
+   "object_behavior": "flickering_lantern",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "candle",
+   "color_palette": [],
+   "atmosphere": "Lilin berkedip",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, lilin berkedip",
+   "animation_prompt": "lilin berkedip drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ruang sempit, kesaksian.",
+   "keywords": [
+    "candle_flicker"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "candle_flicker"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_RADIO_GLOW_020",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Cahaya radio",
+   "dramatic_function": "Ruang radio, transmisi.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: radio_glow.",
+   "object_behavior": "flickering_radio",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "radio_glow",
+   "color_palette": [],
+   "atmosphere": "Cahaya radio",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, cahaya radio",
+   "animation_prompt": "cahaya radio drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ruang radio, transmisi.",
+   "keywords": [
+    "radio_glow"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "radio_glow"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FLASHLIGHT_CONE_021",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Kerucut senter",
+   "dramatic_function": "Menyusuri ruang gelap (subjektif).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "interpretation"
+   ],
+   "visual_description": "Layer: flashlight.",
+   "object_behavior": "restrained_handheld",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "flashlight",
+   "color_palette": [],
+   "atmosphere": "Kerucut senter",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, kerucut senter",
+   "animation_prompt": "kerucut senter drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Menyusuri ruang gelap (subjektif).",
+   "keywords": [
+    "flashlight_cone"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "flashlight_cone"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SHADOW_PASS_022",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Bayangan lewat",
+   "dramatic_function": "Ada sesuatu yang lewat (tanpa sosok).",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "interpretation",
+    "myth"
+   ],
+   "visual_description": "Layer: shadow.",
+   "object_behavior": "shadow_pass",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "shadow",
+   "color_palette": [],
+   "atmosphere": "Bayangan lewat",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, bayangan lewat",
+   "animation_prompt": "bayangan lewat drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ada sesuatu yang lewat (tanpa sosok).",
+   "keywords": [
+    "shadow_pass"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "shadow_pass"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_DARKNESS_CLOSING_023",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Gelap menutup",
+   "dramatic_function": "Klimaks, ruang menyempit.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "question",
+    "interpretation"
+   ],
+   "visual_description": "Layer: vig2.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "vig2",
+   "color_palette": [],
+   "atmosphere": "Gelap menutup",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, gelap menutup",
+   "animation_prompt": "gelap menutup drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Klimaks, ruang menyempit.",
+   "keywords": [
+    "darkness_closing"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "darkness_closing"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_FILM_GRAIN_024",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Grain film",
+   "dramatic_function": "Arsip lama, foto.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: grain.",
+   "object_behavior": "grain_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "grain",
+   "color_palette": [],
+   "atmosphere": "Grain film",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, grain film",
+   "animation_prompt": "grain film drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Arsip lama, foto.",
+   "keywords": [
+    "film_grain"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "film_grain"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_ARCHIVE_NOISE_025",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Noise arsip",
+   "dramatic_function": "Dokumen, koran, mitos.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "myth",
+    "fact"
+   ],
+   "visual_description": "Layer: grain, paper.",
+   "object_behavior": "grain_flicker, film_jitter",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "grain, paper",
+   "color_palette": [],
+   "atmosphere": "Noise arsip",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, noise arsip",
+   "animation_prompt": "noise arsip drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Dokumen, koran, mitos.",
+   "keywords": [
+    "archive_noise"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "archive_noise"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_PAPER_OVERLAY_MYTH_026",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Tekstur kertas (mitos)",
+   "dramatic_function": "Wajib untuk scene mitos/fiksi.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "myth"
+   ],
+   "visual_description": "Layer: paper.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "paper",
+   "color_palette": [],
+   "atmosphere": "Tekstur kertas (mitos)",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, tekstur kertas (mitos)",
+   "animation_prompt": "tekstur kertas (mitos) drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Wajib untuk scene mitos/fiksi.",
+   "keywords": [
+    "paper_overlay_myth"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "paper_overlay_myth"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_UNDERWATER_PARTICLES_027",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Partikel bawah air",
+   "dramatic_function": "Bawah air, bangkai kapal.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: particles, shaft.",
+   "object_behavior": "dust_motion, light_flicker",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "shaft",
+   "color_palette": [],
+   "atmosphere": "Partikel bawah air",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, partikel bawah air",
+   "animation_prompt": "partikel bawah air drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Bawah air, bangkai kapal.",
+   "keywords": [
+    "underwater_particles"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "underwater_particles"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_HEAT_SHIMMER_NONE_028",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Udara diam",
+   "dramatic_function": "Tanpa atmosfer: fakta klinis, dokumen.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "question"
+   ],
+   "visual_description": "Layer: tidak ada.",
+   "object_behavior": "",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Udara diam",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 1,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, udara diam",
+   "animation_prompt": "udara diam drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Tanpa atmosfer: fakta klinis, dokumen.",
+   "keywords": [
+    "heat_shimmer_none"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "heat_shimmer_none"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_COLD_BREATH_029",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Udara dingin",
+   "dramatic_function": "Salju, malam, interior dingin.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "fact",
+    "myth",
+    "theory",
+    "interpretation",
+    "question"
+   ],
+   "visual_description": "Layer: cold.",
+   "object_behavior": "fog_depth_motion, breathing_fog",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "",
+   "color_palette": [],
+   "atmosphere": "Udara dingin",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, udara dingin",
+   "animation_prompt": "udara dingin drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Salju, malam, interior dingin.",
+   "keywords": [
+    "cold_breath"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "cold_breath"
+   }
+  },
+  {
+   "id": "ATMOSPHERE_SINGLE_LIGHT_VOID_030",
+   "category": "atmosphere",
+   "group": "atmosphere",
+   "name": "Satu cahaya di kegelapan",
+   "dramatic_function": "Ending, pertanyaan terbuka.",
+   "suitable_for": [],
+   "evidence_compatibility": [
+    "question"
+   ],
+   "visual_description": "Layer: single.",
+   "object_behavior": "distant_light",
+   "camera_behavior": "",
+   "motion_behavior": "linear hanya untuk kabut/partikel",
+   "transition_in": "",
+   "transition_out": "",
+   "lighting": "single",
+   "color_palette": [],
+   "atmosphere": "Satu cahaya di kegelapan",
+   "sound_design": "",
+   "music_design": "",
+   "recommended_duration": [
+    3,
+    10
+   ],
+   "intensity": 5,
+   "image_prompt": "2D layered illustration, cinematic documentary, muted palette, vertical 9:16, satu cahaya di kegelapan",
+   "animation_prompt": "satu cahaya di kegelapan drifting slowly, slower than the subject",
+   "avoid_when": "Jangan menumpuk lebih dari 2 atmosfer per scene.",
+   "example_scene_usage": "Ending, pertanyaan terbuka.",
+   "keywords": [
+    "single_light_void"
+   ],
+   "engine_ref": {
+    "type": "atmosphere",
+    "key": "single_light_void"
+   }
+  }
+ ]
+}
