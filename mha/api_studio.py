@@ -309,7 +309,7 @@ def _thumbnail(p, made):
     if (plan.get("image_prompt") or "").strip():
         n = scene_images.image_name(p, "thumb")
         try:
-            name = ai_images.generate(n, scene_images._prompt(p, plan), ref=made[0] if made else None)["name"]
+            name = ai_images.generate(n, scene_images._prompt(p, plan, kind="thumb"), ref=made[0] if made else None)["name"]
         except Exception as e:  # fall back to a picture already made for a scene
             name = made[0] if made else None
             if not name:

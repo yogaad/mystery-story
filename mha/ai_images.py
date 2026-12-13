@@ -22,9 +22,9 @@ OUT = os.path.join(ASSETS, "scenes", "collage")
 W, H = 1080, 1920
 IMG_URL = "https://9ai.imeijistudio.org/v1/images/generations"
 IMG_MODEL = "cx/gpt-image-2.6-sunburst"
-STYLE = ("vintage newspaper halftone collage, grainy black and white photo print with coarse dot screen, torn paper edges "
-         "with a few strips of faded red paper, muted sepia and cold grey palette, moody documentary atmosphere, period "
-         "details, vertical 9:16 composition, no text, no letters, no watermark, no people injured, no blood, no bodies")
+STYLE = ("Medium: vintage newspaper halftone collage print, coarse dot screen and film grain, torn paper edges with a few strips "
+         "of faded red paper, muted sepia and cold grey tones, moody documentary atmosphere. No text, no watermark, "
+         "no injured people, no blood, no bodies")
 
 
 class ImageError(Exception):
@@ -147,7 +147,7 @@ def save(name, data, model, prompt):
 
 def generate(name, subject, provider=None, seed=1872, style=True, ref=None):   # provider/seed kept for the callers; one gateway only
     """`ref` = name of an earlier picture to draw this one from (continuity between scenes)."""
-    prompt = subject + (", " + STYLE if style else "")
+    prompt = subject.rstrip(" .") + (". " + STYLE if style else "")
     data, mode = fetch(prompt, ref_data_uri(ref) if ref else None)
     return save(name, data, "%s (%s%s)" % (IMG_MODEL, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt)
 

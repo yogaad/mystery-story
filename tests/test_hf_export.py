@@ -150,3 +150,37 @@ class VanishClipTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ImagePromptTest(unittest.TestCase):
+    def project(self):
+        p = models.new_project("SS Waratah: kapal uap yang lenyap")
+        p["visual_bible"] = "The steamship SS Waratah, black hull, single tall funnel; 2D layered documentary illustration, 1909."
+        sc = models.new_scene(1, narration="Kapal uap Waratah berangkat dari Durban tahun 1909.", validity="fact")
+        p["scenes"] = [sc]
+        return p, sc
+
+    def test_order_period_frame_and_no_style_clash(self):
+        from mha import scene_images
+        p, sc = self.project()
+        sc["image_prompt"] = "Medium shot of the SS Waratah ship in a storm, documentary, 1909, 2D layered illustration, documentary"
+        out = scene_images._prompt(p, sc)
+        self.assertTrue(out.startswith("Medium shot of the SS Waratah"))
+        self.assertEqual(out.lower().count("documentary"), 1)
+        self.assertNotIn("layered", out.lower())
+        self.assertIn("Period-accurate for 1909", out)
+        self.assertIn("coal-fired steamship", out)
+        self.assertIn("bottom fifth", out)
+
+    def test_scene_year_wins_and_thumb_framing(self):
+        from mha import scene_images
+        p, sc = self.project()
+        sc["image_prompt"] = "A diver in 1990s gear along a rusted hull on the seabed"
+        out = scene_images._prompt(p, sc)
+        self.assertNotIn("Period-accurate", out)   # a 1999 dive is not drawn as 1909
+        self.assertIn("top third plain", scene_images._prompt(p, {"image_prompt": "The ship in a storm wave"}, kind="thumb"))
+
+    def test_text_in_image_warned(self):
+        from mha import llm_io
+        self.assertTrue(llm_io.TEXT_IN_IMAGE.search("logbook open, last handwritten entry dated 25 November"))
+        self.assertFalse(llm_io.TEXT_IN_IMAGE.search("an empty deck at last light"))
