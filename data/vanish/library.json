@@ -640,6 +640,9 @@
             "calm"
           ]
         },
+        "after": [
+          "fog_rolls_in"
+        ],
         "weight": 2,
         "duration": 2.4,
         "params": {
@@ -937,6 +940,10 @@
             "storm"
           ]
         },
+        "after": [
+          "storm_builds",
+          "swell_rises"
+        ],
         "weight": 3,
         "duration": 2.0,
         "params": {
@@ -1315,6 +1322,9 @@
             "storm"
           ]
         },
+        "after": [
+          "storm_wave"
+        ],
         "weight": 3,
         "tracks": [
           {

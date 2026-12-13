@@ -27,12 +27,12 @@ from .engine.raster import Assets, draw_frame
 _W = {}
 
 
-def _init(project, W, H, fps):
-    _W.update(project=project, W=W, H=H, fps=fps, assets=Assets())
+def _init(project, W, H, fps, hidden=()):
+    _W.update(project=project, W=W, H=H, fps=fps, assets=Assets(), hidden=list(hidden))
 
 
 def _frame(i):
-    fp = frame_plan(_W["project"], i / _W["fps"], _W["W"], _W["H"], [])
+    fp = frame_plan(_W["project"], i / _W["fps"], _W["W"], _W["H"], _W["hidden"])
     return draw_frame(fp, _W["W"], _W["H"], _W["assets"]).tobytes()
 
 
@@ -66,7 +66,9 @@ def _even(x):
     return int(round(x / 2.0)) * 2
 
 
-def render(p, out, *, scale=1.0, fps=None, workers=None, with_audio=True, crf=18, preset="medium", hw=True, log=print):
+def render(p, out, *, scale=1.0, fps=None, workers=None, with_audio=True, crf=18, preset="medium", hw=True, log=print,
+           hidden_roles=()):
+    """hidden_roles: e.g. ('subtitle',) for a clip another renderer captions itself (HyperFrames)."""
     p = compile_project(p)
     s = p["settings"]
     W, H = _even(s.get("width", 1080) * scale), _even(s.get("height", 1920) * scale)
@@ -97,11 +99,11 @@ def render(p, out, *, scale=1.0, fps=None, workers=None, with_audio=True, crf=18
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
         if workers == 1:
-            _init(p, W, H, fps)
+            _init(p, W, H, fps, hidden_roles)
             frames = map(_frame, range(n))
             pool = None
         else:
-            pool = mp.get_context("spawn").Pool(workers, initializer=_init, initargs=(p, W, H, fps))
+            pool = mp.get_context("spawn").Pool(workers, initializer=_init, initargs=(p, W, H, fps, hidden_roles))
             frames = pool.imap(_frame, range(n), chunksize=4)
         for i, buf in enumerate(frames, 1):
             proc.stdin.write(buf)

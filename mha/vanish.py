@@ -44,6 +44,8 @@ STORM_WORDS = ("badai", "topan", "ombak besar", "gelombang tinggi", "angin kenca
 FOG_WORDS = ("kabut", "berkabut", "fog")
 RADIO_WORDS = ("radio", "sinyal", "sos", "telegram", "pesan terakhir", "pesan radio")
 MIN = {"seen": 0.7, "danger": 0.9, "aftermath": 1.4}
+VANISH_FLOOR = 0.38             # the ship never starts to vanish before 38 % of the scene (seen + danger must read)
+TAIL_MIN, TAIL_RATIO = 2.4, 0.3  # empty sea after the vanish: at most max(2.4 s, 30 % of the scene)
 SHIP_PREFIX = "ship_"
 
 
@@ -223,9 +225,12 @@ def validate_library(lib=None):
             errs.append("library.ships: jenis '%s' tidak dikenal" % kind)
         if ship.get("heading") not in (1, -1):
             errs.append("library.ships.%s: heading harus 1 atau -1" % kind)
-    for beat in BEATS:
+    for k, beat in enumerate(BEATS):
         for vid, v in lib["beats"][beat].items():
             errs += validate_variant(beat, vid, v, lib)
+            for a in v.get("after", []):
+                if k == 0 or a not in lib["beats"][BEATS[k - 1]]:
+                    errs.append("%s.%s: after '%s' bukan varian tahap %s" % (beat, vid, a, BEATS[k - 1] if k else "sebelumnya"))
     return errs
 
 
@@ -296,7 +301,11 @@ def resolve_timing(spec, lib, ch, D, vanish_dur):
     vd = max(0.8 * f, min(vanish_dur, D - mins["seen"] - mins["danger"] - mins["aftermath"]))
     if wv:   # keep the cue word: a late word shortens the vanish (down to 60 %) before the start moves off the word
         vd = max(min(vd, 0.8 * f), min(vd, max(vanish_dur * 0.6, D - mins["aftermath"] - tv)))
-    vs = min(max(tv, mins["seen"] + mins["danger"]), D - mins["aftermath"] - vd)
+    vs = min(max(tv, mins["seen"] + mins["danger"], VANISH_FLOOR * D), D - mins["aftermath"] - vd)
+    tail = max(TAIL_MIN, TAIL_RATIO * D)
+    if D - vs - vd > tail:   # an early vanish word would leave seconds of still sea: a slower vanish first, then a later one
+        vd = max(vd, min(vanish_dur * 1.4, 4.0, D - tail - vs))
+        vs = max(vs, D - tail - vd)
     if wd and mins["seen"] <= td <= vs - mins["danger"]:
         ds = td
     else:
@@ -338,12 +347,16 @@ def _when_ok(when, facts):
     return all(facts.get(k) in v for k, v in (when or {}).items())
 
 
-def choose(beat, want, facts, seed, lib=None):
+def choose(beat, want, facts, seed, lib=None, prev=None):
+    """Variant id for a beat: the one asked for, else a seeded pick among those whose 'when' fits the facts and whose
+    'after' (when set) names the variant picked for the beat before (prev), so danger -> vanish -> aftermath read as one."""
     lib = lib or library_data()
     pool = lib["beats"][beat]
     if want and want != "auto":
         return want
     cands = [(k, v) for k, v in sorted(pool.items()) if _when_ok(v.get("when"), facts)] or sorted(pool.items())
+    if prev:
+        cands = [(k, v) for k, v in cands if prev in v.get("after", [prev])] or cands
 
     def w(v):   # a variant made for these facts (its 'when' matched) counts double against the generic ones
         return max(0.0, v.get("weight", 1.0)) * (2.0 if v.get("when") else 1.0)
@@ -356,20 +369,67 @@ def choose(beat, want, facts, seed, lib=None):
     return cands[-1][0]
 
 
+NEG_RE = re.compile(r"(?:tidak|tak|tanpa|bukan|belum|no|without)\s+(?:\w+\s+){0,2}$")
+
+
+def _mentions(low, words):
+    """(said, denied): a word is said plainly, or only after a negation ('tidak punya radio', 'tanpa badai')."""
+    said = denied = False
+    for w in words:
+        for m in re.finditer(re.escape(w), low):
+            if NEG_RE.search(low[max(0, m.start() - 40):m.start()]):
+                denied = True
+            else:
+                said = True
+    return said, denied
+
+
+def _kind_hint(text, years=True):
+    """'steam' / 'sail' when the text says it (ship words, or a year when years=True), else None. One scene's year can be a
+    later one ('Tahun 1999, pemburu bangkai...'), so a scene goes by ship words only; the whole story by its earliest year."""
+    from .recipes import SAIL_WORDS, STEAM_WORDS, ship_kind
+    t = " " + (text or "").lower() + " "
+    if any(w in t for w in SAIL_WORDS + STEAM_WORDS) or (years and re.search(r"\b(1[6-9]\d\d|20\d\d)\b", t)):
+        return ship_kind(text)
+    return None
+
+
+def _weather_hint(low):
+    for name, words in (("storm", STORM_WORDS), ("fog", FOG_WORDS)):
+        if _mentions(low, words)[0]:
+            return name
+    return None
+
+
+def story_facts(p):
+    """What the whole story says (title, topic, every scene's narration): ship kind, weather, radio, and a seed key that
+    differs per video. Stored on the vanish scene (sc['story']) so a rebuild of that scene alone still knows it."""
+    text = " ".join([p.get("title") or "", p.get("topic") or ""] + [s.get("narration") or "" for s in p.get("scenes") or []])
+    low = " %s " % text.lower()
+    said, denied = _mentions(low, RADIO_WORDS)
+    return {"key": str(p.get("id") or p.get("title") or ""), "kind": _kind_hint(text), "weather": _weather_hint(low),
+            "radio": False if _mentions(low, ("radio",))[1] else (said or None)}
+
+
 def facts_of(spec, sc, pr):
+    """Ship kind, weather and radio: recipe params > spec > what this scene says > what the whole story says (sc['story'])."""
     from .recipes import ship_kind
     text = " %s %s " % (sc.get("narration", ""), pr.get("text", ""))
     low = text.lower()
+    story = sc.get("story") or {}
     f = dict(spec.get("facts") or {})
     kind = pr.get("kind") or (spec.get("ship") or {}).get("kind") or "auto"
     weather = pr.get("weather") or f.get("weather") or "auto"
     radio = pr.get("radio", f.get("radio", "auto"))
     if kind not in ("steam", "sail"):
-        kind = ship_kind(text)
+        kind = _kind_hint(text, years=False) or story.get("kind") or ship_kind(text)
     if weather not in ("calm", "fog", "storm"):
-        weather = "storm" if any(w in low for w in STORM_WORDS) else "fog" if any(w in low for w in FOG_WORDS) else "calm"
+        weather = _weather_hint(low) or story.get("weather") or "calm"
     if isinstance(radio, str):
-        radio = {"true": True, "ya": True, "false": False, "tidak": False}.get(radio.lower(), any(w in low for w in RADIO_WORDS))
+        radio = {"true": True, "ya": True, "false": False, "tidak": False}.get(radio.lower())
+        if radio is None:   # this scene's own words win; else the whole story ('tidak punya radio' anywhere = no radio)
+            said, denied = _mentions(low, RADIO_WORDS)
+            radio = True if said else False if denied else bool(story.get("radio"))
     return {"kind": kind, "weather": weather, "radio": bool(radio)}
 
 
@@ -588,12 +648,12 @@ def build(sc, spec, pr=None, ch=None):
         raise ValueError("JSON adegan hilang tidak valid: " + "; ".join(errs[:6]))
     ch = ch if ch is not None else recipes.chunks_of(sc)
     D = float(sc["duration"])
-    seed = str(pr.get("seed") or spec.get("seed") or sc.get("id") or "0")
+    seed = str(pr.get("seed") or spec.get("seed") or (sc.get("story") or {}).get("key") or sc.get("id") or "0")   # per video, not per scene id
     facts = facts_of(spec, sc, pr)
-    picks = {}
+    picks, prev = {}, None
     for beat in BEATS:
         b = spec["beats"][beat]
-        vid = choose(beat, b["variant"], facts, seed, lib)
+        vid = prev = choose(beat, b["variant"], facts, seed, lib, prev)
         v = lib["beats"][beat][vid]
         picks[beat] = (vid, v, _params(v, b.get("params"), seed, beat))
     vdur = spec["beats"]["vanish"].get("duration") or picks["vanish"][1].get("duration") or 2.4
@@ -676,7 +736,8 @@ def check(sc):
       V01 hold: ship and camera still during the hold before the vanish
       V02 layered: ship parts disappear at >= 3 different moments
       V03 gone: the ship (all but the wake) is gone soon after the vanish beat, the wake before the end
-      V04 cue: the vanish starts on its cue word (moved by more than 0.6 s = warning)
+      V04 cue: the vanish starts on its cue word; moved more than 0.6 s EARLIER (scene too short) = warning. Later is by
+          design: an early word is held until VANISH_FLOOR of the scene and the still tail is kept short
       V05 aftermath: at least 1.2 s of empty sea after the vanish
       V06 keyframes: known easings, no overlapping segments of one property"""
     from . import validator
@@ -716,8 +777,8 @@ def check(sc):
         elif eval_layer(l, t_check)["opacity"] > 0.05:
             add("V03", "error", "%s masih terlihat setelah tahap hilang." % l["id"])
     cues = rep.get("cues") or {}
-    if cues.get("vanish_word") and abs(cues.get("vanish_shifted") or 0) > 0.6:
-        add("V04", "warning", "Hilang dimulai %.1f dtk dari kata '%s' (scene terlalu pendek di sekitarnya)." % (cues["vanish_shifted"], cues["vanish_word"]))
+    if cues.get("vanish_word") and (cues.get("vanish_shifted") or 0) < -0.6:
+        add("V04", "warning", "Hilang dimulai %.1f dtk sebelum kata '%s' (scene terlalu pendek di sekitarnya)." % (-cues["vanish_shifted"], cues["vanish_word"]))
     if T["aftermath"][1] - T["aftermath"][0] < 1.2:
         add("V05", "warning", "Sisa setelah hilang hanya %.1f dtk." % (T["aftermath"][1] - T["aftermath"][0]))
     for o in [sc["camera"]] + sc["layers"]:

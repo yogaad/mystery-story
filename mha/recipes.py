@@ -1833,10 +1833,15 @@ def apply_project(p):
             _restore_pre(pre, sc, RECIPES[rid]["pre_shot"])
     models.retime(p)
     n = 0
+    story = None
     for i, sc in enumerate(scenes):
         rid = (sc.get("recipe") or {}).get("id")
         if rid not in BUILD:
             continue
+        if rid == "vanish_json":   # the ship's kind / weather / radio come from the whole story, the seed from this video
+            from . import vanish
+            story = story or vanish.story_facts(p)
+            sc["story"] = story
         apply_scene(sc)
         finish_validity(sc)
         polish(sc, "manual_" + rid)

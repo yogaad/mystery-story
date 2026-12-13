@@ -140,6 +140,9 @@ window.MHA = (function () {
       H("div", "mha-road", world, "");
       var cl2 = H("div", "mha-roadline", world, "");
       tl.fromTo(cl2, { backgroundPositionX: "0px" }, { backgroundPositionX: "-1200px", duration: dur, ease: "none" }, 0);
+    } else if (bg.t === "video") {   // a shot only the Python engine draws (ship vanish), rendered to a clip (static video markup)
+      var vid = root.querySelector("video");   // markup in the template so HyperFrames seeks it; moved into the world so the wipe reveals it
+      if (vid) { vid.className = "mha-video"; world.appendChild(vid); }
     } else if (bg.t === "paper") {
       H("div", "mha-desk", world);
     } else if (bg.t === "night") {
@@ -150,9 +153,11 @@ window.MHA = (function () {
       if (bg.t !== "map") tl.fromTo(world, { scale: 1.07 }, { scale: 1, duration: 0.9, ease: "power2.out", transformOrigin: "50% 50%" }, 0);   // (a map's world scale belongs to its camera)
     }
     if (bg.frame) H("div", "mha-frame", stage);   // photo-print border: the picture reads as an archive print
-    H("div", "mha-vig", stage);
-    var grain = H("div", "mha-grain", stage);
-    tl.fromTo(grain, { backgroundPosition: "0px 0px" }, { backgroundPosition: "90px 60px", duration: dur, ease: "none" }, 0);
+    if (bg.t !== "video") {   // the clip already has its own vignette and grain
+      H("div", "mha-vig", stage);
+      var grain = H("div", "mha-grain", stage);
+      tl.fromTo(grain, { backgroundPosition: "0px 0px" }, { backgroundPosition: "90px 60px", duration: dur, ease: "none" }, 0);
+    }
 
     if (spec.thumb) {   // frame 0 is the thumbnail: a hook picture with big type, gone after 0.3 s
       var th = H("div", "mha-thumb", stage, "", "background-image:url(" + spec.thumb.src + ")");

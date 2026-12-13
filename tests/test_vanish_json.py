@@ -259,7 +259,129 @@ class NarrationWordsTest(unittest.TestCase):
         want = vanish.word_time(ch, "tidak pernah")
         self.assertIsNotNone(want)
         self.assertEqual(sc["vanish"]["cues"]["vanish_word"], "tidak pernah")
-        self.assertLess(abs(sc["vanish"]["timing"]["vanish"][0] - want), 0.7)
+        # on the word, or held until VANISH_FLOOR of the scene when the word comes early (never before the word)
+        vs = sc["vanish"]["timing"]["vanish"][0]
+        self.assertLess(abs(vs - max(want, vanish.VANISH_FLOOR * sc["duration"])), 0.05)
+
+
+WARATAH = [("Juli 1909. Kapal uap baru Waratah berlayar di lepas pantai Afrika Selatan, lalu lenyap tanpa jejak.", "fact"),
+           ("Kapal ini tidak punya radio. Esok paginya, kapal lain bertukar sinyal lampu dengannya.", "fact"),
+           ("Sidang menduga kapal itu terbalik dihantam badai besar.", "theory"),
+           ("Tak satu pun dari 211 orang itu ditemukan. Di mana Waratah kini beristirahat?", "question")]
+
+
+def story(lines=WARATAH, pid="ss-waratah"):
+    p = models.new_project("SS Waratah")
+    p["id"] = pid
+    p["scenes"] = [models.new_scene(i + 1, t, v, 8.0) for i, (t, v) in enumerate(lines)]
+    return p
+
+
+class StoryFactsTest(unittest.TestCase):
+    def test_whole_story_decides_ship_weather_radio(self):
+        p = story()
+        f = vanish.story_facts(p)
+        self.assertEqual((f["kind"], f["weather"], f["radio"], f["key"]), ("steam", "storm", False, "ss-waratah"))
+        last = p["scenes"][-1]   # says nothing about the ship: alone it was drawn as a calm sailing ship
+        self.assertEqual(vanish.facts_of({}, last, {}), {"kind": "sail", "weather": "calm", "radio": False})
+        last["story"] = f
+        self.assertEqual(vanish.facts_of({}, last, {}), {"kind": "steam", "weather": "storm", "radio": False})
+
+    def test_scene_words_and_params_win_over_story(self):
+        sc = models.new_scene(1, "Kapal layar itu masuk kabut, lalu pesan radio terakhir terputus.", "question", 8.0)
+        sc["story"] = {"kind": "steam", "weather": "storm", "radio": False, "key": "x"}
+        self.assertEqual(vanish.facts_of({}, sc, {}), {"kind": "sail", "weather": "fog", "radio": True})
+        self.assertEqual(vanish.facts_of({}, sc, {"kind": "steam", "weather": "calm", "radio": "false"}),
+                         {"kind": "steam", "weather": "calm", "radio": False})
+
+    def test_a_later_year_in_the_scene_does_not_make_a_steamer(self):
+        p = story([("Desember 1872, kapal layar itu berangkat.", "fact"), ("Tahun 1999, sebuah tim menyelam mencarinya.", "question")])
+        sc = p["scenes"][-1]
+        sc["story"] = vanish.story_facts(p)
+        self.assertEqual(vanish.facts_of({}, sc, {})["kind"], "sail")
+
+    def test_negated_words_do_not_count(self):
+        f = vanish.story_facts(story([("Malam itu tanpa badai dan tidak ada kabut. Kapal itu lenyap.", "fact")]))
+        self.assertIsNone(f["weather"])
+        self.assertIsNone(f["radio"])
+
+    def test_seed_differs_per_video_not_per_scene_id(self):
+        a, b = scene(), scene()
+        a["story"], b["story"] = {"key": "ss-waratah"}, {"key": "baychimo"}
+        ra, rb = built("auto", {"kind": "steam"}, a)["vanish"], built("auto", {"kind": "steam"}, b)["vanish"]
+        self.assertEqual((ra["seed"], rb["seed"]), ("ss-waratah", "baychimo"))
+        picks = {tuple(built("auto", {"kind": "steam"}, dict(scene(), story={"key": "v%d" % k}))["vanish"]["variants"].values())
+                 for k in range(12)}
+        self.assertGreater(len(picks), 3)
+        self.assertEqual(built("auto", {"kind": "steam", "seed": 7}, a)["vanish"]["seed"], "7")   # an explicit seed still wins
+
+    def test_apply_project_stores_story_on_vanish_scene(self):
+        p = story()
+        sc = p["scenes"][-1]
+        recipes.set_recipe(sc, "vanish_json", {"spec": "auto"})
+        models.retime(p)
+        recipes.apply_project(p)
+        sc = next(s for s in p["scenes"] if (s.get("recipe") or {}).get("id") == "vanish_json")
+        self.assertEqual(sc["vanish"]["facts"], {"kind": "steam", "weather": "storm", "radio": False})
+        self.assertEqual(sc["vanish"]["seed"], "ss-waratah")
+
+
+class BeatsFitTest(unittest.TestCase):
+    def test_vanish_and_aftermath_follow_their_danger(self):
+        lib = vanish.library_data()
+        for weather in ("calm", "fog", "storm"):
+            for k in range(40):
+                v = built("auto", {"kind": "steam", "weather": weather, "seed": k})["vanish"]["variants"]
+                for beat, prev in (("vanish", "danger"), ("aftermath", "vanish")):
+                    after = lib["beats"][beat][v[beat]].get("after")
+                    if after:
+                        self.assertIn(v[prev], after, (weather, k, v))
+
+    def test_explicit_variant_ignores_after(self):
+        sc = built("auto", {"kind": "steam", "weather": "calm", "seed": 1})
+        spec = vanish.load_spec("auto")
+        spec["beats"]["danger"]["variant"] = "lights_flicker"
+        spec["beats"]["vanish"]["variant"] = "fog_swallow"
+        vanish.build(sc, spec, {"kind": "steam"})
+        self.assertEqual(sc["vanish"]["variants"]["vanish"], "fog_swallow")
+
+    def test_library_rejects_unknown_after(self):
+        lib = copy.deepcopy(vanish.library_data())
+        lib["beats"]["vanish"]["fog_swallow"]["after"] = ["no_such_danger"]
+        self.assertIn("no_such_danger", " ".join(vanish.validate_library(lib)))
+
+
+class PacingTest(unittest.TestCase):
+    def long_scene(self, first):
+        """10.85 s question scene whose first words are `first` (the vanish word early, as in the audit)."""
+        sc = models.new_scene(1, "", "question", 10.85, "open_ending")
+        ph = [first, "Tak satu pun dari mereka ditemukan.", "Ke mana kapal itu pergi?"]
+        sc["narration"] = " ".join(ph)
+        t, ch = 0.3, []
+        for x in ph:
+            ch.append({"text": x, "start": round(t, 3), "end": round(t + 0.38 * len(x.split()), 3)})
+            t = ch[-1]["end"] + 0.3
+        sc["subtitles"].update({"auto": False, "chunks": ch})
+        return sc
+
+    def test_early_word_does_not_leave_a_long_still_tail(self):
+        for spec in ("fog_swallow", "lights_out", "storm_wave", "auto"):
+            sc = built(spec, {"kind": "steam"}, self.long_scene("Lenyap begitu saja di laut malam."))
+            T, D = sc["vanish"]["timing"], 10.85
+            self.assertGreaterEqual(T["vanish"][0], vanish.VANISH_FLOOR * D - 1e-6, spec)
+            self.assertLessEqual(T["aftermath"][1] - T["aftermath"][0], max(vanish.TAIL_MIN, vanish.TAIL_RATIO * D) + 0.01, spec)
+            self.assertGreaterEqual(T["aftermath"][1] - T["aftermath"][0], 1.2, spec)
+            self.assertLessEqual(T["vanish"][1] - T["vanish"][0], 4.0 + 1e-6, spec)
+            self.assertEqual(errors(sc), [], spec)
+            self.assertNotIn("V04", {i["code"] for i in vanish.check(sc)}, spec)   # held later on purpose: no warning
+
+    def test_late_word_still_on_the_word(self):
+        sc = built("fog_swallow", {"kind": "steam"}, self.long_scene("Kapal itu berlayar pelan di laut malam."))
+        ch = sc["subtitles"]["chunks"]
+        want = vanish.word_time(ch, "ditemukan")
+        self.assertIsNotNone(want)
+        sc = built("fog_swallow", {"kind": "steam", "cue_vanish": "ditemukan"}, self.long_scene("Kapal itu berlayar pelan di laut malam."))
+        self.assertLess(abs(sc["vanish"]["timing"]["vanish"][0] - want), 0.05)
 
 
 if __name__ == "__main__":

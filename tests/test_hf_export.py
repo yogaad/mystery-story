@@ -1,8 +1,14 @@
 """HyperFrames export: beats are pinned to the narration (cue word -> seconds a -> b) and radio/phone scenes get a call effect."""
+import json
+import os
+import shutil
+import subprocess
 import tempfile
 import unittest
+from unittest import mock
 
-from mha import hf_export, models
+from mha import audio, hf_export, models, recipes
+from tests.test_vanish_json import scene as vanish_scene
 
 
 def scene(text, chunks, dur=8.0, **kw):
@@ -24,6 +30,83 @@ class HfExportTest(unittest.TestCase):
         sc = scene("Datang pesan radio terakhir.", [("Datang pesan radio terakhir.", 0.3, 3.0)])
         self.assertEqual(hf_export._find_call(sc), ("radio", "radio"))
         self.assertEqual(hf_export._find_call(scene("Kapal berlayar.", [("Kapal berlayar.", 0.3, 2.0)])), (None, None))
+
+
+
+def vanish_project(rid="vanish_json", n=2):
+    """n scenes, the last one a ship-vanish recipe scene, built as apply_project builds it."""
+    p = models.new_project("Uji klip")
+    p["scenes"] = [scene("Kapal uap itu berangkat tahun 1909.", [("Kapal uap itu berangkat tahun 1909.", 0.3, 3.0)], dur=4.0)
+                   for _ in range(n - 1)] + [vanish_scene()]
+    for k, s in enumerate(p["scenes"]):
+        s["id"] = "sc_%02d" % (k + 1)
+    recipes.set_recipe(p["scenes"][-1], rid, {"spec": "storm_wave", "text": "Tak pernah tiba"} if rid == "vanish_json" else {"text": "Tak pernah tiba"})
+    models.retime(p)
+    recipes.apply_project(p)
+    return p
+
+
+def fake_render(q, out, hold):
+    with open(out, "w") as f:
+        json.dump({"scenes": [s["id"] for s in q["scenes"]], "hold": hold}, f)
+
+
+class VanishClipTest(unittest.TestCase):
+    """The ship-vanish shot is drawn only by the Python engine: HyperFrames plays it as a clip, not an empty night."""
+
+    def test_vanish_scenes_become_a_clip(self):
+        for rid in hf_export.CLIP_RECIPES:
+            p = vanish_project(rid)
+            hf = tempfile.mkdtemp()
+            sc = p["scenes"][-1]
+            with mock.patch.object(hf_export, "_render_clip", side_effect=fake_render) as r:
+                spec, sfx, _ = hf_export.scene_spec(p, sc, len(p["scenes"]) - 1, hf)
+                hf_export.scene_spec(p, sc, len(p["scenes"]) - 1, hf)   # same scene again: cached, not re-rendered
+            self.assertEqual(r.call_count, 1, rid)
+            self.assertEqual(spec["bg"]["t"], "video", rid)
+            self.assertTrue(spec["bg"]["src"].startswith("assets/clips/%s_" % sc["id"]), rid)
+            with open(os.path.join(hf, spec["bg"]["src"])) as f:
+                self.assertEqual(json.load(f), {"scenes": [sc["id"]], "hold": 0.0})   # the last scene: nothing wipes over it
+            self.assertEqual(spec["bg"]["dur"], round(sc["duration"], 2))
+            self.assertEqual(sorted(x[0] for x in sfx if x[0] != "reverse_swell"),
+                             sorted(x["sound_id"] for x in sc.get("sound_effects") or []), rid)
+            html = hf_export._composition(spec, "s02", "")
+            self.assertIn('<video id="clip_s02" src="%s" data-start="0"' % spec["bg"]["src"], html)
+            self.assertIn("muted", html)
+
+    def test_clip_holds_for_the_next_scene_and_changes_with_the_scene(self):
+        p = vanish_project()
+        p["scenes"] = p["scenes"][::-1]   # the vanish scene first: the next scene wipes over it
+        hf = tempfile.mkdtemp()
+        with mock.patch.object(hf_export, "_render_clip", side_effect=fake_render) as r:
+            spec, _, _ = hf_export.scene_spec(p, p["scenes"][0], 0, hf)
+            self.assertEqual(spec["bg"]["dur"], round(p["scenes"][0]["duration"] + hf_export.OVERLAP, 2))
+            p["scenes"][0]["layers"][0]["opacity"] = 0.5
+            spec2, _, _ = hf_export.scene_spec(p, p["scenes"][0], 0, hf)
+        self.assertEqual(r.call_count, 2)
+        self.assertNotEqual(spec["bg"]["src"], spec2["bg"]["src"])
+
+    def test_other_scenes_untouched(self):
+        p = vanish_project()
+        with mock.patch.object(hf_export, "_render_clip", side_effect=fake_render) as r:
+            spec, _, _ = hf_export.scene_spec(p, p["scenes"][0], 0, tempfile.mkdtemp())
+        self.assertEqual(r.call_count, 0)
+        self.assertNotEqual(spec["bg"]["t"], "video")
+        self.assertNotIn("<video", hf_export._composition(spec, "s01", ""))
+
+    @unittest.skipUnless(shutil.which(audio._ffmpeg()) or os.path.exists(audio._ffmpeg()), "ffmpeg not installed")
+    def test_real_clip_render(self):
+        p = vanish_project()
+        p["settings"].update(width=216, height=384)   # small: the test checks length and captions, not looks
+        hf = tempfile.mkdtemp()
+        p["scenes"] = p["scenes"][::-1]
+        spec, _, _ = hf_export.scene_spec(p, p["scenes"][0], 0, hf)
+        out = os.path.join(hf, spec["bg"]["src"])
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", out],
+                               capture_output=True, text=True, check=True)
+        info = json.loads(probe.stdout)
+        self.assertEqual([s["codec_type"] for s in info["streams"]], ["video"])   # silent: the mix carries the sound
+        self.assertAlmostEqual(float(info["format"]["duration"]), spec["bg"]["dur"], delta=0.1)
 
 
 if __name__ == "__main__":

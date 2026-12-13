@@ -8,14 +8,17 @@ explicit "beats" list on the scene (the LLM may pin them itself: {"type", "cue":
 timings come from the existing project (AI picture, OSM map base, recipe params, subtitle chunks, mixed audio), so nothing is redrawn
 by hand: the same storyboard drives any story (ship, plane, anything that sails or flies from A to B and is lost).
 """
+import copy
+import hashlib
 import json
 import math
 import os
 import re
 import shutil
+import subprocess
 import sys
 
-from . import audio, export, geomap, recipes, store
+from . import audio, export, geomap, models, recipes, store
 from .library import ASSETS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -295,6 +298,44 @@ def _beat_sound(b, dur):
     return sfx, amb
 
 
+CLIP_RECIPES = ("vanish_json", "vanish_horizon")   # drawn only by the Python engine: HyperFrames plays them as a video clip
+CLIP_FPS = 30
+
+
+def _render_clip(q, out, hold):
+    """Python render of the one-scene project q -> silent mp4 without captions (HyperFrames adds its own), last frame held
+    `hold` s so the next scene can wipe over it."""
+    from . import render
+    raw = out + ".raw.mp4"
+    render.render(q, raw, fps=CLIP_FPS, with_audio=False, hidden_roles=("subtitle",), log=lambda *a: None)
+    if hold > 0:
+        subprocess.run([audio._ffmpeg(), "-y", "-v", "error", "-i", raw, "-vf", "tpad=stop_mode=clone:stop_duration=%.2f" % hold,
+                        "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+        os.remove(raw)
+    else:
+        os.replace(raw, out)
+
+
+def _scene_clip(p, sc, i, hf):
+    """hf-relative path of the scene rendered as a clip; cached by the scene's content (a re-export renders only what changed)."""
+    s = copy.deepcopy(sc)
+    s["transition_in"] = {"type": "cut", "duration": 0.0}
+    s["transition_out"] = {"type": "cut", "duration": 0.0}
+    q = copy.deepcopy(p)
+    q["scenes"] = [s]
+    models.retime(q)
+    hold = OVERLAP if i + 1 < len(p["scenes"]) else 0.0
+    key = hashlib.sha1(json.dumps([s, q.get("settings"), hold], sort_keys=True, default=str).encode()).hexdigest()[:10]
+    rel = "assets/clips/%s_%s.mp4" % (sc["id"], key)
+    out = os.path.join(hf, rel)
+    if not os.path.exists(out):
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        tmp = out[:-4] + ".tmp.mp4"
+        _render_clip(q, tmp, hold)
+        os.replace(tmp, out)
+    return rel
+
+
 def scene_spec(p, sc, i, hf):
     """(spec, extra_sfx) for one scene: background + beats in scene-local seconds."""
     dur = round(float(sc["duration"]), 2)
@@ -307,7 +348,10 @@ def scene_spec(p, sc, i, hf):
     ai = img.get("name") and img.get("source") == "ai"
     if rid in ("route_map", "lost_map", "theory_map") and not (pr.get("places") or recipes._places(pr, sc)):
         rid = None
-    if rid == "route_map":
+    if rid in CLIP_RECIPES:
+        bg = {"t": "video", "src": _scene_clip(p, sc, i, hf), "dur": round(dur + (OVERLAP if i + 1 < len(p["scenes"]) else 0.0), 2)}
+        sfx += [(x["sound_id"], x.get("volume", 0.35), x["start"]) for x in sc.get("sound_effects") or []]
+    elif rid == "route_map":
         bg, beats = _voyage(recipes._places(pr, sc), sc, pr, hf, dur)
         sfx += [("ocean_hull_lap", 0.4, 0.2)]
         if int(pr.get("reached") or 99) < len(recipes._places(pr, sc)):
@@ -387,7 +431,7 @@ def scene_spec(p, sc, i, hf):
         bg["open"] = True
         if not any(s[0] == "reverse_swell" for s in sfx):
             sfx.append(("reverse_swell", 0.5, 0.0))
-    if v in VALIDITY_LABEL and rid != "myth_newspaper":
+    if v in VALIDITY_LABEL and rid not in ("myth_newspaper",) + CLIP_RECIPES:   # a clip carries its own labels
         beats.append({"type": "label", "t0": 0.2, "text": VALIDITY_LABEL[v], "y": 330, "gold": True})
     if v == "myth" and rid == "myth_newspaper":
         beats.append({"type": "label", "t0": 0.2, "text": VALIDITY_LABEL[v], "y": 330, "gold": True})
@@ -464,8 +508,11 @@ def _thumb(p, hf):
 
 
 def _composition(spec, cid, runtime):
+    bg = spec.get("bg") or {}
+    clip = ('<video id="clip_CID" src="%s" data-start="0" data-duration="%.2f" data-track-index="0" muted playsinline></video>'
+            % (bg["src"], bg["dur"])) if bg.get("t") == "video" else ""   # static media: HyperFrames finds and seeks it; the runtime moves it into the stage
     return ("<template>\n<style>\n" + CSS + "\n</style>\n"
-            + '<div id="root" data-composition-id="CID" data-width="1080" data-height="1920"></div>\n<script>\n' + runtime + "\n"
+            + '<div id="root" data-composition-id="CID" data-width="1080" data-height="1920">' + clip + '</div>\n<script>\n' + runtime + "\n"
             + '(function(){var R=document.querySelector(\'[data-composition-id="CID"]\');var tl=gsap.timeline({paused:true});'
             + "MHA.build(tl,R," + json.dumps(spec, ensure_ascii=False) + ');window.__timelines["CID"]=tl;})();\n</script>\n</template>\n').replace("CID", cid)
 

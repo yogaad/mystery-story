@@ -3,6 +3,7 @@
 .mha-world{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .mha-ui{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
 .mha-img{position:absolute;left:0;top:0;width:1080px;height:1920px;background-size:cover;background-position:center}
+.mha-video{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
 .mha-vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.55) 100%);z-index:30}
 .mha-grain{position:absolute;inset:-90px;opacity:.09;z-index:31;background-image:radial-gradient(rgba(255,255,255,.9) 1px,transparent 1.4px);background-size:7px 7px}
 .mha-rain{position:absolute;inset:0;opacity:.28;background-image:repeating-linear-gradient(100deg,transparent 0 14px,rgba(210,225,240,.55) 14px 15px);background-size:160px 160px}
