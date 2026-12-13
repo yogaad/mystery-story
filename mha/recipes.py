@@ -1652,8 +1652,38 @@ def apply_scene(sc):
     cards = [l for l in sc["layers"] if l["id"].startswith(("ai_dim_", "ai_", "lbl_ai_"))]
     thumbs = [l for l in sc["layers"] if l["id"].startswith("thumb")]
     sc["layers"] = [l for l in sc["layers"] if l not in cards and l not in thumbs] + cards + thumbs   # the picture covers the labels
+    fit_texts(sc)
     compile_scene(sc)
     return True
+
+
+_FIT = {}
+
+
+def text_width(l, W=1080):
+    """Width in px of a text layer as the renderer draws it (same font, size and letter spacing)."""
+    from PIL import Image, ImageDraw
+    from .engine.raster import Assets
+    a = _FIT.get("assets") or _FIT.setdefault("assets", Assets())
+    font = a.font(l.get("font", "sans"), max(6, l.get("size", 0.03) * W), l.get("weight"))
+    t = l.get("text", "")
+    if l.get("tracking"):
+        t = (" " if l["tracking"] > 0.08 else " ").join(t)
+    return ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(t, font=font)
+
+
+def fit_texts(sc, margin=0.035):
+    """A text layer that would run off the frame (a long title, a label near the edge) gets a smaller size so it
+    fits, with a small margin. Text that already fits is left exactly as it is."""
+    for l in sc["layers"]:
+        if l.get("type") != "text" or not l.get("text"):
+            continue
+        x = float((l.get("position") or [0.5, 0.5])[0])
+        align = l.get("align", "center")
+        room = {"left": 1 - x, "right": x}.get(align, 2 * min(x, 1 - x) if align == "center" else 1) - margin
+        w = text_width(l) / 1080
+        if room > 0.05 and w > room:
+            l["size"] = round(l.get("size", 0.03) * room / w * 0.98, 4)
 
 
 def _new_pre(sc, rid, synced=False):

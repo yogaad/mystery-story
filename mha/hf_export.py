@@ -210,6 +210,21 @@ def _setting(p):
     return "sea"
 
 
+CAP_TOP = 1390                                  # index.html .cap: top 1390 px, 44 px text, 1.25 line height, 12 px padding
+CAP_BAND = (CAP_TOP - 14, CAP_TOP + 3 * 55 + 24 + 14)   # where a caption of up to 3 lines sits, with a small gap
+LABEL_H = 70                                    # a label pill: 38 px text + 2 x 16 px padding
+
+
+def _in_band(y):
+    """A label centred at y touches the caption band."""
+    return y + LABEL_H / 2 > CAP_BAND[0] and y - LABEL_H / 2 < CAP_BAND[1]
+
+
+def _off_band(y):
+    """A label the LLM put where the captions are moves just above them (same side of the frame)."""
+    return CAP_BAND[0] - LABEL_H / 2 - 6 if _in_band(y) else y
+
+
 def _frac(v, size):
     """A coordinate the LLM gave as a fraction of the frame (<= 1.5) becomes pixels; anything bigger is already pixels."""
     return v * size if isinstance(v, (int, float)) and abs(v) <= 1.5 else v
@@ -466,13 +481,24 @@ def scene_spec(p, sc, i, hf):
         if b["type"] == "radar":
             end = b.get("t1") or dur
             b["lost_at"] = round(min(max(b.get("lost_at", end - 1.5), b["t0"] + 1.2), end - 0.7), 2)
-    # labels on screen at the same time are stacked, never printed on top of each other
+    # labels stay out of the caption band and are stacked, never printed on top of each other or of a caption
     lab = sorted((b for b in beats if b["type"] == "label" and not b.get("world")), key=lambda b: b["t0"])
     for i2, b in enumerate(lab):
-        for o in lab[:i2]:
-            same_time = b["t0"] < (o.get("t1") or dur) and o["t0"] < (b.get("t1") or dur)
-            if same_time and abs(float(b.get("y", 0)) - float(o.get("y", 0))) < 78:
-                b["y"] = float(o["y"]) + 84
+        b["y"] = _off_band(float(b.get("y", 0)))
+        near = [o for o in lab[:i2] if b["t0"] < (o.get("t1") or dur) and o["t0"] < (b.get("t1") or dur)]
+        for _ in range(len(near) * 2 + 1):
+            o = next((o for o in near if abs(b["y"] - float(o["y"])) < 78), None)
+            if o is None:
+                break
+            b["y"] = float(o["y"]) + 84 if not _in_band(float(o["y"]) + 84) else min(float(x["y"]) for x in near) - 84
+    # people standing in the frame (not in the moving world) keep their feet above the captions
+    for b in beats:
+        if b["type"] == "people" and not b.get("world") and not b.get("ring"):
+            s, y = float(b.get("scale") or 1), float(b.get("y") or 1000)
+            rows, rg = int(b.get("rows") or 1), float(b.get("rowgap") or 70)
+            bottom = y + 66 * s + max(0.0, (rows - 1) * rg)
+            if bottom > CAP_BAND[0]:
+                b["y"] = round(y - (bottom - CAP_BAND[0]), 1)
     # full-screen panels (call, radar, paper, count, whiteout) never play on top of each other: the later one waits for the earlier
     panels = sorted((b for b in beats if b["type"] in ("call", "radar", "paper", "count", "whiteout")), key=lambda b: b["t0"])
     for prev, nxt in zip(panels, panels[1:]):

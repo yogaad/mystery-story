@@ -298,7 +298,12 @@ window.MHA = (function () {
         if (b.label) { var cl = H("div", "mha-calllabel", panel, b.label); fade(tl, cl, a + 0.2); }
         var msg = H("div", "mha-msg", panel, "");
         var txt = b.text || "", chars = [];
-        for (var ci = 0; ci < txt.length; ci++) chars.push(H("span", "", msg, txt[ci] === " " ? "&nbsp;" : txt[ci]));
+        var words = txt.split(" ");   // letters typed one by one; a long line wraps between words, never off the frame
+        words.forEach(function (w, wi) {
+          var ws = H("span", "mha-word", msg, "");
+          for (var ci = 0; ci < w.length; ci++) chars.push(H("span", "", ws, w[ci]));
+          if (wi < words.length - 1) chars.push(H("span", "", msg, " "));
+        });
         gsap.set(chars, { opacity: 0 });
         var t0m = a + (b.type_at || 1.0), per = Math.min(0.07, Math.max(0.02, (b.type_for || 1.6) / Math.max(1, chars.length)));
         chars.forEach(function (c, i3) { tl.set(c, { opacity: 1 }, t0m + i3 * per); });

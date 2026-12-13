@@ -33,6 +33,45 @@ class HfExportTest(unittest.TestCase):
 
 
 
+class CaptionBandTest(unittest.TestCase):
+    """Labels and people never sit on the captions; stacked labels never land in the caption band."""
+
+    def spec(self, beats):
+        sc = scene("Kapal itu ternyata kapal lain.", [("Kapal itu ternyata kapal lain.", 0.3, 4.0)], beats=beats)
+        return hf_export.scene_spec({}, sc, 0, tempfile.mkdtemp())[0]["beats"]
+
+    def test_label_in_caption_band_moves_up(self):
+        lab = [b for b in self.spec([{"type": "label", "t0": 0.5, "text": "Ternyata: Nailsea Meadow", "y": 0.82}]) if b["type"] == "label"]
+        self.assertFalse(hf_export._in_band(lab[0]["y"]))
+        self.assertGreater(lab[0]["y"], 1200)   # still low in the frame, just above the captions
+
+    def test_label_elsewhere_untouched(self):
+        lab = [b for b in self.spec([{"type": "label", "t0": 0.5, "text": "x", "y": 780}]) if b["type"] == "label"]
+        self.assertEqual(lab[0]["y"], 780)
+
+    def test_stacked_labels_go_up_not_into_captions(self):
+        beats = [{"type": "label", "t0": 0.5, "text": "a", "y": 1320}, {"type": "label", "t0": 0.6, "text": "b", "y": 1320}]
+        lab = sorted((b["y"] for b in self.spec(beats) if b["type"] == "label"))
+        self.assertGreaterEqual(lab[1] - lab[0], 78)
+        self.assertFalse(any(hf_export._in_band(y) for y in lab))
+
+    def test_people_feet_above_captions(self):
+        ppl = [b for b in self.spec([{"type": "people", "t0": 0.5, "n": 6, "y": 1360, "scale": 1}]) if b["type"] == "people"][0]
+        self.assertLessEqual(ppl["y"] + 66 * ppl["scale"], hf_export.CAP_BAND[0])
+
+
+class FitTextTest(unittest.TestCase):
+    def test_long_title_shrinks_short_one_stays(self):
+        sc = models.new_scene(1, narration="x", validity="fact", duration=4.0)
+        long_t = recipes.text("title", "AMELIA EARHART: SINYAL TERAKHIR DI ATAS PASIFIK", 0.5, 0.105, 0.074, font="serif", tracking=0.06)
+        short_t = recipes.text("sub", "Pasifik, 1937", 0.5, 0.16, 0.03)
+        sc["layers"] = [long_t, short_t]
+        recipes.fit_texts(sc)
+        self.assertLess(long_t["size"], 0.074)
+        self.assertLessEqual(recipes.text_width(long_t) / 1080, 1 - 0.07 + 1e-3)
+        self.assertEqual(short_t["size"], 0.03)
+
+
 def vanish_project(rid="vanish_json", n=2):
     """n scenes, the last one a ship-vanish recipe scene, built as apply_project builds it."""
     p = models.new_project("Uji klip")
