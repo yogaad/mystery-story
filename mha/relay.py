@@ -19,14 +19,21 @@ LLM_MODEL = "cc/claude-opus-5-5"
 NOISE_DB, DRIFT = -48.0, 0.003
 
 
+class KeyMissing(RuntimeError):
+    pass
+
+
 def key(name):
     v = os.environ.get(name.upper())
     if not v:
-        r = subprocess.run(["security", "find-generic-password", "-a", os.environ.get("USER", ""), "-s", "aikeys:" + name, "-w"],
-                           capture_output=True, text=True)
-        v = r.stdout.strip()
+        try:   # macOS keychain; Linux has no `security`, so only the environment variable works there
+            r = subprocess.run(["security", "find-generic-password", "-a", os.environ.get("USER", ""), "-s", "aikeys:" + name, "-w"],
+                               capture_output=True, text=True)
+            v = r.stdout.strip()
+        except OSError:
+            v = ""
     if not v:
-        raise RuntimeError("key %s belum ada: jalankan `aikeys set %s`" % (name, name))
+        raise KeyMissing("key %s belum ada: isi env %s atau jalankan `aikeys set %s` (Mac)" % (name, name.upper(), name))
     return v
 
 

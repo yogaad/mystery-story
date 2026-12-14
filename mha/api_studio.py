@@ -44,6 +44,10 @@ def llm_prompt(req, body):
 def llm_generate(req, body):
     """Ask Opus 5.5 (9ai.imeijistudio.org) the research prompt for `topic`; returns the raw answer text for import."""
     p = llm_prompt(req, body)
+    try:
+        relay.key("imeiji_api_key")
+    except relay.KeyMissing as e:   # no point asking 3 times without a key
+        raise ApiError(400, "Gagal memanggil LLM: %s" % e)
     err = None
     for _ in range(3):   # the gateway sometimes cuts an answer short yet reports "stop": keep only answers that parse
         try:
