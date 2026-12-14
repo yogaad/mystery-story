@@ -1,0 +1,127 @@
+{
+  "title": "City of Glasgow 1854: Ratusan Penumpang yang Tak Pernah Tiba",
+  "topic": "Kapal uap City of Glasgow hilang di Atlantik Utara dalam pelayaran Liverpool ke Philadelphia, Maret 1854",
+  "mystery_type": "kapal hilang",
+  "template_id": "ship_vanished",
+  "sources": [
+    {
+      "id": "src_wiki",
+      "title": "Wikipedia: SS City of Glasgow (1850)",
+      "year": 2026,
+      "type": "ensiklopedia",
+      "reliability": "sekunder",
+      "url": "https://en.wikipedia.org/wiki/SS_City_of_Glasgow_(1850)"
+    },
+    {
+      "id": "src_tribune",
+      "title": "New York Tribune, dimuat ulang Daily Missouri Republican, 12 April 1854 (arsip Old Mersey Times)",
+      "year": 1854,
+      "type": "koran",
+      "reliability": "primer",
+      "url": "https://old-merseytimes.co.uk/cityofglasgow.html"
+    },
+    {
+      "id": "src_norway",
+      "title": "Norway Heritage: S.S. City of Glasgow, Inman Line",
+      "year": 2020,
+      "type": "basis data kapal",
+      "reliability": "sekunder",
+      "url": "https://norwayheritage.com/p_ship.asp?sh=cigla"
+    }
+  ],
+  "research_notes": [
+    {
+      "id": "n01",
+      "validity": "fact",
+      "beat": "hook",
+      "text": "Lebih dari 400 orang naik. Tak satu pun tiba.",
+      "source_ids": [
+        "src_wiki",
+        "src_norway"
+      ]
+    },
+    {
+      "id": "n02",
+      "validity": "fact",
+      "beat": "context",
+      "text": "Dari Liverpool, 1 Maret 1854, kapal uap City of Glasgow berangkat ke Philadelphia.",
+      "source_ids": [
+        "src_wiki",
+        "src_tribune"
+      ]
+    },
+    {
+      "id": "n03",
+      "validity": "fact",
+      "beat": "escalation",
+      "text": "Lambungnya besi, digerakkan baling-baling, dan sebagian besar penumpangnya membeli tiket kelas termurah.",
+      "source_ids": [
+        "src_wiki",
+        "src_norway"
+      ]
+    },
+    {
+      "id": "n04",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Batu baranya cukup untuk sekitar 26 hari. Sampai akhir Mei, kapal itu tidak pernah muncul di pelabuhan mana pun.",
+      "source_ids": [
+        "src_tribune",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n05",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Seminggu setelah keberangkatannya, kapal saudaranya, City of Manchester, menembus gunung es dan hamparan es di Atlantik Utara.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n06",
+      "validity": "fact",
+      "beat": "contradiction",
+      "text": "Oktober 1854, potongan haluan bertuliskan City of Glasgow terdampar di pantai Skotlandia, dekat Campbeltown.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n07",
+      "validity": "theory",
+      "beat": "theory",
+      "text": "Tapi temuan itu bisa jadi milik kapal lain bernama sama, yang berangkat dari Sungai Clyde bulan itu.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n08",
+      "validity": "theory",
+      "beat": "theory",
+      "text": "Dugaan terkuat tetap es: kapal itu menabrak es, atau terjebak di dalamnya.",
+      "source_ids": [
+        "src_wiki",
+        "src_tribune"
+      ]
+    },
+    {
+      "id": "n09",
+      "validity": "fact",
+      "beat": "climax",
+      "text": "Pemiliknya sempat mengira kapal itu hanya tertahan es dan masih punya cukup bekal. Kapal itu tak pernah kembali.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n10",
+      "validity": "question",
+      "beat": "open_ending",
+      "text": "Di titik mana Atlantik menelan kapal sebesar itu, tanpa satu saksi pun?",
+      "source_ids": []
+    }
+  ]
+}

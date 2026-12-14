@@ -1,0 +1,140 @@
+{
+  "title": "High Aim 6 2003: Kapal Ikan Tanpa Awak di Lepas Australia",
+  "topic": "Kapal ikan High Aim 6 ditemukan hanyut tanpa awak di lepas Australia Barat, Januari 2003",
+  "mystery_type": "kapal hilang awak",
+  "template_id": "ship_vanished",
+  "sources": [
+    {
+      "id": "src_taipei",
+      "title": "Taipei Times: berita kapal High Aim 6, 16 Januari 2003",
+      "year": 2003,
+      "type": "berita",
+      "reliability": "sekunder",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2003/01/16/191173"
+    },
+    {
+      "id": "src_taipei2",
+      "title": "Taipei Times: lanjutan penyelidikan High Aim 6, 16 Mei 2003",
+      "year": 2003,
+      "type": "berita",
+      "reliability": "sekunder",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2003/05/16/0000210755"
+    },
+    {
+      "id": "src_afp",
+      "title": "News24 (AFP): Karaoke calls clues to ghost ship, 18 Januari 2003",
+      "year": 2003,
+      "type": "berita kantor berita",
+      "reliability": "sekunder",
+      "url": "https://www.news24.com/World/Karaoke-calls-clues-to-ghost-ship-20030118"
+    },
+    {
+      "id": "src_wiki",
+      "title": "Wikipedia: High Aim 6",
+      "year": 2026,
+      "type": "ensiklopedia",
+      "reliability": "sekunder",
+      "url": "https://en.wikipedia.org/wiki/High_Aim_6"
+    }
+  ],
+  "research_notes": [
+    {
+      "id": "n01",
+      "validity": "fact",
+      "beat": "hook",
+      "text": "Mesinnya masih hidup. Orang-orangnya tidak ada.",
+      "source_ids": [
+        "src_taipei",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n02",
+      "validity": "fact",
+      "beat": "context",
+      "text": "Januari 2003, kapal ikan High Aim 6 terlihat hanyut sekitar 250 kilometer di lepas Broome, Australia Barat.",
+      "source_ids": [
+        "src_taipei",
+        "src_afp"
+      ]
+    },
+    {
+      "id": "n03",
+      "validity": "fact",
+      "beat": "escalation",
+      "text": "Kapal itu berangkat dari pelabuhan Liuchiu, Taiwan, 31 Oktober 2002, dengan kapten dan perwira asal Taiwan serta awak asal Indonesia.",
+      "source_ids": [
+        "src_wiki",
+        "src_taipei2",
+        "src_afp"
+      ]
+    },
+    {
+      "id": "n04",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Saat Angkatan Laut Australia naik ke kapal tanggal 8 Januari, mesinnya sudah mati dan kemudinya terkunci.",
+      "source_ids": [
+        "src_taipei",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n05",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Bahan bakar, makanan, dan air masih banyak. Barang pribadi tertinggal, dan ikan tangkapan membusuk di palka.",
+      "source_ids": [
+        "src_taipei",
+        "src_afp",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n06",
+      "validity": "fact",
+      "beat": "contradiction",
+      "text": "Tidak ada tanda perkelahian, dan tidak ada bukti sekoci diturunkan.",
+      "source_ids": [
+        "src_afp",
+        "src_taipei"
+      ]
+    },
+    {
+      "id": "n07",
+      "validity": "theory",
+      "beat": "theory",
+      "text": "Polisi Taiwan menduga terjadi pemberontakan di laut, tapi motifnya tidak pernah jelas.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n08",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Pencarian di laut seluas ribuan kilometer persegi tidak menemukan kapten maupun awaknya.",
+      "source_ids": [
+        "src_taipei2",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n09",
+      "validity": "fact",
+      "beat": "climax",
+      "text": "Lalu muncul petunjuk paling janggal: telepon genggam milik perwira kapal dipakai menelepon dari Bali.",
+      "source_ids": [
+        "src_taipei",
+        "src_afp"
+      ]
+    },
+    {
+      "id": "n10",
+      "validity": "question",
+      "beat": "open_ending",
+      "text": "Teleponnya hidup di Bali. Lalu, ke mana orang-orang dari kapal itu pergi?",
+      "source_ids": []
+    }
+  ]
+}
