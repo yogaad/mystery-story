@@ -1,0 +1,152 @@
+# Playbook Muse: video kapal harian
+
+Untuk agen Muse (Exort) yang hanya punya SSH ke server. Kualitas ada di engine (`mha/daily.py`), bukan di kamu.
+Tugasmu: jalankan, baca laporan, putuskan hal kecil, lapor ke user. Jangan improvisasi di luar daftar ini.
+
+## 1. Satu perintah sehari
+
+Scheduler (cron) sudah menjalankannya tiap hari. Kamu cukup baca hasilnya. Kalau perlu jalan manual:
+
+```sh
+docker exec mystery-story python -m mha.daily run
+```
+
+Ganti `mystery-story` dengan nama container app (`docker ps`). Yang terjadi di dalamnya, urut:
+
+1. Pilih topik bebas berikutnya dari antrean (`data/daily/topics.json` + tambahanmu).
+2. Pilih rencana hari ini dari ledger: hook, pembuka, penutup, gaya thumbnail, varian kamus kapal hilang.
+   Kombinasi yang sama tidak boleh dipakai dalam 30 video terakhir, dan tiap bagian beda dari video kemarin.
+3. LLM menulis naskah JSON (format MHA_IMPORT_V1) dengan rencana itu.
+4. Gerbang naskah: sumber, kerangka, rencana, koordinat peta, jumlah scene bergambar. Gagal = tidak diproduksi.
+5. Produksi: TTS, Whisper sync, recipe, maks 4 gambar AI, thumbnail, validator.
+6. Export HyperFrames + cek statis (scene kosong, label menimpa caption, peta).
+7. Render (HyperFrames bila `MHA_HF_CLI` ada, kalau tidak renderer Python).
+8. QC video (layar hitam, audio, ukuran, durasi) lalu skor 0-100.
+9. Lolos (tanpa gagal wajib, skor >= 80) = DRAFT. Gagal = ulang 1x dengan alasan gagal dikirim ke LLM. Gagal lagi = DITAHAN.
+
+Tidak ada upload. Hasil selalu draft di folder harian.
+
+## 2. Kode keluar
+
+| Kode | Arti | Yang kamu lakukan |
+|---|---|---|
+| 0 | Draft siap | Lapor ke user: judul, skor, path video. Tunggu persetujuan. |
+| 2 | Ditahan | Lapor ke user: topik + 1-3 masalah teratas dari `report.md`. Jangan ulang lebih dari 1x hari itu. |
+| 3 | Antrean habis | Usulkan 3-5 topik baru ke user (lihat bagian 5). |
+| 4 | Run lain masih jalan | Tunggu, cek lagi 30 menit kemudian. Jangan hapus `.lock` kecuali sudah lewat 4 jam. |
+| 1 | Crash | Kirim 20 baris terakhir log ke user. Jangan ubah kode. |
+
+## 3. Baca laporan
+
+```sh
+docker exec mystery-story python -m mha.daily status          # ringkas: status terakhir + 10 video terakhir
+docker exec mystery-story cat daily/latest.json                # laporan lengkap terakhir (JSON)
+docker exec mystery-story sh -c 'cat daily/$(date +%F)/*/report.md'
+docker exec mystery-story python -m mha.daily topics           # antrean: bebas / sudah / ditahan / lama
+```
+
+Folder hasil: `daily/<tanggal>/<slug>/` berisi `video.mp4`, `thumbnail.jpg`, `sheet.jpg` (16 frame untuk dicek cepat),
+`story.json`, `report.json`, `report.md`, `story_attemptN.json` (jawaban LLM tiap percobaan).
+Folder ini ikut `MHA_DAILY_DIR` (default `<repo>/daily`). Di Docker, arahkan ke volume yang di-mount supaya tidak hilang.
+
+Format pesan ke user (pendek):
+
+```
+Video harian 18 Des: Patriot 1812 (DRAFT, skor 92)
+Rencana: hook momen_terakhir, pembuka ai_scene, penutup lost_map
+Video: daily/2026-12-18/patriot-1812/video.mp4
+Butuh: cek dan setujui sebelum upload.
+```
+
+## 4. Yang boleh kamu putuskan
+
+- Pilih topik hari ini: `run --topic <slug>` (harus ada di antrean).
+- Jalankan ulang 1x hari itu kalau ditahan karena hal sementara (LLM putus, render timeout). Pakai `--date` yang sama.
+- Coba lagi topik yang ditahan 2x di hari lain: `python -m mha.daily mark <slug> --status retry`.
+- Lewati topik yang sumbernya memang tipis: `mark <slug> --status skip --note "alasan"`.
+- Tambah topik ke antrean: `add-topic <slug> "<kalimat topik + tahun + tempat>" --kind hilang|ditemukan`.
+- Setelah user upload: `mark <slug> --status uploaded`.
+
+## 5. Yang TIDAK boleh
+
+- Ubah kode engine, kamus (`data/vanish/`), rubrik, batas skor, atau file di repo.
+- Upload ke YouTube/TikTok tanpa persetujuan user. **2 minggu pertama semua upload lewat user**; setelah itu hanya kalau user bilang otomatis.
+- Turunkan `--min-score` atau pakai `--mock` di server untuk "meloloskan" video.
+- Jalankan lebih dari 2 run per hari (biaya LLM, TTS, gambar).
+- Isi fakta sendiri ke naskah. Fakta hanya dari LLM yang menyebut sumber, dan gerbang yang memutuskan.
+- Pilih topik yang sudah pernah diproduksi (`produced_before`) tanpa perintah user.
+
+## 6. Aturan riset dan fakta (dicek otomatis, untuk paham laporan)
+
+- Minimal 3 sumber dengan URL asli, dari minimal 2 situs berbeda, ada sumber primer/sekunder.
+- Setiap kalimat fakta, teori, dan mitos punya `source_ids` yang ada di daftar sumber.
+- Teori ditandai menduga/diduga + nama pengusul. Legenda ditandai "menurut cerita".
+- Kalimat terakhir selalu pertanyaan terbuka.
+- Gambar hanya boleh menampilkan bahaya yang disebut cerita: tidak ada gunung es di teori badai.
+- `theory_map` hanya untuk teori tabrakan / gunung es (shot ini selalu menggambar kapal menabrak es).
+- Topik baru yang kamu usulkan: kasus kapal nyata, ada catatan resmi/berita lama, belum ada di antrean.
+
+## 7. Kamus kapal hilang (4 tahap)
+
+Penutup `vanish_json` memakai 4 tahap, varian dipilih engine sesuai cuaca cerita dan yang paling jarang dipakai:
+
+| Tahap | Varian |
+|---|---|
+| seen (kapal terlihat) | sail_on, drift_still |
+| danger (tanda bahaya) | fog_rolls_in (kabut/tenang), lights_flicker, storm_builds (badai), swell_rises |
+| vanish (hilang) | fog_swallow (kabut/tenang, setelah fog_rolls_in), lights_out, storm_wave (badai, setelah storm_builds/swell_rises), shrink_horizon |
+| aftermath (sisa) | wake_lingers, empty_sea_still (kabut/tenang), storm_passes (badai, setelah storm_wave) |
+
+Kombinasi yang dipakai tercatat di ledger (`daily/ledger.json`, field `plan.vanish`).
+
+## 8. Rotasi anti repetitif (YPP)
+
+| Bagian | Pilihan |
+|---|---|
+| Hook | pertanyaan, angka, kontras, momen_terakhir, orang |
+| Pembuka | ai_scene, place_map |
+| Penutup hilang | vanish_json, lost_map, crowd_count |
+| Penutup ditemukan | crowd_count, ai_scene |
+| Thumbnail | angka_tanya, kontras, nama_tahun |
+
+Pembuka dan penutup hanya shot yang digambar HyperFrames. `title_fog`, `silhouettes_to_empty`, `hold_lantern`,
+`cargo_hold`, `log_page` dll. hanya ada di engine Python, jadi di HyperFrames tampil layar gelap kosong: dilarang.
+
+## 9. Rubrik skor (100)
+
+Wajib = gagal satu saja video ditahan, berapa pun skornya. Batas lolos 80.
+
+| Cek | Poin | Wajib | Isi |
+|---|---|---|---|
+| F1 | 8 | ya | Minimal 3 sumber URL asli, 2 situs |
+| F2 | 8 | ya | Semua fakta/teori/mitos bersumber |
+| F3 | 4 | ya | Validator aplikasi 0 error |
+| S1 | 8 | ya | Kerangka + rencana (pembuka, penutup, route_map, maks 4 gambar) |
+| S2 | 4 |  | Jumlah kata dalam rentang |
+| S3 | 3 | ya | Penutup pertanyaan |
+| V1 | 10 | ya | Tidak ada scene kosong di HyperFrames |
+| V2 | 5 | ya | Gambar AI ada, bukan placeholder |
+| V3 | 5 |  | Peta + gambar masuk akal (koordinat, ikon kapal, bahaya sesuai cerita) |
+| V4 | 5 | ya | Tidak ada layar hitam > 1,5 dtk |
+| T1 | 10 |  | Teks tidak bertumpuk (validator, label vs caption, hyperframes check) |
+| A1 | 8 | ya | Ada audio, rata-rata > -40 dB |
+| A2 | 7 |  | Sinkron Whisper, selisih maks <= 0,35 dtk |
+| D1 | 5 | ya | Durasi 40 dtk sampai target + 15 |
+| D2 | 5 |  | 1080x1920 |
+| R1 | 3 |  | Kombinasi beda dari video sebelumnya |
+| R2 | 2 |  | Hook sesuai rencana |
+
+Cek yang dilewati (mis. `--no-render`) tidak dihitung; skor dihitung dari cek yang jalan.
+
+## 10. Scheduler (di server, dipasang user)
+
+Contoh crontab host (`crontab -e`), jalan 03:00 WIB, log ke file:
+
+```cron
+CRON_TZ=Asia/Jakarta
+0 3 * * * docker exec mystery-story python -m mha.daily run >> /var/log/mha-daily.log 2>&1
+```
+
+Env yang dibutuhkan di container: `IMEIJI_API_KEY` (LLM + gambar), `RELAY_API_KEY` (TTS), Whisper terpasang,
+`MHA_DAILY_DIR` ke volume, dan `MHA_HF_CLI` (mis. `npx hyperframes`) kalau render pakai HyperFrames.
+Uji tanpa biaya dulu: `docker exec mystery-story python -m mha.daily run --mock --no-render --date 2000-01-01 --root /tmp/uji`.

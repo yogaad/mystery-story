@@ -1,0 +1,106 @@
+{
+ "format": "MHA_DAILY_TOPICS_V1",
+ "_about": "Antrean kasus kapal untuk `python -m mha.daily run`. Urut dari atas. kind: hilang (tak pernah tiba) | ditemukan (terapung/kandas tanpa awak). story: riset awal yang sudah dicek (opsional). Topik tambahan dari Muse ditulis ke <MHA_DAILY_DIR>/topics_extra.json, bukan file ini. produced_before: sudah pernah dibuat (proyek lama), dilewati kecuali diminta dengan --topic.",
+ "topics": [
+  {
+   "slug": "patriot-1812",
+   "topic": "Sekunar Patriot hilang bersama Theodosia Burr Alston di lepas Carolina, Januari 1813",
+   "kind": "hilang",
+   "story": "stories/patriot_1812.json"
+  },
+  {
+   "slug": "city-of-glasgow",
+   "topic": "Kapal uap City of Glasgow hilang di Atlantik Utara bersama lebih dari 400 orang, 1854",
+   "kind": "hilang",
+   "story": "stories/city_of_glasgow.json"
+  },
+  {
+   "slug": "cotopaxi",
+   "topic": "Kapal uap Cotopaxi hilang setelah sinyal darurat, Desember 1925, bangkainya dikenali 2020",
+   "kind": "hilang",
+   "story": "stories/cotopaxi.json"
+  },
+  {
+   "slug": "derbyshire",
+   "topic": "Kapal kargo MV Derbyshire hilang tanpa mayday di Topan Orchid, 1980, bangkainya ditemukan 1994",
+   "kind": "hilang",
+   "story": "stories/derbyshire.json"
+  },
+  {
+   "slug": "high-aim-6",
+   "topic": "Kapal ikan High Aim 6 ditemukan hanyut tanpa awak di lepas Australia Barat, 2003",
+   "kind": "ditemukan",
+   "story": "stories/high_aim_6.json"
+  },
+  {
+   "slug": "waratah",
+   "topic": "Hilangnya kapal uap SS Waratah di lepas pantai Afrika Selatan, 1909",
+   "kind": "hilang",
+   "produced_before": "ss-waratah-kapal-uap-yang-lenyap-tanpa-jejak"
+  },
+  {
+   "slug": "atalanta",
+   "topic": "Hilangnya kapal latih HMS Atalanta di Atlantik, 1880",
+   "kind": "hilang"
+  },
+  {
+   "slug": "naronic",
+   "topic": "Hilangnya kapal kargo SS Naronic di Atlantik Utara, 1893",
+   "kind": "hilang"
+  },
+  {
+   "slug": "marine-sulphur-queen",
+   "topic": "Hilangnya kapal tanker SS Marine Sulphur Queen di Selat Florida, 1963",
+   "kind": "hilang"
+  },
+  {
+   "slug": "conestoga",
+   "topic": "Hilangnya kapal tunda USS Conestoga di Pasifik, 1921, dan bangkainya yang ditemukan 2016",
+   "kind": "hilang"
+  },
+  {
+   "slug": "erebus-terror",
+   "topic": "Hilangnya HMS Erebus dan HMS Terror dalam ekspedisi Franklin di Arktik, 1845",
+   "kind": "hilang"
+  },
+  {
+   "slug": "baychimo",
+   "topic": "SS Baychimo, kapal hantu yang terapung di Arktik sejak 1931",
+   "kind": "ditemukan"
+  },
+  {
+   "slug": "joyita",
+   "topic": "MV Joyita, kapal yang ditemukan terapung kosong di Pasifik, 1955",
+   "kind": "ditemukan"
+  },
+  {
+   "slug": "kaz-ii",
+   "topic": "Kaz II, kapal layar yang ditemukan terapung tanpa awak di lepas Australia, 2007",
+   "kind": "ditemukan"
+  },
+  {
+   "slug": "lyubov-orlova",
+   "topic": "Lyubov Orlova, kapal pesiar hantu yang hanyut di Atlantik Utara, 2013",
+   "kind": "ditemukan"
+  },
+  {
+   "slug": "carroll-deering",
+   "topic": "Sekunar Carroll A. Deering ditemukan kandas tanpa awak di Diamond Shoals, 1921",
+   "kind": "ditemukan",
+   "produced_before": "carroll-a-deering-kapal-kandas-awak-hilang"
+  },
+  {
+   "slug": "mary-celeste",
+   "topic": "Kapal Mary Celeste ditemukan kosong di Atlantik, Desember 1872",
+   "kind": "ditemukan",
+   "story": "stories/mary_celeste.json",
+   "produced_before": "mary-celeste-kapal-yang-berlayar-sendirian"
+  },
+  {
+   "slug": "cyclops",
+   "topic": "Hilangnya kapal angkut USS Cyclops bersama 306 orang di Segitiga Bermuda, 1918",
+   "kind": "hilang",
+   "produced_before": "uss-cyclops-kapal-yang-tak-sampai-ke-baltimore"
+  }
+ ]
+}
