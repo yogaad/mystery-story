@@ -27,7 +27,7 @@ Kalau satu langkah gagal dan tidak jelas cara benarnya, berhenti dan lapor ke us
 
 ## 2. Ambil kode develop
 
-Pipeline harian ada di branch `develop` (commit `8d7ad69` atau lebih baru), belum di master.
+Pipeline harian ada di branch `develop` (commit `3400e59` atau lebih baru), belum di master.
 
 - Kode di-mount dari folder git di host: di folder itu jalankan
   `git fetch origin && git checkout develop && git pull --ff-only origin develop`, lalu restart container.
