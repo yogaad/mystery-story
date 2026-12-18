@@ -123,7 +123,13 @@ class GateTest(unittest.TestCase):
         d = story()
         for s in d["scenes"][1:5]:
             s.pop("recipe", None)
-        self.assertTrue(any("slot gambar" in e for e in self.errors(d)))
+        self.assertFalse(any("maksimal" in e for e in self.errors(d)), "5 pictures is fine: every scene that needs one gets one")
+        for s in d["scenes"][5:]:
+            s.pop("recipe", None)
+        self.assertTrue(any("maksimal 8" in e for e in self.errors(d)))
+        d = story()
+        d["scenes"][2]["image_prompt"] = ""
+        self.assertTrue(any("image_prompt kosong" in e for e in self.errors(d)))
         d = story()
         d["scenes"][3]["recipe"] = "hold_lantern"
         self.assertTrue(any("di luar kerangka" in e for e in self.errors(d)), "Python-only recipe is blank in HyperFrames")
@@ -216,6 +222,7 @@ class RunTest(unittest.TestCase):
         self.assertEqual(daily.main(["--root", self.root, "mark", "kapal-x", "--status", "uploaded"]), 0)
         self.assertEqual(daily.load_ledger(self.root)[-1]["status"], "uploaded")
         self.assertEqual(daily.main(["--root", self.root, "status"]), 0)
+        self.assertEqual(daily.main(["topics", "--root", self.root]), 0)   # --root after the subcommand works too
 
 
 class RenderTest(unittest.TestCase):
@@ -243,13 +250,54 @@ class EndToEndTest(unittest.TestCase):
 
     def setUp(self):
         temp_projects_dir()
-        self._out = ai_images.OUT
-        ai_images.OUT = tempfile.mkdtemp(prefix="mha_col_")
+        # The HyperFrames export reads pictures from the real assets folder, so the fake pictures go there too and are
+        # removed again afterwards (with their manifest entries).
+        self._files = {os.path.join(d, f) for d, _, fs in os.walk(ai_images.OUT) for f in fs}
+        mp = os.path.join(ai_images.OUT, "manifest.json")
+        self._manifest = open(mp, "rb").read() if os.path.exists(mp) else None
         self.root = tempfile.mkdtemp(prefix="mha_daily_")
 
     def tearDown(self):
-        ai_images.OUT = self._out
+        for d, _, fs in os.walk(ai_images.OUT):
+            for f in fs:
+                p = os.path.join(d, f)
+                if p not in self._files:
+                    os.remove(p)
+        mp = os.path.join(ai_images.OUT, "manifest.json")
+        if self._manifest is None:
+            if os.path.exists(mp):
+                os.remove(mp)
+        else:
+            with open(mp, "wb") as f:
+                f.write(self._manifest)
         shutil.rmtree(self.root, ignore_errors=True)
+
+    def test_every_scene_that_needs_a_picture_gets_one(self):
+        base = json.load(open(daily_mock.MOCK_FILE, encoding="utf-8"))
+        base["story"]["scenes"][3].pop("recipe")   # place_map -> plain: 5 scenes need a picture (4 plain + ai_scene)
+        base["story"]["scenes"][3].pop("recipe_params")
+        base["story"]["scenes"][3]["image_prompt"] = "Close-up of small cannons hidden under canvas below deck, lantern light, 1812"
+        with daily_mock.mocked(), mock.patch.object(daily_mock, "fake_llm", lambda prompt: json.dumps(daily_mock.story_for(PLAN, base))), \
+                mock.patch.object(daily_mock.relay, "llm", lambda prompt: json.dumps(daily_mock.story_for(dict(PLAN, ending="lost_map"), base))), \
+                mock.patch.object(daily, "load_topics", lambda root=None: [dict(TOPIC)]), \
+                mock.patch.object(daily, "choose_plan", lambda kind, entries, seed: dict(PLAN, ending="lost_map", penalty=0)):
+            code, rep = daily.run(date="2026-12-18", render_video=False, root=self.root)
+        self.assertEqual(code, daily.EXIT_OK, rep["problems"])
+        p = store.load(rep["project_id"])
+        ai = [s["id"] for s in p["scenes"] if (s.get("image") or {}).get("source") == "ai"]
+        self.assertEqual(len(ai), 5, ai)
+
+    def test_cli_mock_run_leaves_nothing_in_the_app(self):
+        projects = store.PROJECTS
+        with mock.patch.object(daily, "load_topics", lambda root=None: [dict(TOPIC)]), \
+                mock.patch.object(daily, "choose_plan", lambda kind, entries, seed: dict(PLAN, ending="lost_map", penalty=0)):
+            code = daily.main(["run", "--mock", "--no-render", "--date", "2000-01-01", "--root", self.root])
+        self.assertEqual(code, daily.EXIT_OK)
+        self.assertEqual(store.PROJECTS, projects)
+        self.assertEqual(os.listdir(projects), [])   # the mock project went to <root>/mock-projects
+        self.assertTrue(os.listdir(os.path.join(self.root, "mock-projects")))
+        now = {os.path.join(d, f) for d, _, fs in os.walk(ai_images.OUT) for f in fs}
+        self.assertEqual(now - self._files, set())   # fake pictures removed again
 
     def test_offline_day_lands_as_checked_draft(self):
         with daily_mock.mocked(), mock.patch.object(daily, "load_topics", lambda root=None: [dict(TOPIC)]), \

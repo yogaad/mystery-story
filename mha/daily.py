@@ -43,7 +43,7 @@ SIG_WINDOW = 30              # an identical plan signature is not allowed within
 MAX_HELD = 2                 # a topic held this many times is skipped until Muse/the user asks for it again
 EXIT_OK, EXIT_CRASH, EXIT_HELD, EXIT_EMPTY, EXIT_BUSY = 0, 1, 2, 3, 4
 VOICE_WPS = 1.9              # words per second of the TTS voice (settings.voice_wps)
-PICTURES = scene_images.MAX_PICTURES   # AI pictures per video; a scene without recipe and without picture is blank in HyperFrames
+MAX_PICTURES = 8             # daily: every scene that needs an AI picture gets one (no 4-slot limit), up to this many per video
 
 # ------------------------------------------------------------------ plan options (the rotation)
 HOOKS = {
@@ -297,7 +297,7 @@ def build_notes(topic, plan, seconds, feedback=""):
         % (HOOKS[plan["hook"]], OPENINGS[plan["opening"]], ENDINGS[plan["ending"]][0], THUMBS[plan["thumb"]]),
         "HANYA pakai recipe: %s. Beat yang boleh HANYA: call (kind radio), label, title. DILARANG stage sky/mountain/road/night."
         % ", ".join(sorted(r for r in ALLOWED_RECIPES if r)),
-        "Maksimal %d scene bergambar AI (scene tanpa recipe + ai_scene); scene lain WAJIB pakai recipe." % PICTURES,
+        "Scene tanpa recipe dan ai_scene mendapat gambar AI (maks %d per video); tiap scene itu WAJIB punya image_prompt." % MAX_PICTURES,
         "theory_map menggambar kapal menabrak GUNUNG ES: pakai HANYA bila teorinya es/tabrakan. Teori lain (badai, api, perang, bajak laut) "
         "pakai scene gambar (picture true) dengan beat label.",
         "Tulis HANYA fakta yang punya sumber dengan URL asli (minimal 3 sumber dari 2 situs berbeda); teori bertanda menduga/diduga + nama "
@@ -376,10 +376,14 @@ def check_story(data, topic, plan, seconds, entries=()):
                 errors.append("scene %s: beat %s dilarang" % (s.get("scene"), b.get("type")))
         if "cartoon" in (s.get("image_prompt") or "").lower():
             errors.append("scene %s: image_prompt memakai kata cartoon" % s.get("scene"))
-    needs = [s.get("scene") for s in scenes if not s.get("recipe") or s.get("recipe") == "ai_scene"]
-    if len(needs) > PICTURES:
-        errors.append("%d scene butuh gambar AI (tanpa recipe / ai_scene: %s), slot gambar hanya %d; sisanya tampil kosong"
-                      % (len(needs), ", ".join(map(str, needs)), PICTURES))
+    needs = picture_scenes(data)
+    if len(needs) > MAX_PICTURES:
+        errors.append("%d scene butuh gambar AI (tanpa recipe / ai_scene: %s), maksimal %d per video"
+                      % (len(needs), ", ".join(map(str, needs)), MAX_PICTURES))
+    for n in needs:
+        s = next(x for x in scenes if x.get("scene") == n)
+        if not (s.get("image_prompt") or "").strip():
+            errors.append("scene %s butuh gambar AI tapi image_prompt kosong" % n)
     rids = [s.get("recipe") for s in scenes]
     if "route_map" not in rids:
         errors.append("tanpa route_map")
@@ -443,6 +447,11 @@ def hazard_issues(data):
     return out
 
 
+def picture_scenes(data):
+    """Scenes that need an AI picture: no recipe (the picture is the shot) or ai_scene (the picture, animated)."""
+    return [s.get("scene") for s in _scenes_by_no(data) if not s.get("recipe") or s.get("recipe") == "ai_scene"]
+
+
 def inject_plan(data, plan, entries, seed):
     """Engine-side choices written into the LLM answer: the vanish-kamus variants + seed for the closing vanish scene."""
     if plan["ending"] != "vanish_json":
@@ -472,6 +481,12 @@ def produce(pid, data, timeout=3600):
     p = models.new_project(data.get("title") or pid, data.get("topic", ""),
                            data.get("template_id") if data.get("template_id") in library.story_templates() else None)
     p["id"] = pid
+    # every scene that needs a picture gets one (text-to-image, Sunburst then Muse Image): no scene left blank at a slot limit
+    p["settings"]["ai_images_max"] = max(scene_images.MAX_PICTURES, len(picture_scenes(data)))
+    need = set(picture_scenes(data))
+    for s in data.get("scenes") or []:   # flagged first, so a map with a picture window never takes a plain scene's picture
+        if s.get("scene") in need and not s.get("recipe"):
+            s["picture"] = True
     store.save(p)
     api_studio.JOBS.pop("produce:" + pid, None)
     api_studio.produce(None, {"project_id": pid, "text": json.dumps(data, ensure_ascii=False)})
@@ -647,7 +662,7 @@ def qc(pid, data, story_errors, plan, specs, entries, hf=None, mp4=None, seconds
     put("F2", not re.search(r"tanpa source_ids|sumber yang tidak ada|tanpa URL", se), "")
     put("F3", vs["errors"] == 0, "%d error, %d peringatan: %s" % (vs["errors"], vs["warnings"],
                                                                  "; ".join(i["message"][:80] for i in v["issues"] if i["severity"] == "error")[:300]))
-    put("S1", not re.search(r"kerangka|route_map|harus recipe|stage|beat|slot gambar", se), "")
+    put("S1", not re.search(r"kerangka|route_map|harus recipe|stage|beat|gambar AI", se), "")
     put("S2", "kata (harus" not in se, "%d kata" % vs["word_count"])
     put("S3", "bukan pertanyaan" not in se, "")
     blank = blank_scenes(p, specs)
@@ -897,6 +912,8 @@ def main(argv=None):
     m.add_argument("--status", choices=("uploaded", "used", "skip", "retry"), required=True)
     m.add_argument("--note", default="")
     ap.add_argument("--root", default=None, help="folder harian (default env MHA_DAILY_DIR atau <repo>/daily)")
+    for p in sub.choices.values():   # `--root` also after the subcommand (run ... --root X), as the playbook writes it
+        p.add_argument("--root", default=argparse.SUPPRESS, help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
     root = args.root or DAILY_DIR
     if args.cmd == "status":
@@ -927,7 +944,9 @@ def main(argv=None):
             ctx = contextlib.nullcontext()
             if args.mock:
                 from . import daily_mock
-                ctx = daily_mock.mocked()
+                ctx = contextlib.ExitStack()
+                ctx.enter_context(daily_mock.sandbox(root))
+                ctx.enter_context(daily_mock.mocked())
             with ctx:
                 code, rep = run(args.topic, args.date, args.seconds, args.renderer, not args.no_render, root, args.min_score)
     except BusyError as e:

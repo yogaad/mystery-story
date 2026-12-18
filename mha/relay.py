@@ -1,11 +1,13 @@
 """Outside services: TTS (relayrouter), LLM (9ai.imeijistudio.org, Opus 5.5) and the inaudible wave variation.
 
-Keys come from the environment (RELAY_API_KEY / IMEIJI_API_KEY) or the macOS keychain entries made by `aikeys set`
-(service "aikeys:relay_api_key" / "aikeys:imeiji_api_key"). They are only sent to their own API and never logged.
+Keys come from the environment (RELAY_API_KEY / IMEIJI_API_KEY), then the `aikeys get <name>` CLI (keychain on the server),
+then the macOS keychain entries made by `aikeys set` (service "aikeys:relay_api_key" / "aikeys:imeiji_api_key").
+They are only sent to their own API and never logged.
 """
 import json
 import os
 import random
+import shutil
 import subprocess
 import urllib.request
 
@@ -23,17 +25,30 @@ class KeyMissing(RuntimeError):
     pass
 
 
+def _aikeys(name):
+    """`aikeys get <name>` (the user's key tool, also on Linux), or "" when it is not installed or has no such key."""
+    exe = shutil.which("aikeys")
+    if not exe:
+        return ""
+    try:
+        r = subprocess.run([exe, "get", name], capture_output=True, text=True, timeout=20)
+    except (OSError, subprocess.SubprocessError):
+        return ""
+    lines = [l for l in r.stdout.splitlines() if l.strip()]
+    return lines[-1].strip() if r.returncode == 0 and lines else ""
+
+
 def key(name):
-    v = os.environ.get(name.upper())
+    v = os.environ.get(name.upper()) or _aikeys(name)
     if not v:
-        try:   # macOS keychain; Linux has no `security`, so only the environment variable works there
+        try:   # macOS keychain; Linux has no `security`
             r = subprocess.run(["security", "find-generic-password", "-a", os.environ.get("USER", ""), "-s", "aikeys:" + name, "-w"],
                                capture_output=True, text=True)
             v = r.stdout.strip()
         except OSError:
             v = ""
     if not v:
-        raise KeyMissing("key %s belum ada: isi env %s atau jalankan `aikeys set %s` (Mac)" % (name, name.upper(), name))
+        raise KeyMissing("key %s belum ada: isi env %s atau `aikeys set %s`" % (name, name.upper(), name))
     return v
 
 

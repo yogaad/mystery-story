@@ -18,7 +18,9 @@ Ganti `mystery-story` dengan nama container app (`docker ps`). Yang terjadi di d
    Kombinasi yang sama tidak boleh dipakai dalam 30 video terakhir, dan tiap bagian beda dari video kemarin.
 3. LLM menulis naskah JSON (format MHA_IMPORT_V1) dengan rencana itu.
 4. Gerbang naskah: sumber, kerangka, rencana, koordinat peta, jumlah scene bergambar. Gagal = tidak diproduksi.
-5. Produksi: TTS, Whisper sync, recipe, maks 4 gambar AI, thumbnail, validator.
+5. Produksi: TTS, Whisper sync, recipe, gambar AI untuk SETIAP scene yang butuh (scene tanpa recipe + `ai_scene`, maks 8),
+   thumbnail, validator. Gambar: GPT Image 2.6 Sunburst (`cx/gpt-image-2.6-sunburst`) dulu, gagal = Muse Image
+   (`muse-web/muse-image`) sekali.
 6. Export HyperFrames + cek statis (scene kosong, label menimpa caption, peta).
 7. Render (HyperFrames bila `MHA_HF_CLI` ada, kalau tidak renderer Python).
 8. QC video (layar hitam, audio, ukuran, durasi) lalu skor 0-100.
@@ -121,7 +123,7 @@ Wajib = gagal satu saja video ditahan, berapa pun skornya. Batas lolos 80.
 | F1 | 8 | ya | Minimal 3 sumber URL asli, 2 situs |
 | F2 | 8 | ya | Semua fakta/teori/mitos bersumber |
 | F3 | 4 | ya | Validator aplikasi 0 error |
-| S1 | 8 | ya | Kerangka + rencana (pembuka, penutup, route_map, maks 4 gambar) |
+| S1 | 8 | ya | Kerangka + rencana (pembuka, penutup, route_map, tiap scene bergambar punya image_prompt, maks 8) |
 | S2 | 4 |  | Jumlah kata dalam rentang |
 | S3 | 3 | ya | Penutup pertanyaan |
 | V1 | 10 | ya | Tidak ada scene kosong di HyperFrames |
@@ -147,6 +149,8 @@ CRON_TZ=Asia/Jakarta
 0 3 * * * docker exec mystery-story python -m mha.daily run >> /var/log/mha-daily.log 2>&1
 ```
 
-Env yang dibutuhkan di container: `IMEIJI_API_KEY` (LLM + gambar), `RELAY_API_KEY` (TTS), Whisper terpasang,
+Env yang dibutuhkan di container: `IMEIJI_API_KEY` (LLM + gambar; kalau env kosong engine coba `aikeys get imeiji_api_key`),
+`RELAY_API_KEY` (TTS), Whisper terpasang,
 `MHA_DAILY_DIR` ke volume, dan `MHA_HF_CLI` (mis. `npx hyperframes`) kalau render pakai HyperFrames.
+Cara pasang dari nol: lihat `docs/muse/BRIEF.md`.
 Uji tanpa biaya dulu: `docker exec mystery-story python -m mha.daily run --mock --no-render --date 2000-01-01 --root /tmp/uji`.

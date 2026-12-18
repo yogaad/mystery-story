@@ -39,6 +39,8 @@ Layanan luar (`mha/relay.py`): TTS, LLM, dan gambar lewat gateway. Kunci dibaca 
 ## Video harian otomatis (Muse)
 `python -m mha.daily run` membuat satu video kapal per hari: topik dari antrean, rencana anti repetitif dari ledger, naskah LLM, gerbang fakta + kerangka, produksi, render, QC, skor. Lolos = draft di `daily/<tanggal>/<slug>/` (tidak pernah upload); gagal = ulang 1x lalu ditahan. Uji tanpa biaya: `--mock --no-render`. Panduan operator dan contoh cron: `docs/muse/PLAYBOOK.md`.
 
+Brief pasang untuk Muse: `docs/muse/BRIEF.md`. Script host untuk cron: `tools/mha_daily_host.sh`.
+
 ## Render HyperFrames
 
 ```bash

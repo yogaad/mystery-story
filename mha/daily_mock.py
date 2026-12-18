@@ -112,3 +112,34 @@ def mocked():
             mock.patch.object(narration, "transcribe", fake_transcribe), \
             mock.patch.object(ai_images, "generate", fake_image):
         yield
+
+
+@contextlib.contextmanager
+def sandbox(root):
+    """For `run --mock` on a live server: the mock project goes to <root>/mock-projects (not the app's project list) and
+    the fake pictures it adds to assets/scenes/collage are removed again afterwards, with their manifest entries."""
+    from . import store
+    before = set(os.listdir(ai_images.OUT)) if os.path.isdir(ai_images.OUT) else set()
+    raw = os.path.join(ai_images.OUT, "raw")
+    raw_before = set(os.listdir(raw)) if os.path.isdir(raw) else set()
+    mp = os.path.join(ai_images.OUT, "manifest.json")
+    manifest = open(mp, "rb").read() if os.path.exists(mp) else None
+    old = store.PROJECTS
+    store.PROJECTS = os.path.join(root, "mock-projects")
+    os.makedirs(store.PROJECTS, exist_ok=True)
+    try:
+        yield
+    finally:
+        store.PROJECTS = old
+        for d, keep in ((ai_images.OUT, before), (raw, raw_before)):
+            if os.path.isdir(d):
+                for f in set(os.listdir(d)) - keep:
+                    if f != "manifest.json" and os.path.isfile(os.path.join(d, f)):
+                        os.remove(os.path.join(d, f))
+        if manifest is None:
+            if os.path.exists(mp):
+                os.remove(mp)
+        else:
+            with open(mp, "wb") as f:
+                f.write(manifest)
+
