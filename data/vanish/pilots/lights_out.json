@@ -1,0 +1,48 @@
+{
+  "format": "MHA_VANISH_V1",
+  "id": "lights_out",
+  "label": "Lampu padam satu per satu",
+  "ship": {
+    "kind": "auto"
+  },
+  "facts": {
+    "weather": "calm",
+    "radio": "auto"
+  },
+  "cues": {
+    "danger": {
+      "ratio": 0.2
+    },
+    "vanish": {
+      "ratio": 0.45
+    },
+    "text": {
+      "ratio": 0.7
+    }
+  },
+  "hold": 0.45,
+  "beats": {
+    "seen": {
+      "variant": "drift_still"
+    },
+    "danger": {
+      "variant": "lights_flicker"
+    },
+    "vanish": {
+      "variant": "lights_out"
+    },
+    "aftermath": {
+      "variant": "wake_lingers"
+    }
+  },
+  "camera": {
+    "push": 1.06
+  },
+  "text": {
+    "question": true,
+    "label": "Ilustrasi simbolis"
+  },
+  "ambience": [
+    "ocean_calm_night"
+  ]
+}

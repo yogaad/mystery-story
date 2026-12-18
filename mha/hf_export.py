@@ -8,14 +8,17 @@ explicit "beats" list on the scene (the LLM may pin them itself: {"type", "cue":
 timings come from the existing project (AI picture, OSM map base, recipe params, subtitle chunks, mixed audio), so nothing is redrawn
 by hand: the same storyboard drives any story (ship, plane, anything that sails or flies from A to B and is lost).
 """
+import copy
+import hashlib
 import json
 import math
 import os
 import re
 import shutil
+import subprocess
 import sys
 
-from . import audio, export, geomap, recipes, store
+from . import audio, export, geomap, models, recipes, store
 from .library import ASSETS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -207,6 +210,21 @@ def _setting(p):
     return "sea"
 
 
+CAP_TOP = 1390                                  # index.html .cap: top 1390 px, 44 px text, 1.25 line height, 12 px padding
+CAP_BAND = (CAP_TOP - 14, CAP_TOP + 3 * 55 + 24 + 14)   # where a caption of up to 3 lines sits, with a small gap
+LABEL_H = 70                                    # a label pill: 38 px text + 2 x 16 px padding
+
+
+def _in_band(y):
+    """A label centred at y touches the caption band."""
+    return y + LABEL_H / 2 > CAP_BAND[0] and y - LABEL_H / 2 < CAP_BAND[1]
+
+
+def _off_band(y):
+    """A label the LLM put where the captions are moves just above them (same side of the frame)."""
+    return CAP_BAND[0] - LABEL_H / 2 - 6 if _in_band(y) else y
+
+
 def _frac(v, size):
     """A coordinate the LLM gave as a fraction of the frame (<= 1.5) becomes pixels; anything bigger is already pixels."""
     return v * size if isinstance(v, (int, float)) and abs(v) <= 1.5 else v
@@ -295,6 +313,44 @@ def _beat_sound(b, dur):
     return sfx, amb
 
 
+CLIP_RECIPES = ("vanish_json", "vanish_horizon")   # drawn only by the Python engine: HyperFrames plays them as a video clip
+CLIP_FPS = 30
+
+
+def _render_clip(q, out, hold):
+    """Python render of the one-scene project q -> silent mp4 without captions (HyperFrames adds its own), last frame held
+    `hold` s so the next scene can wipe over it."""
+    from . import render
+    raw = out + ".raw.mp4"
+    render.render(q, raw, fps=CLIP_FPS, with_audio=False, hidden_roles=("subtitle",), log=lambda *a: None)
+    if hold > 0:
+        subprocess.run([audio._ffmpeg(), "-y", "-v", "error", "-i", raw, "-vf", "tpad=stop_mode=clone:stop_duration=%.2f" % hold,
+                        "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+        os.remove(raw)
+    else:
+        os.replace(raw, out)
+
+
+def _scene_clip(p, sc, i, hf):
+    """hf-relative path of the scene rendered as a clip; cached by the scene's content (a re-export renders only what changed)."""
+    s = copy.deepcopy(sc)
+    s["transition_in"] = {"type": "cut", "duration": 0.0}
+    s["transition_out"] = {"type": "cut", "duration": 0.0}
+    q = copy.deepcopy(p)
+    q["scenes"] = [s]
+    models.retime(q)
+    hold = OVERLAP if i + 1 < len(p["scenes"]) else 0.0
+    key = hashlib.sha1(json.dumps([s, q.get("settings"), hold], sort_keys=True, default=str).encode()).hexdigest()[:10]
+    rel = "assets/clips/%s_%s.mp4" % (sc["id"], key)
+    out = os.path.join(hf, rel)
+    if not os.path.exists(out):
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        tmp = out[:-4] + ".tmp.mp4"
+        _render_clip(q, tmp, hold)
+        os.replace(tmp, out)
+    return rel
+
+
 def scene_spec(p, sc, i, hf):
     """(spec, extra_sfx) for one scene: background + beats in scene-local seconds."""
     dur = round(float(sc["duration"]), 2)
@@ -307,7 +363,10 @@ def scene_spec(p, sc, i, hf):
     ai = img.get("name") and img.get("source") == "ai"
     if rid in ("route_map", "lost_map", "theory_map") and not (pr.get("places") or recipes._places(pr, sc)):
         rid = None
-    if rid == "route_map":
+    if rid in CLIP_RECIPES:
+        bg = {"t": "video", "src": _scene_clip(p, sc, i, hf), "dur": round(dur + (OVERLAP if i + 1 < len(p["scenes"]) else 0.0), 2)}
+        sfx += [(x["sound_id"], x.get("volume", 0.35), x["start"]) for x in sc.get("sound_effects") or []]
+    elif rid == "route_map":
         bg, beats = _voyage(recipes._places(pr, sc), sc, pr, hf, dur)
         sfx += [("ocean_hull_lap", 0.4, 0.2)]
         if int(pr.get("reached") or 99) < len(recipes._places(pr, sc)):
@@ -387,7 +446,7 @@ def scene_spec(p, sc, i, hf):
         bg["open"] = True
         if not any(s[0] == "reverse_swell" for s in sfx):
             sfx.append(("reverse_swell", 0.5, 0.0))
-    if v in VALIDITY_LABEL and rid != "myth_newspaper":
+    if v in VALIDITY_LABEL and rid not in ("myth_newspaper",) + CLIP_RECIPES:   # a clip carries its own labels
         beats.append({"type": "label", "t0": 0.2, "text": VALIDITY_LABEL[v], "y": 330, "gold": True})
     if v == "myth" and rid == "myth_newspaper":
         beats.append({"type": "label", "t0": 0.2, "text": VALIDITY_LABEL[v], "y": 330, "gold": True})
@@ -422,13 +481,24 @@ def scene_spec(p, sc, i, hf):
         if b["type"] == "radar":
             end = b.get("t1") or dur
             b["lost_at"] = round(min(max(b.get("lost_at", end - 1.5), b["t0"] + 1.2), end - 0.7), 2)
-    # labels on screen at the same time are stacked, never printed on top of each other
+    # labels stay out of the caption band and are stacked, never printed on top of each other or of a caption
     lab = sorted((b for b in beats if b["type"] == "label" and not b.get("world")), key=lambda b: b["t0"])
     for i2, b in enumerate(lab):
-        for o in lab[:i2]:
-            same_time = b["t0"] < (o.get("t1") or dur) and o["t0"] < (b.get("t1") or dur)
-            if same_time and abs(float(b.get("y", 0)) - float(o.get("y", 0))) < 78:
-                b["y"] = float(o["y"]) + 84
+        b["y"] = _off_band(float(b.get("y", 0)))
+        near = [o for o in lab[:i2] if b["t0"] < (o.get("t1") or dur) and o["t0"] < (b.get("t1") or dur)]
+        for _ in range(len(near) * 2 + 1):
+            o = next((o for o in near if abs(b["y"] - float(o["y"])) < 78), None)
+            if o is None:
+                break
+            b["y"] = float(o["y"]) + 84 if not _in_band(float(o["y"]) + 84) else min(float(x["y"]) for x in near) - 84
+    # people standing in the frame (not in the moving world) keep their feet above the captions
+    for b in beats:
+        if b["type"] == "people" and not b.get("world") and not b.get("ring"):
+            s, y = float(b.get("scale") or 1), float(b.get("y") or 1000)
+            rows, rg = int(b.get("rows") or 1), float(b.get("rowgap") or 70)
+            bottom = y + 66 * s + max(0.0, (rows - 1) * rg)
+            if bottom > CAP_BAND[0]:
+                b["y"] = round(y - (bottom - CAP_BAND[0]), 1)
     # full-screen panels (call, radar, paper, count, whiteout) never play on top of each other: the later one waits for the earlier
     panels = sorted((b for b in beats if b["type"] in ("call", "radar", "paper", "count", "whiteout")), key=lambda b: b["t0"])
     for prev, nxt in zip(panels, panels[1:]):
@@ -464,8 +534,11 @@ def _thumb(p, hf):
 
 
 def _composition(spec, cid, runtime):
+    bg = spec.get("bg") or {}
+    clip = ('<video id="clip_CID" src="%s" data-start="0" data-duration="%.2f" data-track-index="0" muted playsinline></video>'
+            % (bg["src"], bg["dur"])) if bg.get("t") == "video" else ""   # static media: HyperFrames finds and seeks it; the runtime moves it into the stage
     return ("<template>\n<style>\n" + CSS + "\n</style>\n"
-            + '<div id="root" data-composition-id="CID" data-width="1080" data-height="1920"></div>\n<script>\n' + runtime + "\n"
+            + '<div id="root" data-composition-id="CID" data-width="1080" data-height="1920">' + clip + '</div>\n<script>\n' + runtime + "\n"
             + '(function(){var R=document.querySelector(\'[data-composition-id="CID"]\');var tl=gsap.timeline({paused:true});'
             + "MHA.build(tl,R," + json.dumps(spec, ensure_ascii=False) + ');window.__timelines["CID"]=tl;})();\n</script>\n</template>\n').replace("CID", cid)
 

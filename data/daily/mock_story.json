@@ -1,0 +1,368 @@
+{
+ "_about": "Jawaban LLM tiruan untuk `python -m mha.daily run --mock` (uji tanpa API berbayar). Isi dari stories/patriot_1812.json (fakta bersumber).",
+ "story": {
+  "format": "MHA_IMPORT_V1",
+  "title": "Patriot 1812: Putri Wakil Presiden yang Hilang di Laut",
+  "topic": "Sekunar Patriot hilang bersama Theodosia Burr Alston di lepas Carolina, Januari 1813",
+  "mystery_type": "kapal hilang",
+  "template_id": "ship_vanished",
+  "target_seconds": 75,
+  "word_range": [
+   119,
+   149
+  ],
+  "visual_bible": "The schooner Patriot, a small two-masted American pilot schooner with a dark hull and patched grey canvas, its cannons hidden below deck and its name freshly painted over; a young woman in an 1810s dark travelling cloak seen only from behind; the Carolina coast in winter, grey Atlantic swell, low storm clouds, lantern light at night; palette slate blue, grey, sepia, amber; documentary 1812",
+  "sources": [
+   {
+    "id": "src_wiki",
+    "title": "Wikipedia: Theodosia Burr Alston",
+    "year": 2026,
+    "type": "ensiklopedia",
+    "reliability": "sekunder",
+    "url": "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston"
+   },
+   {
+    "id": "src_schs",
+    "title": "South Carolina Historical Society: December, 1812: Theodosia Burr Alston is Lost at Sea",
+    "year": 2020,
+    "type": "artikel lembaga sejarah",
+    "reliability": "sekunder",
+    "url": "https://schistory.org/?p=2796"
+   },
+   {
+    "id": "src_loc",
+    "title": "Library of Congress, Headlines & Heroes: The Unsolved Mystery of Aaron Burr's Daughter",
+    "year": 2019,
+    "type": "blog perpustakaan",
+    "reliability": "sekunder",
+    "url": "https://blogs.loc.gov/headlinesandheroes/2019/01/the-unsolved-mystery-of-aaron-burrs-daughter/"
+   }
+  ],
+  "research_notes": [
+   {
+    "id": "n01",
+    "validity": "fact",
+    "beat": "hook",
+    "text": "Putri seorang mantan wakil presiden naik kapal, lalu lenyap.",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "id": "n02",
+    "validity": "fact",
+    "beat": "context",
+    "text": "Di hari terakhir tahun 1812, Theodosia Burr Alston berlayar dari Georgetown, Carolina Selatan, ke New York dengan sekunar Patriot.",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "id": "n03",
+    "validity": "fact",
+    "beat": "escalation",
+    "text": "Ia hendak menemui ayahnya, Aaron Burr. Setengah tahun sebelumnya, putra satu-satunya meninggal karena malaria.",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "id": "n04",
+    "validity": "fact",
+    "beat": "evidence",
+    "text": "Amerika sedang berperang dengan Inggris. Meriam Patriot disembunyikan di bawah dek, dan namanya dicat ulang.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n05",
+    "validity": "fact",
+    "beat": "evidence",
+    "text": "Catatan armada Inggris yang memblokade pantai menyebut badai hebat mulai sore 2 Januari 1813. Perjalanan itu biasanya hanya lima atau enam hari.",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "id": "n06",
+    "validity": "myth",
+    "beat": "contradiction",
+    "text": "Menurut cerita populer, bajak laut merampas kapal itu dan memaksa Theodosia terjun ke laut. Pengakuan semacam ini tidak pernah terbukti.",
+    "source_ids": [
+     "src_wiki",
+     "src_loc"
+    ]
+   },
+   {
+    "id": "n07",
+    "validity": "theory",
+    "beat": "theory",
+    "text": "Arkeolog James Michie menduga Patriot tenggelam malam itu, di utara Tanjung Hatteras.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n08",
+    "validity": "theory",
+    "beat": "theory",
+    "text": "Dugaan lain menuduh penjarah pantai Nags Head memancing kapal ke darat dengan lentera.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n09",
+    "validity": "fact",
+    "beat": "climax",
+    "text": "Dua abad berlalu, dan bangkai Patriot belum juga ditemukan.",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "id": "n10",
+    "validity": "question",
+    "beat": "open_ending",
+    "text": "Jadi, badai yang menelannya, atau ada orang yang tidak pernah mengaku?",
+    "source_ids": []
+   }
+  ],
+  "script": [
+   {
+    "scene": 1,
+    "text": "Putri seorang mantan wakil presiden naik kapal, lalu lenyap.",
+    "validity": "fact",
+    "beat": "hook",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "scene": 2,
+    "text": "Di hari terakhir tahun 1812, Theodosia Burr Alston berlayar dari Georgetown, Carolina Selatan, ke New York dengan sekunar Patriot.",
+    "validity": "fact",
+    "beat": "context",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "scene": 3,
+    "text": "Ia hendak menemui ayahnya, Aaron Burr. Setengah tahun sebelumnya, putra satu-satunya meninggal karena malaria.",
+    "validity": "fact",
+    "beat": "escalation",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "scene": 4,
+    "text": "Amerika sedang berperang dengan Inggris. Meriam Patriot disembunyikan di bawah dek, dan namanya dicat ulang.",
+    "validity": "fact",
+    "beat": "evidence",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 5,
+    "text": "Catatan armada Inggris yang memblokade pantai menyebut badai hebat mulai sore 2 Januari 1813. Perjalanan itu biasanya hanya lima atau enam hari.",
+    "validity": "fact",
+    "beat": "evidence",
+    "source_ids": [
+     "src_wiki",
+     "src_schs"
+    ]
+   },
+   {
+    "scene": 6,
+    "text": "Menurut cerita populer, bajak laut merampas kapal itu dan memaksa Theodosia terjun ke laut. Pengakuan semacam ini tidak pernah terbukti.",
+    "validity": "myth",
+    "beat": "contradiction",
+    "source_ids": [
+     "src_wiki",
+     "src_loc"
+    ]
+   },
+   {
+    "scene": 7,
+    "text": "Arkeolog James Michie menduga Patriot tenggelam malam itu, di utara Tanjung Hatteras.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 8,
+    "text": "Dugaan lain menuduh penjarah pantai Nags Head memancing kapal ke darat dengan lentera.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 9,
+    "text": "Dua abad berlalu, dan bangkai Patriot belum juga ditemukan. Jadi, badai yang menelannya, atau ada orang yang tidak pernah mengaku?",
+    "validity": "question",
+    "beat": "open_ending",
+    "source_ids": []
+   }
+  ],
+  "scenes": [
+   {
+    "scene": 1,
+    "recipe": "ai_scene",
+    "recipe_params": {
+     "title": "PATRIOT",
+     "subtitle": "Carolina · 1812",
+     "fx": "storm"
+    },
+    "image_prompt": "Wide-medium shot from the sea surface of the same small two-masted schooner Patriot heeling in a rising winter gale off the Carolina coast, grey sails straining, dark swell filling the lower third, low storm clouds, cold dusk light, documentary, 1812"
+   },
+   {
+    "scene": 2,
+    "recipe": "route_map",
+    "recipe_params": {
+     "title": "Rute Patriot, 1812",
+     "vehicle": "ship",
+     "reached": 1,
+     "places": [
+      {
+       "name": "Georgetown",
+       "lat": 33.37,
+       "lon": -79.28,
+       "cue": "Georgetown"
+      },
+      {
+       "name": "New York",
+       "lat": 40.71,
+       "lon": -74.01,
+       "cue": "New"
+      }
+     ]
+    },
+    "image_prompt": "Close-up of a yellowed 1810s chart of the American east coast on a wooden desk, brass dividers resting between Georgetown and New York, warm lantern light, the same era as before, documentary"
+   },
+   {
+    "scene": 3,
+    "picture": true,
+    "image_prompt": "Medium shot from behind of the same young woman in a dark 1810s travelling cloak standing at the rail of the schooner Patriot, looking north over a grey winter sea, a folded letter in her gloved hand, cold overcast light, documentary, 1812"
+   },
+   {
+    "scene": 4,
+    "image_prompt": "Close-up below deck of the same schooner: small iron cannons lashed under canvas tarpaulins in the dim hold, coils of rope and a lantern throwing amber light on damp planks, documentary, 1812",
+    "recipe": "place_map",
+    "recipe_params": {
+     "place": {
+      "name": "Georgetown",
+      "lat": 33.37,
+      "lon": -79.28
+     },
+     "event": "approach",
+     "label": "Perang 1812 · pantai diblokade",
+     "label_1": "Meriam disembunyikan",
+     "cue_1": "Meriam"
+    }
+   },
+   {
+    "scene": 5,
+    "recipe": "place_map",
+    "recipe_params": {
+     "place": {
+      "name": "Tanjung Hatteras",
+      "lat": 35.25,
+      "lon": -75.53
+     },
+     "event": "approach",
+     "label": "Badai · lepas Tanjung Hatteras",
+     "date": "2 Januari 1813",
+     "label_1": "Badai hebat",
+     "cue_1": "badai"
+    },
+    "image_prompt": "Medium shot of the same schooner Patriot pitching in a violent night storm off Cape Hatteras, waves breaking over the bow, sails torn, lightning on the horizon, documentary, 1813"
+   },
+   {
+    "scene": 6,
+    "recipe": "myth_newspaper",
+    "recipe_params": {
+     "question": "Dirampas bajak laut?",
+     "headline": "Putri Burr dipaksa terjun ke laut oleh bajak laut",
+     "source_1": "Cerita populer, tak pernah terbukti",
+     "cue_source": "terbukti"
+    },
+    "image_prompt": "Close-up of an old American broadsheet newspaper on a dark desk with an engraved illustration of a pirate ship under sail, torn edges and sepia paper texture, soft lamp light, illustration, myth"
+   },
+   {
+    "scene": 7,
+    "picture": true,
+    "beats": [
+     {
+      "type": "label",
+      "cue": "Hatteras",
+      "for": 3,
+      "text": "Tenggelam di badai?",
+      "y": 520
+     }
+    ],
+    "image_prompt": "Medium shot of the same small schooner silhouetted against storm waves north of Cape Hatteras at night, only the masts visible through spray, blue haze, possible, unconfirmed"
+   },
+   {
+    "scene": 8,
+    "picture": true,
+    "beats": [
+     {
+      "type": "label",
+      "cue": "lentera",
+      "for": 3,
+      "text": "Dipancing ke darat?",
+      "y": 520
+     }
+    ],
+    "image_prompt": "Medium shot of a dark sandy beach at Nags Head at night, two figures seen only as silhouettes swinging a lantern toward the sea, breaking surf in the foreground, possible, unconfirmed"
+   },
+   {
+    "scene": 9,
+    "recipe": "vanish_json",
+    "recipe_params": {
+     "text": "Tak pernah ditemukan",
+     "kind": "sail",
+     "weather": "storm",
+     "cue": "ditemukan",
+     "cue_danger": "badai"
+    },
+    "image_prompt": "Medium shot of an empty grey winter sea off the Carolina coast at last light, a single broken spar floating in the foreground, low clouds, symbolic, documentary"
+   }
+  ],
+  "thumbnail": {
+   "image_prompt": "Medium shot of the same schooner Patriot alone in a winter storm at dusk, torn grey sails, dark swell, documentary, 1812",
+   "cta": "PUTRI WAKIL PRESIDEN | NAIK KAPAL | LALU LENYAP?"
+  },
+  "open_questions": [
+   "lokasi bangkai Patriot"
+  ]
+ },
+ "hooks": {
+  "pertanyaan": "Bagaimana putri seorang mantan wakil presiden bisa lenyap di laut?",
+  "angka": "Tahun 1813, putri seorang mantan wakil presiden naik kapal, lalu lenyap.",
+  "kontras": "Ia putri wakil presiden. Kapalnya lenyap tanpa jejak.",
+  "momen_terakhir": "Badai hebat mulai sore itu. Sesudahnya, kapal Patriot tak pernah terlihat lagi.",
+  "orang": "Theodosia Burr Alston, putri seorang mantan wakil presiden, naik kapal, lalu lenyap."
+ },
+ "thumbs": {
+  "angka_tanya": "1812: PUTRI WAKIL PRESIDEN | KE MANA?",
+  "kontras": "PUTRI PRESIDEN NAIK. | KAPAL LENYAP?",
+  "nama_tahun": "SEKUNAR PATRIOT 1812 | HILANG KE MANA?"
+ }
+}

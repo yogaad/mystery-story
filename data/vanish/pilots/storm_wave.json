@@ -1,0 +1,48 @@
+{
+  "format": "MHA_VANISH_V1",
+  "id": "storm_wave",
+  "label": "Ditutup ombak badai",
+  "ship": {
+    "kind": "auto"
+  },
+  "facts": {
+    "weather": "storm",
+    "radio": "auto"
+  },
+  "cues": {
+    "danger": {
+      "ratio": 0.2
+    },
+    "vanish": {
+      "ratio": 0.45
+    },
+    "text": {
+      "ratio": 0.7
+    }
+  },
+  "hold": 0.35,
+  "beats": {
+    "seen": {
+      "variant": "sail_on"
+    },
+    "danger": {
+      "variant": "storm_builds"
+    },
+    "vanish": {
+      "variant": "storm_wave"
+    },
+    "aftermath": {
+      "variant": "storm_passes"
+    }
+  },
+  "camera": {
+    "push": 1.05
+  },
+  "text": {
+    "question": true,
+    "label": "Ilustrasi simbolis"
+  },
+  "ambience": [
+    "wind_low"
+  ]
+}

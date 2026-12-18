@@ -140,6 +140,9 @@ window.MHA = (function () {
       H("div", "mha-road", world, "");
       var cl2 = H("div", "mha-roadline", world, "");
       tl.fromTo(cl2, { backgroundPositionX: "0px" }, { backgroundPositionX: "-1200px", duration: dur, ease: "none" }, 0);
+    } else if (bg.t === "video") {   // a shot only the Python engine draws (ship vanish), rendered to a clip (static video markup)
+      var vid = root.querySelector("video");   // markup in the template so HyperFrames seeks it; moved into the world so the wipe reveals it
+      if (vid) { vid.className = "mha-video"; world.appendChild(vid); }
     } else if (bg.t === "paper") {
       H("div", "mha-desk", world);
     } else if (bg.t === "night") {
@@ -150,9 +153,11 @@ window.MHA = (function () {
       if (bg.t !== "map") tl.fromTo(world, { scale: 1.07 }, { scale: 1, duration: 0.9, ease: "power2.out", transformOrigin: "50% 50%" }, 0);   // (a map's world scale belongs to its camera)
     }
     if (bg.frame) H("div", "mha-frame", stage);   // photo-print border: the picture reads as an archive print
-    H("div", "mha-vig", stage);
-    var grain = H("div", "mha-grain", stage);
-    tl.fromTo(grain, { backgroundPosition: "0px 0px" }, { backgroundPosition: "90px 60px", duration: dur, ease: "none" }, 0);
+    if (bg.t !== "video") {   // the clip already has its own vignette and grain
+      H("div", "mha-vig", stage);
+      var grain = H("div", "mha-grain", stage);
+      tl.fromTo(grain, { backgroundPosition: "0px 0px" }, { backgroundPosition: "90px 60px", duration: dur, ease: "none" }, 0);
+    }
 
     if (spec.thumb) {   // frame 0 is the thumbnail: a hook picture with big type, gone after 0.3 s
       var th = H("div", "mha-thumb", stage, "", "background-image:url(" + spec.thumb.src + ")");
@@ -293,7 +298,12 @@ window.MHA = (function () {
         if (b.label) { var cl = H("div", "mha-calllabel", panel, b.label); fade(tl, cl, a + 0.2); }
         var msg = H("div", "mha-msg", panel, "");
         var txt = b.text || "", chars = [];
-        for (var ci = 0; ci < txt.length; ci++) chars.push(H("span", "", msg, txt[ci] === " " ? "&nbsp;" : txt[ci]));
+        var words = txt.split(" ");   // letters typed one by one; a long line wraps between words, never off the frame
+        words.forEach(function (w, wi) {
+          var ws = H("span", "mha-word", msg, "");
+          for (var ci = 0; ci < w.length; ci++) chars.push(H("span", "", ws, w[ci]));
+          if (wi < words.length - 1) chars.push(H("span", "", msg, " "));
+        });
         gsap.set(chars, { opacity: 0 });
         var t0m = a + (b.type_at || 1.0), per = Math.min(0.07, Math.max(0.02, (b.type_for || 1.6) / Math.max(1, chars.length)));
         chars.forEach(function (c, i3) { tl.set(c, { opacity: 1 }, t0m + i3 * per); });

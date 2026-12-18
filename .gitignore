@@ -39,3 +39,4 @@ _update/
 
 # hasil export HyperFrames, bisa dibuat ulang (python -m mha.hf_export)
 projects/*/hf/assets/
+/daily/

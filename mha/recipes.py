@@ -137,6 +137,14 @@ RECIPES = {
         "label": "Penutup: malam, kapal (siluet simbolis) berlayar menjauh ke cakrawala, mengecil dan hilang di kabut; teks penutup + tanda tanya besar",
         "use_when": "scene terakhir (pertanyaan) cerita kapal yang hilang / tak pernah tiba",
         "params": {"text": "teks penutup, mis. Setelah Barbados", "kind": "steam (kapal uap/baja) | sail (kapal layar)", "cue": "kata saat teks muncul"}},
+    "vanish_json": {
+        "label": "Kapal hilang dari JSON (data/vanish): 4 tahap terlihat > tanda bahaya > hilang > sisa, varian dipilih dari fakta cerita "
+                 "(kabut menelan, lampu padam satu per satu, ombak badai, mengecil ke cakrawala), dikunci ke kata narasi; teks penutup + tanda tanya",
+        "use_when": "scene kapal hilang / tak pernah tiba (biasanya pertanyaan penutup cerita laut)",
+        "params": {"spec": "auto | fog_swallow | lights_out | storm_wave (pilot di data/vanish/pilots) atau JSON MHA_VANISH_V1",
+                   "text": "teks penutup", "kind": "steam | sail", "weather": "calm | fog | storm", "radio": "true | false",
+                   "cue": "kata saat teks muncul", "cue_vanish": "kata saat kapal mulai hilang, mis. lenyap",
+                   "cue_danger": "kata tanda bahaya, mis. badai", "seed": "angka/teks agar pilihan varian tetap sama"}},
 }
 
 
@@ -1583,9 +1591,16 @@ def pre_silhouettes(pre, pr):
                            "note": "simbolis; tidak menggambarkan mereka lenyap, tenggelam, atau naik perahu"})
 
 
+def r_vanish_json(sc, pr, ch):
+    """Ship vanish built from data/vanish JSON (see mha/vanish.py); the spec param is a pilot id or a JSON object/string."""
+    from . import vanish
+    vanish.build(sc, vanish.load_spec(pr.get("spec") or "auto"), pr, ch)
+
+
 BUILD = {"title_fog": r_title_fog, "route_map": r_route_map_any, "hold_lantern": r_hold_lantern, "deck_discovery": r_deck_discovery,
          "myth_newspaper": r_myth_newspaper, "log_page": r_log_page, "silhouettes_to_empty": r_silhouettes_to_empty,
          "myth_map": r_myth_map, "crowd_count": r_crowd_count, "cargo_hold": r_cargo_hold, "vanish_horizon": r_vanish_horizon,
+         "vanish_json": r_vanish_json,
          "lost_map": r_lost_map, "war_theory": r_war_theory, "theory_map": r_theory_map, "place_map": r_place_map,
          "ai_scene": r_ai_scene}
 PRE = {"deck_discovery": pre_deck_steps, "silhouettes_to_empty": pre_silhouettes}
@@ -1637,8 +1652,38 @@ def apply_scene(sc):
     cards = [l for l in sc["layers"] if l["id"].startswith(("ai_dim_", "ai_", "lbl_ai_"))]
     thumbs = [l for l in sc["layers"] if l["id"].startswith("thumb")]
     sc["layers"] = [l for l in sc["layers"] if l not in cards and l not in thumbs] + cards + thumbs   # the picture covers the labels
+    fit_texts(sc)
     compile_scene(sc)
     return True
+
+
+_FIT = {}
+
+
+def text_width(l, W=1080):
+    """Width in px of a text layer as the renderer draws it (same font, size and letter spacing)."""
+    from PIL import Image, ImageDraw
+    from .engine.raster import Assets
+    a = _FIT.get("assets") or _FIT.setdefault("assets", Assets())
+    font = a.font(l.get("font", "sans"), max(6, l.get("size", 0.03) * W), l.get("weight"))
+    t = l.get("text", "")
+    if l.get("tracking"):
+        t = (" " if l["tracking"] > 0.08 else " ").join(t)
+    return ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(t, font=font)
+
+
+def fit_texts(sc, margin=0.035):
+    """A text layer that would run off the frame (a long title, a label near the edge) gets a smaller size so it
+    fits, with a small margin. Text that already fits is left exactly as it is."""
+    for l in sc["layers"]:
+        if l.get("type") != "text" or not l.get("text"):
+            continue
+        x = float((l.get("position") or [0.5, 0.5])[0])
+        align = l.get("align", "center")
+        room = {"left": 1 - x, "right": x}.get(align, 2 * min(x, 1 - x) if align == "center" else 1) - margin
+        w = text_width(l) / 1080
+        if room > 0.05 and w > room:
+            l["size"] = round(l.get("size", 0.03) * room / w * 0.98, 4)
 
 
 def _new_pre(sc, rid, synced=False):
@@ -1818,10 +1863,15 @@ def apply_project(p):
             _restore_pre(pre, sc, RECIPES[rid]["pre_shot"])
     models.retime(p)
     n = 0
+    story = None
     for i, sc in enumerate(scenes):
         rid = (sc.get("recipe") or {}).get("id")
         if rid not in BUILD:
             continue
+        if rid == "vanish_json":   # the ship's kind / weather / radio come from the whole story, the seed from this video
+            from . import vanish
+            story = story or vanish.story_facts(p)
+            sc["story"] = story
         apply_scene(sc)
         finish_validity(sc)
         polish(sc, "manual_" + rid)

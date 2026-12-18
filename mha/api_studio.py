@@ -44,6 +44,10 @@ def llm_prompt(req, body):
 def llm_generate(req, body):
     """Ask Opus 5.5 (9ai.imeijistudio.org) the research prompt for `topic`; returns the raw answer text for import."""
     p = llm_prompt(req, body)
+    try:
+        relay.key("imeiji_api_key")
+    except relay.KeyMissing as e:   # no point asking 3 times without a key
+        raise ApiError(400, "Gagal memanggil LLM: %s" % e)
     err = None
     for _ in range(3):   # the gateway sometimes cuts an answer short yet reports "stop": keep only answers that parse
         try:
@@ -309,7 +313,7 @@ def _thumbnail(p, made):
     if (plan.get("image_prompt") or "").strip():
         n = scene_images.image_name(p, "thumb")
         try:
-            name = ai_images.generate(n, scene_images._prompt(p, plan), ref=made[0] if made else None)["name"]
+            name = ai_images.generate(n, scene_images._prompt(p, plan, kind="thumb"), ref=made[0] if made else None)["name"]
         except Exception as e:  # fall back to a picture already made for a scene
             name = made[0] if made else None
             if not name:

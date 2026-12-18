@@ -64,11 +64,66 @@ def image_name(project, suffix):
     return base + "_" + re.sub(r"[^\w-]", "", suffix)
 
 
-def _prompt(project, sc):
-    """The scene's image prompt behind the project's visual bible (same ship, people, place, light in every picture)."""
-    p = (sc.get("image_prompt") or "").strip()
-    b = (project.get("visual_bible") or "").strip()
-    return ("Continuity (keep identical in every picture of this story): %s. This scene: %s" % (b, p)) if b and p else p
+YEAR_RE = re.compile(r"\b(1[5-9]\d\d|20[0-2]\d)s?\b")
+SHIP = {"steam": "the ship is a coal-fired steamship of that era: steel hull, funnel with smoke, no sails",
+        "sail": "the ship is a wooden sailing ship of that era: masts, rigging and canvas sails, no funnel, no engine smoke"}
+FRAME = {"scene": "Vertical 9:16 frame. One clear focal point in the upper two thirds; keep the bottom fifth simple and dark "
+                  "(captions go there). Depth in three planes: dark foreground edge, the subject, hazy background",
+         "thumb": "Vertical 9:16 thumbnail. One bold silhouette that reads at a glance, strong light-dark contrast; keep the top "
+                  "third plain and dark (the title goes there); the subject sits in the middle"}
+NEG = "No readable text, letters, numbers, logos or watermark"
+
+
+MEDIUM_RE = re.compile(r"(?i)\b(?:2d\s+)?layered(?:\s+documentary)?\s+illustration\b|\bcinematic documentary\b|\bmuted palette\b")
+
+
+def _clean(text):
+    """The LLM's prompt with repeated phrases said once and the project's generic style words taken out: the medium
+    (ai_images.STYLE) is named once at the end, so '2D layered illustration' here would fight the collage print."""
+    out, seen = [], set()
+    for part in re.split(r",\s*", text.strip().rstrip(".")):
+        part = MEDIUM_RE.sub("", part).strip(" ;")
+        k = part.strip().lower()
+        if k and k not in seen:
+            seen.add(k)
+            out.append(part.strip())
+    return ", ".join(out)
+
+
+def _year(project, text):
+    """The year this picture shows: one the prompt itself names (a later dive, a 1999 search) or the story's earliest."""
+    own = [int(y) for y in YEAR_RE.findall(text)]
+    if own:
+        return min(own)
+    story = " ".join([project.get("title") or "", project.get("topic") or "", project.get("visual_bible") or ""]
+                     + [s.get("narration") or "" for s in project.get("scenes") or []])
+    ys = [int(y) for y in YEAR_RE.findall(story)]
+    return min(ys) if ys else None
+
+
+def _prompt(project, sc, kind="scene"):
+    """The image prompt the model gets, in the order it weighs words: the scene itself, the story's visual bible (same
+    ship, people, place and light in every picture), the period (era-correct ship, clothes, lamps; nothing modern),
+    the framing (subject clear of the captions, or of the thumbnail title), then what must not appear."""
+    from . import vanish
+    p = _clean(sc.get("image_prompt") or "")
+    if not p:
+        return ""
+    parts = [p[:1].upper() + p[1:]]
+    b = re.sub(r"[;,]\s*(?=[;,.]|$)", "", MEDIUM_RE.sub("", (project.get("visual_bible") or "")).strip()).strip(" ;,.")
+    if b:
+        parts.append("Keep identical in every picture of this story: " + b)
+    yr = _year(project, p)
+    low = (p + " " + b).lower()
+    if yr and yr < 1990:
+        era = "Period-accurate for %d: clothing, uniforms, lamps, tools and vessels of that time; nothing modern" % yr
+        kind_ = vanish.story_facts(project).get("kind") if any(w in low for w in ("ship", "steamer", "vessel", "brig", "schooner", "liner")) else None
+        if kind_ and not ("steam" in low and kind_ == "sail") and not ("sail" in low and kind_ == "steam"):
+            era += "; " + SHIP[kind_]
+        parts.append(era)
+    parts.append(FRAME.get(kind, FRAME["scene"]))
+    parts.append(NEG)
+    return ". ".join(parts) + "."
 
 
 def _prev_ref(project, i):

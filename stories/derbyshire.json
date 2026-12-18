@@ -1,0 +1,127 @@
+{
+  "title": "Derbyshire 1980: Raksasa yang Tenggelam Tanpa Mayday",
+  "topic": "Kapal kargo Derbyshire hilang dalam Topan Orchid dekat Okinawa, September 1980",
+  "mystery_type": "kapal hilang",
+  "template_id": "ship_vanished",
+  "sources": [
+    {
+      "id": "src_wiki",
+      "title": "Wikipedia: MV Derbyshire",
+      "year": 2026,
+      "type": "ensiklopedia",
+      "reliability": "sekunder",
+      "url": "https://en.wikipedia.org/wiki/MV_Derbyshire"
+    },
+    {
+      "id": "src_whoi",
+      "title": "Woods Hole Oceanographic Institution: survei bangkai Derbyshire 1997",
+      "year": 1997,
+      "type": "siaran pers lembaga riset",
+      "reliability": "sekunder",
+      "url": "https://www.whoi.edu/press-room/news-release/results-of-woods-hole-oceanographic-institution-survey-of-largest-british-merchant-ship-ever-lost-released-in-great-britain"
+    },
+    {
+      "id": "src_colman",
+      "title": "IMarEST: The Derbyshire Re-opened Formal Investigation (laporan Hakim Colman, November 2000)",
+      "year": 2001,
+      "type": "jurnal teknik",
+      "reliability": "sekunder",
+      "url": "https://library.imarest.org/record/8100/files/v40b1p11a.pdf"
+    }
+  ],
+  "research_notes": [
+    {
+      "id": "n01",
+      "validity": "fact",
+      "beat": "hook",
+      "text": "Kapal dagang Inggris terbesar ini tenggelam tanpa mayday.",
+      "source_ids": [
+        "src_whoi",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n02",
+      "validity": "fact",
+      "beat": "context",
+      "text": "Juli 1980, kapal kargo Derbyshire berangkat dari Sept-Îles, Kanada, menuju Jepang membawa 157 ribu ton bijih besi.",
+      "source_ids": [
+        "src_wiki",
+        "src_whoi"
+      ]
+    },
+    {
+      "id": "n03",
+      "validity": "fact",
+      "beat": "escalation",
+      "text": "Panjangnya hampir 300 meter. Di dalamnya ada 42 awak dan dua istri mereka.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n04",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Pada 9 September, kapal itu bertahan menghadap Topan Orchid, sekitar 370 kilometer dari Okinawa.",
+      "source_ids": [
+        "src_wiki",
+        "src_whoi"
+      ]
+    },
+    {
+      "id": "n05",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Sesudah itu sunyi. Tidak ada mayday, dan tidak ada satu pun dari 44 orang itu yang ditemukan.",
+      "source_ids": [
+        "src_wiki",
+        "src_whoi"
+      ]
+    },
+    {
+      "id": "n06",
+      "validity": "fact",
+      "text": "Bertahun-tahun kemudian, serikat pelaut ikut mendanai pencarian baru, karena penyebabnya belum jelas.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n07",
+      "validity": "fact",
+      "beat": "contradiction",
+      "text": "Juni 1994, bangkainya ditemukan tercerai-berai di dasar laut, sekitar empat kilometer di bawah permukaan.",
+      "source_ids": [
+        "src_wiki",
+        "src_whoi"
+      ]
+    },
+    {
+      "id": "n08",
+      "validity": "theory",
+      "beat": "theory",
+      "text": "Analisis lain menduga ombak raksasa ikut menghantam haluannya.",
+      "source_ids": [
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n09",
+      "validity": "fact",
+      "beat": "climax",
+      "text": "Penyelidikan ulang tahun 2000 menyimpulkan tutup palka depan jebol satu per satu, dan para awak tidak bersalah.",
+      "source_ids": [
+        "src_colman",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n10",
+      "validity": "question",
+      "beat": "open_ending",
+      "text": "Tanpa mayday dan tanpa saksi, berapa kapal lain yang hilang dengan cara serupa, tapi bangkainya tak pernah dicari?",
+      "source_ids": []
+    }
+  ]
+}

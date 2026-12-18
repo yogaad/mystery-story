@@ -56,7 +56,24 @@ class Assets:
         self._img = _Lru(24)
         self._scaled = _Lru(24)
         self._fonts = {}
+        self._opaque = {}
+        self.patches = _Lru(10)   # ready-to-draw layer patches, keyed by everything that shapes them
         self.missing = set()
+
+    def opaque(self, name):
+        """True when the image has no transparent pixel (photos, AI art, backgrounds)."""
+        if name not in self._opaque:
+            a = self.image(name).getchannel("A").getextrema()
+            self._opaque[name] = a[0] == 255
+        return self._opaque[name]
+
+    def rgb(self, name, s):
+        """RGB copy of scaled(): resizing RGB skips Pillow's premultiply/unpremultiply round trip on RGBA."""
+        src, s2 = self.scaled(name, s)
+        key = ("rgb", name, src.size)
+        if key not in self._scaled:
+            self._scaled[key] = src.convert("RGB")
+        return self._scaled[key], s2
 
     def image(self, name):
         if name in self._img:
@@ -140,7 +157,9 @@ def _draw_op(frame, op, assets, x=None, rot=None, offx=None):
     rv = op.get("reveal", 1.0)
     if rv <= 0.001:
         return
-    src, s = assets.scaled(name, w / iw)
+    fast = (op["blur"] <= 0.3 and op["opacity"] >= 0.999 and op.get("blend", "normal") == "normal"
+            and abs(math.sin(math.radians(r))) < 1e-9 and math.cos(math.radians(r)) > 0 and assets.opaque(name))
+    src, s = assets.rgb(name, w / iw) if fast else assets.scaled(name, w / iw)
     if rv < 0.999:
         src = src.crop((0, 0, max(1, int(round(src.width * rv))), src.height))
     cr, sr = math.cos(math.radians(r)), math.sin(math.radians(r))
@@ -161,8 +180,29 @@ def _draw_op(frame, op, assets, x=None, rot=None, offx=None):
     c = (-cr * X0 - sr * Y0 - lx0) / s
     d, e = -sr / s, cr / s
     f = (sr * X0 - cr * Y0 - ly0) / s
-    if abs(sr) < 1e-9 and cr > 0:   # no rotation (almost every layer): resize with a sub-pixel box, about 5x faster than the affine warp
+    # a still layer (vignette, sky, base map, fog that only fades) gives the same patch frame after frame: reuse it
+    key = (name, src.size, rv, fast, bx1 - bx0, by1 - by0, op["blur"], round(op["opacity"], 4)) + tuple(round(v, 4) for v in (a, b, c, d, e, f))
+    hit = assets.patches.get(key)
+    if hit is not None:
+        assets.patches.move_to_end(key)
+        if fast:
+            if hit[0] is not None:
+                frame.paste(hit[0], (bx0 + hit[1], by0 + hit[2]))
+            return
+        patch = hit
+    elif abs(sr) < 1e-9 and cr > 0:   # no rotation (almost every layer): resize with a sub-pixel box, about 5x faster than the affine warp
         pw, ph = bx1 - bx0, by1 - by0
+        if fast:   # opaque, plain layer: resize in RGB and paste straight onto the frame (same pixels, ~2x faster)
+            u0, u1 = max(0, math.ceil(-c / a)), min(pw, math.floor((src.width - c) / a))
+            v0, v1 = max(0, math.ceil(-f / e)), min(ph, math.floor((src.height - f) / e))
+            if u1 > u0 and v1 > v0:
+                box = (max(0.0, a * u0 + c), max(0.0, e * v0 + f), min(float(src.width), a * u1 + c), min(float(src.height), e * v1 + f))
+                im = src.resize((u1 - u0, v1 - v0), Image.BILINEAR, box=box)
+                frame.paste(im, (bx0 + u0, by0 + v0))
+                assets.patches[key] = (im, u0, v0)
+            else:
+                assets.patches[key] = (None, 0, 0)
+            return
         patch = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
         u0, u1 = max(0, math.ceil(-c / a)), min(pw, math.floor((src.width - c) / a))
         v0, v1 = max(0, math.ceil(-f / e)), min(ph, math.floor((src.height - f) / e))
@@ -171,11 +211,13 @@ def _draw_op(frame, op, assets, x=None, rot=None, offx=None):
             patch.paste(src.resize((u1 - u0, v1 - v0), Image.BILINEAR, box=box), (u0, v0))
     else:
         patch = src.transform((bx1 - bx0, by1 - by0), Image.AFFINE, (a, b, c, d, e, f), resample=Image.BILINEAR)
-    if op["blur"] > 0.3:
-        patch = patch.filter(ImageFilter.GaussianBlur(op["blur"]))
-    if op["opacity"] < 0.999:
-        al = patch.getchannel("A").point(lambda v, o=op["opacity"]: int(v * o))
-        patch.putalpha(al)
+    if hit is None:
+        if op["blur"] > 0.3:
+            patch = patch.filter(ImageFilter.GaussianBlur(op["blur"]))
+        if op["opacity"] < 0.999:
+            al = patch.getchannel("A").point(lambda v, o=op["opacity"]: int(v * o))
+            patch.putalpha(al)
+        assets.patches[key] = patch
     blend = op.get("blend", "normal")
     if blend == "normal":
         frame.alpha_composite(patch, (bx0, by0))

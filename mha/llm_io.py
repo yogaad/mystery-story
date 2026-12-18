@@ -169,7 +169,10 @@ def research_prompt(topic, language="id", words=(130, 150), seconds=60, template
         "foreground dan tekstur; (4) cahaya dan waktu hari; (5) penanda kontinuitas: sebut 'the same <benda/kapal/lokasi> as before' "
         "dan pakai nama/ciri dari visual_bible. Gambar scene berikutnya harus terasa kelanjutan scene sebelumnya (benda, "
         "orang, lokasi, cahaya sama) kecuali ceritanya memang pindah tempat atau waktu: tulis perpindahan itu di prompt. "
-        "Gaya 2D layered illustration dokumenter; JANGAN pakai kata cartoon/anime/photorealistic/3d render/face close-up; "
+        "Jangan minta tulisan yang terbaca (isi surat, tanggal di buku log, judul koran, papan nama): model menggambar huruf acak; "
+        "gambarkan bendanya saja, isinya biar jadi teks/label scene. Jangan sebut gaya/medium (aplikasi menambahkannya sendiri); "
+        "sepertiga bawah frame tenang karena dipakai caption. "
+        "JANGAN pakai kata cartoon/anime/photorealistic/3d render/face close-up; "
         "fact pakai kata 'documentary', theory pakai 'possible, unconfirmed', myth pakai 'illustration, myth'. "
         "Tambahkan 'footage_tags' (maks 4) HANYA dari dictionary.footage_tags "
         "bila ada footage foto kami yang cocok dengan isi scene; kalau tidak ada yang cocok, kosongkan []. Aplikasi memakai footage "
@@ -272,6 +275,9 @@ def check(data):
             warnings.append("scene %s: image_prompt kosong, gambar tidak bisa dibuat otomatis" % sc.get("scene"))
         elif len(ip.split()) < 20:
             warnings.append("scene %s: image_prompt hanya %d kata (minta 30-60: bidikan, subjek+aksi, latar, cahaya, kontinuitas)" % (sc.get("scene"), len(ip.split())))
+        if ip and TEXT_IN_IMAGE.search(ip):
+            warnings.append("scene %s: image_prompt minta tulisan di gambar (%s): model menggambar huruf acak, tulis isinya lewat label/teks scene"
+                            % (sc.get("scene"), TEXT_IN_IMAGE.search(ip).group(0)))
         for t in sc.get("footage_tags") or []:
             if footage.norm_tag(t) not in d["footage_tags"]:
                 warnings.append("scene %s: footage_tags '%s' tidak ada di footage, diabaikan" % (sc.get("scene"), t))
@@ -300,6 +306,9 @@ def check(data):
     elif script and not rng[1] and not 100 <= words <= 190:
         warnings.append("naskah %d kata (target ±130–150 untuk 60 dtk)" % words)
     return {"errors": errors, "warnings": warnings, "words": words}
+
+
+TEXT_IN_IMAGE = re.compile(r"(?i)\"[^\"]{3,}\"|\b(?:headline|caption|sign that (?:says|reads)|written|handwritten entry|entry dated|the words?)\b")
 
 
 def fix_prompt(prompt, validity, style):

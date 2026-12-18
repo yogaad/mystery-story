@@ -1,0 +1,140 @@
+{
+  "title": "Cotopaxi 1925: Kapal yang Dituduh Diculik Alien",
+  "topic": "Kapal uap Cotopaxi hilang setelah mengirim sinyal darurat, Desember 1925, bangkainya dikenali tahun 2020",
+  "mystery_type": "kapal hilang",
+  "template_id": "last_radio",
+  "sources": [
+    {
+      "id": "src_npr",
+      "title": "NPR: Wreck's Identification 95 Years After Ship's Disappearance Puts Theories To Rest",
+      "year": 2020,
+      "type": "berita",
+      "reliability": "sekunder",
+      "url": "https://www.npr.org/2020/02/09/803812433/wrecks-identification-95-years-after-ship-s-disappearance-puts-theories-to-rest"
+    },
+    {
+      "id": "src_smith",
+      "title": "Smithsonian Magazine: Lost Ship Rediscovered After Disappearing Near Bermuda Triangle 95 Years Ago",
+      "year": 2020,
+      "type": "majalah",
+      "reliability": "sekunder",
+      "url": "https://www.smithsonianmag.com/smart-news/lost-ship-rediscovered-after-disappearing-near-bermuda-triangle-95-years-ago-180974109/"
+    },
+    {
+      "id": "src_wiki",
+      "title": "Wikipedia: SS Cotopaxi",
+      "year": 2026,
+      "type": "ensiklopedia",
+      "reliability": "sekunder",
+      "url": "https://en.wikipedia.org/wiki/SS_Cotopaxi"
+    },
+    {
+      "id": "src_film",
+      "title": "Close Encounters of the Third Kind (film, Steven Spielberg)",
+      "year": 1977,
+      "type": "film fiksi",
+      "reliability": "fiksi",
+      "url": ""
+    }
+  ],
+  "research_notes": [
+    {
+      "id": "n01",
+      "validity": "fact",
+      "beat": "hook",
+      "text": "Satu kapal hilang, dan Hollywood menyalahkan alien.",
+      "source_ids": [
+        "src_npr",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n02",
+      "validity": "fact",
+      "beat": "context",
+      "text": "Charleston, 29 November 1925. Kapal uap Cotopaxi berangkat ke Havana membawa batu bara dan 32 awak.",
+      "source_ids": [
+        "src_smith",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n03",
+      "validity": "fact",
+      "beat": "escalation",
+      "text": "Dua hari kemudian badai tropis datang. Lewat radio, kapal itu melapor miring dan kemasukan air.",
+      "source_ids": [
+        "src_wiki",
+        "src_smith"
+      ]
+    },
+    {
+      "id": "n04",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Sesudah pesan itu, Cotopaxi tidak terdengar lagi. Ke-32 awaknya tidak pernah pulang.",
+      "source_ids": [
+        "src_npr",
+        "src_smith"
+      ]
+    },
+    {
+      "id": "n05",
+      "validity": "fact",
+      "beat": "evidence",
+      "text": "Puluhan tahun kemudian, namanya masuk daftar misteri Segitiga Bermuda.",
+      "source_ids": [
+        "src_npr",
+        "src_smith"
+      ]
+    },
+    {
+      "id": "n06",
+      "validity": "myth",
+      "beat": "contradiction",
+      "text": "Film fiksi Close Encounters tahun 1977 bahkan memunculkan Cotopaxi utuh di Gurun Gobi, seolah dibawa makhluk luar angkasa.",
+      "source_ids": [
+        "src_film",
+        "src_wiki",
+        "src_npr"
+      ]
+    },
+    {
+      "id": "n07",
+      "validity": "fact",
+      "beat": "theory",
+      "text": "Sementara itu, penyelam Florida mengenal bangkai tanpa nama yang mereka juluki Bear Wreck.",
+      "source_ids": [
+        "src_smith",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n08",
+      "validity": "theory",
+      "beat": "theory",
+      "text": "Kesaksian seorang tukang kayu tentang tutup palka yang lemah memunculkan dugaan air masuk dari sana.",
+      "source_ids": [
+        "src_npr"
+      ]
+    },
+    {
+      "id": "n09",
+      "validity": "fact",
+      "beat": "climax",
+      "text": "Januari 2020, ahli biologi laut NOAA Michael Barnette mengidentifikasi Bear Wreck sebagai Cotopaxi, sekitar 35 mil laut dari St. Augustine, Florida.",
+      "source_ids": [
+        "src_npr",
+        "src_smith",
+        "src_wiki"
+      ]
+    },
+    {
+      "id": "n10",
+      "validity": "question",
+      "beat": "open_ending",
+      "text": "Kalau kapal ini hanya kalah oleh badai, berapa banyak misteri lain yang sebenarnya sederhana?",
+      "source_ids": []
+    }
+  ]
+}

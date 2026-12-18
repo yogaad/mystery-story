@@ -304,8 +304,11 @@ def apply(p, al, lead=LEAD, tail=TAIL):
         if i in by:
             phrases = split_phrases(sc.get("narration", ""))
             for ci, ws in sorted(by[i].items()):
+                c0 = min(w["start"] for w in ws)
+                # word times relative to the chunk start (Whisper), so recipes can lock motion to one spoken word
                 chunks.append({"text": phrases[ci] if ci < len(phrases) else " ".join(w["word"] for w in ws),
-                               "start": round(min(w["start"] for w in ws) - s0, 3), "end": round(max(w["end"] for w in ws) - s0, 3)})
+                               "start": round(c0 - s0, 3), "end": round(max(w["end"] for w in ws) - s0, 3),
+                               "words": [{"w": w["word"], "at": round(w["start"] - c0, 3), "end": round(w["end"] - c0, 3)} for w in ws]})
         sc.setdefault("subtitles", {})
         sc["subtitles"]["auto"] = False
         sc["subtitles"]["chunks"] = chunks

@@ -1,4 +1,5 @@
-"""AI still images for scenes (vintage collage cards) from the 9ai gateway (model cx/gpt-image-2.6-sunburst).
+"""AI still images for scenes (vintage collage cards) from the 9ai gateway: GPT Image 2.6 Sunburst (cx/gpt-image-2.6-sunburst)
+first, Muse Image (muse-web/muse-image) when that call fails.
 
 The key comes from mha.relay (keychain `aikeys set imeiji_api_key`) and is sent only to that API. Each image is
 written to assets/scenes/collage/:
@@ -22,9 +23,10 @@ OUT = os.path.join(ASSETS, "scenes", "collage")
 W, H = 1080, 1920
 IMG_URL = "https://9ai.imeijistudio.org/v1/images/generations"
 IMG_MODEL = "cx/gpt-image-2.6-sunburst"
-STYLE = ("vintage newspaper halftone collage, grainy black and white photo print with coarse dot screen, torn paper edges "
-         "with a few strips of faded red paper, muted sepia and cold grey palette, moody documentary atmosphere, period "
-         "details, vertical 9:16 composition, no text, no letters, no watermark, no people injured, no blood, no bodies")
+FALLBACK_MODEL = "muse-web/muse-image"   # "Muse Image" in the 9ai playground; same endpoint and key
+STYLE = ("Medium: vintage newspaper halftone collage print, coarse dot screen and film grain, torn paper edges with a few strips "
+         "of faded red paper, muted sepia and cold grey tones, moody documentary atmosphere. No text, no watermark, "
+         "no injured people, no blood, no bodies")
 
 
 class ImageError(Exception):
@@ -32,14 +34,26 @@ class ImageError(Exception):
 
 
 def _post_sse(body):
-    """PNG bytes from one gateway call; it answers with server-sent events whose last `done` event carries b64_json."""
+    """PNG bytes from one gateway call. The gateway answers either with server-sent events whose last `done` event carries
+    b64_json, or with plain JSON {"data": [{"b64_json": ...}]} (Output Format "JSON (Base64)")."""
     req = urllib.request.Request(IMG_URL, json.dumps(body).encode(), {
-        "Content-Type": "application/json", "Authorization": "Bearer " + relay.key("imeiji_api_key"), "Accept": "text/event-stream"})
+        "Content-Type": "application/json", "Authorization": "Bearer " + relay.key("imeiji_api_key"), "Accept": "text/event-stream, application/json"})
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             raw = r.read().decode("utf-8")
     except Exception as e:
-        raise ImageError("gateway gambar: %s" % e) from None
+        raise ImageError("gateway gambar (%s): %s" % (body.get("model"), e)) from None
+    return _b64_image(raw)
+
+
+def _b64_image(raw):
+    if raw.lstrip().startswith("{"):
+        try:
+            item = (json.loads(raw).get("data") or [{}])[0]
+        except (ValueError, AttributeError, IndexError):
+            item = {}
+        if item.get("b64_json"):
+            return base64.b64decode(item["b64_json"])
     for line in reversed(raw.splitlines()):
         if line.startswith("data:") and "b64_json" in line:
             return base64.b64decode(json.loads(line[5:])["data"][0]["b64_json"])
@@ -61,17 +75,17 @@ def ref_data_uri(name):
 
 
 def fetch(prompt, ref=None):
-    """Sunburst 2.6 first (auto size/quality, high detail, and the earlier picture as `image` so this one relates to it);
-    if that call fails, the plain call this app always made. Returns (png bytes, "sunburst" | "plain")."""
+    """GPT Image 2.6 Sunburst first (auto size/quality/background, high detail, prompt_extend, and the earlier picture as
+    `image` so this one relates to it); if that call fails, Muse Image once. Returns (png bytes, "sunburst" | "muse")."""
     new = {"model": IMG_MODEL, "prompt": prompt, "n": 1, "size": "auto", "quality": "auto", "background": "auto", "image_detail": "high",
-           "output_format": "png", "watermark": False, "prompt_extend": True}
+           "output_format": "png", "watermark": True, "prompt_extend": True}
     if ref:
         new["image"] = ref
     try:
         return _post_sse(new), "sunburst"
     except ImageError:
         pass
-    return _post_sse({"model": IMG_MODEL, "prompt": prompt, "n": 1, "size": "1024x1536", "quality": "medium", "output_format": "png"}), "plain"
+    return _post_sse({"model": FALLBACK_MODEL, "prompt": prompt, "n": 1, "size": "auto"}), "muse"
 
 
 def fit(data):
@@ -147,9 +161,10 @@ def save(name, data, model, prompt):
 
 def generate(name, subject, provider=None, seed=1872, style=True, ref=None):   # provider/seed kept for the callers; one gateway only
     """`ref` = name of an earlier picture to draw this one from (continuity between scenes)."""
-    prompt = subject + (", " + STYLE if style else "")
+    prompt = subject.rstrip(" .") + (". " + STYLE if style else "")
     data, mode = fetch(prompt, ref_data_uri(ref) if ref else None)
-    return save(name, data, "%s (%s%s)" % (IMG_MODEL, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt)
+    model = IMG_MODEL if mode == "sunburst" else FALLBACK_MODEL
+    return save(name, data, "%s (%s%s)" % (model, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt)
 
 
 def recrop_all():
