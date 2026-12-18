@@ -106,3 +106,30 @@ class FrameFitTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SceneFallbackTest(unittest.TestCase):
+    """Scene pictures: GPT once, Muse when it fails, scene marked failed (render refuses) only when both fail."""
+
+    def _project(self):
+        return {"id": "uji_fb", "title": "x", "scenes": [{"id": "s1", "layers": [], "image_prompt": "a ship", "picture": True,
+                                                         "duration": 4}]}
+
+    def test_one_round_only(self):
+        from unittest import mock
+        from mha import ai_images, scene_images
+        calls = []
+
+        def post(b):
+            calls.append(b["model"])
+            raise ai_images.ImageError("down")
+        p = self._project()
+        with mock.patch.object(ai_images, "_post_sse", post), mock.patch.object(scene_images, "_prev_ref", lambda *a: None):
+            with self.assertRaises(ai_images.ImageError):
+                scene_images._generate(p, p["scenes"][0], 0, None)
+        self.assertEqual(calls, [ai_images.IMG_MODEL, ai_images.FALLBACK_MODEL])
+
+    def test_scene_records_muse(self):
+        from mha import scene_images
+        img = scene_images._ai_image({"name": "n", "provider": "muse-web/muse-image (muse)", "mode": "muse", "fallback_reason": "quota"})
+        self.assertEqual((img["by"], img["fallback_reason"]), ("muse", "quota"))

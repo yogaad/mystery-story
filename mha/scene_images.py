@@ -52,14 +52,19 @@ def missing_pictures(project):
 
 
 def _generate(project, sc, i, provider):
-    """One picture, tried twice (each try is Sunburst then Muse Image): a gateway hiccup must not leave the scene blank."""
-    err = None
-    for _ in range(2):
-        try:
-            return ai_images.generate(image_name(project, sc["id"]), _prompt(project, sc), provider, ref=_prev_ref(project, i))
-        except Exception as e:
-            err = e
-    raise err
+    """One picture: GPT Image once, Muse Image straight away when it fails (inside ai_images.fetch). No second round:
+    retrying only made the user wait; when both fail the scene is marked failed and the render refuses it."""
+    return ai_images.generate(image_name(project, sc["id"]), _prompt(project, sc), provider, ref=_prev_ref(project, i))
+
+
+def _ai_image(r):
+    """scene["image"] for a made picture, with the provider that made it (and why GPT was skipped, if it was)."""
+    img = {"source": "ai", "name": r["name"], "provider": r["provider"]}
+    if r.get("mode"):
+        img["by"] = r["mode"]
+    if r.get("fallback_reason"):
+        img["fallback_reason"] = r["fallback_reason"][:300]
+    return img
 
 
 def pick_scenes(project, limit, taken=()):
@@ -183,7 +188,7 @@ def upgrade_card(sc, move="zoom_in"):
 
 
 def prepare(project, generate=True, provider=None, progress=None):
-    rep = {"footage": 0, "generated": 0, "pending": 0, "kit": 0, "failed": [], "scenes": []}
+    rep = {"footage": 0, "generated": 0, "pending": 0, "kit": 0, "failed": [], "scenes": [], "by": {"sunburst": 0, "muse": 0}}
     used = {(sc.get("image") or {}).get("footage_id") for sc in project["scenes"]}
     limit = int(project.get("settings", {}).get("ai_images_max", MAX_PICTURES))
     limit = max(limit, len(needs_picture(project)))   # a scene whose picture IS the shot is never left on a drawn kit
@@ -217,8 +222,11 @@ def prepare(project, generate=True, provider=None, progress=None):
                     rep["failed"].append({"scene": sc["id"], "error": str(e)})
                     row["source"] = "failed"
                     continue
-                sc["image"] = {"source": "ai", "name": r["name"], "provider": r["provider"]}
+                sc["image"] = _ai_image(r)
                 rep["generated"] += 1
+                row["by"] = r.get("mode")
+                if r.get("mode") in rep["by"]:
+                    rep["by"][r["mode"]] += 1
             recipes.apply_scene(sc)
             recipes.finish_validity(sc)
             row["source"] = "ai_scene"
@@ -263,8 +271,11 @@ def prepare(project, generate=True, provider=None, progress=None):
             continue
         t_in, t_out = _window(sc)
         scene_ops.add_ai_card(sc, r["name"], t_in=t_in, t_out=t_out, move=move)
-        sc["image"] = {"source": "ai", "name": r["name"], "provider": r["provider"]}
+        sc["image"] = _ai_image(r)
         compile_scene(sc)
         rep["generated"] += 1
         row["source"] = "ai"
+        row["by"] = r.get("mode")
+        if r.get("mode") in rep["by"]:
+            rep["by"][r["mode"]] += 1
     return rep

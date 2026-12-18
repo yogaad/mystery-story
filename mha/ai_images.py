@@ -1,5 +1,6 @@
 """AI still images for scenes (vintage collage cards) from the 9ai gateway: GPT Image 2.6 Sunburst (cx/gpt-image-2.6-sunburst)
-first, Muse Image (muse-web/muse-image) when that call fails.
+first, Muse Image (muse-web/muse-image) straight away when that one call fails (no second GPT try: it only made the user
+wait). Both fail = ImageError naming both reasons, and the render refuses that scene; there is no silent drawn fallback.
 
 The key comes from mha.relay (keychain `aikeys set imeiji_api_key`) and is sent only to that API. Each image is
 written to assets/scenes/collage/:
@@ -58,7 +59,10 @@ def _b64_image(raw):
             return base64.b64decode(item["b64_json"])
     for line in reversed(raw.splitlines()):
         if line.startswith("data:") and "b64_json" in line:
-            return base64.b64decode(json.loads(line[5:])["data"][0]["b64_json"])
+            try:
+                return base64.b64decode(json.loads(line[5:])["data"][0]["b64_json"])
+            except (ValueError, KeyError, IndexError, TypeError):
+                break
     raise ImageError("gateway gambar tidak mengirim gambar: %s" % raw[-200:])
 
 
@@ -76,18 +80,46 @@ def ref_data_uri(name):
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
+def _check(data):
+    """The bytes must open as a picture: a broken answer counts as a failed call, so it falls back like one."""
+    from PIL import Image
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            im.verify()
+    except Exception as e:
+        raise ImageError("gambar rusak dari gateway: %s" % e) from None
+    return data
+
+
+def _try(body):
+    try:
+        return _check(_post_sse(body)), None
+    except ImageError as e:
+        return None, str(e)
+    except Exception as e:   # key lookup, decoding ... anything: still try the other provider
+        return None, "%s: %s" % (type(e).__name__, e)
+
+
+LAST = {}   # why the last fetch() fell back (for the manifest and the run log)
+
+
 def fetch(prompt, ref=None):
-    """GPT Image 2.6 Sunburst first (auto size/quality/background, high detail, prompt_extend, and the earlier picture as
-    `image` so this one relates to it); if that call fails, Muse Image once. Returns (png bytes, "sunburst" | "muse")."""
+    """GPT Image 2.6 Sunburst once (auto size/quality/background, high detail, prompt_extend, and the earlier picture as
+    `image` so this one relates to it); if that call fails in any way, Muse Image once, straight away. Returns
+    (png bytes, "sunburst" | "muse"); raises ImageError with both reasons when both fail."""
     new = {"model": IMG_MODEL, "prompt": prompt, "n": 1, "size": "auto", "quality": "auto", "background": "auto", "image_detail": "high",
            "output_format": "png", "watermark": True, "prompt_extend": True}
     if ref:
         new["image"] = ref
-    try:
-        return _post_sse(new), "sunburst"
-    except ImageError:
-        pass
-    return _post_sse({"model": FALLBACK_MODEL, "prompt": prompt, "n": 1, "size": "auto"}), "muse"
+    LAST.clear()
+    data, gpt_err = _try(new)
+    if data:
+        return data, "sunburst"
+    LAST["fallback_reason"] = gpt_err
+    data, muse_err = _try({"model": FALLBACK_MODEL, "prompt": prompt, "n": 1, "size": "auto"})
+    if data:
+        return data, "muse"
+    raise ImageError("GPT Image gagal (%s); Muse Image juga gagal (%s)" % (gpt_err, muse_err))
 
 
 def fit(data):
@@ -172,7 +204,7 @@ def fit_frame(path):
     return True
 
 
-def save(name, data, model, prompt):
+def save(name, data, model, prompt, fallback_reason=None):
     os.makedirs(os.path.join(OUT, "raw"), exist_ok=True)
     ext = "png" if data[:4] == b"\x89PNG" else "jpg"
     with open(os.path.join(OUT, "raw", "%s.%s" % (name, ext)), "wb") as fh:
@@ -186,6 +218,8 @@ def save(name, data, model, prompt):
     except (OSError, ValueError):
         man = {}
     man[name] = {"provider": model, "prompt": prompt, "created": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    if fallback_reason:
+        man[name]["fallback_reason"] = fallback_reason[:300]
     with open(mp, "w", encoding="utf-8") as fh:
         json.dump(man, fh, indent=1, ensure_ascii=False)
     return {"name": name, "provider": model, "asset": "scenes/collage/%s.png" % name, "card": "scenes/collage/%s_card.png" % name}
@@ -196,7 +230,14 @@ def generate(name, subject, provider=None, seed=1872, style=True, ref=None):   #
     prompt = subject.rstrip(" .") + (". " + STYLE if style else "")
     data, mode = fetch(prompt, ref_data_uri(ref) if ref else None)
     model = IMG_MODEL if mode == "sunburst" else FALLBACK_MODEL
-    return save(name, data, "%s (%s%s)" % (model, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt)
+    r = save(name, data, "%s (%s%s)" % (model, mode, ", ref " + ref if ref and mode == "sunburst" else ""), prompt,
+             LAST.get("fallback_reason") if mode == "muse" else None)
+    r["mode"] = mode
+    if mode == "muse":
+        r["fallback_reason"] = LAST.get("fallback_reason")
+    print("gambar %s: %s%s" % (name, "GPT Image" if mode == "sunburst" else "Muse Image",
+                               " (GPT gagal: %s)" % (LAST.get("fallback_reason") or "")[:160] if mode == "muse" else ""), flush=True)
+    return r
 
 
 def recrop_all():
