@@ -122,8 +122,9 @@ class StoryboardTest(unittest.TestCase):
 
     def test_transition_mix(self):
         tr = [s["transition_in"]["type"] for s in self.p["scenes"][1:]]
-        cut = sum(1 for t in tr if t in CUT_FAMILY)
-        self.assertGreaterEqual(cut / len(tr), 0.6, tr)
+        self.assertFalse([t for t in tr if t in CUT_FAMILY], tr)   # every scene change soft (user, Dec 18)
+        self.assertTrue(all(a != b for a, b in zip(tr, tr[1:])), tr)
+        self.assertTrue(all(s["sound_effects"] for s in self.p["scenes"]))   # and every scene has a sound
         self.assertTrue(all(t in library.transitions() for t in tr))
 
     def test_audio_rules(self):

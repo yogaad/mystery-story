@@ -1,15 +1,24 @@
-"""Image gateway: GPT Image 2.6 Sunburst (with the earlier picture as `image`) first, Muse Image when it fails."""
+"""Image gateway: GPT Image 2.6 Sunburst (with the earlier picture as `image`) once, Muse Image straight away when it fails."""
 import unittest
 from unittest import mock
 
 from mha import ai_images
 
 
+def png(color=(90, 80, 70), size=(64, 96)):
+    import io
+    from PIL import Image
+    b = io.BytesIO()
+    Image.new("RGB", size, color).save(b, "PNG")
+    return b.getvalue()
+
+
 class FetchTest(unittest.TestCase):
     def test_sunburst_first_with_reference(self):
         calls = []
-        with mock.patch.object(ai_images, "_post_sse", lambda b: calls.append(b) or b"png"):
-            self.assertEqual(ai_images.fetch("p", "data:image/jpeg;base64,xx"), (b"png", "sunburst"))
+        img = png()
+        with mock.patch.object(ai_images, "_post_sse", lambda b: calls.append(b) or img):
+            self.assertEqual(ai_images.fetch("p", "data:image/jpeg;base64,xx"), (img, "sunburst"))
         self.assertEqual(len(calls), 1)
         self.assertEqual(calls[0]["image"], "data:image/jpeg;base64,xx")
         self.assertEqual(calls[0]["model"], "cx/gpt-image-2.6-sunburst")
@@ -17,24 +26,67 @@ class FetchTest(unittest.TestCase):
                      "watermark": True, "prompt_extend": True}.items():
             self.assertEqual(calls[0][k], v, k)
 
-    def test_falls_back_to_muse_image(self):
-        calls = []
+    def _run(self, gpt):
+        """GPT answers with `gpt` (bytes, or an exception to raise); Muse answers with a good picture."""
+        calls, img = [], png((10, 20, 30))
 
         def post(b):
             calls.append(b)
-            if len(calls) == 1:
-                raise ai_images.ImageError("boom")
-            return b"png"
+            if b["model"] == ai_images.IMG_MODEL:
+                if isinstance(gpt, Exception):
+                    raise gpt
+                return gpt
+            return img
         with mock.patch.object(ai_images, "_post_sse", post):
-            self.assertEqual(ai_images.fetch("p", "data:x"), (b"png", "muse"))
-        self.assertEqual(calls[1], {"model": "muse-web/muse-image", "prompt": "p", "n": 1, "size": "auto"})
+            out = ai_images.fetch("p", "data:x")
+        return out, calls, img
 
-    def test_both_fail_raises(self):
+    def test_falls_back_to_muse_image_straight_away(self):
+        out, calls, img = self._run(ai_images.ImageError("quota"))
+        self.assertEqual(out, (img, "muse"))
+        self.assertEqual(len(calls), 2)   # one GPT call, then Muse: no second GPT try
+        self.assertEqual(calls[1], {"model": "muse-web/muse-image", "prompt": "p", "n": 1, "size": "auto"})
+        self.assertIn("quota", ai_images.LAST["fallback_reason"])
+
+    def test_broken_gpt_picture_falls_back(self):
+        out, calls, _ = self._run(b"not a picture")
+        self.assertEqual(out[1], "muse")
+        self.assertEqual(len(calls), 2)
+
+    def test_any_gpt_error_falls_back(self):
+        out, calls, _ = self._run(KeyError("imeiji_api_key"))
+        self.assertEqual(out[1], "muse")
+
+    def test_both_fail_raises_with_both_reasons(self):
         def post(b):
-            raise ai_images.ImageError("boom")
+            raise ai_images.ImageError("gpt down" if b["model"] == ai_images.IMG_MODEL else "muse down")
         with mock.patch.object(ai_images, "_post_sse", post):
-            with self.assertRaises(ai_images.ImageError):
+            with self.assertRaises(ai_images.ImageError) as cm:
                 ai_images.fetch("p")
+        self.assertIn("gpt down", str(cm.exception))
+        self.assertIn("muse down", str(cm.exception))
+
+    def test_generate_logs_provider_and_reason(self):
+        import json
+        import os
+        import tempfile
+        d = tempfile.mkdtemp()
+
+        def post(b):
+            if b["model"] == ai_images.IMG_MODEL:
+                raise ai_images.ImageError("timeout")
+            return png()
+        with mock.patch.object(ai_images, "OUT", d), mock.patch.object(ai_images, "_post_sse", post):
+            r = ai_images.generate("uji_scene", "a ship at night")
+        self.assertEqual(r["mode"], "muse")
+        self.assertIn("timeout", r["fallback_reason"])
+        man = json.load(open(os.path.join(d, "manifest.json")))
+        self.assertIn("muse-web/muse-image", man["uji_scene"]["provider"])
+        self.assertIn("timeout", man["uji_scene"]["fallback_reason"])
+
+    def test_bad_sse_line_is_an_image_error(self):
+        with self.assertRaises(ai_images.ImageError):
+            ai_images._b64_image('data: {"data": [{"b64_json": "x"}]  broken')
 
     def test_reads_json_and_sse_answers(self):
         import base64

@@ -248,19 +248,34 @@ def check_transitions(p, r):
     changes = p["scenes"][1:]
     if not changes:
         return
-    types = [s["transition_in"]["type"] for s in changes]
-    soft = [t for t in types if t not in CUT_FAMILY]
-    if len(soft) / len(types) > 0.4:
-        r.add("TR01", "warning", "Terlalu banyak transisi efek (%d dari %d). Minimal 60%% harus cut/match cut/sound bridge/gerak." % (len(soft), len(types)))
-    dis = sum(1 for t in types if tr.get(t, {}).get("engine", {}).get("render") == "dissolve")
-    if dis > 2:
-        r.add("TR02", "warning", "Dissolve dipakai %d kali (maks 2)." % dis)
+    # since Dec 18 every scene change should be soft (user: "scene by scene harus ada sfx dan transisi"); the renderer
+    # adds one where it is missing (autofix.ensure_flow), these only tell the editor
+    prev = None
+    for s in changes:
+        t = s["transition_in"]["type"]
+        if t in tr and (tr[t].get("engine") or {}).get("render") in (None, "cut"):
+            r.add("TR01", "warning", "Pergantian scene tanpa transisi (%s): terasa lompat." % t, s, "Pakai transisi lembut (fog_wipe, dissolve, ...).")
+        elif t == prev:
+            r.add("TR02", "warning", "Transisi %s sama dengan pergantian sebelumnya." % t, s)
+        prev = t
     for s in changes:
         d = float(s["transition_in"].get("duration") or 0)
         if d > 0.3 * s["duration"]:
             r.add("TR03", "warning", "Transisi %.1f dtk terlalu panjang untuk scene %.1f dtk." % (d, s["duration"]), s)
         if s["transition_in"]["type"] not in tr:
             r.add("TR04", "error", "Transisi tidak dikenal: %s." % s["transition_in"]["type"], s)
+
+
+def check_pictures(p, r):
+    """A scene that needs a picture and has none (generation pending or failed, or the file is gone) must not be
+    rendered with a placeholder: that was the grey box / drawn kit in the published Patriot video (Dec 18)."""
+    from . import scene_images
+    for i, why in scene_images.missing_pictures(p):
+        src = (p["scenes"][i].get("image") or {}).get("source")
+        if src in ("failed", "ai", "footage"):   # tried and failed, or its file is gone
+            r.add("IMG01", "error", "Gambar scene gagal/hilang: %s." % why, p["scenes"][i], "Generate ulang gambar scene ini.")
+        else:   # not made yet (Produksi makes it); the renderer refuses to render without it
+            r.add("IMG02", "info", "Gambar scene belum dibuat.", p["scenes"][i])
 
 
 def check_audio(p, r):
@@ -289,6 +304,8 @@ def check_audio(p, r):
             if float(x.get("volume", 0.5)) > 0.6 and any(c["start"] <= x["start"] <= c["end"] for c in chunks):
                 r.add("AUD04", "warning", "SFX %s keras (%.2f) tepat di atas narasi." % (x["sound_id"], x["volume"]), sc,
                       "Geser SFX ke jeda antar frasa atau turunkan volume.")
+        if not sfx:
+            r.add("AUD07", "warning", "Scene tanpa SFX.", sc, "Tiap scene minimal satu SFX (renderer menambah otomatis).")
         if m.get("silence_drop"):
             climax_drop = True
     if any(sc["beat"] == "climax" for sc in p["scenes"]) and not climax_drop:
@@ -362,10 +379,6 @@ def check_motion(p, r):
         streak = streak + 1 if c in ZOOM_PRESETS else 0
         if streak > 2:
             r.add("ST09", "warning", "Lebih dari 2 scene zoom berturut-turut.", sc)
-    tr = [s["transition_in"]["type"] for s in scenes[1:]]
-    dis = sum(1 for t in tr if library.transitions().get(t, {}).get("engine", {}).get("render") == "dissolve")
-    if tr and (dis > 2 or sum(1 for t in tr if t not in CUT_FAMILY) / len(tr) > 0.4):
-        r.add("MQ04", "warning", "Campuran transisi terlalu lembut (dissolve/efek berulang).")
     hot = [sc for sc in scenes if sc.get("intensity", 5) >= 8]
     if scenes and len(hot) / len(scenes) > 0.3 + 1e-9 and len(scenes) > 3:
         r.add("MQ12", "info", "%d dari %d scene di intensitas 8–9; kurva emosi datar." % (len(hot), len(scenes)))
@@ -462,6 +475,7 @@ def validate(project):
     check_prompts(p, r)
     check_transitions(p, r)
     check_audio(p, r)
+    check_pictures(p, r)
     check_motion(p, r)
     check_text_overlap(p, r)
     check_extras(p, r)

@@ -419,7 +419,7 @@ def scene_spec(p, sc, i, hf):
             bg["horizon"] = 1180
     elif ai:
         src = _asset("scenes/collage/%s_full.png" % img["name"], hf)
-        bg = {"t": "image", "src": src, "kb": KB[i % len(KB)], "open": i > 0, "frame": True}
+        bg = {"t": "image", "src": src, "kb": KB[i % len(KB)], "open": i > 0, "frame": False}   # full-bleed, no photo border (Dec 18)
         if i > 0:
             sfx.append(("reverse_swell", 0.7, 0.0))
         kind, word = _find_call(sc)
@@ -557,6 +557,8 @@ def export_project(pid):
     t, hosts, caps, extra, extra_amb = 0.0, [], [], [], []
     for i, sc in enumerate(p["scenes"]):
         spec, sfx, amb = scene_spec(p, sc, i, hf)
+        if not sfx:   # every scene has at least one sound (user, Dec 18)
+            sfx = [("reverse_swell", 0.5, 0.0) if i else ("impact_low_hit", 0.5, 0.0)]
         cid = "s%02d" % (i + 1)
         with open(os.path.join(hf, "compositions", cid + ".html"), "w", encoding="utf-8") as f:
             f.write(_composition(spec, cid, runtime))

@@ -339,7 +339,6 @@ def r_route_map(sc, pr, ch):
     T = [text("lbl_a", pr.get("label_a") or "A — New York", 0.075, MAP["new_york"][1] / H + 0.03, 0.034, align="left", name="Label A"),
          text("lbl_found", pr.get("label_found") or "Ditemukan", 0.64, MAP["found"][1] / H + 0.042, 0.03, color="#ffb3a1", name="Label penemuan"),
          text("lbl_b", pr.get("label_b") or "B — Genoa (tujuan)", 0.975, MAP["genoa"][1] / H - 0.036, 0.032, align="right", name="Label B"),
-         text("lbl_illus", "Rute ilustrasi", 0.33, 0.362, 0.026, color="#f2c46b", font="serif", name="Rute ilustrasi"),
          text("lbl_title", pr.get("title") or "Rute pelayaran", 0.5, 0.075, 0.036, font="serif", name="Judul peta"),
          text("lbl_osm", "Peta: © kontributor OpenStreetMap (ODbL)", 0.5, 0.962, 0.019, color="#aab6c2", name="Atribusi OSM")]
     fade_in(T[0], t_a + 0.1)
@@ -497,7 +496,6 @@ def r_myth_newspaper(sc, pr, ch):
     T = []
     if pr.get("question"):
         T.append(fade_in(text("q", pr["question"], 0.5, 0.105, 0.06, color="#ffe6b8", font="serif", name="Pertanyaan"), c_q["start"] + 0.05, 0.35, dy=0.01))
-    T.append(fade_in(text("lbl_illus", "ILUSTRASI · bukan arsip asli", 0.5, 0.145, 0.022, color="#c9b48c", tracking=0.05, name="Label ilustrasi"), 0.2))
     for i, k in enumerate(("source_1", "source_2")):
         if pr.get(k):
             T.append(fade_in(text("src%d" % (i + 1), pr[k], 0.5, 0.64 + 0.03 * i, 0.026, color="#3a2a1c", name="Sumber %d" % (i + 1)),
@@ -531,7 +529,7 @@ def r_log_page(sc, pr, ch):
     th = c["start"] + 0.15
     hl["opacity"], hl["reveal"] = 0.0, 0.0
     hl["keyframes"] = [kf("opacity", 0.0, 1.0, th, th + 0.15), kf("reveal", 0.0, 1.0, th, th + 0.5, "easeOutCubic")]
-    T = [fade_in(text("lbl_illus", "Rekonstruksi ilustrasi · bukan halaman asli", 0.5, 0.86, 0.022, color="#c9b48c", name="Label rekonstruksi"), 0.2)]
+    T = []
     if pr.get("label"):
         T.append(fade_in(text("lbl_last", pr["label"], 0.5, 0.10, 0.042, color="#ffe6b8", font="serif", name="Catatan terakhir"), c["start"] + 0.25, 0.4, dy=0.008))
     sc["layers"] = keep[:-1] + [page, hl] + keep[-1:] + T
@@ -548,9 +546,6 @@ def _ending_set(sc):
         cr.update({"name": "Dua penyangga sekoci kosong", "library_id": "lifeboat_cradle_empty"})
     dusk_side(sc)
     manual_camera(sc, breathing=False)
-    lab = text("lbl_illus", "Ilustrasi simbolis", 0.5, 0.06, 0.022, color="#c9d3dc", tracking=0.05, name="Label ilustrasi")
-    lab["opacity"] = 0.8
-    sc["layers"].append(lab)
 
 
 def r_silhouettes_to_empty(sc, pr, ch):
@@ -731,7 +726,6 @@ def r_route_geo(sc, pr, ch):
         labs.append(tl)
     if pr.get("title"):
         labs.append(fade_in(label_img("lbl_title", pr["title"], 0.5, 0.075, 0.036, depth=0.0, name="Judul peta"), 0.1, 0.6))
-    labs.append(fade_in(label_img("lbl_illus", "Rute ilustrasi", 0.5, 0.122, 0.024, color="#f2c46b", depth=0.0, name="Rute ilustrasi"), 0.4))
     T.append(fade_in(text("lbl_osm", "Peta: © kontributor OpenStreetMap (ODbL)", 0.5, 0.962, 0.019, color="#aab6c2", name="Atribusi OSM"), 0.1, 0.6))
     backs = []
     haze = img("map_haze", "atmosphere", "placeholder/fog_back.png", (0.5, 0.5), 2.0, depth=0.15, opacity=0.18, tile=True,
@@ -813,17 +807,17 @@ def _lost_ending(sc, pr, ch, dur, lost_mark, anchor, follow_depth=None):
     st["opacity"] = 0.0
     ts = min(dur - 0.7, t_lost + 0.5)
     st["keyframes"] = [kf("opacity", 0.0, 1.0, ts, ts + 0.1), kf("scale", 1.5, 1.0, ts, ts + 0.22, "easeOutQuad")]
-    sc["layers"] = [l for l in sc["layers"] if l["id"] not in ("lbl_title", "lbl_illus")]
+    sc["layers"] = [l for l in sc["layers"] if l["id"] not in ("lbl_title", "lbl_illus", "lbl_note")]
     T = []
     if pr.get("text"):
         c = cue(ch, pr.get("cue"), 0)
         T.append(fade_in(text("lbl_close", pr["text"], 0.5, 0.09, 0.044, font="serif", name="Teks penutup"), max(0.3, c["start"] + 0.2), 0.6, dy=0.008))
-    T.append(fade_in(text("lbl_illus", "Rute ilustrasi · posisi awak tidak diketahui" if n else "Rute ilustrasi · posisi hilang tidak diketahui",
+    T.append(fade_in(text("lbl_note", "Posisi awak tidak diketahui" if n else "Posisi hilang tidak diketahui",
                           0.5, 0.15, 0.026, color="#f2c46b", name="Keterangan"), 0.4))
     if n:
         T.append(fade_in(text("lbl_people", pr.get("people_label") or "%d awak · tak pernah ditemukan" % int(pr["people"]), 0.5, 0.23, 0.034,
                               color="#ffd9a0", name="Awak hilang"), max(t_in + 0.6, t_out0 - 0.6)))
-    sc["layers"] += people + ([q] if q else []) + [st] + [_with_pill(t) for t in T if t["id"] in ("lbl_close", "lbl_people", "lbl_illus")] + T
+    sc["layers"] += people + ([q] if q else []) + [st] + [_with_pill(t) for t in T if t["id"] in ("lbl_close", "lbl_people", "lbl_note")] + T
     if not follow_depth:   # (on a map the camera already follows the ship: it stays on the last known place)
         sc["camera"] = {"preset": None, "style": "manual_lost_map", "intensity": 1.0, "motions": [],
                         "keyframes": [kf("zoom", 1.0, min(1.25, 1.0 + 0.035 * dur), 0.2, dur - 0.1, "easeInOutSine"),
@@ -912,7 +906,7 @@ def r_theory_map(sc, pr, ch):
                           color="#ffd9a0", align="left" if ab[0] < W * 0.55 else "right", name="Dugaan 1"), t1 + 0.2))
     T.append(fade_in(text("lbl_g2", pr.get("text_2") or "Diarahkan ke beting?", gx / W - 0.05, gy / H - 0.055, 0.03,
                           color="#ffb3a1", align="right" if gx > W * 0.45 else "left", name="Dugaan 2"), t2 + 1.7))
-    T.append(fade_in(text("lbl_osm", "Peta: © kontributor OpenStreetMap (ODbL) · ilustrasi dugaan", 0.5, 0.962, 0.019, color="#aab6c2",
+    T.append(fade_in(text("lbl_osm", "Peta: © kontributor OpenStreetMap (ODbL)", 0.5, 0.962, 0.019, color="#aab6c2",
                           name="Atribusi OSM"), 0.1, 0.6))
     for t in T:   # keep the guess labels inside the frame
         x, y = t["position"]
@@ -1057,11 +1051,13 @@ def _ai_full(sc):
     n = (sc.get("image") or {}).get("name")
     if not n or (sc.get("image") or {}).get("source") != "ai":
         return None
-    for suf in ("_full.png", ".png"):
-        rel = "scenes/collage/" + n + suf
-        if os.path.exists(os.path.join(ASSETS, rel)):
-            return rel
-    return None
+    rel = "scenes/collage/" + n + "_full.png"
+    if os.path.exists(os.path.join(ASSETS, rel)):
+        from . import ai_images
+        ai_images.fit_frame(os.path.join(ASSETS, rel))   # always the whole 9:16 frame (Dec 18)
+        return rel
+    rel = "scenes/collage/" + n + ".png"
+    return rel if os.path.exists(os.path.join(ASSETS, rel)) else None
 
 
 def _band(rel, y0, y1, tag):
@@ -1157,9 +1153,8 @@ def r_ai_scene(sc, pr, ch):
     grain = img("as_grain", "atmosphere", "placeholder/film_grain.png", (0.5, 0.5), 1.0, depth=0.9, tile=True, opacity=0.12, name="Butir film")
     grain["motions"] = [{"type": "drift", "preset": "grain", "start": 0.0, "intensity": 1.0, "channels": [{"prop": "offset_x", "velocity": 0.4}], "ramp": 0}]
     vig = img("k_vignette", "overlay", "placeholder/vignette.png", (0.5, 0.5), 1.0, depth=0.0, blend="multiply", opacity=0.75)
-    lab = text("as_label_ai", "Ilustrasi AI", 0.95, 0.035, 0.019, color="#e7e2d6", align="right", name="Label ilustrasi AI")
     backs = [_with_pill(t) for t in T if t["id"] == "as_label"]
-    sc["layers"] = L + [grain, vig] + backs + T + [lab]
+    sc["layers"] = L + [grain, vig] + backs + T
     sc["grade"] = {"saturation": 0.0, "tint": None, "tint_opacity": 0.0}   # the picture is black and white: so is everything over it
     manual_camera(sc, [], breathing=True)
     sc["camera"]["style"] = "manual_ai_scene"
@@ -1462,7 +1457,6 @@ def r_vanish_horizon(sc, pr, ch):
     q["weight"] = 800
     fade_in(q, min(dur - 0.8, t_end - 0.2), 0.8)
     T.append(q)
-    T.append(fade_in(text("lbl_illus", "Ilustrasi simbolis", 0.5, 0.06, 0.022, color="#c9d3dc", tracking=0.05, name="Label ilustrasi"), 0.2))
     backs = [_with_pill(t) for t in T if t["id"] == "lbl_close"]
     sc["layers"] += backs + T
     manual_camera(sc, [kf("zoom", 1.08, 1.0, 0.2, dur - 0.1, "easeInOutSine"), kf("center", [0.46, 0.53], [0.54, 0.5], 0.2, dur - 0.1, "easeInOutSine")],
@@ -1641,14 +1635,14 @@ def apply_scene(sc):
     if r.get("id") == "ai_scene" and _ai_full(sc):   # the picture is the whole shot: no card of it on top
         sc["layers"] = [l for l in sc["layers"] if not l["id"].startswith(("ai_", "ai_dim_", "lbl_ai_"))]
     win = picture_window(sc)
-    card = next((l for l in sc["layers"] if l["id"].startswith("ai_") and not l["id"].startswith("ai_dim_")), None)
+    card = next((l for l in sc["layers"] if l["id"].startswith("ai_") and not l["id"].startswith(("ai_dim_", "ai_bg_"))), None)
     if card and not win and RECIPES.get(r.get("id"), {}).get("picture"):   # no room left for it in this shot
         n = card["id"][3:]
-        sc["layers"] = [l for l in sc["layers"] if l["id"] not in ("ai_" + n, "ai_dim_" + n, "lbl_ai_" + n)]
+        sc["layers"] = [l for l in sc["layers"] if l["id"] not in scene_ops.picture_layer_ids(n)]
         card = None
     if card and win:   # the picture follows the shot's own window (it was timed for the shot it was made on)
         scene_ops.add_ai_card(sc, card["id"][3:], t_in=win[0], t_out=win[1],
-                              label="Foto arsip" if sc["image"].get("source") == "footage" else "Ilustrasi AI")
+                              label="Foto arsip" if sc["image"].get("source") == "footage" else None)
     cards = [l for l in sc["layers"] if l["id"].startswith(("ai_dim_", "ai_", "lbl_ai_"))]
     thumbs = [l for l in sc["layers"] if l["id"].startswith("thumb")]
     sc["layers"] = [l for l in sc["layers"] if l not in cards and l not in thumbs] + cards + thumbs   # the picture covers the labels

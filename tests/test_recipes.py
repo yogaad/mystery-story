@@ -190,7 +190,7 @@ class GenericShotsTest(unittest.TestCase):
             ids = {l["id"] for l in sc["layers"]}
             self.assertTrue({"as_full", "as_water", "as_fog", "as_smoke", "as_flash"} <= ids, ids)
             self.assertFalse(any(i.startswith("ai_") for i in ids), ids)   # no card of the same picture on top
-            self.assertTrue(os.path.exists(os.path.join(ASSETS, "scenes", "collage", "dim.png")))
+            self.assertNotIn("as_label_ai", ids)   # no "Ilustrasi AI" label (Dec 18)
         finally:
             for suf in (".png", "_card.png", "_water.png"):
                 q = path.replace(".png", suf)

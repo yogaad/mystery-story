@@ -264,58 +264,104 @@ def _kf(prop, a, b, s, e, easing="easeInOutSine"):
     return {"property": prop, "from": a, "to": b, "start": round(s, 3), "end": round(e, 3), "easing": easing}
 
 
-def add_ai_card(scene, name, t_in=None, t_out=None, move="zoom_in", fade=0.45, width=0.9, y=0.43, tilt=-1.2, label="Ilustrasi AI"):
-    """Show an AI collage (assets/scenes/collage/<name>_card.png, see mha.ai_images) as a photo card in the middle of
-    the frame over the dimmed scene, from t_in to t_out, always moving (zoom_in, zoom_out, pan_right, pan_up), with a
-    small "Ilustrasi AI" label. Replaces an earlier card of the same name. Returns the card layer."""
+def ensure_stock():
+    """The two plain helper pictures under the gitignored assets/scenes/collage, made when missing: dim.png (black, under
+    a photo card) and thumb_shade.png (dark top fading out, behind the thumbnail CTA). thumb_shade was never made by code
+    before Dec 18, so a fresh server drew a grey box with a red X on the first frames."""
+    from PIL import Image
+    d = os.path.join(library.ASSETS, "scenes", "collage")
+    os.makedirs(d, exist_ok=True)
+    if not os.path.exists(os.path.join(d, "dim.png")):
+        Image.new("RGBA", (108, 192), (0, 0, 0, 255)).save(os.path.join(d, "dim.png"))
+    if not os.path.exists(os.path.join(d, "thumb_shade.png")):
+        im = Image.new("RGBA", (108, 192), (0, 0, 0, 0))
+        for y in range(192):
+            a = max(0.0, 1.0 - y / 96.0)
+            im.paste((0, 0, 0, int(185 * a * a)), (0, y, 108, y + 1))
+        im.save(os.path.join(d, "thumb_shade.png"))
+
+
+def picture_layer_ids(name):
+    """Every layer id a scene picture (add_ai_card) may own."""
+    return {"ai_bg_" + name, "ai_dim_" + name, "ai_" + name, "lbl_ai_" + name}
+
+
+def add_ai_card(scene, name, t_in=None, t_out=None, move="zoom_in", fade=0.45, width=0.9, y=0.43, tilt=-1.2, label=None,
+                style=None):
+    """Put a scene picture (AI collage or footage photo, assets/scenes/collage/<name>...) on the scene from t_in to t_out,
+    always moving (zoom_in, zoom_out, pan_right, pan_up), with a small "Foto arsip" label only when label is given (no "Ilustrasi AI" label: user, Dec 18).
+    Replaces an earlier picture of the same name. Returns the picture layer.
+
+    style "full" (default): the full-bleed 9:16 frame (<name>_full.png) covers the whole screen; the move never shows an
+        edge (scale >= 1.02). A picture that starts at the scene start is there from frame 0 (the scene transition brings
+        it in), so the drawn kit under it never flashes.
+    style "card" (only when the scene asks: scene["picture_style"] == "card"): the old tilted photo card
+        (<name>_card.png) over the same picture full-bleed and darkened, so no dead space or other drawing shows round it.
+    The picture file must exist (FileNotFoundError otherwise): a missing picture is never replaced by a placeholder."""
+    from . import ai_images
+    style = style or scene.get("picture_style") or "full"
     dur = float(scene.get("duration", 4.0))
-    t_in = 0.2 if t_in is None else float(t_in)
+    t_in = 0.0 if t_in is None else max(0.0, float(t_in))
     t_out = dur if t_out is None else min(float(t_out), dur)
     ends = t_out < dur - 0.05
-    ids = {"ai_dim_" + name, "ai_" + name, "lbl_ai_" + name}
+    starts = t_in > 0.05
+    ids = picture_layer_ids(name)
     scene["layers"] = [l for l in scene["layers"] if l["id"] not in ids]
+    full_asset = ai_images.ensure_full(name)
 
     def envelope(peak):
-        k = [_kf("opacity", 0.0, peak, t_in, t_in + fade, "easeOutCubic")]
+        k = [_kf("opacity", 0.0, peak, t_in, t_in + fade, "easeOutCubic")] if starts else []
         if ends:
             k.append(_kf("opacity", peak, 0.0, t_out - fade, t_out, "easeInCubic"))
         return k
-    dim_path = os.path.join(library.ASSETS, "scenes", "collage", "dim.png")
-    if not os.path.exists(dim_path):   # a missing asset renders as a crossed placeholder: make the plain black sheet
-        from PIL import Image
-        os.makedirs(os.path.dirname(dim_path), exist_ok=True)
-        Image.new("RGBA", (108, 192), (0, 0, 0, 255)).save(dim_path)
-    dim = models.new_layer("ai_dim_" + name, "overlay", "scenes/collage/dim.png", name="Gelapkan scene di balik kartu",
-                           width=1.3, depth=0.0)
-    dim["opacity"], dim["keyframes"] = 0.0, envelope(0.72)
-    card = models.new_layer("ai_" + name, "overlay", "scenes/collage/%s_card.png" % name, name="Kolase ilustrasi AI: " + name,
-                            width=width, position=[0.5, y], rotation=tilt, depth=0.0)
-    card["opacity"] = 0.0
-    k = envelope(1.0)
     span = (t_in, t_out)
-    if move == "zoom_out":
-        k.append(_kf("scale", 1.06, 0.98, *span))
-    elif move == "pan_right":
-        k += [_kf("position", [0.52, y], [0.48, y], *span), _kf("scale", 1.0, 1.03, *span)]
-    elif move == "pan_up":
-        k += [_kf("position", [0.5, y + 0.015], [0.5, y - 0.015], *span), _kf("scale", 1.0, 1.03, *span)]
-    else:
-        k.append(_kf("scale", 0.97, 1.05, *span))
-    card["keyframes"] = k
+
+    def moving(layer, y0=0.5, s0=1.0):
+        """Ken Burns on a full-frame layer: scale stays >= 1.02 + the pan, so no edge of the picture comes into view."""
+        if move == "zoom_out":
+            return [_kf("scale", s0 * 1.10, s0 * 1.02, *span)]
+        if move == "pan_right":
+            return [_kf("position", [0.52, y0], [0.48, y0], *span), _kf("scale", s0 * 1.06, s0 * 1.08, *span)]
+        if move == "pan_up":
+            return [_kf("position", [0.5, y0 + 0.015], [0.5, y0 - 0.015], *span), _kf("scale", s0 * 1.05, s0 * 1.07, *span)]
+        return [_kf("scale", s0 * 1.02, s0 * 1.10, *span)]
+
     ls = scene["layers"]
     i = next((n for n, x in enumerate(ls) if x["id"] == "k_vignette" or x.get("type") == "text"), len(ls))
-    ls[i:i] = [dim, card]
-    lab = models.new_layer("lbl_ai_" + name, "overlay", None, type="text", name="Label ilustrasi AI", position=[0.95, 0.035], depth=0.0)
-    lab.update({"text": label, "size": 0.019, "color": "#e7e2d6", "align": "right", "font": "sans", "tracking": 0.0,
-                "opacity": 0.0, "keyframes": envelope(1.0)})
-    ls.append(lab)
+    if style == "card":
+        if not os.path.exists(os.path.join(library.ASSETS, "scenes", "collage", name + "_card.png")):
+            raise FileNotFoundError("kartu gambar '%s' belum ada" % name)
+        back = models.new_layer("ai_bg_" + name, "overlay", full_asset, name="Gambar penuh di balik kartu", width=1.0, depth=0.0)
+        back["opacity"] = 0.0 if starts else 1.0
+        back["keyframes"] = envelope(1.0) + moving(back)
+        ensure_stock()
+        dim = models.new_layer("ai_dim_" + name, "overlay", "scenes/collage/dim.png", name="Gelapkan gambar di balik kartu",
+                               width=1.3, depth=0.0)
+        dim["opacity"], dim["keyframes"] = (0.0 if starts else 0.55), envelope(0.55)
+        card = models.new_layer("ai_" + name, "overlay", "scenes/collage/%s_card.png" % name, name="Kartu foto: " + name,
+                                width=width, position=[0.5, y], rotation=tilt, depth=0.0)
+        card["opacity"] = 0.0 if starts else 1.0
+        card["keyframes"] = envelope(1.0) + [_kf("scale", 0.97, 1.04, *span)]
+        ls[i:i] = [back, dim, card]
+    else:
+        card = models.new_layer("ai_" + name, "overlay", full_asset, name="Gambar penuh layar: " + name,
+                                width=1.0, position=[0.5, 0.5], depth=0.0)
+        card["opacity"] = 0.0 if starts else 1.0
+        card["keyframes"] = envelope(1.0) + moving(card)
+        card["picture_style"] = "full"
+        ls[i:i] = [card]
+    if label and "ilustrasi" not in label.lower():
+        lab = models.new_layer("lbl_ai_" + name, "overlay", None, type="text", name="Label gambar", position=[0.95, 0.035], depth=0.0)
+        lab.update({"text": label, "size": 0.019, "color": "#e7e2d6", "align": "right", "font": "sans", "tracking": 0.0,
+                    "opacity": 0.0 if starts else 1.0, "keyframes": envelope(1.0)})
+        ls.append(lab)
     return card
 
 
 def add_thumbnail(scene, name, lines, hold=0.3, accent_last=True):
     """Thumbnail frame at the very start of a scene: the full-screen AI image (assets/scenes/collage/<name>.png) with
     a short CTA (5-7 words, given as 1-3 lines), shown for `hold` seconds and then cut away. The image still moves
-    (a slow push) and carries the "Ilustrasi AI" label. Replaces an earlier thumbnail. Returns the image layer."""
+    (a slow push), with no label. Replaces an earlier thumbnail. Returns the image layer."""
     from . import ai_images
     try:
         asset = ai_images.ensure_full(name)
@@ -327,6 +373,7 @@ def add_thumbnail(scene, name, lines, hold=0.3, accent_last=True):
     im = models.new_layer("thumb_" + name, "overlay", asset, name="Thumbnail: " + name,
                           width=1.0, position=[0.5, 0.5], depth=0.0)
     im["keyframes"] = off + [_kf("scale", 1.0, 1.025, 0.0, hold, "linear")]
+    ensure_stock()
     shade = models.new_layer("thumb_shade", "overlay", "scenes/collage/thumb_shade.png", name="Bayangan teks thumbnail",
                              width=1.0, position=[0.5, 0.5], depth=0.0)
     shade["keyframes"] = list(off)
@@ -342,8 +389,4 @@ def add_thumbnail(scene, name, lines, hold=0.3, accent_last=True):
                   "font": "sans", "weight": 900 if last else 800, "tracking": 0.0, "stroke": 0.09, "stroke_color": "#0b0b0b",
                   "keyframes": list(off)})
         ls.append(l)
-    lab = models.new_layer("thumb_lbl", "overlay", None, type="text", name="Label ilustrasi AI", position=[0.95, 0.035], depth=0.0)
-    lab.update({"text": "Ilustrasi AI", "size": 0.019, "color": "#e7e2d6", "align": "right", "font": "sans", "tracking": 0.0,
-                "keyframes": list(off)})
-    ls.append(lab)
     return im

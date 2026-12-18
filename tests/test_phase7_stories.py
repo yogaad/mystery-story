@@ -38,7 +38,8 @@ class StoriesTest(unittest.TestCase):
         for s, p in self.p.items():
             self.assertEqual(p["script"]["lines"][-1]["validity"], "question", s)
             tr = [x["transition_in"]["type"] for x in p["scenes"][1:]]
-            self.assertGreaterEqual(sum(t in CUT_FAMILY for t in tr) / len(tr), 0.6, s)
+            self.assertFalse([t for t in tr if t in CUT_FAMILY], s)   # every scene change is soft (Dec 18)
+            self.assertTrue(all(a != b for a, b in zip(tr, tr[1:])), s)
             cams = [x["camera"]["preset"] or x["camera"].get("style") for x in p["scenes"]]
             self.assertTrue(all(a != b for a, b in zip(cams, cams[1:])), s)
             for sc in p["scenes"]:

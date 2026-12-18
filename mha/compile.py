@@ -7,6 +7,7 @@ After compile, the scene JSON contains everything the browser preview and the
 Python renderer need. Neither engine reads preset files, so both read exactly the
 same structure.
 """
+import re
 import math
 import copy
 
@@ -178,8 +179,35 @@ def compile_transition(tr):
     return tr
 
 
+_ILLUS_IDS = ("lbl_illus", "lbl_ai_", "thumb_lbl", "as_label_ai")
+_ILLUS_TAIL = re.compile(r"\s*[·|\-]\s*ilustrasi\b.*$", re.I)
+
+
+def strip_illustration_labels(scene):
+    """No "Ilustrasi AI" / "ILUSTRASI · bukan arsip asli" / "Rute ilustrasi" ... wording on screen (user, Dec 18), also in
+    projects saved before: such label layers and their dark pills go; a trailing " · ilustrasi ..." is cut off a text
+    (the OSM credit stays). MITOS / FIKSI and TEORI labels are not touched. Returns the ids removed."""
+    drop = set()
+    for l in scene.get("layers", []):
+        lid = l.get("id") or ""
+        if lid.startswith(_ILLUS_IDS):
+            drop.add(lid)
+            continue
+        txt = l.get("text")
+        if l.get("type") == "text" and isinstance(txt, str) and "ilustrasi" in txt.lower():
+            cut = _ILLUS_TAIL.sub("", txt).strip()
+            if cut and "ilustrasi" not in cut.lower():
+                l["text"] = cut
+            else:
+                drop.add(lid)
+    if drop:
+        scene["layers"] = [l for l in scene["layers"] if l.get("id") not in drop and l.get("id") not in {"bg_" + d for d in drop}]
+    return sorted(drop)
+
+
 def compile_scene(scene):
     from .subtitles import auto_chunks
+    strip_illustration_labels(scene)
     dur = float(scene.get("duration", 6.0))
     sub = scene.setdefault("subtitles", {})
     if sub.get("auto", True):
