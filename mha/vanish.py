@@ -692,9 +692,9 @@ def build(sc, spec, pr=None, ch=None):
         q = recipes.text("lbl_q", "?", 0.5, 0.32, 0.14, color="#ffd9a0", font="sans", name="Tanda tanya")
         q["weight"] = 800
         T_.append(recipes.fade_in(q, round(min(D - 0.8, T["aftermath"][0] + 0.5), 3), 0.8))
-    if txt.get("label", "Ilustrasi simbolis"):
-        T_.append(recipes.fade_in(recipes.text("lbl_illus", txt.get("label", "Ilustrasi simbolis"), 0.5, 0.06, 0.022, color="#c9d3dc",
-                                               tracking=0.05, name="Label ilustrasi"), 0.2))
+    if txt.get("label") and "ilustrasi" not in str(txt["label"]).lower():   # no "Ilustrasi ..." label on screen (user, Dec 18)
+        T_.append(recipes.fade_in(recipes.text("lbl_note", txt["label"], 0.5, 0.06, 0.022, color="#c9d3dc",
+                                               tracking=0.05, name="Label"), 0.2))
     sc["layers"] += [recipes._with_pill(t) for t in T_ if t["id"] == "lbl_close"] + T_
 
     # sound: ambience + the beats' cues (only those whose facts match), never before 0 or in the last 0.2 s

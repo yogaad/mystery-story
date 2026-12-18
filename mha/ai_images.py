@@ -24,9 +24,11 @@ W, H = 1080, 1920
 IMG_URL = "https://9ai.imeijistudio.org/v1/images/generations"
 IMG_MODEL = "cx/gpt-image-2.6-sunburst"
 FALLBACK_MODEL = "muse-web/muse-image"   # "Muse Image" in the 9ai playground; same endpoint and key
-STYLE = ("Medium: vintage newspaper halftone collage print, coarse dot screen and film grain, torn paper edges with a few strips "
-         "of faded red paper, muted sepia and cold grey tones, moody documentary atmosphere. No text, no watermark, "
-         "no injured people, no blood, no bodies")
+STYLE = ("Medium: vintage newspaper halftone print, coarse dot screen and film grain, muted sepia and cold grey tones, moody "
+         "documentary atmosphere. Full-bleed picture that fills the whole frame edge to edge: no border, no paper card, no torn "
+         "edges, no creases or cracks, no tape or paper strips. No text, no watermark, no injured people, no blood, no bodies")
+# (until 2026-12-18 the style asked for "torn paper edges with a few strips of faded red paper": shown full screen those
+# edges read as a red patch and crack lines across the picture, the "cross" the user saw on the first scene)
 
 
 class ImageError(Exception):
@@ -128,16 +130,46 @@ def full(data, inset=0.055):
     return c.crop((x, y, x + W, y + H))
 
 
+def cover(im):
+    """Cover-fit a picture into the 1080x1920 frame (crop the overflow, never letterbox)."""
+    from PIL import Image
+    im = im.convert("RGB")
+    s = max(W / im.width, H / im.height)
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((x, y, x + W, y + H))
+
+
 def ensure_full(name):
-    """assets/scenes/collage/<name>_full.png, built from raw/ when missing. Returns its asset path."""
+    """assets/scenes/collage/<name>_full.png (the full-bleed 9:16 frame), built when missing: from raw/ (AI pictures)
+    or, for a footage photo that only has its card, by cover-fitting the card. Raises FileNotFoundError when there is
+    nothing to build it from: a scene must never fall back to a placeholder without anyone noticing."""
     out = os.path.join(OUT, name + "_full.png")
     if not os.path.exists(out):
         raw = [f for f in os.listdir(os.path.join(OUT, "raw")) if f.rsplit(".", 1)[0] == name] if os.path.isdir(os.path.join(OUT, "raw")) else []
-        if not raw:
-            raise FileNotFoundError("gambar '%s' belum ada di raw/" % name)
-        with open(os.path.join(OUT, "raw", raw[0]), "rb") as fh:
-            full(fh.read()).save(out, optimize=True)
+        card_path = os.path.join(OUT, name + "_card.png")
+        if raw:
+            with open(os.path.join(OUT, "raw", raw[0]), "rb") as fh:
+                full(fh.read()).save(out, optimize=True)
+        elif os.path.exists(card_path):
+            from PIL import Image
+            cover(Image.open(card_path)).save(out, optimize=True)
+        else:
+            raise FileNotFoundError("gambar '%s' belum ada (raw/ dan _card.png kosong)" % name)
+    fit_frame(out)
     return "scenes/collage/%s_full.png" % name
+
+
+def fit_frame(path):
+    """A _full.png that is not exactly 1080x1920 (an older or outside picture) is cover-fitted in place: a width-1.0
+    layer of a shorter picture left the drawn kit showing in bands above and below it."""
+    from PIL import Image
+    with Image.open(path) as im:
+        if im.size == (W, H):
+            return False
+        fixed = cover(im)
+    fixed.save(path, optimize=True)
+    return True
 
 
 def save(name, data, model, prompt):

@@ -340,12 +340,6 @@ def generate(project, lines=None, groups=None):
         cams.append(sc["camera"]["preset"])
         scenes.append(sc)
         prev = sc
-    # transition mix: >= 60% cut family, max 2 dissolves
-    changes = scenes[1:]
-    soft = [s for s in changes if s["transition_in"]["type"] not in CUT_FAMILY]
-    while changes and len(soft) / len(changes) > 0.4:
-        s = soft.pop(0)
-        s["transition_in"] = {"type": "cut", "duration": 0.0}
     # music: one bed for the whole piece, chosen by template mood
     track = "low_choir_legend" if project.get("template_id") == "local_legend" else (
         "pulse_investigation" if project.get("template_id") in ("last_radio", "plane_vanished", "last_witness") else "drone_cold_sea")
@@ -353,6 +347,8 @@ def generate(project, lines=None, groups=None):
     if scenes[-1]["validity"] == "question":
         scenes[-1]["music"]["track_id"] = "ending_suspended"
     durations(scenes, float(settings.get("target_duration", 60)), float(settings.get("words_per_second", 2.5)))
+    from .autofix import ensure_flow
+    ensure_flow({"scenes": scenes})   # every scene change soft, every scene a sound (Dec 18)
     for sc in scenes:
         compile_scene(sc)
         pr = prompts.build(project, sc)

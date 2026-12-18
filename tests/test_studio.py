@@ -152,17 +152,35 @@ class NarrationTest(unittest.TestCase):
 
 class AiCardTest(unittest.TestCase):
     def test_card_layers_move(self):
-        from mha import models, scene_ops
-        p = models.new_project("kartu")
-        scene_ops.add_scene(p, None, "open_sea_empty")
-        sc = p["scenes"][0]
-        scene_ops.add_ai_card(sc, "uji", 0.3, None, "pan_right")
-        ids = {l["id"] for l in sc["layers"]}
-        self.assertTrue({"ai_dim_uji", "ai_uji", "lbl_ai_uji"} <= ids)
-        card = next(l for l in sc["layers"] if l["id"] == "ai_uji")
-        self.assertTrue(any(k["property"] in ("position", "offset", "scale") for k in card["keyframes"]))
-        scene_ops.add_ai_card(sc, "uji", 0.3, None, "zoom_in")
-        self.assertEqual(sum(l["id"] == "ai_uji" for l in sc["layers"]), 1)
+        from PIL import Image
+        from mha import ai_images, models, scene_ops
+        card_png = os.path.join(ai_images.OUT, "uji_card.png")
+        Image.new("RGB", (900, 700), (120, 90, 60)).save(card_png)
+        try:
+            p = models.new_project("kartu")
+            scene_ops.add_scene(p, None, "open_sea_empty")
+            sc = p["scenes"][0]
+            scene_ops.add_ai_card(sc, "uji", 0.3, None, "pan_right")
+            ids = {l["id"] for l in sc["layers"]}
+            self.assertIn("ai_uji", ids)
+            self.assertFalse(ids & {"lbl_ai_uji", "ai_dim_uji"}, ids)   # full screen, no "Ilustrasi AI" label (Dec 18)
+            card = next(l for l in sc["layers"] if l["id"] == "ai_uji")
+            self.assertEqual(card["width"], 1.0)
+            self.assertTrue(card["asset"].endswith("uji_full.png"))
+            scales = [k for k in card["keyframes"] if k["property"] == "scale"]
+            self.assertTrue(scales and min(min(k["from"], k["to"]) for k in scales) >= 1.02)   # no edge comes into view
+            scene_ops.add_ai_card(sc, "uji", 0.3, None, "zoom_in")
+            self.assertEqual(sum(l["id"] == "ai_uji" for l in sc["layers"]), 1)
+            sc["picture_style"] = "card"   # the tilted card only when the scene asks for it, over the same picture full-bleed
+            scene_ops.add_ai_card(sc, "uji", 0.3, None, "zoom_in")
+            self.assertTrue({"ai_bg_uji", "ai_dim_uji", "ai_uji"} <= {l["id"] for l in sc["layers"]})
+            with self.assertRaises(FileNotFoundError):   # never a placeholder for a picture that was not made
+                scene_ops.add_ai_card(sc, "belum_dibuat_xyz")
+        finally:
+            for suf in ("_card.png", "_full.png"):
+                q = os.path.join(ai_images.OUT, "uji" + suf)
+                if os.path.exists(q):
+                    os.remove(q)
 
 
 class StudioRoutesTest(unittest.TestCase):
@@ -236,7 +254,7 @@ class ThumbnailTest(unittest.TestCase):
         sc = p["scenes"][0]
         scene_ops.add_thumbnail(sc, "nope_missing", ["KAPAL UTUH,", "10 ORANG LENYAP.", "KENAPA?"], 0.3)
         th = [l for l in sc["layers"] if l["id"].startswith("thumb_")]
-        self.assertEqual(len([l for l in th if l.get("type") == "text"]), 4)  # 3 CTA lines + AI label
+        self.assertEqual(len([l for l in th if l.get("type") == "text"]), 3)  # 3 CTA lines, no "Ilustrasi AI" label
         for l in th:
             off = [k for k in l["keyframes"] if k["property"] == "opacity"]
             self.assertAlmostEqual(off[0]["end"], 0.3)

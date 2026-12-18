@@ -62,13 +62,59 @@ def select_scenes(p, spec):
     return q
 
 
+def missing_assets(p):
+    """Everything that would be drawn as the grey box with a red X: scenes whose picture was never made (pending /
+    failed) and layer or transition-mask files that are not on disk. [(scene number, what)]"""
+    from . import scene_images
+    from .library import ASSETS
+    out = [(i + 1, why) for i, why in scene_images.missing_pictures(p)]
+
+    def gone(a):
+        a = a[6:] if a.startswith("flipx:") else a
+        return not os.path.exists(a if os.path.isabs(a) else os.path.join(ASSETS, a))
+    for i, sc in enumerate(p.get("scenes", []), 1):
+        for l in sc.get("layers", []):
+            a = l.get("asset")
+            if l.get("type", "image") == "image" and isinstance(a, str) and a and gone(a):
+                out.append((i, "file %s (%s) tidak ada" % (a, l.get("id"))))
+        m = (sc.get("transition_in") or {}).get("mask")
+        if m and gone(m):
+            out.append((i, "mask transisi %s tidak ada" % m))
+    return out
+
+
+def preflight(p, allow_missing=False, log=print):
+    """Before a render: soft transition + sound on every scene change (autofix.ensure_flow) and no missing picture.
+    A missing picture stops the render (it used to become a placeholder / red X silently); allow_missing only warns."""
+    from . import autofix, scene_ops
+    autofix.ensure_flow(p)
+    scene_ops.ensure_stock()
+    from . import ai_images
+    from .library import ASSETS
+    for sc in p.get("scenes", []):   # a full-screen picture always covers the whole 9:16 frame
+        for l in sc.get("layers", []):
+            a = l.get("asset")
+            if isinstance(a, str) and a.startswith("scenes/collage/") and a.endswith("_full.png") and os.path.exists(os.path.join(ASSETS, a)):
+                ai_images.fit_frame(os.path.join(ASSETS, a))
+    bad = missing_assets(p)
+    if bad:
+        msg = "gambar/file belum ada: " + "; ".join("scene %d: %s" % b for b in bad[:12])
+        if not allow_missing:
+            raise RuntimeError(msg + " (generate ulang dulu, atau --allow-missing untuk uji)")
+        log("PERINGATAN " + msg)
+    return bad
+
+
 def _even(x):
     return int(round(x / 2.0)) * 2
 
 
 def render(p, out, *, scale=1.0, fps=None, workers=None, with_audio=True, crf=18, preset="medium", hw=True, log=print,
-           hidden_roles=()):
-    """hidden_roles: e.g. ('subtitle',) for a clip another renderer captions itself (HyperFrames)."""
+           hidden_roles=(), allow_missing=False):
+    """hidden_roles: e.g. ('subtitle',) for a clip another renderer captions itself (HyperFrames).
+    allow_missing: render even with a missing picture (tests / drafts); by default that stops the render."""
+    p = compile_project(p)
+    preflight(p, allow_missing, log)
     p = compile_project(p)
     s = p["settings"]
     W, H = _even(s.get("width", 1080) * scale), _even(s.get("height", 1920) * scale)
@@ -143,6 +189,7 @@ def main(argv=None):
     ap.add_argument("--x264", action="store_true", help="encoder software (lebih lambat) bukan VideoToolbox")
     ap.add_argument("--frame", type=float, help="render satu frame PNG pada detik ini")
     ap.add_argument("--out")
+    ap.add_argument("--allow-missing", action="store_true", help="tetap render walau ada gambar scene yang belum dibuat (uji)")
     a = ap.parse_args(argv)
     p = load_project(a.project)
     scenes = a.scenes or ("1-5" if a.preview else None)
@@ -162,7 +209,8 @@ def main(argv=None):
         export.write_all(load_project(a.project))
     except Exception as e:  # export is a convenience here; never block the render
         print("(export dilewati: %s)" % e, file=sys.stderr)
-    render(p, out, scale=scale, fps=fps, workers=a.workers, with_audio=not a.no_audio, crf=a.crf, hw=not a.x264)
+    render(p, out, scale=scale, fps=fps, workers=a.workers, with_audio=not a.no_audio, crf=a.crf, hw=not a.x264,
+           allow_missing=a.allow_missing)
     return 0
 
 

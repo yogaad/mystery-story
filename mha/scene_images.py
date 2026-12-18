@@ -2,11 +2,15 @@
 
   prepare(project, generate=True) -> report
       for every scene without a picture yet:
-        1. footage whose tags match the scene's footage_tags (set by the LLM's answer)  -> photo card, label "Foto arsip"
-        2. otherwise an AI image made from the scene's image_prompt                      -> photo card, label "Ilustrasi AI"
+        1. footage whose tags match the scene's footage_tags (set by the LLM's answer)  -> full screen, label "Foto arsip"
+        2. otherwise an AI image made from the scene's image_prompt                      -> full screen, no label
       generate=False only does step 1 (no network); scenes that still need an AI image get image.source = "pending".
-  At most MAX_PICTURES (project setting "ai_images_max", default 4) pictures per video, spread over the strongest beats;
-  every other scene keeps its own animated kit. A picture shows for a few seconds and fades out (never covers the whole shot).
+  Every scene that has an image_prompt (or footage_tags) and no hand-built recipe gets its picture (since 2026-12-18: the
+  old limit of 4 left the other scenes on a flat drawn kit). The project setting "ai_images_max" only limits the optional
+  pictures on recipe shots that leave a picture window. A picture fills the whole 9:16 frame for the whole scene; the
+  tilted photo card is used only where the scene asks for it (picture_style "card").
+  A generation that fails is tried once more; if it still fails the scene is marked image.source "failed" with the error,
+  the report lists it, the validator flags it (IMG01) and mha.render refuses to render until it is made.
 Footage is never generated and never picked by hand in Produksi: it is included only through the prompt's footage_tags.
 """
 import re
@@ -15,7 +19,7 @@ from . import ai_images, footage, recipes, scene_ops
 from .compile import compile_scene
 
 MOVES = ["zoom_in", "pan_right", "zoom_out", "pan_up"]
-MAX_PICTURES = 4
+MAX_PICTURES = 4   # optional pictures on recipe shots; scenes whose picture IS the shot are never limited
 SHOW = 3.5   # seconds a picture stays on screen
 BEAT_RANK = {"hook": 0, "evidence": 1, "climax": 2, "contradiction": 3, "escalation": 4, "context": 5, "theory": 6, "myth": 7}
 
@@ -24,10 +28,38 @@ def _window(sc):
     w = recipes.picture_window(sc)
     if w:
         return w
-    d = float(sc.get("duration", 4.0))
-    if sc.get("picture"):  # the narration describes exactly this picture: it carries the scene
-        return 0.3, max(0.3 + 2.5, d - 0.4)
-    return 0.3, min(d, 0.3 + max(2.5, min(SHOW, 0.5 * d)))
+    return None, None   # the picture is the shot: full screen from the first frame to the last
+
+
+def needs_picture(project):
+    """Indexes of scenes whose picture is the shot: an image_prompt or footage_tags and no hand-built recipe."""
+    return [i for i, s in enumerate(project["scenes"]) if not s.get("recipe_of") and not (s.get("recipe") or {}).get("id")
+            and (s.get("stage") or {}).get("kind", "image") == "image"
+            and ((s.get("image_prompt") or "").strip() or s.get("footage_tags"))]
+
+
+def missing_pictures(project):
+    """[(scene index, reason)] for scenes that need a picture and have none yet (pending / failed / no file)."""
+    import os
+    out = []
+    for i in needs_picture(project):
+        img = project["scenes"][i].get("image") or {}
+        if img.get("source") not in ("ai", "footage") or not img.get("name"):
+            out.append((i, img.get("error") or "gambar belum dibuat (%s)" % (img.get("source") or "kosong")))
+        elif not any(os.path.exists(os.path.join(ai_images.OUT, img["name"] + suf)) for suf in ("_full.png", "_card.png")):
+            out.append((i, "file gambar %s hilang" % img["name"]))
+    return out
+
+
+def _generate(project, sc, i, provider):
+    """One picture, tried twice (each try is Sunburst then Muse Image): a gateway hiccup must not leave the scene blank."""
+    err = None
+    for _ in range(2):
+        try:
+            return ai_images.generate(image_name(project, sc["id"]), _prompt(project, sc), provider, ref=_prev_ref(project, i))
+        except Exception as e:
+            err = e
+    raise err
 
 
 def pick_scenes(project, limit, taken=()):
@@ -136,23 +168,39 @@ def _has_card(sc):
     return img.get("source") in ("footage", "ai") and any(l["id"] == "ai_" + img.get("name", "") for l in sc["layers"])
 
 
+def upgrade_card(sc, move="zoom_in"):
+    """A picture an older run put on as a tilted photo card becomes the full-screen picture (unless the scene asks for
+    the card). Returns True when it changed."""
+    n = (sc.get("image") or {}).get("name", "")
+    lay = next((l for l in sc["layers"] if l["id"] == "ai_" + n), None)
+    if not lay or sc.get("picture_style") == "card" or not str(lay.get("asset") or "").endswith("_card.png"):
+        return False
+    t_in, t_out = _window(sc)
+    label = "Foto arsip" if sc["image"].get("source") == "footage" else None   # no "Ilustrasi AI" label (user, Dec 18)
+    scene_ops.add_ai_card(sc, n, t_in=t_in, t_out=t_out, move=move, label=label)
+    compile_scene(sc)
+    return True
+
+
 def prepare(project, generate=True, provider=None, progress=None):
     rep = {"footage": 0, "generated": 0, "pending": 0, "kit": 0, "failed": [], "scenes": []}
     used = {(sc.get("image") or {}).get("footage_id") for sc in project["scenes"]}
     limit = int(project.get("settings", {}).get("ai_images_max", MAX_PICTURES))
-    limit = max(limit, min(5, sum(1 for sc in project["scenes"] if sc.get("picture"))))
+    limit = max(limit, len(needs_picture(project)))   # a scene whose picture IS the shot is never left on a drawn kit
     limit -= sum(1 for sc in project["scenes"] if (sc.get("recipe") or {}).get("id") == "ai_scene")   # those are pictures too
+    need = set(needs_picture(project))
     have = [i for i, sc in enumerate(project["scenes"]) if _has_card(sc)]
-    if len(have) > limit:  # older runs put a picture on every scene: keep the strongest beats, give the rest their kit back
-        have.sort(key=lambda i: (BEAT_RANK.get(project["scenes"][i].get("beat"), 9), i))
-        for i in have[limit:]:
+    if len(have) > max(limit, len(need)):  # older runs put a picture on every scene: keep the strongest beats, give the rest their kit back
+        have.sort(key=lambda i: (0 if i in need else 1, BEAT_RANK.get(project["scenes"][i].get("beat"), 9), i))
+        for i in have[max(limit, len(need)):]:
             sc = project["scenes"][i]
             n = sc["image"].get("name", "")
-            sc["layers"] = [l for l in sc["layers"] if l["id"] not in ("ai_" + n, "ai_dim_" + n, "lbl_ai_" + n)]
+            sc["layers"] = [l for l in sc["layers"] if l["id"] not in scene_ops.picture_layer_ids(n)]
             sc["image"] = {"source": "kit"}
             compile_scene(sc)
-        have = have[:limit]
-    chosen = set(have) | pick_scenes(project, max(0, limit - len(have)), have)
+        have = have[:max(limit, len(need))]
+    base = set(have) | need   # every scene whose picture is the shot, then optional recipe windows
+    chosen = base | pick_scenes(project, max(0, limit - len(base)), sorted(base))
     for i, sc in enumerate(project["scenes"]):
         row = {"scene": sc["id"], "source": None}
         rep["scenes"].append(row)
@@ -163,8 +211,9 @@ def prepare(project, generate=True, provider=None, progress=None):
                     row["source"] = "pending" if prompt else "none"
                     continue
                 try:
-                    r = ai_images.generate(image_name(project, sc["id"]), _prompt(project, sc), provider, ref=_prev_ref(project, i))
+                    r = _generate(project, sc, i, provider)
                 except Exception as e:
+                    sc["image"] = {"source": "failed", "error": str(e)}
                     rep["failed"].append({"scene": sc["id"], "error": str(e)})
                     row["source"] = "failed"
                     continue
@@ -179,6 +228,7 @@ def prepare(project, generate=True, provider=None, progress=None):
             continue
         if _has_card(sc):
             row["source"] = sc["image"]["source"]
+            upgrade_card(sc, MOVES[i % len(MOVES)])
             continue
         if i not in chosen:
             sc["image"] = {"source": "kit"}   # its own animated scene is enough
@@ -205,9 +255,9 @@ def prepare(project, generate=True, provider=None, progress=None):
         if progress:
             progress(min(len(chosen) - 1, rep["footage"] + rep["generated"] + len(rep["failed"])), len(chosen))
         try:
-            r = ai_images.generate(image_name(project, sc["id"]), _prompt(project, sc), provider, ref=_prev_ref(project, i))
-        except Exception as e:  # network / key problems: report, keep going with the other scenes
-            sc["image"] = {"source": "pending", "error": str(e)}
+            r = _generate(project, sc, i, provider)
+        except Exception as e:  # network / key problems: report, keep going with the other scenes (render refuses until made)
+            sc["image"] = {"source": "failed", "error": str(e)}
             rep["failed"].append({"scene": sc["id"], "error": str(e)})
             row["source"] = "failed"
             continue

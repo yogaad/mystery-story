@@ -104,9 +104,11 @@ class ValidatorTest(unittest.TestCase):
         for s in p["scenes"][1:]:
             s["transition_in"] = {"type": "dissolve", "duration": 0.8}
         c = codes(p)
-        self.assertIn("TR01", c)
-        self.assertIn("TR02", c)
-        self.assertIn("MQ04", c)
+        self.assertNotIn("TR01", c)   # soft everywhere is wanted now (Dec 18)
+        self.assertIn("TR02", c)      # ...but not the same one twice in a row
+        for s in p["scenes"][1:]:
+            s["transition_in"] = {"type": "cut", "duration": 0.0}
+        self.assertIn("TR01", codes(p))
 
     def test_audio_covers_narration(self):
         p = self.p()

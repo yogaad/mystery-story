@@ -143,7 +143,7 @@ def resolve_scene(scene, used=(), move="zoom_in"):
         return None
     from . import recipes
     d = float(scene.get("duration", 4.0))
-    t_in, t_out = recipes.picture_window(scene) or (0.3, min(d, 0.3 + max(2.5, min(3.5, 0.5 * d))))
+    t_in, t_out = recipes.picture_window(scene) or (None, None)   # no window: the photo is the shot, full screen
     scene_ops.add_ai_card(scene, card_name(it), t_in=t_in, t_out=t_out, move=move, label="Foto arsip")
     scene["image"] = {"source": "footage", "footage_id": it["id"], "name": card_name(it)}
     return it

@@ -12,7 +12,6 @@ import re
 from . import library, liven, recipes
 from .compile import compile_scene
 from .storyboard import ZOOM_PRESETS
-from .validator import CUT_FAMILY
 
 # calm documentary moves, in order of preference; zoom family and non-zoom alternate well
 CAMERA_POOL = ["slow_push_in", "parallax_drift", "slow_pull_out", "pan_right", "slow_reveal_drift", "tilt_up",
@@ -62,24 +61,83 @@ def fix_cameras(p, log):
 
 
 def fix_transitions(p, log):
+    """Every scene change is soft now (ensure_flow); before Dec 18 most were forced to cuts, which read as jumps."""
+    ensure_flow(p, log)
+
+
+# every scene change gets one of these soft transitions (user, Dec 18: "scene by scene harus ada sfx dan transisi");
+# rotated so two changes in a row never look the same
+SOFT_POOL = ["fog_wipe", "dissolve", "light_wipe", "shadow", "dip", "ink", "water_ripple", "focus_dissolve"]
+PAPER_RECIPES = ("myth_newspaper", "log_page")
+TR_MIN, TR_MAX = 0.35, 0.6
+# sound on the new shot's first frame, by transition (the swell into the change plays on every change)
+TR_ACCENT = {"page_turn": "paper_page_turn", "paper_texture": "paper_rustle", "dip": "impact_low_hit", "smash_to_black": "impact_low_hit",
+             "time_jump": "impact_low_hit", "radio_interference": "radio_static", "water_ripple": "water_drip"}
+SWELL, SWELL_PEAK = "reverse_swell", 2.3   # the swell's loudest point, seconds into the clip
+
+
+def _papery(sc):
+    rid = (sc.get("recipe") or {}).get("id") or sc.get("recipe_of") or ""
+    return rid in PAPER_RECIPES or (sc.get("background") or {}).get("kit") in DOC_KITS
+
+
+def _soft(tr, typ):
+    return typ in tr and (tr[typ].get("engine") or {}).get("render") not in (None, "cut")
+
+
+def ensure_flow(p, log=None):
+    """Make every scene change soft and audible, idempotent (safe to run again; also run by the renderer):
+      - scene 2..n: a soft transition (cut / match cut / unknown -> one from SOFT_POOL, page turn on paper scenes),
+        never the same type twice in a row, 0.35-0.6 s and at most a quarter of either scene;
+      - a reverse swell peaking on each change (placed at the end of the scene before) + an accent on the new shot's
+        first frame for page turn / dip / ripple / radio;
+      - every scene has at least one sound of its own (a soft low hit at its start otherwise);
+      - a hand-made camera with no motion breathes (no frozen tail after its keyframes end).
+    Auto-added sounds carry "auto": "flow" and are rebuilt on each run."""
+    log = [] if log is None else log
     tr = library.transitions()
-    scenes = p["scenes"][1:]
-    soft = [s for s in scenes if s["transition_in"]["type"] not in CUT_FAMILY]
-    dis = [s for s in scenes if tr.get(s["transition_in"]["type"], {}).get("engine", {}).get("render") == "dissolve"]
-    budget = int(0.4 * len(scenes))
-    for s in scenes:
-        t = s["transition_in"]
-        too_many = s in soft and len(soft) > budget
-        too_many_dis = s in dis and len(dis) > 2
-        too_long = float(t.get("duration") or 0) > 0.3 * float(s["duration"])
-        unknown = t["type"] not in tr
-        if too_many or too_many_dis or too_long or unknown:
-            if s in soft:
-                soft.remove(s)
-            if s in dis:
-                dis.remove(s)
-            log.append("%s: transisi %s -> cut" % (s["id"], t["type"]))
-            s["transition_in"] = {"type": "cut", "duration": 0.0}
+    scenes = p.get("scenes", [])
+    for sc in scenes:
+        sc["sound_effects"] = [x for x in sc.get("sound_effects", []) if x.get("auto") != "flow"]
+    prev_type = None
+    for i, sc in enumerate(scenes):
+        dur = float(sc.get("duration", 4.0))
+        if i == 0:
+            sc["transition_in"] = {"type": "cut", "duration": 0.0}
+        else:
+            t = sc.get("transition_in") or {}
+            typ = t.get("type")
+            if not _soft(tr, typ) or typ == prev_type:
+                pool = SOFT_POOL[i % len(SOFT_POOL):] + SOFT_POOL[:i % len(SOFT_POOL)]
+                if _papery(sc):
+                    pool = ["page_turn"] + pool
+                new = next(c for c in pool if c != prev_type and c in tr)
+                log.append("%s: transisi %s -> %s" % (sc.get("id"), typ or "-", new))
+                typ, d = new, float(tr[new].get("duration", 0.6))
+            else:
+                d = float(t.get("duration") or tr[typ].get("duration", 0.6))
+            room = 0.25 * min(dur, float(scenes[i - 1].get("duration", 4.0)))
+            d = round(max(min(TR_MIN, room), min(d, TR_MAX, room)), 2)
+            sc["transition_in"] = {"type": typ, "duration": d}
+            prev_type = typ
+            prev = scenes[i - 1]
+            pd = float(prev.get("duration", 4.0))
+            prev["sound_effects"].append({"sound_id": SWELL, "start": round(max(0.0, pd - SWELL_PEAK + d / 2), 2), "volume": 0.35,
+                                          "role": "transition", "auto": "flow"})
+            if typ in TR_ACCENT:
+                sc["sound_effects"].append({"sound_id": TR_ACCENT[typ], "start": 0.0, "volume": 0.4, "role": "transition", "auto": "flow"})
+        cam = sc.get("camera") or {}
+        if not cam.get("preset") and not cam.get("motions"):
+            cam.setdefault("keyframes", [])
+            cam["motions"] = [{"type": "oscillate", "preset": "subtle_camera_breathing", "start": 0.0, "intensity": 0.5,
+                               "channels": [{"prop": "zoom", "amp": 0.006, "period": 6.3, "phase": 0.0, "lag": 0.0}], "ramp": 1.0}]
+            sc["camera"] = cam
+    for i, sc in enumerate(scenes):
+        own = [x for x in sc["sound_effects"] if x.get("auto") != "flow"]
+        if not own and not any(x.get("start", 0) < 0.5 for x in sc["sound_effects"] if x.get("auto") == "flow"):
+            sc["sound_effects"].append({"sound_id": "impact_low_hit", "start": 0.0, "volume": 0.3, "role": "secondary", "auto": "flow"})
+            log.append("%s: SFX pembuka ditambah" % sc.get("id"))
+    return log
 
 
 def fix_audio(p, log):
@@ -241,6 +299,7 @@ def run(p):
     fix_transitions(p, log)
     fix_story_sfx(p, log)
     fix_audio(p, log)
+    ensure_flow(p, [])   # again: fix_audio may have dropped a sound
     for sc in p["scenes"]:
         compile_scene(sc)
     models.retime(p)

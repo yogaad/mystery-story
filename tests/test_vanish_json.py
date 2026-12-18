@@ -206,8 +206,9 @@ class BuildTest(unittest.TestCase):
         self.assertIn("radio_static", sounds)
         self.assertTrue(all(0 <= s["start"] <= 8.0 - 0.2 for s in sc["sound_effects"]))
         ids = [l["id"] for l in sc["layers"]]
-        for t in ("lbl_close", "bg_lbl_close", "lbl_q", "lbl_illus"):
+        for t in ("lbl_close", "bg_lbl_close", "lbl_q"):
             self.assertIn(t, ids)
+        self.assertFalse(any("ilustrasi" in (l.get("text") or "").lower() for l in sc["layers"]))   # no such label (Dec 18)
         q = next(l for l in sc["layers"] if l["id"] == "lbl_q")
         self.assertGreaterEqual(q["keyframes"][0]["start"], sc["vanish"]["timing"]["aftermath"][0])
 
