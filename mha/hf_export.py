@@ -313,7 +313,7 @@ def _beat_sound(b, dur):
     return sfx, amb
 
 
-CLIP_RECIPES = ("vanish_json", "vanish_horizon")   # drawn only by the Python engine: HyperFrames plays them as a video clip
+CLIP_RECIPES = ("vanish_json", "vanish_horizon", "ship_beat")   # drawn only by the Python engine: HyperFrames plays them as a video clip
 CLIP_FPS = 30
 
 

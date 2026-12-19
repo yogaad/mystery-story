@@ -278,20 +278,17 @@
    },
    {
     "scene": 5,
-    "recipe": "place_map",
-    "recipe_params": {
-     "place": {
-      "name": "Tanjung Hatteras",
-      "lat": 35.25,
-      "lon": -75.53
-     },
-     "event": "approach",
-     "label": "Badai · lepas Tanjung Hatteras",
-     "date": "2 Januari 1813",
-     "label_1": "Badai hebat",
-     "cue_1": "badai"
-    },
-    "image_prompt": "Medium shot of the same schooner Patriot pitching in a violent night storm off Cape Hatteras, waves breaking over the bow, sails torn, lightning on the horizon, documentary, 1813"
+    "image_prompt": "Medium shot of the same schooner Patriot pitching in a violent night storm off Cape Hatteras, waves breaking over the bow, sails torn, lightning on the horizon, documentary, 1813",
+    "picture": true,
+    "beats": [
+     {
+      "type": "label",
+      "cue": "badai",
+      "for": 3,
+      "text": "Badai · Tanjung Hatteras",
+      "y": 520
+     }
+    ]
    },
    {
     "scene": 6,

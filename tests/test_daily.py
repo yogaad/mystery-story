@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from unittest import mock
 
-from mha import ai_images, daily, daily_mock, store
+from mha import ai_images, daily, daily_mock, picture_mix, store
 from tests.helpers import temp_projects_dir
 
 TOPICS = [{"slug": "a", "topic": "Kapal A", "kind": "hilang"}, {"slug": "b", "topic": "Kapal B", "kind": "hilang"},
@@ -105,7 +105,9 @@ class GateTest(unittest.TestCase):
 
     def test_mock_answer_passes_for_every_plan(self):
         for p in [daily.choose_plan("hilang", [], "x%d" % i) for i in range(6)] + [dict(PLAN, ending="crowd_count"), dict(PLAN, opening="place_map", ending="ai_scene")]:
-            self.assertEqual(self.errors(story(p), p), [], p)
+            d = story(p)
+            picture_mix.repair(d, lambda no: daily._lines_of(d, no))   # attempt() runs this before the gate
+            self.assertEqual(self.errors(d, p), [], p)
 
     def test_rejects(self):
         d = story()
@@ -123,10 +125,10 @@ class GateTest(unittest.TestCase):
         d = story()
         for s in d["scenes"][1:5]:
             s.pop("recipe", None)
-        self.assertFalse(any("maksimal" in e for e in self.errors(d)), "5 pictures is fine: every scene that needs one gets one")
-        for s in d["scenes"][5:]:
-            s.pop("recipe", None)
-        self.assertTrue(any("maksimal 8" in e for e in self.errors(d)))
+        self.assertTrue(any("storyboard:" in e and "maks 5" in e for e in self.errors(d)), "7 of 9 pictures breaks 60/40")
+        d = story()
+        d["scenes"][4]["recipe"], d["scenes"][4]["recipe_params"] = "ship_beat", {"beat": "danger"}
+        self.assertTrue(any("animasi berturut-turut" in e for e in self.errors(d)), "3 animations in a row")
         d = story()
         d["scenes"][2]["image_prompt"] = ""
         self.assertTrue(any("image_prompt kosong" in e for e in self.errors(d)))

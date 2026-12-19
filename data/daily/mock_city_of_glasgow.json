@@ -1,0 +1,402 @@
+{
+ "_about": "Mock LLM answer for the daily run of City of Glasgow 1854 (facts from stories/city_of_glasgow.json). Written like a picture-heavy answer (7 picture scenes of 10, image_prompt on the map scenes too) so the storyboard repair shows; use with python -m mha.daily run --mock --mock-story data/daily/mock_city_of_glasgow.json",
+ "story": {
+  "format": "MHA_IMPORT_V1",
+  "title": "City of Glasgow 1854: Ratusan Penumpang yang Tak Pernah Tiba",
+  "topic": "Kapal uap City of Glasgow hilang di Atlantik Utara dalam pelayaran Liverpool ke Philadelphia, Maret 1854",
+  "mystery_type": "kapal hilang",
+  "template_id": "ship_vanished",
+  "target_seconds": 75,
+  "word_range": [
+   119,
+   149
+  ],
+  "visual_bible": "The iron-hulled screw steamer City of Glasgow of the Inman Line, 1854: long black iron hull, one tall black funnel with coal smoke, three light masts with furled sails; steerage emigrants in wool coats and shawls; cold North Atlantic in March, grey swell, drifting pack ice, low overcast, lantern light below deck; palette slate blue, iron grey, sepia, amber; documentary 1854",
+  "sources": [
+   {
+    "id": "src_wiki",
+    "title": "Wikipedia: SS City of Glasgow (1850)",
+    "year": 2026,
+    "type": "ensiklopedia",
+    "reliability": "sekunder",
+    "url": "https://en.wikipedia.org/wiki/SS_City_of_Glasgow_(1850)"
+   },
+   {
+    "id": "src_tribune",
+    "title": "New York Tribune, dimuat ulang Daily Missouri Republican, 12 April 1854 (arsip Old Mersey Times)",
+    "year": 1854,
+    "type": "koran",
+    "reliability": "primer",
+    "url": "https://old-merseytimes.co.uk/cityofglasgow.html"
+   },
+   {
+    "id": "src_norway",
+    "title": "Norway Heritage: S.S. City of Glasgow, Inman Line",
+    "year": 2020,
+    "type": "basis data kapal",
+    "reliability": "sekunder",
+    "url": "https://norwayheritage.com/p_ship.asp?sh=cigla"
+   }
+  ],
+  "research_notes": [
+   {
+    "id": "n01",
+    "validity": "fact",
+    "beat": "hook",
+    "text": "Lebih dari 400 orang naik. Tak satu pun tiba.",
+    "source_ids": [
+     "src_wiki",
+     "src_norway"
+    ]
+   },
+   {
+    "id": "n02",
+    "validity": "fact",
+    "beat": "context",
+    "text": "Dari Liverpool, 1 Maret 1854, kapal uap City of Glasgow berangkat ke Philadelphia.",
+    "source_ids": [
+     "src_wiki",
+     "src_tribune"
+    ]
+   },
+   {
+    "id": "n03",
+    "validity": "fact",
+    "beat": "escalation",
+    "text": "Lambungnya besi, digerakkan baling-baling, dan sebagian besar penumpangnya membeli tiket kelas termurah.",
+    "source_ids": [
+     "src_wiki",
+     "src_norway"
+    ]
+   },
+   {
+    "id": "n04",
+    "validity": "fact",
+    "beat": "evidence",
+    "text": "Batu baranya cukup untuk sekitar 26 hari. Sampai akhir Mei, kapal itu tidak pernah muncul di pelabuhan mana pun.",
+    "source_ids": [
+     "src_tribune",
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n05",
+    "validity": "fact",
+    "beat": "evidence",
+    "text": "Seminggu setelah keberangkatannya, kapal saudaranya, City of Manchester, menembus gunung es dan hamparan es di Atlantik Utara.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n06",
+    "validity": "fact",
+    "beat": "contradiction",
+    "text": "Oktober 1854, potongan haluan bertuliskan City of Glasgow terdampar di pantai Skotlandia, dekat Campbeltown.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n07",
+    "validity": "theory",
+    "beat": "theory",
+    "text": "Tapi temuan itu bisa jadi milik kapal lain bernama sama, yang berangkat dari Sungai Clyde bulan itu.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n08",
+    "validity": "theory",
+    "beat": "theory",
+    "text": "Dugaan terkuat tetap es: kapal itu menabrak es, atau terjebak di dalamnya.",
+    "source_ids": [
+     "src_wiki",
+     "src_tribune"
+    ]
+   },
+   {
+    "id": "n09",
+    "validity": "fact",
+    "beat": "climax",
+    "text": "Pemiliknya sempat mengira kapal itu hanya tertahan es dan masih punya cukup bekal. Kapal itu tak pernah kembali.",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "id": "n10",
+    "validity": "question",
+    "beat": "open_ending",
+    "text": "Di titik mana Atlantik menelan kapal sebesar itu, tanpa satu saksi pun?",
+    "source_ids": []
+   }
+  ],
+  "script": [
+   {
+    "scene": 1,
+    "text": "Lebih dari 400 orang naik kapal ini. Tak satu pun tiba.",
+    "validity": "fact",
+    "beat": "hook",
+    "source_ids": [
+     "src_wiki",
+     "src_norway"
+    ]
+   },
+   {
+    "scene": 2,
+    "text": "Dari Liverpool, 1 Maret 1854, kapal uap City of Glasgow berangkat ke Philadelphia.",
+    "validity": "fact",
+    "beat": "context",
+    "source_ids": [
+     "src_wiki",
+     "src_tribune"
+    ]
+   },
+   {
+    "scene": 3,
+    "text": "Lambungnya besi, digerakkan baling-baling, dan sebagian besar penumpangnya membeli tiket kelas termurah.",
+    "validity": "fact",
+    "beat": "escalation",
+    "source_ids": [
+     "src_wiki",
+     "src_norway"
+    ]
+   },
+   {
+    "scene": 4,
+    "text": "Batu baranya cukup untuk sekitar 26 hari. Sampai akhir Mei, kapal itu tidak pernah muncul di pelabuhan mana pun.",
+    "validity": "fact",
+    "beat": "evidence",
+    "source_ids": [
+     "src_tribune",
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 5,
+    "text": "Seminggu setelah keberangkatannya, kapal saudaranya, City of Manchester, menembus gunung es dan hamparan es di Atlantik Utara.",
+    "validity": "fact",
+    "beat": "evidence",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 6,
+    "text": "Oktober 1854, potongan haluan bertuliskan City of Glasgow terdampar di pantai Skotlandia, dekat Campbeltown.",
+    "validity": "fact",
+    "beat": "contradiction",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 7,
+    "text": "Tapi temuan itu diduga milik kapal lain bernama sama, yang berangkat dari Sungai Clyde bulan itu.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 8,
+    "text": "Dugaan terkuat tetap es: kapal itu diduga menabrak es, atau terjebak di dalamnya.",
+    "validity": "theory",
+    "beat": "theory",
+    "source_ids": [
+     "src_wiki",
+     "src_tribune"
+    ]
+   },
+   {
+    "scene": 9,
+    "text": "Pemiliknya sempat mengira kapal itu hanya tertahan es dan masih punya cukup bekal. Kapal itu tak pernah kembali.",
+    "validity": "fact",
+    "beat": "climax",
+    "source_ids": [
+     "src_wiki"
+    ]
+   },
+   {
+    "scene": 10,
+    "text": "Di titik mana Atlantik menelan kapal sebesar itu, tanpa satu saksi pun?",
+    "validity": "question",
+    "beat": "open_ending",
+    "source_ids": []
+   }
+  ],
+  "scenes": [
+   {
+    "scene": 1,
+    "recipe": "ai_scene",
+    "recipe_params": {
+     "title": "CITY OF GLASGOW",
+     "subtitle": "Liverpool · 1854",
+     "fx": "calm"
+    },
+    "image_prompt": "Wide shot from the quay of the iron steamer City of Glasgow leaving Liverpool at grey dawn, coal smoke from its single black funnel, crowds of emigrants at the rail, cold harbour mist, documentary, 1854"
+   },
+   {
+    "scene": 2,
+    "recipe": "route_map",
+    "recipe_params": {
+     "title": "Liverpool ke Philadelphia, 1854",
+     "vehicle": "ship",
+     "reached": 0,
+     "places": [
+      {
+       "name": "Liverpool",
+       "lat": 53.41,
+       "lon": -2.99,
+       "cue": "Liverpool"
+      },
+      {
+       "name": "Philadelphia",
+       "lat": 39.95,
+       "lon": -75.17,
+       "cue": "Philadelphia"
+      }
+     ]
+    },
+    "image_prompt": "Close-up of an 1850s Atlantic chart on a wooden desk, brass dividers between Liverpool and Philadelphia, lamp light, documentary, 1854"
+   },
+   {
+    "scene": 3,
+    "picture": true,
+    "image_prompt": "Medium shot below deck in the steerage of the steamer City of Glasgow: emigrant families in wool coats and shawls on crowded wooden bunks, one lantern swinging, amber light, documentary, 1854"
+   },
+   {
+    "scene": 4,
+    "image_prompt": "Close-up of coal heaped in the iron bunker of a steamship, a stoker's shovel resting against it, furnace glow at the edge, documentary, 1854",
+    "beats": [
+     {
+      "type": "label",
+      "cue": "26",
+      "for": 3,
+      "text": "Batu bara · ±26 hari",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "scene": 5,
+    "image_prompt": "Wide shot of the steamer City of Manchester pushing through broken pack ice and a distant iceberg on the North Atlantic, grey overcast, documentary, 1854"
+   },
+   {
+    "scene": 6,
+    "picture": true,
+    "image_prompt": "Medium shot of a broken wooden bow board lying on a wet Scottish beach near Campbeltown in October, kelp and grey surf, low cloud, documentary, 1854"
+   },
+   {
+    "scene": 7,
+    "recipe": "place_map",
+    "recipe_params": {
+     "place": {
+      "name": "Campbeltown",
+      "lat": 55.42,
+      "lon": -5.6
+     },
+     "event": "found",
+     "label": "Temuan · dekat Campbeltown",
+     "date": "Oktober 1854",
+     "label_1": "Kapal lain bernama sama?",
+     "cue_1": "Clyde"
+    },
+    "image_prompt": "Medium shot of a second small sailing ship leaving the River Clyde in mist, documentary, 1854"
+   },
+   {
+    "scene": 8,
+    "beats": [
+     {
+      "type": "label",
+      "cue": "es",
+      "for": 3,
+      "text": "Menabrak es?",
+      "y": 520
+     }
+    ],
+    "image_prompt": "Wide shot at dusk of the iron steamer City of Glasgow caught among drifting pack ice and a tall iceberg on the North Atlantic, smoke from its funnel, cold blue light, possible, unconfirmed"
+   },
+   {
+    "scene": 9,
+    "image_prompt": "Medium shot of a shipping-line office in Liverpool in 1854: two men in frock coats reading a telegram by a window, a ship model on the desk, grey light, documentary"
+   },
+   {
+    "scene": 10,
+    "recipe": "vanish_json",
+    "recipe_params": {
+     "text": "Tak pernah tiba",
+     "kind": "steam",
+     "weather": "calm",
+     "cue": "saksi",
+     "cue_danger": "Atlantik"
+    },
+    "image_prompt": "Wide shot of an empty grey North Atlantic with drifting ice at last light, symbolic, documentary"
+   }
+  ],
+  "thumbnail": {
+   "image_prompt": "The iron steamer City of Glasgow alone among pack ice at dusk, single funnel smoke, documentary, 1854",
+   "cta": "400 ORANG NAIK | TAK SATU PUN TIBA?"
+  },
+  "open_questions": [
+   "Di mana kapal itu tenggelam?"
+  ]
+ },
+ "hooks": {
+  "pertanyaan": "Bagaimana kapal uap berisi lebih dari 400 orang bisa lenyap begitu saja?",
+  "angka": "Lebih dari 400 orang naik kapal ini. Tak satu pun tiba.",
+  "kontras": "Kapalnya berangkat. Tak satu pun tiba.",
+  "momen_terakhir": "Liverpool, 1 Maret 1854: itu terakhir kali kapal ini terlihat.",
+  "orang": "Lebih dari 400 emigran naik kapal ini menuju Amerika. Tak satu pun tiba."
+ },
+ "thumbs": {
+  "angka_tanya": "400 ORANG NAIK | TAK SATU PUN TIBA?",
+  "kontras": "KAPAL BERANGKAT. | 400 ORANG KE MANA?",
+  "nama_tahun": "CITY OF GLASGOW 1854 | HILANG KE MANA?"
+ },
+ "openings": {
+  "place_map": {
+   "recipe": "place_map",
+   "recipe_params": {
+    "place": {
+     "name": "Liverpool",
+     "lat": 53.41,
+     "lon": -2.99,
+     "cue": "Liverpool"
+    },
+    "title": "CITY OF GLASGOW",
+    "subtitle": "Liverpool · 1854",
+    "event": "approach"
+   }
+  }
+ },
+ "endings": {
+  "lost_map": {
+   "recipe": "lost_map",
+   "recipe_params": {
+    "text": "Tak pernah tiba",
+    "cue": "saksi",
+    "people": 0
+   }
+  },
+  "crowd_count": {
+   "recipe": "crowd_count",
+   "recipe_params": {
+    "count": 400,
+    "label": "lebih dari 400 orang di kapal",
+    "cue": "saksi"
+   }
+  },
+  "ai_scene": {
+   "recipe": "ai_scene",
+   "recipe_params": {
+    "label": "Tak pernah tiba",
+    "cue": "saksi",
+    "fx": "calm"
+   }
+  }
+ }
+}

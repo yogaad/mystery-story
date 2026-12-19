@@ -30,7 +30,7 @@ import sys
 import time
 import traceback
 
-from . import api_studio, hf_export, library, llm_io, models, recipes, scene_images, store, validator, vanish
+from . import api_studio, hf_export, library, llm_io, models, picture_mix, recipes, scene_images, store, validator, vanish
 from .library import ROOT
 
 REPORT_FORMAT = "MHA_DAILY_REPORT_V1"
@@ -43,7 +43,8 @@ SIG_WINDOW = 30              # an identical plan signature is not allowed within
 MAX_HELD = 2                 # a topic held this many times is skipped until Muse/the user asks for it again
 EXIT_OK, EXIT_CRASH, EXIT_HELD, EXIT_EMPTY, EXIT_BUSY = 0, 1, 2, 3, 4
 VOICE_WPS = 1.9              # words per second of the TTS voice (settings.voice_wps)
-MAX_PICTURES = 8             # daily: every scene that needs an AI picture gets one (no 4-slot limit), up to this many per video
+# Pictures per video follow mha.storyboard (60 % picture scenes, 40 % animation, no 3 of a kind in a row); the old
+# MAX_PICTURES = 8 plus optional pictures over the maps made City of Glasgow nearly all pictures (19 Dec 2026).
 
 # ------------------------------------------------------------------ plan options (the rotation)
 HOOKS = {
@@ -82,7 +83,8 @@ DIM_WEIGHT = {"ending": 3.0, "hook": 3.0, "opening": 2.0, "thumb": 1.0}
 VANISH_WEIGHT = {"vanish": 3.0, "danger": 2.0, "aftermath": 2.0, "seen": 1.0}
 
 # ------------------------------------------------------------------ skeleton (from tools/batch_kapal.py, HyperFrames-drawable only)
-ALLOWED_RECIPES = {None, "ai_scene", "route_map", "place_map", "theory_map", "myth_newspaper", "crowd_count", "lost_map", "vanish_json"}
+ALLOWED_RECIPES = {None, "ai_scene", "route_map", "place_map", "theory_map", "myth_newspaper", "crowd_count", "lost_map", "vanish_json",
+                   "ship_beat"}
 # Only the recipes HyperFrames draws (hf_export.scene_spec). title_fog, silhouettes_to_empty, hold_lantern, cargo_hold, log_page,
 # deck_discovery, myth_map and war_theory exist in the Python engine only: in HyperFrames they come out as an empty dark screen.
 ALLOWED_BEATS = {"call", "label", "title"}
@@ -297,7 +299,11 @@ def build_notes(topic, plan, seconds, feedback=""):
         % (HOOKS[plan["hook"]], OPENINGS[plan["opening"]], ENDINGS[plan["ending"]][0], THUMBS[plan["thumb"]]),
         "HANYA pakai recipe: %s. Beat yang boleh HANYA: call (kind radio), label, title. DILARANG stage sky/mountain/road/night."
         % ", ".join(sorted(r for r in ALLOWED_RECIPES if r)),
-        "Scene tanpa recipe dan ai_scene mendapat gambar AI (maks %d per video); tiap scene itu WAJIB punya image_prompt." % MAX_PICTURES,
+        "STORYBOARD (dicek otomatis): 60%% scene bergambar AI (scene tanpa recipe atau ai_scene; WAJIB image_prompt), 40%% animasi "
+        "(route_map, place_map, theory_map, myth_newspaper, crowd_count, lost_map, vanish_json, ship_beat). Jumlah scene bergambar: "
+        "7 scene=4, 8=5, 9=5, 10=6. Tidak boleh 3 scene sejenis berturut-turut (maks 2 gambar lalu animasi, dst). Untuk animasi laut "
+        "di tengah cerita pakai ship_beat: beat seen (berangkat/berlayar), danger (kabut/badai/es mulai), aftermath (pencarian, laut "
+        "kosong). Scene animasi TIDAK diberi gambar.",
         "theory_map menggambar kapal menabrak GUNUNG ES: pakai HANYA bila teorinya es/tabrakan. Teori lain (badai, api, perang, bajak laut) "
         "pakai scene gambar (picture true) dengan beat label.",
         "Tulis HANYA fakta yang punya sumber dengan URL asli (minimal 3 sumber dari 2 situs berbeda); teori bertanda menduga/diduga + nama "
@@ -377,9 +383,7 @@ def check_story(data, topic, plan, seconds, entries=()):
         if "cartoon" in (s.get("image_prompt") or "").lower():
             errors.append("scene %s: image_prompt memakai kata cartoon" % s.get("scene"))
     needs = picture_scenes(data)
-    if len(needs) > MAX_PICTURES:
-        errors.append("%d scene butuh gambar AI (tanpa recipe / ai_scene: %s), maksimal %d per video"
-                      % (len(needs), ", ".join(map(str, needs)), MAX_PICTURES))
+    errors += picture_mix.issues(picture_mix.kinds(scenes))
     for n in needs:
         s = next(x for x in scenes if x.get("scene") == n)
         if not (s.get("image_prompt") or "").strip():
@@ -452,9 +456,55 @@ def picture_scenes(data):
     return [s.get("scene") for s in _scenes_by_no(data) if not s.get("recipe") or s.get("recipe") == "ai_scene"]
 
 
+def recent_kamus(entries, n=RECENT):
+    """Kamus variant ids ('beat=variant') used by the recent videos, newest first: closing vanish combo + ship_beat scenes."""
+    out = []
+    for e in [e for e in reversed(entries) if e.get("plan") and e.get("status") in ("draft", "uploaded")][:n]:
+        pl = e["plan"]
+        out.append({"%s=%s" % (b, v) for b, v in (pl.get("vanish") or {}).items() if b in vanish.BEATS}
+                   | {x.split(" ", 1)[-1] for x in pl.get("kamus") or []})
+    return out
+
+
+def choose_beat_variant(beat, weather, entries, seed, avoid=()):
+    """A kamus variant for a ship_beat scene: fits the weather, not already used in this video when another fits, and
+    used least by the recent videos (anti-repetition ledger), seeded among equals."""
+    pool = vanish.library_data()["beats"][beat]
+    cands = [k for k, v in sorted(pool.items()) if vanish._when_ok(v.get("when"), {"weather": weather})] or sorted(pool)
+    recent = recent_kamus(entries)
+    rows = []
+    for k in cands:
+        pen = (100.0 if k in avoid else 0.0) + sum(1.0 / (1.0 + i) for i, used in enumerate(recent) if "%s=%s" % (beat, k) in used)
+        rows.append((round(pen, 6), k))
+    best = min(r[0] for r in rows)
+    return _rng(seed, "beat", beat, len(avoid)).choice([k for pen, k in rows if pen == best])
+
+
+def inject_beats(data, entries, seed, weather, combo=None):
+    """Variant, weather and seed for every ship_beat scene, so the kamus shows across the story and not only in the
+    closing vanish. Returns ['s<no> beat=variant', ...] for the ledger."""
+    used = {b: {v} for b, v in (combo or {}).items() if b in vanish.BEATS}
+    out = []
+    for s in _scenes_by_no(data):
+        if s.get("recipe") != "ship_beat":
+            continue
+        pr = s.setdefault("recipe_params", {})
+        beat = pr.get("beat") if pr.get("beat") in vanish.PARTS else "seen"
+        own = " %s " % " ".join(l.get("text", "") for l in _lines_of(data, s.get("scene"))).lower()
+        w = pr.get("weather") if pr.get("weather") in ("calm", "fog", "storm") else (vanish._weather_hint(own) or weather)
+        vid = choose_beat_variant(beat, w, entries, seed, used.setdefault(beat, set()))
+        used[beat].add(vid)
+        pr.update({"beat": beat, "variant": vid, "weather": w, "seed": seed})
+        out.append("s%s %s=%s" % (s.get("scene"), beat, vid))
+    return out
+
+
 def inject_plan(data, plan, entries, seed):
-    """Engine-side choices written into the LLM answer: the vanish-kamus variants + seed for the closing vanish scene."""
+    """Engine-side choices written into the LLM answer: the vanish-kamus variants + seed for the closing vanish scene,
+    and a kamus variant for every ship_beat scene (stored in data['_kamus'] for the ledger)."""
+    text = " ".join(l.get("text", "") for l in data.get("script") or []).lower()
     if plan["ending"] != "vanish_json":
+        data["_kamus"] = inject_beats(data, entries, seed, vanish._weather_hint(" %s " % text) or "calm")
         return None
     last = _scenes_by_no(data)[-1]
     pr = last.setdefault("recipe_params", {})
@@ -468,6 +518,7 @@ def inject_plan(data, plan, entries, seed):
         spec["beats"][b]["variant"] = vid
     spec.setdefault("facts", {})["weather"] = weather
     pr.update({"spec": spec, "seed": seed, "weather": weather})
+    data["_kamus"] = inject_beats(data, entries, seed, vanish._weather_hint(" %s " % text) or weather, combo)
     return dict(combo or {}, weather=weather)
 
 
@@ -481,8 +532,10 @@ def produce(pid, data, timeout=3600):
     p = models.new_project(data.get("title") or pid, data.get("topic", ""),
                            data.get("template_id") if data.get("template_id") in library.story_templates() else None)
     p["id"] = pid
-    # every scene that needs a picture gets one (text-to-image, Sunburst then Muse Image): no scene left blank at a slot limit
-    p["settings"]["ai_images_max"] = max(scene_images.MAX_PICTURES, len(picture_scenes(data)))
+    # every picture scene gets its picture (Sunburst then Muse Image); an animation scene never gets an optional picture over
+    # its map/animation (storyboard 60/40: City of Glasgow's maps were covered by pictures, 19 Dec 2026)
+    p["settings"]["ai_images_max"] = 0
+    p["settings"]["auto_recipes"] = False   # the gate checked every shot: no automatic map/cargo shot on a picture scene
     need = set(picture_scenes(data))
     for s in data.get("scenes") or []:   # flagged first, so a map with a picture window never takes a plain scene's picture
         if s.get("scene") in need and not s.get("recipe"):
@@ -566,13 +619,14 @@ RUBRIC = [   # id, points, hard (failing it holds the video whatever the score),
     ("S1", 8, True, "Kerangka cerita + rencana hari ini (pembuka, penutup, route_map)"),
     ("S2", 4, False, "Jumlah kata dalam rentang"),
     ("S3", 3, True, "Penutup pertanyaan terbuka"),
-    ("V1", 10, True, "Tidak ada scene kosong (latar gelap tanpa gambar/animasi di HyperFrames)"),
+    ("V1", 8, True, "Tidak ada scene kosong (latar gelap tanpa gambar/animasi di HyperFrames)"),
     ("V2", 5, True, "Gambar AI ada di disk dan bukan placeholder"),
     ("V3", 5, False, "Peta dan gambar masuk akal (koordinat, ikon kapal, bahaya sesuai cerita)"),
     ("V4", 5, True, "Video tanpa layar hitam lebih dari 1,5 dtk"),
-    ("T1", 10, False, "Teks tidak bertumpuk (validator + label di atas caption + hyperframes check)"),
+    ("V5", 6, True, "Storyboard 60% gambar / 40% animasi, tidak 3 scene sejenis berturut-turut"),
+    ("T1", 8, False, "Teks tidak bertumpuk (validator + label di atas caption + hyperframes check)"),
     ("A1", 8, True, "Ada trek audio dan cukup keras"),
-    ("A2", 7, False, "Suara sinkron dengan naskah (Whisper)"),
+    ("A2", 5, False, "Suara sinkron dengan naskah (Whisper)"),
     ("D1", 5, True, "Durasi 40 dtk sampai batas"),
     ("D2", 5, False, "Video 1080x1920"),
     ("R1", 3, False, "Kombinasi varian belum dipakai video terakhir"),
@@ -678,6 +732,9 @@ def qc(pid, data, story_errors, plan, specs, entries, hf=None, mp4=None, seconds
         elif img.get("source") in ("pending", "failed") or ((sc.get("recipe") or {}).get("id") == "ai_scene" and img.get("source") != "ai"):
             missing.append(sc["id"])
     put("V2", not missing, ", ".join(missing))
+    ks = picture_mix.kinds([sc for sc in p["scenes"] if not sc.get("recipe_of")])
+    sb = picture_mix.issues(ks)
+    put("V5", not sb, "; ".join(sb) or picture_mix.ratio_line(ks))
     mi = map_issues(p, data)
     put("V3", not mi, "; ".join(mi))
     ov = label_overlaps(specs)
@@ -735,9 +792,14 @@ def attempt(topic, plan, date, seconds, entries, renderer, render_video, out_dir
     except Exception as e:
         res["problems"].append("LLM gagal: %s" % e)
         return res
+    fixed = picture_mix.repair(data, lambda no: _lines_of(data, no))
+    if fixed:
+        log("percobaan %d: storyboard, scene %s diubah jadi animasi kamus" % (n, ", ".join("%s (%s)" % x for x in fixed)))
     errors, warnings = check_story(data, topic, plan, seconds, entries)
-    res["warnings"] = warnings
+    res["warnings"] = warnings + ["storyboard: scene %s diubah dari gambar jadi animasi kamus %s" % x for x in fixed]
     res["vanish"] = inject_plan(data, plan, entries, seed)
+    res["kamus"] = data.pop("_kamus", [])
+    res["storyboard"] = picture_mix.ratio_line(picture_mix.kinds(_scenes_by_no(data)))
     _write(os.path.join(out_dir, "story_attempt%d.json" % n), data)
     res["title"] = data.get("title")
     if errors:
@@ -821,12 +883,12 @@ def run(topic_slug=None, date=None, seconds=75, renderer="auto", render_video=Tr
     status = "draft" if best["ok"] else "held"
     if best["ok"] and not render_video:
         status = "checked"   # passed every check that ran, but there is no video to approve
-    plan_out = dict({k: plan[k] for k in ("hook", "opening", "ending", "thumb")}, vanish=best.get("vanish"))
+    plan_out = dict({k: plan[k] for k in ("hook", "opening", "ending", "thumb")}, vanish=best.get("vanish"), kamus=best.get("kamus") or [])
     rep = {"format": REPORT_FORMAT, "date": date, "status": status, "slug": topic["slug"], "topic": topic["topic"], "kind": topic["kind"],
            "title": best.get("title"), "score": best.get("score"), "min_score": MIN_SCORE, "hard_fail": best.get("hard_fail") or [],
            "problems": best.get("problems") or [], "plan": plan_out, "project_id": best.get("project_id"), "duration": best.get("duration"),
            "words": best.get("words"), "renderer": best.get("renderer"), "thumbnail_result": best.get("thumbnail"), "images": best.get("images"),
-           "checks": best.get("checks") or [], "warnings": best.get("warnings") or [],
+           "checks": best.get("checks") or [], "warnings": best.get("warnings") or [], "storyboard": best.get("storyboard"),
            "attempts": [{"attempt": a["attempt"], "ok": a["ok"], "score": a.get("score"), "problems": a["problems"][:12]} for a in attempts],
            "files": {k: os.path.join(out_dir, f) for k, f in (("video", "video.mp4"), ("thumbnail", "thumbnail.jpg"), ("sheet", "sheet.jpg"),
                                                                 ("story", "story.json"), ("report_md", "report.md")) if os.path.exists(os.path.join(out_dir, f))},
@@ -852,6 +914,10 @@ def report_md(rep):
              "- **Rencana:** hook %(hook)s, pembuka %(opening)s, penutup %(ending)s, thumbnail %(thumb)s" % rep["plan"]]
     if rep["plan"].get("vanish"):
         lines.append("- **Kamus kapal hilang:** %s" % ", ".join("%s=%s" % kv for kv in rep["plan"]["vanish"].items()))
+    if rep["plan"].get("kamus"):
+        lines.append("- **Kamus di scene lain:** %s" % ", ".join(rep["plan"]["kamus"]))
+    if rep.get("storyboard"):
+        lines.append("- **Storyboard:** %s" % rep["storyboard"])
     lines += ["- **Durasi:** %s dtk, %s kata, renderer %s" % (rep.get("duration"), rep.get("words"), rep.get("renderer")),
               "- **Percobaan:** %d" % len(rep["attempts"]), ""]
     if rep["problems"]:
@@ -901,6 +967,8 @@ def main(argv=None):
     r.add_argument("--no-render", action="store_true", help="semua cek kecuali render")
     r.add_argument("--min-score", type=int, default=MIN_SCORE)
     r.add_argument("--mock", action="store_true", help="LLM/TTS/Whisper/gambar tiruan (uji tanpa API berbayar)")
+    r.add_argument("--mock-story", help="dengan --mock: file jawaban LLM tiruan lain (mis. data/daily/mock_city_of_glasgow.json)")
+    r.add_argument("--no-vo", action="store_true", help="dengan --mock: tanpa suara narasi (hening), waktu scene dari naskah")
     sub.add_parser("status", help="laporan terakhir + ledger")
     sub.add_parser("topics", help="antrean topik")
     a = sub.add_parser("add-topic", help="tambah topik ke antrean (file di folder harian, bukan repo)")
@@ -946,7 +1014,7 @@ def main(argv=None):
                 from . import daily_mock
                 ctx = contextlib.ExitStack()
                 ctx.enter_context(daily_mock.sandbox(root))
-                ctx.enter_context(daily_mock.mocked())
+                ctx.enter_context(daily_mock.mocked(args.mock_story, args.no_vo))
             with ctx:
                 code, rep = run(args.topic, args.date, args.seconds, args.renderer, not args.no_render, root, args.min_score)
     except BusyError as e:
