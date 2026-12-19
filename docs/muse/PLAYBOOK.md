@@ -17,9 +17,10 @@ Ganti `mystery-story` dengan nama container app (`docker ps`). Yang terjadi di d
 2. Pilih rencana hari ini dari ledger: hook, pembuka, penutup, gaya thumbnail, varian kamus kapal hilang.
    Kombinasi yang sama tidak boleh dipakai dalam 30 video terakhir, dan tiap bagian beda dari video kemarin.
 3. LLM menulis naskah JSON (format MHA_IMPORT_V1) dengan rencana itu.
-4. Gerbang naskah: sumber, kerangka, rencana, koordinat peta, jumlah scene bergambar. Gagal = tidak diproduksi.
-5. Produksi: TTS, Whisper sync, recipe, gambar AI untuk SETIAP scene yang butuh (scene tanpa recipe + `ai_scene`, maks 8),
-   thumbnail, validator. Gambar: GPT Image 2.6 Sunburst (`cx/gpt-image-2.6-sunburst`) dulu, gagal = Muse Image
+4. Storyboard 60/40 (lihat bagian 11): kalau gambar kebanyakan, engine sendiri mengubah scene gambar jadi animasi kamus
+   (`ship_beat`). Lalu gerbang naskah: sumber, kerangka, rencana, koordinat peta, porsi storyboard. Gagal = tidak diproduksi.
+5. Produksi: TTS, Whisper sync, recipe, gambar AI untuk SETIAP scene gambar (scene tanpa recipe + `ai_scene`). Scene animasi
+   (peta, kamus kapal, dokumen) TIDAK diberi gambar di atasnya. Thumbnail, validator. Gambar: GPT Image 2.6 Sunburst (`cx/gpt-image-2.6-sunburst`) dulu, gagal = Muse Image
    (`muse-web/muse-image`) sekali.
 6. Export HyperFrames + cek statis (scene kosong, label menimpa caption, peta).
 7. Render (HyperFrames bila `MHA_HF_CLI` ada, kalau tidak renderer Python).
@@ -123,16 +124,17 @@ Wajib = gagal satu saja video ditahan, berapa pun skornya. Batas lolos 80.
 | F1 | 8 | ya | Minimal 3 sumber URL asli, 2 situs |
 | F2 | 8 | ya | Semua fakta/teori/mitos bersumber |
 | F3 | 4 | ya | Validator aplikasi 0 error |
-| S1 | 8 | ya | Kerangka + rencana (pembuka, penutup, route_map, tiap scene bergambar punya image_prompt, maks 8) |
+| S1 | 8 | ya | Kerangka + rencana (pembuka, penutup, route_map, tiap scene bergambar punya image_prompt, porsi storyboard) |
 | S2 | 4 |  | Jumlah kata dalam rentang |
 | S3 | 3 | ya | Penutup pertanyaan |
-| V1 | 10 | ya | Tidak ada scene kosong di HyperFrames |
+| V1 | 8 | ya | Tidak ada scene kosong di HyperFrames |
 | V2 | 5 | ya | Gambar AI ada, bukan placeholder |
 | V3 | 5 |  | Peta + gambar masuk akal (koordinat, ikon kapal, bahaya sesuai cerita) |
 | V4 | 5 | ya | Tidak ada layar hitam > 1,5 dtk |
-| T1 | 10 |  | Teks tidak bertumpuk (validator, label vs caption, hyperframes check) |
+| V5 | 6 | ya | Storyboard: 60% scene gambar / 40% animasi, tidak 3 scene sejenis berturut-turut (dihitung dari video jadi) |
+| T1 | 8 |  | Teks tidak bertumpuk (validator, label vs caption, hyperframes check) |
 | A1 | 8 | ya | Ada audio, rata-rata > -40 dB |
-| A2 | 7 |  | Sinkron Whisper, selisih maks <= 0,35 dtk |
+| A2 | 5 |  | Sinkron Whisper, selisih maks <= 0,35 dtk |
 | D1 | 5 | ya | Durasi 40 dtk sampai target + 15 |
 | D2 | 5 |  | 1080x1920 |
 | R1 | 3 |  | Kombinasi beda dari video sebelumnya |
@@ -154,3 +156,24 @@ Env yang dibutuhkan di container: `IMEIJI_API_KEY` (LLM + gambar; kalau env koso
 `MHA_DAILY_DIR` ke volume, dan `MHA_HF_CLI` (mis. `npx hyperframes`) kalau render pakai HyperFrames.
 Cara pasang dari nol: lihat `docs/muse/BRIEF.md`.
 Uji tanpa biaya dulu: `docker exec mystery-story python -m mha.daily run --mock --no-render --date 2000-01-01 --root /tmp/uji`.
+
+## 11. Storyboard 60% gambar / 40% animasi (user, 19 Des 2026)
+
+Aturan ini ada di engine (`mha/picture_mix.py`), bukan tugasmu. Kamu tidak boleh mengubah kode; cukup baca laporannya.
+
+- Scene gambar = scene tanpa recipe atau `ai_scene`. Scene animasi = `route_map`, `place_map`, `theory_map`,
+  `myth_newspaper`, `crowd_count`, `lost_map`, `vanish_json`, `ship_beat`.
+- Jumlah scene gambar: 7 scene = 4, 8 = 5, 9 = 5, 10 = 6 (60%, dibulatkan). Satu kurang masih boleh, lebih tidak pernah.
+- Tidak boleh 3 scene sejenis berturut-turut (maks 2 gambar, lalu animasi; maks 2 animasi, lalu gambar). Run 2 gambar
+  memang perlu: 60/40 berarti rata-rata 1,5 gambar per animasi.
+- Scene animasi tidak diberi gambar opsional di atasnya (dulu peta City of Glasgow tertutup gambar).
+- Gambar kebanyakan atau 3 gambar berturut: engine mengubah scene gambar yang paling lemah jadi `ship_beat` (animasi kapal
+  dari kamus): `seen` (berlayar), `danger` (kabut/badai/ombak mulai), `aftermath` (laut kosong, pencarian). Laporan
+  menulisnya di peringatan: "storyboard: scene N diubah dari gambar jadi animasi kamus ...".
+- Kamus dipakai di semua tahap: tiap `ship_beat` dapat varian kamus yang beda dari varian penutup kalau ada yang cocok
+  cuaca, dan yang paling jarang dipakai video terakhir (ledger, kolom `plan.kamus`).
+- `report.md` menulis baris **Storyboard** (mis. `6 gambar / 4 animasi (60% / 40%): P A P P A P A P P A`) dan
+  **Kamus di scene lain**. V5 gagal = video ditahan.
+
+Yang kamu lakukan: kalau V5 gagal di 2 percobaan, lapor ke user (topik + baris storyboard). Jangan tambal storyboard
+sendiri dan jangan menaruh aturan ini di prompt: engine yang menegakkannya.

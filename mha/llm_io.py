@@ -424,7 +424,9 @@ def import_into(project, data):
     p["thumbnail_plan"] = {"image_prompt": fix_prompt(th.get("image_prompt") or "", "fact", project["settings"].get("style", {})),
                            "cta": (th.get("cta") or "").strip()} if th else None
     models.retime(p)
-    rep["auto_recipes"] = recipes.auto_recipes(p, data.get("title") or "")   # shots the story needs, even if the LLM did not ask
+    # shots the story needs, even if the LLM did not ask; off for the daily run, whose gate already fixed every scene's
+    # shot and the 60/40 storyboard (City of Glasgow: a picture scene naming Campbeltown became a place_map here)
+    rep["auto_recipes"] = recipes.auto_recipes(p, data.get("title") or "") if p["settings"].get("auto_recipes", True) else []
     recipes.apply_project(p)
     rep["autofix"] = autofix.run(p)   # camera variety, transitions, motion, labels: no hand work needed
     # hand-built shots (v2) on the scenes that asked for a recipe, plus their silent pre-shots

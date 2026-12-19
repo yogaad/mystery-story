@@ -17,6 +17,17 @@ Kalau satu langkah gagal dan tidak jelas cara benarnya, berhenti dan lapor ke us
 - Jangan pakai `--mock` atau `--min-score` untuk run asli. Maksimal 2 run asli per hari (ada biaya LLM, TTS, gambar).
 - Jangan hapus folder harian, ledger, atau `.lock` (kecuali `.lock` lebih dari 4 jam, lihat PLAYBOOK).
 
+## Pembaruan 19 Des 2026: storyboard 60% gambar / 40% animasi
+
+Engine kini menegakkan porsi storyboard sendiri (PLAYBOOK bagian 11): 60% scene bergambar AI, 40% animasi (peta, kamus
+kapal `ship_beat`, kapal hilang, dokumen), tidak 3 scene sejenis berturut-turut, dan scene animasi tidak ditutup gambar.
+Cek wajib baru V5 menahan video yang melanggar. Kamus kapal hilang dipakai di semua tahap, bukan cuma scene penutup.
+
+- Tahan run asli berikutnya sampai user bilang kode ini sudah masuk develop, lalu tarik ulang develop (langkah 2).
+- Jangan menulis aturan storyboard di prompt atau menambal storyboard sendiri: itu kerja engine.
+- Uji tanpa biaya setelah tarik: `mha-daily run --mock --no-render --date 2000-01-01 --root /tmp/mha-uji` harus DRAFT dan
+  `report.md` punya baris **Storyboard**.
+
 ## 1. Kenali deploy
 
 1. `docker ps` : catat nama container app (contoh `mystery-story`).
@@ -112,8 +123,9 @@ Buka `report.md` di folder hasil (`mha-daily status` menunjukkan path-nya). Lapo
 - Status (DRAFT / DITAHAN) + skor.
 - Judul, topik, durasi, path `video.mp4`, `thumbnail.jpg`, `sheet.jpg`.
 - Kalau DITAHAN: cek yang gagal (kode cek + alasan dari laporan), apa saja yang sudah dicoba.
+- Baris **Storyboard** dari `report.md` (jumlah gambar / animasi).
 - Hal yang belum pernah diuji di server: render HyperFrames asli, gambar AI asli. Sebut kalau ada yang aneh di
-  `sheet.jpg` (scene kosong, teks bertumpuk, peta salah).
+  `sheet.jpg` (scene kosong, teks bertumpuk, peta salah, gambar terlalu dominan).
 
 Setelah itu ikuti PLAYBOOK untuk hari-hari berikutnya: baca laporan tiap pagi, lapor ke user, tandai video yang
 user upload dengan `mha-daily mark <slug> --status uploaded`.

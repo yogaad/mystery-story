@@ -36,6 +36,7 @@ from .engine.evaluate import eval_keyframes, eval_layer
 
 DIR = os.path.join(library.DATA, "vanish")
 BEATS = ("seen", "danger", "vanish", "aftermath")
+PARTS = {"seen": ("seen",), "danger": ("seen", "danger"), "aftermath": ("aftermath",)}   # one kamus beat as a scene of its own (recipe ship_beat)
 ANCHORS = ("scene", "seen", "danger", "hold", "vanish", "aftermath")
 CUES = ("danger", "vanish", "text")
 TIME_RE = re.compile(r"^(?:(scene|seen|danger|hold|vanish|aftermath)\.(start|end)|cue:([a-z_]+))"
@@ -650,6 +651,10 @@ def build(sc, spec, pr=None, ch=None):
     D = float(sc["duration"])
     seed = str(pr.get("seed") or spec.get("seed") or (sc.get("story") or {}).get("key") or sc.get("id") or "0")   # per video, not per scene id
     facts = facts_of(spec, sc, pr)
+    part = pr.get("part") or None
+    if part is not None and part not in PARTS:
+        raise ValueError("part harus salah satu dari %s" % ", ".join(PARTS))
+    on = PARTS[part] if part else BEATS
     picks, prev = {}, None
     for beat in BEATS:
         b = spec["beats"][beat]
@@ -657,7 +662,10 @@ def build(sc, spec, pr=None, ch=None):
         v = lib["beats"][beat][vid]
         picks[beat] = (vid, v, _params(v, b.get("params"), seed, beat))
     vdur = spec["beats"]["vanish"].get("duration") or picks["vanish"][1].get("duration") or 2.4
-    T, cues, cue_rep = resolve_timing(spec, lib, ch, D, vdur)
+    if part:
+        T, cues, cue_rep = part_timing(part, D)
+    else:
+        T, cues, cue_rep = resolve_timing(spec, lib, ch, D, vdur)
 
     scene_ops.apply_kit(sc, lib["kit"]["id"], keep_user_layers=False)
     drop = {"k_" + x for x in lib["kit"]["drop"]}
@@ -669,21 +677,25 @@ def build(sc, spec, pr=None, ch=None):
     # camera: slow push that stops at the hold, then stays (MQ10: never faster than 0.04 zoom/s)
     cam = spec.get("camera") or {}
     z0 = float(cam.get("start", 1.0))
-    t_push0, t_push1 = 0.2, max(0.6, T["hold"][0])
+    t_push0, t_push1 = 0.2, (max(0.6, D - 0.2) if part else max(0.6, T["hold"][0]))
     z1 = min(float(cam.get("push", 1.06)), z0 + 0.038 * (t_push1 - t_push0))
     recipes.manual_camera(sc, [recipes.kf("zoom", round(z0, 4), round(z1, 4), t_push0, t_push1, "easeInOutSine"),
                                recipes.kf("center", S.mpos([0.47, 0.54]), S.mpos([0.52, 0.53]), t_push0, t_push1, "easeInOutSine")],
                           breathing=False)
     sc["camera"]["style"] = "manual_vanish_json"
 
-    for beat in BEATS:
+    for beat in on:
         vid, v, params = picks[beat]
         for tr in v.get("tracks", []):
             _apply_track(S, tr, params, beat)
+    if part == "aftermath":   # the ship is already gone: only its wake is left, and the variant fades that
+        sc["layers"] = [l for l in sc["layers"] if not l["id"].startswith(SHIP_PREFIX) or l["id"] == SHIP_PREFIX + "wake"]
 
     # texts: closing text on its cue word, the '?' after the ship is gone, the honesty label from the start
-    txt = spec.get("text") or {}
-    closing = pr.get("text") if pr.get("text") is not None else txt.get("closing")
+    txt = {} if part else (spec.get("text") or {})   # a single beat is B-roll mid-story: no closing text, no '?'
+    if part:
+        txt["question"] = False
+    closing = None if part else (pr.get("text") if pr.get("text") is not None else txt.get("closing"))
     T_ = []
     if closing:
         T_.append(recipes.fade_in(recipes.text("lbl_close", closing, 0.5, 0.115, 0.046, font="serif", name="Teks penutup"),
@@ -699,7 +711,7 @@ def build(sc, spec, pr=None, ch=None):
 
     # sound: ambience + the beats' cues (only those whose facts match), never before 0 or in the last 0.2 s
     sfx = []
-    for beat in BEATS:
+    for beat in on:
         vid, v, params = picks[beat]
         for s in v.get("sfx", []):
             if _when_ok(s.get("when"), facts):
@@ -709,6 +721,8 @@ def build(sc, spec, pr=None, ch=None):
     sc["sound_effects"] = sorted(sfx, key=lambda x: x["start"])
     sc["ambience"] = [{"sound_id": a, "volume": 0.2} for a in (spec.get("ambience") or ["ocean_calm_night"])]
 
+    if part:
+        return _part_report(sc, spec, seed, facts, picks, on, part, T, lib, S)
     labels = {b: picks[b][1]["label"] for b in BEATS}
     sc["background"] = {"dict_id": None, "kit": lib["kit"]["id"], "description": "Laut malam; kapal hilang (simbolis, JSON: %s)" % picks["vanish"][0]}
     sc["staging"].update({"focal_point": SHIP_PREFIX + "hull", "visual_question": "Ke mana kapal itu pergi?",
@@ -718,6 +732,37 @@ def build(sc, spec, pr=None, ch=None):
     rep = {"format": "MHA_VANISH_REPORT_V1", "spec": spec.get("id"), "seed": seed, "facts": facts,
            "variants": {b: picks[b][0] for b in BEATS}, "params": {b: picks[b][2] for b in BEATS if picks[b][2]},
            "timing": T, "cues": dict(cue_rep, at=cues), "notes": S.notes}
+    sc["vanish"] = rep
+    return rep
+
+
+def part_timing(part, D):
+    """Beat windows for one kamus beat played as its own scene: the active beats fill the scene, the rest sit at its edge."""
+    D = float(D)
+    if part == "seen":
+        ds = D
+    elif part == "danger":
+        ds = round(min(max(0.3 * D, MIN["seen"]), max(MIN["seen"], D - MIN["danger"])), 3)
+    else:
+        ds = 0.0
+    edge = 0.0 if part == "aftermath" else D
+    T = {"scene": [0.0, D], "seen": [0.0, ds], "danger": [ds, edge], "hold": [edge, edge], "vanish": [edge, edge],
+         "aftermath": [edge, D]}
+    T = {k: [round(a, 3), round(b, 3)] for k, (a, b) in T.items()}
+    return T, {"vanish": edge, "danger": ds, "text": D}, {"part": part}
+
+
+def _part_report(sc, spec, seed, facts, picks, on, part, T, lib, S):
+    beat = on[-1]
+    label = picks[beat][1]["label"]
+    sc["background"] = {"dict_id": None, "kit": lib["kit"]["id"], "description": "Laut malam; kamus kapal tahap %s (%s)" % (part, picks[beat][0])}
+    sc["staging"].update({"focal_point": SHIP_PREFIX + ("wake" if part == "aftermath" else "hull"),
+                          "visual_question": "Apa yang terjadi di laut?" if part != "aftermath" else "Ke mana kapal itu?",
+                          "primary_motion": label, "secondary_motion": picks["seen"][1]["label"] if part == "danger" else "",
+                          "note": "simbolis; satu tahap kamus kapal hilang sebagai animasi di tengah cerita"})
+    rep = {"format": "MHA_VANISH_REPORT_V1", "spec": spec.get("id"), "part": part, "seed": seed, "facts": facts,
+           "variants": {b: picks[b][0] for b in on}, "params": {b: picks[b][2] for b in on if picks[b][2]},
+           "timing": T, "cues": {"part": part}, "notes": S.notes}
     sc["vanish"] = rep
     return rep
 
@@ -749,6 +794,8 @@ def check(sc):
     issues += [dict(i, scene_id=sc.get("id")) for i in r.issues if i["code"] not in ("MQ02", "MQ03", "MQ04", "MQ12")]
     if not T:
         return issues + [{"code": "V00", "severity": "error", "message": "scene ini tidak dibangun dari JSON adegan hilang"}]
+    if rep.get("part"):   # one beat as B-roll: the ship does not vanish here, so V01-V05 do not apply
+        return issues
     D = float(sc["duration"])
 
     def add(code, sev, msg):

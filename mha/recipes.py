@@ -145,6 +145,12 @@ RECIPES = {
                    "text": "teks penutup", "kind": "steam | sail", "weather": "calm | fog | storm", "radio": "true | false",
                    "cue": "kata saat teks muncul", "cue_vanish": "kata saat kapal mulai hilang, mis. lenyap",
                    "cue_danger": "kata tanda bahaya, mis. badai", "seed": "angka/teks agar pilihan varian tetap sama"}},
+    "ship_beat": {
+        "label": "Animasi kapal di laut dari kamus kapal hilang (data/vanish), SATU tahap sebagai scene sendiri: seen (kapal berlayar), "
+                 "danger (kabut/badai/ombak/lampu berkedip mulai), aftermath (laut kosong, sisa buih); kapal tidak hilang di scene ini",
+        "use_when": "scene di tengah cerita laut tanpa gambar AI: berangkat/berlayar (seen), tanda bahaya (danger), pencarian/laut kosong (aftermath)",
+        "params": {"beat": "seen | danger | aftermath", "variant": "id varian kamus (diisi aplikasi)", "kind": "steam | sail",
+                   "weather": "calm | fog | storm", "seed": "diisi aplikasi"}},
 }
 
 
@@ -1585,6 +1591,17 @@ def pre_silhouettes(pre, pr):
                            "note": "simbolis; tidak menggambarkan mereka lenyap, tenggelam, atau naik perahu"})
 
 
+def r_ship_beat(sc, pr, ch):
+    """One kamus beat (seen / danger / aftermath) as a scene of its own, built by mha.vanish (no vanish, no closing text)."""
+    from . import vanish
+    beat = pr.get("beat") if pr.get("beat") in vanish.PARTS else "seen"
+    spec = vanish.load_spec("auto")
+    spec["id"] = "ship_beat"
+    if pr.get("variant"):
+        spec["beats"][beat]["variant"] = pr["variant"]
+    vanish.build(sc, spec, dict(pr, part=beat), ch)
+
+
 def r_vanish_json(sc, pr, ch):
     """Ship vanish built from data/vanish JSON (see mha/vanish.py); the spec param is a pilot id or a JSON object/string."""
     from . import vanish
@@ -1594,7 +1611,7 @@ def r_vanish_json(sc, pr, ch):
 BUILD = {"title_fog": r_title_fog, "route_map": r_route_map_any, "hold_lantern": r_hold_lantern, "deck_discovery": r_deck_discovery,
          "myth_newspaper": r_myth_newspaper, "log_page": r_log_page, "silhouettes_to_empty": r_silhouettes_to_empty,
          "myth_map": r_myth_map, "crowd_count": r_crowd_count, "cargo_hold": r_cargo_hold, "vanish_horizon": r_vanish_horizon,
-         "vanish_json": r_vanish_json,
+         "vanish_json": r_vanish_json, "ship_beat": r_ship_beat,
          "lost_map": r_lost_map, "war_theory": r_war_theory, "theory_map": r_theory_map, "place_map": r_place_map,
          "ai_scene": r_ai_scene}
 PRE = {"deck_discovery": pre_deck_steps, "silhouettes_to_empty": pre_silhouettes}
@@ -1862,7 +1879,7 @@ def apply_project(p):
         rid = (sc.get("recipe") or {}).get("id")
         if rid not in BUILD:
             continue
-        if rid == "vanish_json":   # the ship's kind / weather / radio come from the whole story, the seed from this video
+        if rid in ("vanish_json", "ship_beat"):   # the ship's kind / weather / radio come from the whole story, the seed from this video
             from . import vanish
             story = story or vanish.story_facts(p)
             sc["story"] = story

@@ -14,11 +14,12 @@ from unittest import mock
 from . import ai_images, library, narration, relay
 
 MOCK_FILE = os.path.join(library.DATA, "daily", "mock_story.json")
+OPTS = {"story": None, "silent": False}   # set by mocked(): another mock answer file; silent = no voice-over (script timing only)
 
 
 def story_for(plan, base=None):
     """The mock answer for a plan: the sample story with that hook, opening, ending and thumbnail."""
-    src = base or json.load(open(MOCK_FILE, encoding="utf-8"))
+    src = base or json.load(open(OPTS["story"] or MOCK_FILE, encoding="utf-8"))
     d = copy.deepcopy(src["story"])
     scenes = sorted(d["scenes"], key=lambda s: s["scene"])
     route = next(s for s in scenes if s.get("recipe") == "route_map")["recipe_params"]
@@ -27,7 +28,14 @@ def story_for(plan, base=None):
     if plan.get("thumb") in src["thumbs"]:
         d["thumbnail"]["cta"] = src["thumbs"][plan["thumb"]]
     first, last = scenes[0], scenes[-1]
-    op = plan.get("opening")
+    op, end = plan.get("opening"), plan.get("ending")
+    if op in (src.get("openings") or {}) or end in (src.get("endings") or {}):   # the mock file says how its story bends
+        for sc, alt in ((first, (src.get("openings") or {}).get(op)), (last, (src.get("endings") or {}).get(end))):
+            if alt:
+                sc.update(json.loads(json.dumps(alt)))
+                if alt.get("recipe") != "ai_scene":
+                    sc.pop("image_prompt", None)
+        return d
     if op == "place_map":
         first["recipe"], first["recipe_params"] = "place_map", {"place": dict(route["places"][0], cue=None), "title": "PATRIOT",
                                                                 "subtitle": "Georgetown · 1812", "event": "approach"}
@@ -51,11 +59,14 @@ SPOKEN = []   # texts voiced by fake_tts, heard back by fake_transcribe
 
 
 def fake_tts(text):
-    """Pink noise as long as a voice would take (words / 2.3 + 1 s): a real audio track for the audio checks."""
+    """Pink noise as long as a voice would take (words / 2.3 + 1 s): a real audio track for the audio checks. With
+    OPTS['silent'] (run --mock --no-vo) it is silence of the same length: the video has no voice-over, the scene timing
+    still comes from the script (words spread evenly, as fake_transcribe hears them)."""
     SPOKEN.append(text)
     dur = len(text.split()) / 2.3 + 1.0
     out = tempfile.mktemp(suffix=".mp3")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anoisesrc=c=pink:a=0.08:d=%.2f" % dur, "-ar", "44100",
+    src = "anullsrc=r=44100:cl=mono" if OPTS["silent"] else "anoisesrc=c=pink:a=0.08:d=%.2f" % dur
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", src, "-t", "%.2f" % dur, "-ar", "44100",
                     "-ac", "1", "-b:a", "64k", out], check=True)
     with open(out, "rb") as f:
         data = f.read()
@@ -103,15 +114,19 @@ def fake_image(name, subject, provider=None, seed=1872, style=True, ref=None):
 
 
 @contextlib.contextmanager
-def mocked():
+def mocked(story=None, silent=False):
     del SPOKEN[:]
+    OPTS.update(story=story, silent=silent)
     with mock.patch.object(relay, "key", lambda name: "mock"), \
             mock.patch.object(relay, "llm", fake_llm), \
             mock.patch.object(relay, "tts", fake_tts), \
             mock.patch.object(narration, "whisper_status", lambda: {"available": True, "backend": "mock"}), \
             mock.patch.object(narration, "transcribe", fake_transcribe), \
             mock.patch.object(ai_images, "generate", fake_image):
-        yield
+        try:
+            yield
+        finally:
+            OPTS.update(story=None, silent=False)
 
 
 @contextlib.contextmanager
