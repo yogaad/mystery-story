@@ -48,12 +48,17 @@ def llm_generate(req, body):
         relay.key("imeiji_api_key")
     except relay.KeyMissing as e:   # no point asking 3 times without a key
         raise ApiError(400, "Gagal memanggil LLM: %s" % e)
-    err = None
+    err, cap = None, relay.LLM_MAX_TOKENS
     for _ in range(3):   # the gateway sometimes cuts an answer short yet reports "stop": keep only answers that parse
         try:
-            text = relay.llm(p["prompt"])
+            text = relay.llm(p["prompt"]) if cap == relay.LLM_MAX_TOKENS else relay.llm(p["prompt"], max_tokens=cap)
             llm_io.extract_json(text)
             return {"text": text}
+        except relay.LLMTruncated as e:   # same cap would cut again: one try at double the cap, then stop paying
+            err = e
+            if cap >= 2 * relay.LLM_MAX_TOKENS:
+                break
+            cap *= 2
         except Exception as e:
             err = e
     raise ApiError(502, "Gagal memanggil LLM: %s" % err)
