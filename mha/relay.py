@@ -17,12 +17,18 @@ TTS_URL = "https://api.relayrouter.ai/v1/audio/speech"
 TTS_MODEL, VOICE = "eleven_v4_turbo", "mbdh5HInFmsjrJvieKX4"
 LLM_URL = "https://9ai.imeijistudio.org/v1/chat/completions"
 LLM_MODEL = "cc/claude-opus-5-5"
+# output cap; a story JSON hit the old 16000 cap and came back cut mid-JSON (Derbyshire, 19 Dec). Env MHA_LLM_MAX_TOKENS overrides.
+LLM_MAX_TOKENS = int(os.environ.get("MHA_LLM_MAX_TOKENS") or 32000)
 # "strong" wave variation: pink noise at -48 dBFS + a slow +-0.3 % gain wobble; the digital fingerprint changes, the ear hears nothing
 NOISE_DB, DRIFT = -48.0, 0.003
 
 
 class KeyMissing(RuntimeError):
     pass
+
+
+class LLMTruncated(RuntimeError):
+    """The answer stopped at the max_tokens cap, so any JSON in it is cut off."""
 
 
 def _aikeys(name):
@@ -66,22 +72,33 @@ def tts(text):
     return data
 
 
-def llm(prompt):
-    """Answer text from Opus 5.5. The gateway streams server-sent events, so read both shapes."""
-    with _post(LLM_URL, key("imeiji_api_key"), {"model": LLM_MODEL, "max_tokens": 16000, "stream": True,
+def llm(prompt, max_tokens=None):
+    """Answer text from Opus 5.5. The gateway streams server-sent events, so read both shapes.
+    Raises LLMTruncated when the answer hit the max_tokens cap (finish_reason "length"/"max_tokens")."""
+    cap = int(max_tokens or LLM_MAX_TOKENS)
+    with _post(LLM_URL, key("imeiji_api_key"), {"model": LLM_MODEL, "max_tokens": cap, "stream": True,
                                                  "messages": [{"role": "user", "content": prompt}]}, 900) as r:
         raw = r.read().decode("utf-8")
     if not raw.lstrip().startswith("data:"):
-        return json.loads(raw)["choices"][0]["message"]["content"]
-    out, done = [], False
+        c = json.loads(raw)["choices"][0]
+        _check_finish(c.get("finish_reason"), cap)
+        return c["message"]["content"]
+    out, finish = [], None
     for line in raw.splitlines():
         if line.startswith("data:") and line[5:].strip() not in ("", "[DONE]"):
             for c in json.loads(line[5:]).get("choices") or []:
                 out.append((c.get("delta") or {}).get("content") or "")
-                done = done or bool(c.get("finish_reason"))
-    if not done:
+                finish = c.get("finish_reason") or finish
+    if not finish:
         raise RuntimeError("jawaban LLM terputus sebelum selesai; coba lagi")
+    _check_finish(finish, cap)
     return "".join(out)
+
+
+def _check_finish(finish, cap):
+    if finish in ("length", "max_tokens"):
+        raise LLMTruncated("jawaban LLM terpotong di batas max_tokens=%d, JSON tidak lengkap; naikkan MHA_LLM_MAX_TOKENS "
+                           "atau perkecil output" % cap)
 
 
 def vary_wav(path, seed=None):
