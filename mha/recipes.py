@@ -263,7 +263,7 @@ def pill(t):
         im.save(os.path.join(ASSETS, rel))
     x, y = t["position"]
     cx = {"left": x * W + tw / 2, "right": x * W - tw / 2}.get(t["align"], x * W)
-    return img("bg_" + t["id"], "overlay", rel, (cx / W, y), w / W, depth=0.05, name="Latar label " + t["text"])
+    return img("bg_" + t["id"], "overlay", rel, (cx / W, y), w / W, depth=t.get("depth", 0.0), name="Latar label " + t["text"])
 
 
 def label_img(lid, txt, x, y, size, color="#efe6d2", anchor=(0.5, 0.5), depth=1.0, name=None):
@@ -355,7 +355,11 @@ def r_route_map(sc, pr, ch):
     fade_in(T[5], 0.1, 0.6)
     for t in T[:3]:
         pl = pill(t)
-        pl["keyframes"] = [dict(k) for k in t["keyframes"] if k["property"] == "opacity"]
+        ox = pl["position"][0] - t["position"][0]   # left/right aligned text: the pill sits off the text's anchor by this much
+    pl["keyframes"] = [dict(k) for k in t["keyframes"] if k["property"] == "opacity"]
+    for k in t["keyframes"]:
+        if k["property"] == "position":
+            pl["keyframes"].append(dict(k, **{f: [k[f][0] + ox, k[f][1]] for f in ("from", "to") if isinstance(k.get(f), list)}))
         L.append(pl)
     sc["layers"] = L + T
     sc["background"] = {"dict_id": None, "kit": None, "description": "Peta rute dari data OpenStreetMap (ODbL)"}
@@ -388,7 +392,11 @@ def r_hold_lantern(sc, pr, ch):
         labels.append(fade_in(text("lbl_food", pr["label_2"], 0.70, 0.43, 0.046, color="#ffd9a0", name="Label kanan"), c2["start"] + 0.3, dy=0.006))
     for t in labels:  # dark rounded backing so the label reads over the lit casks
         pl = pill(t)
-        pl["keyframes"] = [dict(k) for k in t["keyframes"] if k["property"] == "opacity"]
+        ox = pl["position"][0] - t["position"][0]   # left/right aligned text: the pill sits off the text's anchor by this much
+    pl["keyframes"] = [dict(k) for k in t["keyframes"] if k["property"] == "opacity"]
+    for k in t["keyframes"]:
+        if k["property"] == "position":
+            pl["keyframes"].append(dict(k, **{f: [k[f][0] + ox, k[f][1]] for f in ("from", "to") if isinstance(k.get(f), list)}))
         backs.append(pl)
     labels = backs + labels
     sc["layers"] = [img("hold", "background", d + "hold.png", (0.5, 0.5), 1.0, depth=0.5, name="Palka kapal kayu"),
@@ -579,7 +587,11 @@ def _places(pr, sc):
 
 def _with_pill(t):
     pl = pill(t)
+    ox = pl["position"][0] - t["position"][0]   # left/right aligned text: the pill sits off the text's anchor by this much
     pl["keyframes"] = [dict(k) for k in t["keyframes"] if k["property"] == "opacity"]
+    for k in t["keyframes"]:
+        if k["property"] == "position":
+            pl["keyframes"].append(dict(k, **{f: [k[f][0] + ox, k[f][1]] for f in ("from", "to") if isinstance(k.get(f), list)}))
     pl["opacity"] = t.get("opacity", 1.0)
     return pl
 
@@ -755,6 +767,8 @@ def r_route_geo(sc, pr, ch):
                 break
             ly += 0.045
         placed.append((lx, lw, ly))
+        if ending and follow and i >= reached:   # closing shot, camera close on the ship: the unreached port is off frame
+            continue
         tn = named[i]
         if nav:
             tn = max(t,tn) + .04*(i%4)
@@ -852,7 +866,7 @@ def _lost_ending(sc, pr, ch, dur, lost_mark, anchor, follow_depth=None):
         c = cue(ch, pr.get("cue"), 0)
         T.append(fade_in(text("lbl_close", pr["text"], 0.5, 0.09, 0.044, font="serif", name="Teks penutup"), max(0.3, c["start"] + 0.2), 0.6, dy=0.008))
     T.append(fade_in(text("lbl_note", "Posisi awak tidak diketahui" if n else "Posisi hilang tidak diketahui",
-                          0.5, 0.15, 0.026, color="#f2c46b", name="Keterangan"), 0.4))
+                          0.5, 0.15, 0.032, color="#ffd27a", name="Keterangan"), 0.4))
     if n:
         T.append(fade_in(text("lbl_people", pr.get("people_label") or "%d awak · tak pernah ditemukan" % int(pr["people"]), 0.5, 0.23, 0.034,
                               color="#ffd9a0", name="Awak hilang"), max(t_in + 0.6, t_out0 - 0.6)))
@@ -1056,16 +1070,12 @@ def r_place_map(sc, pr, ch):
                              kf("position", [bx, by], [bx + 0.04, by - 0.01], t_land + 0.3, t2 - 0.3, "easeInOutSine"),
                              kf("position", [bx + 0.04, by - 0.01], [fx - 0.05, fy + 0.02], t2 - 0.3, t2 + 1.4, "easeInOutCubic")]
         boat["motions"] = [_osc("boat_pitch", "rotation", 7.0, 1.1, ramp=0.3), _osc("boat_heave", "y", 0.004, 1.3, phase=0.2, ramp=0.3)]
-        waves = img("rough_sea", "atmosphere", "placeholder/sea_waves_mid.png", (0.5, fy + 0.05), 2.2, depth=0.2, tile=True, opacity=0.0,
-                    name="Gelombang tinggi")
-        waves["keyframes"] = [kf("opacity", 0.0, 0.35, t_land, t_land + 0.6), kf("opacity", 0.35, 0.12, t2 - 0.3, t2 + 0.8)]
-        waves["motions"] = [{"type": "drift", "preset": "wave_motion", "start": 0.0, "intensity": 1.0,
-                             "channels": [{"prop": "offset_x", "velocity": 0.03}], "ramp": 0}, _osc("rolling_wave", "y", 0.006, 1.6)]
         if safe and approach:
             sx,sy = approach[0]/W,approach[1]/H
             tx,ty = ship['position']
             boat['keyframes'] = boat['keyframes'][:1]+[kf('position',[sx,sy],[sx*.42+tx*.58,sy*.42+ty*.58],t_land+.3,min(dur,t2+1.4))]
-        lay = [waves] + lay + ([boat] if not safe or approach else [])
+        # (no wave texture on the map: the side-view waves sat over the land too and ended in a hard edge mid frame)
+        lay = lay + ([boat] if not safe or approach else [])
     if ev == "removed":   # the wreck is cleared away: a flash, the ship sinks out of the map
         flash = img("flash", "light", "placeholder/warm_glow.png", (fx, fy - 0.01), 0.45, depth=0.05, blend="screen", opacity=0.0, name="Kilatan")
         flash["keyframes"] = [kf("opacity", 0.0, 1.0, t2, t2 + 0.08, "easeOutQuad"), kf("opacity", 1.0, 0.0, t2 + 0.1, t2 + 1.2, "easeOutCubic")]

@@ -131,6 +131,21 @@ class NarrationTest(unittest.TestCase):
             self.assertIn(k, st)
         self.assertEqual(set(st["found"]), {"mlx", "openai", "faster", "cpp"})
 
+    def test_every_narration_gets_wave_variation(self):
+        """TTS and imported recordings both pass through save_narration, which must always vary the WAV."""
+        from unittest import mock
+        temp_projects_dir()
+        from mha import llm_io, models, narration, relay, store
+        p, _ = llm_io.import_into(models.new_project("Uji Variasi"), json.loads(json.dumps(SAMPLE)))
+        store.save(p)
+        wav = os.path.join(tempfile.mkdtemp(), "n.wav")
+        synth_wav(wav, [(0.1, 0.5)], 1.0)
+        with mock.patch.object(relay, "vary_wav") as vary:
+            with open(wav, "rb") as fh:
+                narration.save_narration(p, fh.read(), "tts.mp3")
+        vary.assert_called_once()
+        self.assertTrue(vary.call_args[0][0].endswith("narasi.wav"))
+
     def test_align_apply_and_sync(self):
         temp_projects_dir()
         from mha import llm_io, models, narration, store
