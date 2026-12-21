@@ -335,6 +335,9 @@ def draw_texts(img, plan, assets):
 def draw_scene_plan(plan, W, H, assets):
     frame = Image.new("RGBA", (W, H), (0, 0, 0, 255))
     for op in plan["images"]:
+        if op.get('kind') == 'trail':
+            ImageDraw.Draw(frame).line(list(map(tuple, op['points'])), fill=op['color'], width=max(1, round(op['w'])), joint='curve')
+            continue
         draw_image_op(frame, op, assets)
     rgb = apply_grade(frame.convert("RGB"), plan.get("grade") or {})
     return draw_texts(rgb, plan, assets)
@@ -361,6 +364,8 @@ def draw_frame(fp, W, H, assets):
             out = a if p < 0.5 else b
         else:
             m = assets.mask(tr["mask"], W, H)
+            if tr.get('direction') == 'left':
+                m = m[:, ::-1]
             sft = max(1e-3, tr.get("softness", 0.15))
             al = np.clip((p * (1 + sft) - m) / sft, 0, 1)[..., None]
             out = a + (b - a) * al

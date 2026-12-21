@@ -640,11 +640,17 @@ def r_route_geo(sc, pr, ch):
     m = geomap.build(P)
     reached = max(1, min(len(P), int(pr.get("reached") or len(P))))
     ending = bool(pr.get("ending"))
+    nav = sc.get('motion_version') == 2 and (pr.get('vehicle') or 'ship') == 'ship'
     stranded = bool(pr.get("stranded"))   # ran aground at the last reached place (it did not sail on and vanish)   # closing shot: the known voyage is replayed fast, the last leg is sailed slowly and lost
     times = [0.15 + 0.12 * i for i in range(len(P))] if ending else _named_at(ch, P, dur)
+    if nav and not ending:
+        from .motion_v2 import word_time
+        for i, place in enumerate(P):
+            at = word_time(ch, place.get('cue') or place['name'], (.1+.78*i/max(1,len(P)-1))*dur)
+            times[i] = min(dur-.45, max(times[i-1]+.9 if i else .15, at))
     named = list(times)   # when each place is spoken (its label appears then)
     if not ending:
-        times[0] = 0.4   # the first marker and ship are on screen from the start, not after the first place is named
+        times[0] = min(.4,times[0]) if nav else .4
     L = [img("map_base", "background", m.base, (0.5, 0.5), 1.0, depth=0.05, name="Peta (OpenStreetMap)")]
     tracks, ships, marks, T = [], [], [], []
     cam_pts = [(0.5, 0.5)]
@@ -659,8 +665,12 @@ def r_route_geo(sc, pr, ch):
         t0 = times[i] + 0.25
         t1 = max(t0 + 1.0, times[i + 1] - 0.05)
         lost = i + 1 >= reached
+        if nav and not ending and not lost:
+            t1 = max(t0+.25, times[i+1])
         if ending and not lost:   # already known: drawn quickly
             t0, t1 = 0.1 + 0.25 * i, 0.35 + 0.25 * i
+            if nav:
+                t0,t1 = .25+dur*.48*i/(len(P)-1), .25+dur*.48*(i+1)/(len(P)-1)
         elif ending and lost:
             t0 = 0.2 + 0.25 * i + 0.4
         if lost:   # never arrived: the planned route dashed and faint, the ship sails a third of it and is gone
@@ -668,6 +678,8 @@ def r_route_geo(sc, pr, ch):
                 tp = times[i + 1] if stranded else times[i] + 0.4
                 for k, (rel, c, wpx, s0) in enumerate(geomap.line_pieces(m.key, pts, color=(232, 220, 192), width=5, dashed=True, tag="p%d_" % i)[0]):
                     l = img("plan_%d_%d" % (i, k), "evidence", rel, (c[0] / W, c[1] / H), wpx / W, depth=0.05, name="Rute rencana (tak pernah selesai)")
+                    if nav:
+                        l['depth'] = DM
                     l["opacity"] = 0.0
                     l["keyframes"] = [kf("opacity", 0.0, 0.6, tp, tp + 0.5)]
                     tracks.append(l)
@@ -678,7 +690,13 @@ def r_route_geo(sc, pr, ch):
                 pts = part
             else:
                 continue
-        pieces, total = geomap.line_pieces(m.key, pts, tag="t%d_" % i + ("x" if lost else ""))
+        if nav:
+            from .motion_v2 import route
+            t1 = min(dur-.05, max(t0+.1, t1))
+            t0 = min(t0, t1-.1)
+            pieces = []
+        else:
+            pieces, total = geomap.line_pieces(m.key, pts, tag="t%d_" % i + ("x" if lost else ""))
         legs_t.append((t0, t1, pts))
         for k, (rel, c, wpx, s0) in enumerate(pieces):
             l = img("track_%d_%d" % (i, k), "evidence", rel, (c[0] / W, c[1] / H), wpx / W, depth=DM, name="Jejak pelayaran (ilustrasi)")
@@ -690,12 +708,19 @@ def r_route_geo(sc, pr, ch):
                    depth=DM, name="Kapal (penanda)")
         ship["opacity"] = 0.0
         ship["keyframes"] = [kf("opacity", 0.0, 1.0, t0 - 0.15, t0 + 0.05)]
-        _sail(ship, pts, t0, t1)
+        if nav:
+            kind = sc.get('story',{}).get('kind') or ship_kind(sc.get('narration',''))
+            ship.update(route=route(pts, t0, t1), anchor=[.5,.5], asset=geomap.ship_icon(False, kind),
+                        width=86/W/ZC, position=[pts[0][0]/W,pts[0][1]/H])
+        else:
+            _sail(ship, pts, t0, t1)
         if lost:
             ship["keyframes"].append(kf("opacity", 1.0, 0.0, t1 - 0.5, t1 + 0.3, "easeInQuad"))
             q = img("lost_mark", "evidence", geomap.marker("lost"), (pts[-1][0] / W, pts[-1][1] / H), 84 / W, depth=0.05,
                     name="Posisi terakhir tak diketahui")
             q["opacity"] = 0.0
+            if nav:
+                q['depth'] = DM
             q["keyframes"] = [kf("opacity", 0.0, 1.0, t1, t1 + 0.25), kf("scale", 1.6, 1.0, t1, t1 + 0.4, "easeOutBack")]
             q["motions"] = [{"type": "oscillate", "preset": "marker_pulse", "start": round(t1 + 0.5, 3), "intensity": 1.0, "ramp": 0.5,
                              "channels": [{"prop": "scale", "amp": 0.07, "period": 1.6, "phase": 0.0, "lag": 0.0}]}]
@@ -726,6 +751,9 @@ def r_route_geo(sc, pr, ch):
             ly += 0.045
         placed.append((lx, lw, ly))
         tn = named[i]
+        if nav:
+            tn = max(t,tn) + .04*(i%4)
+            ly = max(.02,min(.98,ly))
         tl = label_img("lbl_place_%d" % i, label, lx, ly, 0.034 / ZC, depth=DM, name="Label " + p["name"])
         tl["opacity"] = 0.0
         tl["keyframes"] = [kf("opacity", 0.0, 1.0, tn + 0.1, tn + 0.55, "easeOutCubic"), kf("position", [lx, ly + 0.01], [lx, ly], tn + 0.1, tn + 0.6, "easeOutCubic")]
@@ -885,7 +913,13 @@ def r_theory_map(sc, pr, ch):
                name="Kapal (penanda)")
     ship["opacity"] = 0.0
     ship["keyframes"] = [kf("opacity", 0.0, 1.0, 0.3, 0.6)]
-    _sail(ship, rest, t2, t2 + 1.6)
+    if sc.get('motion_version') == 2:
+        from .motion_v2 import route
+        lay = [l for l in lay if not l['id'].startswith('guess_')]
+        ship.update(route=dict(route(rest,t2,t2+1.6), hypothesis=True), anchor=[.5,.5], width=86/W,
+                    asset=geomap.ship_icon(False,sc.get('story',{}).get('kind') or ship_kind(sc.get('narration',''))))
+    else:
+        _sail(ship, rest, t2, t2 + 1.6)
     ship["keyframes"].append(kf("rotation", 0.0, -14.0, t2 + 1.6, t2 + 2.2, "easeOutBack"))
     zone = img("abandon_zone", "evidence", geomap.marker("lost"), (ab[0] / W, ab[1] / H + 0.03), 84 / W, depth=0.05, name="Di sini awak pergi? (dugaan)")
     zone["opacity"] = 0.0
@@ -983,6 +1017,8 @@ def r_place_map(sc, pr, ch):
     ring["keyframes"] = [kf("opacity", 0.0, 1.0, t_land, t_land + 0.2), kf("scale", 1.8, 1.0, t_land, t_land + 0.4, "easeOutBack")]
     ring["motions"] = [_osc("marker_pulse", "scale", 0.06, 1.8, ramp=0.5, start=t_land + 0.5)]
     ship = img("ship", "subject", geomap.ship_icon(False), (fx, fy), 150 / W, anchor=(0.5, 0.8), depth=0.05, name="Kapal (penanda)")
+    if sc.get('motion_version') == 2:
+        ship.update(asset=geomap.ship_icon(False,sc.get('story',{}).get('kind') or ship_kind(sc.get('narration',''))), width=90/W,anchor=[.5,.5])
     ship["opacity"] = 0.0
     ship["keyframes"] = [kf("opacity", 0.0, 1.0, t_land + 0.1, t_land + 0.4)]
     if ev in ("aground", "approach", "removed"):
@@ -1309,6 +1345,9 @@ def r_crowd_count(sc, pr, ch):
     dur = float(sc["duration"])
     c = cue(ch, pr.get("cue") or str(n_total), 0)
     t0 = c["start"] + 0.1
+    if sc.get('motion_version') == 2:
+        from .motion_v2 import word_time
+        t0 = min(dur*.75,word_time(ch,pr.get('cue') or str(n_total),dur*.15))
     t1 = min(dur - 0.8, t0 + 2.6)
     rows = [(DECK - 0.05, 0.70, 0.55, 11), (DECK - 0.025, 0.85, 0.75, 10), (DECK + 0.004, 1.0, 1.0, 9)]  # back -> front
     if n_total <= 12:
@@ -1323,6 +1362,8 @@ def r_crowd_count(sc, pr, ch):
             l = img("person_%d" % k, "character", "scenes/mc_docs/people_%d.png" % ((k * 7) % 10), (x, y), 220 / W * 1.25 * s,
                     anchor=(0.5, 334 / 340), depth=0.5, name="Siluet orang (simbolis)")
             tj = ta + (tb - ta) * ((j * 5) % cnt) / max(1, cnt)
+            if sc.get('motion_version') == 2:
+                tj = ta + (tb-ta)*j/cnt
             l["opacity"] = 0.0
             l["keyframes"] = [kf("opacity", 0.0, op, tj, tj + 0.3), kf("position", [x, y + 0.012], [x, y], tj, tj + 0.4, "easeOutCubic")]
             l["motions"] = [{"type": "oscillate", "preset": "breathing", "start": 0.0, "intensity": 0.4,
@@ -1879,7 +1920,9 @@ def apply_project(p):
         rid = (sc.get("recipe") or {}).get("id")
         if rid not in BUILD:
             continue
-        if rid in ("vanish_json", "ship_beat"):   # the ship's kind / weather / radio come from the whole story, the seed from this video
+        if p.get('motion_version') == 2:
+            sc['motion_version'] = 2
+        if rid in ("vanish_json", "ship_beat") or (sc.get('motion_version') == 2 and rid in ('route_map','lost_map','place_map','theory_map')):
             from . import vanish
             story = story or vanish.story_facts(p)
             sc["story"] = story
@@ -1900,6 +1943,9 @@ def apply_project(p):
         if not (sc.get("recipe") or {}).get("id") and not sc.get("recipe_of"):
             compile_scene(sc)
     models.retime(p)
+    if p.get('motion_version') == 2:
+        from .motion_v2 import prepare
+        prepare(p)
     return n
 
 

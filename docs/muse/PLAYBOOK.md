@@ -129,7 +129,7 @@ Wajib = gagal satu saja video ditahan, berapa pun skornya. Batas lolos 80.
 | S3 | 3 | ya | Penutup pertanyaan |
 | V1 | 8 | ya | Tidak ada scene kosong di HyperFrames |
 | V2 | 5 | ya | Gambar AI ada, bukan placeholder |
-| V3 | 5 |  | Peta + gambar masuk akal (koordinat, ikon kapal, bahaya sesuai cerita) |
+| V3 | 5 |  | Peta + gambar masuk akal. Untuk `layer.route`, MAP01 mengukur pusat ikon terhadap ujung garis setiap 0,1 detik dan di akhir segmen, setelah proyeksi kamera 1080×1920. Selisih >4 px adalah error validator. Angka di laporan berasal dari geometri scene, bukan analisis piksel MP4. |
 | V4 | 5 | ya | Tidak ada layar hitam > 1,5 dtk |
 | V5 | 6 | ya | Storyboard: 60% scene gambar / 40% animasi, tidak 3 scene sejenis berturut-turut (dihitung dari video jadi) |
 | T1 | 8 |  | Teks tidak bertumpuk (validator, label vs caption, hyperframes check) |

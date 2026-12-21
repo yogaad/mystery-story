@@ -96,7 +96,7 @@ def new_scene(index=1, narration="", validity="fact", duration=5.0, beat="contex
 def new_project(title, topic="", template_id=None):
     t = now_iso()
     return {
-        "schema_version": SCHEMA_VERSION, "id": slugify(title), "title": title, "topic": topic,
+        "schema_version": SCHEMA_VERSION, "motion_version": 2, "id": slugify(title), "title": title, "topic": topic,
         "mystery_type": "", "template_id": template_id, "created_at": t, "updated_at": t,
         "settings": copy.deepcopy(DEFAULT_SETTINGS),
         "sources": [], "research_notes": [],
@@ -130,7 +130,9 @@ def retime(project):
 
 
 def normalize_project(p):
-    _fill(p, new_project(p.get("title", "Untitled")))
+    defaults = new_project(p.get("title", "Untitled"))
+    defaults.pop("motion_version")  # opening a legacy project must not migrate it
+    _fill(p, defaults)
     seen = set()
     for i, sc in enumerate(p.get("scenes", [])):
         _fill(sc, new_scene(i + 1))

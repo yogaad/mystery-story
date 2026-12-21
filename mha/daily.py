@@ -736,7 +736,10 @@ def qc(pid, data, story_errors, plan, specs, entries, hf=None, mp4=None, seconds
     sb = picture_mix.issues(ks)
     put("V5", not sb, "; ".join(sb) or picture_mix.ratio_line(ks))
     mi = map_issues(p, data)
-    put("V3", not mi, "; ".join(mi))
+    from .motion_v2 import route_error
+    gaps = [route_error(sc) for sc in p['scenes'] if any(l.get('route') for l in sc.get('layers', []))]
+    mi.extend(i['message'] for i in v['issues'] if i['code']=='MAP01')
+    put("V3", not mi, "; ".join(mi) or (f"Pusat ikon: maks {max(gaps):.2f} px / 4 px (0,1 s)" if gaps else ''))
     ov = label_overlaps(specs)
     text_warn = [i["message"][:80] for i in v["issues"] if i["code"].startswith("TXT") and i["severity"] != "info"]
     n_hf = hf_overlaps(hf) if hf and mp4 else None

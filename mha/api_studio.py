@@ -362,6 +362,8 @@ def _produce_job(pid):
         thumb = _thumbnail(p, made)
         store.save(p)
         step(96, "Validasi…", "thumbnail")
+        from .motion_v2 import prepare
+        prepare(p)
         v = validator.validate(p)["summary"]
         job["result"] = {"project": store.save(p), "align": {k: al[k] for k in ("match_ratio", "not_heard", "not_in_script") if k in al},
                          "apply": res, "images": rep, "thumbnail": thumb, "validation": v}

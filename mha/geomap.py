@@ -428,10 +428,12 @@ def polyline_px(m, leg):
     return [m.xy(lon, lat) for lon, lat in leg]
 
 
-def ship_icon(facing_left):
+def ship_icon(facing_left, kind=None):
     """Small ship silhouette (steamer / sailing ship neutral), facing the direction of travel."""
     from PIL import Image, ImageDraw
     rel = OUT_REL + ("ship_l.png" if facing_left else "ship_r.png")
+    if kind in ('steam', 'sail'):
+        rel = OUT_REL + 'nav_' + kind + '.png'
     full = os.path.join(ASSETS, rel)
     if not os.path.exists(full):
         ss = 4
@@ -451,6 +453,19 @@ def ship_icon(facing_left):
         for poly, col in ((hull, (238, 226, 200)), (house, (238, 226, 200)), (funnel, (217, 71, 47)), (mast, (238, 226, 200)),
                           (mast2, (238, 226, 200))):
             d.polygon(S(poly), fill=col + (255,), outline=INK + (255,), width=2 * ss)
+        if kind in ('steam', 'sail'):
+            # Top view: bow points along +X; centre stays on the track at every heading.
+            im = Image.new('RGBA', im.size)
+            d = ImageDraw.Draw(im)
+            d.polygon(S([(5,18),(77,14),(99,23),(117,38),(99,53),(77,62),(5,58)]),
+                      fill='#f9e6b7', outline='#152536', width=4*ss)
+            if kind == 'steam':
+                d.rectangle(S([(20,26),(82,50)]), fill='#213c4b')
+                for x in (38,64):
+                    d.ellipse(S([(x-8,30),(x+8,46)]), fill='#dc6942', outline='#fff1cc', width=2*ss)
+            else:
+                for x in (22,56):
+                    d.polygon(S([(x,3),(x+30,38),(x,73),(x+6,38)]), fill='#fffaf0', outline='#182e40', width=3*ss)
         im = im.resize((w, h), Image.LANCZOS)
         if facing_left:
             im = im.transpose(Image.FLIP_LEFT_RIGHT)
