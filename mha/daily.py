@@ -576,19 +576,46 @@ def export_hf(pid):
     return hf, specs
 
 
+HF_PACKAGE = "hyperframes@0.10.41"   # versi yang sudah diuji di engine ini; ganti lewat env MHA_HF_PACKAGE
+
+
 def hf_cli():
     """The HyperFrames CLI command (env MHA_HF_CLI, e.g. 'npx hyperframes'), or None when it is not installed."""
     cmd = shlex.split(os.environ.get("MHA_HF_CLI") or "hyperframes")
     return cmd if shutil.which(cmd[0]) else None
 
 
+def ensure_hf_cli():
+    """HyperFrames CLI, installed with npm when missing (env MHA_HF_AUTO_INSTALL=0 turns that off).
+
+    Video harian selalu dirender HyperFrames: kalau CLI tidak ada dan tidak bisa dipasang, run berhenti dengan error
+    yang jelas. Tidak ada jatuh diam-diam ke renderer Python."""
+    cli = hf_cli()
+    if cli:
+        return cli
+    if os.environ.get("MHA_HF_CLI"):
+        raise RuntimeError("HyperFrames CLI di MHA_HF_CLI tidak ditemukan: %s" % os.environ["MHA_HF_CLI"])
+    if os.environ.get("MHA_HF_AUTO_INSTALL", "1") == "0":
+        raise RuntimeError("HyperFrames CLI tidak terpasang dan MHA_HF_AUTO_INSTALL=0")
+    pkg = os.environ.get("MHA_HF_PACKAGE") or HF_PACKAGE
+    if not shutil.which("npm"):
+        raise RuntimeError("HyperFrames CLI tidak terpasang dan npm tidak ada, pasang Node.js lalu: npm install -g %s" % pkg)
+    log("HyperFrames CLI belum ada, memasang %s lewat npm" % pkg)
+    r = subprocess.run(["npm", "install", "-g", pkg], capture_output=True, text=True, timeout=900)
+    cli = hf_cli()
+    if cli:
+        return cli
+    if shutil.which("npx"):   # npm global tidak bisa ditulis (izin): jalankan lewat npx dari cache
+        return ["npx", "--yes", pkg]
+    raise RuntimeError("gagal memasang HyperFrames (%s): %s" % (pkg, (r.stderr or r.stdout)[-400:]))
+
+
 def render(pid, hf, renderer, out, fps=30):
-    if renderer == "auto":
-        renderer = "hf" if hf_cli() else "python"
-    if renderer == "hf":
-        cli = hf_cli()
-        if not cli:
-            raise RuntimeError("HyperFrames CLI tidak ditemukan (isi env MHA_HF_CLI)")
+    """renderer 'auto' dan 'hf' sama-sama memaksa HyperFrames (dipasang otomatis bila perlu). 'python' hanya
+    dipakai kalau diminta jelas."""
+    if renderer in ("auto", "hf"):
+        renderer = "hf"
+        cli = ensure_hf_cli()
         os.makedirs(os.path.join(hf, "renders"), exist_ok=True)
         r = subprocess.run(cli + ["render", "-o", "renders/daily.mp4", "--fps", str(fps), "--crf", "21"], cwd=hf, capture_output=True, text=True, timeout=7200)
         if r.returncode != 0:
@@ -970,7 +997,7 @@ def main(argv=None):
     r.add_argument("--topic", help="slug topik (default: topik bebas berikutnya)")
     r.add_argument("--date", help="tanggal folder (default hari ini)")
     r.add_argument("--seconds", type=int, default=75)
-    r.add_argument("--renderer", choices=("auto", "hf", "python"), default="auto")
+    r.add_argument("--renderer", choices=("auto", "hf", "python"), default="auto", help="auto/hf = HyperFrames (dipasang otomatis lewat npm kalau belum ada); python hanya kalau diminta")
     r.add_argument("--no-render", action="store_true", help="semua cek kecuali render")
     r.add_argument("--min-score", type=int, default=MIN_SCORE)
     r.add_argument("--mock", action="store_true", help="LLM/TTS/Whisper/gambar tiruan (uji tanpa API berbayar)")
