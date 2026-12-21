@@ -18,6 +18,11 @@ def _load(name, default=None):
 
 
 @functools.lru_cache(None)
+def motion_motifs():
+    return _load('motion_motifs.json')
+
+
+@functools.lru_cache(None)
 def camera_presets():
     return _load("camera_presets.json")
 

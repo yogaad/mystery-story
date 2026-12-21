@@ -223,7 +223,7 @@ def _nearest_sea(grid, gw, gh, c):
     return c
 
 
-def _astar(grid, gw, gh, a, b):
+def _astar(grid, gw, gh, a, b, strict=False):
     openq = [(0.0, a)]
     g = {a: 0.0}
     came = {}
@@ -239,6 +239,8 @@ def _astar(grid, gw, gh, a, b):
         for dx, dy, c in steps:
             n = (cur[0] + dx, cur[1] + dy)
             if not (0 <= n[0] < gw and 0 <= n[1] < gh) or grid[n[1]][n[0]]:
+                continue
+            if strict and dx and dy and (grid[cur[1]][n[0]] or grid[n[1]][cur[0]]):
                 continue
             ng = g[cur] + c
             if ng < g.get(n, 1e18):
@@ -256,6 +258,99 @@ def _visible(grid, a, b):
         if grid[int(round(y))][int(round(x))]:
             return False
     return True
+
+
+def coast_clear(mask, pts, radius):
+    """Check the entire swept hull, including between vertices and around bends."""
+    from PIL import Image, ImageDraw, ImageChops
+    footprint = Image.new('L', mask.size)
+    draw = ImageDraw.Draw(footprint)
+    draw.line(list(map(tuple, pts)), fill=255, width=2*radius+1, joint='curve')
+    for x,y in (pts[0],pts[-1]):
+        draw.ellipse((x-radius,y-radius,x+radius,y+radius),fill=255)
+    return ImageChops.multiply(mask,footprint).getbbox() is None
+
+
+def water_grid(proj, radius):
+    import numpy as np
+    mask = land_mask(proj)
+    # Integral image: reject a cell if its neighbourhood contains even one land pixel.
+    pad = radius + CELL
+    a = np.pad(np.asarray(mask)>0, pad, constant_values=True).cumsum(0,dtype=np.int32).cumsum(1,dtype=np.int32)
+    y,x = np.mgrid[CELL//2:H:CELL,CELL//2:W:CELL]
+    hi = 2*pad
+    grid = ((a[y+hi,x+hi]-a[y,x+hi]-a[y+hi,x]+a[y,x])>0).tolist()
+    return mask, grid
+
+
+class NoPassage(ValueError):
+    pass
+
+
+def voyage(proj, places, width):
+    """Use a smaller symbol in narrow channels, never relax clearance for a given symbol."""
+    for size in (width, width*.75, width*.5, width*.33, 14):
+        try:
+            return offshore(proj, places, math.ceil(size*.55)), size
+        except NoPassage:
+            if size == 14:
+                raise
+
+
+def offshore(proj, places, radius):
+    """Route on the final map, leaving space for the icon. Never snap back onto a city."""
+    mask,grid = water_grid(proj,radius)
+    gw,gh = W//CELL,H//CELL
+    ports = []
+    for p in places:
+        px,py = proj.xy(p['lon'],p['lat'])
+        cell = _nearest_sea(grid,gw,gh,(int(px//CELL),int(py//CELL)))
+        if not (0<=cell[0]<gw and 0<=cell[1]<gh) or grid[cell[1]][cell[0]]:
+            raise NoPassage('MAP02: tidak ada perairan aman dekat pelabuhan')
+        ports.append(cell)
+    legs = []
+    for src,dst in zip(ports,ports[1:]):
+        path = _astar(grid,gw,gh,src,dst,strict=True)
+        if not path or len(path)<2:
+            raise NoPassage('MAP02: jalur laut terputus atau pelabuhan berimpit')
+        for cells in (_pull(grid,path),path):
+            pts = [((x+.5)*CELL,(y+.5)*CELL) for x,y in cells]
+            for n in range(3,-1,-1):
+                smooth = _chaikin(pts,n)
+                if coast_clear(mask,smooth,radius):
+                    break
+            else:
+                continue
+            legs.append(smooth)
+            break
+        else:
+            raise NoPassage('MAP02: lambung kapal memotong daratan')
+    return legs
+
+
+def anchorage(proj, x, y):
+    """Find a sheltered point and a clear approach for a small rescue craft."""
+    mask,grid = water_grid(proj,52)
+    cx,cy = _nearest_sea(grid,W//CELL,H//CELL,(int(x//CELL),int(y//CELL)))
+    if grid[cy][cx]:
+        return None, None
+    pt = ((cx+.5)*CELL,(cy+.5)*CELL)
+    for i in range(16):
+        angle = math.pi+i*math.pi/8
+        src = (pt[0]+226*math.cos(angle),pt[1]+226*math.sin(angle))
+        if 60<src[0]<W-60 and 60<src[1]<H-60 and coast_clear(mask,[src,pt],54):
+            return pt,src
+    return pt,None
+
+
+def land_conflict(sc):
+    if not sc.get('coast_projection'):
+        return False
+    proj = Proj([0],[0])
+    proj.lon_c,proj.m_c,proj.k,proj.cx,proj.cy = sc['coast_projection']
+    mask = land_mask(proj)
+    return any(not coast_clear(mask,l['route']['points'],math.ceil(l['width']*W*.55))
+               for l in sc['layers'] if l.get('route'))
 
 
 def _pull(grid, path):
@@ -428,10 +523,12 @@ def polyline_px(m, leg):
     return [m.xy(lon, lat) for lon, lat in leg]
 
 
-def ship_icon(facing_left):
+def ship_icon(facing_left, kind=None):
     """Small ship silhouette (steamer / sailing ship neutral), facing the direction of travel."""
     from PIL import Image, ImageDraw
     rel = OUT_REL + ("ship_l.png" if facing_left else "ship_r.png")
+    if kind in ('steam', 'sail'):
+        rel = OUT_REL + 'nav_' + kind + '.png'
     full = os.path.join(ASSETS, rel)
     if not os.path.exists(full):
         ss = 4
@@ -451,6 +548,19 @@ def ship_icon(facing_left):
         for poly, col in ((hull, (238, 226, 200)), (house, (238, 226, 200)), (funnel, (217, 71, 47)), (mast, (238, 226, 200)),
                           (mast2, (238, 226, 200))):
             d.polygon(S(poly), fill=col + (255,), outline=INK + (255,), width=2 * ss)
+        if kind in ('steam', 'sail'):
+            # Top view: bow points along +X; centre stays on the track at every heading.
+            im = Image.new('RGBA', im.size)
+            d = ImageDraw.Draw(im)
+            d.polygon(S([(5,18),(77,14),(99,23),(117,38),(99,53),(77,62),(5,58)]),
+                      fill='#f9e6b7', outline='#152536', width=4*ss)
+            if kind == 'steam':
+                d.rectangle(S([(20,26),(82,50)]), fill='#213c4b')
+                for x in (38,64):
+                    d.ellipse(S([(x-8,30),(x+8,46)]), fill='#dc6942', outline='#fff1cc', width=2*ss)
+            else:
+                for x in (22,56):
+                    d.polygon(S([(x,3),(x+30,38),(x,73),(x+6,38)]), fill='#fffaf0', outline='#182e40', width=3*ss)
         im = im.resize((w, h), Image.LANCZOS)
         if facing_left:
             im = im.transpose(Image.FLIP_LEFT_RIGHT)

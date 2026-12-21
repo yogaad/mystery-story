@@ -100,7 +100,14 @@ class GenericShotsTest(unittest.TestCase):
         self.assertTrue(any(l["id"].startswith("person_") for l in p["scenes"][2]["layers"]))
         self.assertIn("area_fill", ids(p["scenes"][3]))
         ship = next(l for l in p["scenes"][1]["layers"] if l["id"] == "ship_0")
-        self.assertTrue(any(k["property"] == "position" for k in ship["keyframes"]))
+        self.assertGreater(ship['route']['lengths'][-1], 0)
+        self.assertLess(ship['route']['start'], ship['route']['end'])
+        p['motion_version'] = 1
+        for sc in p['scenes']:
+            sc.pop('motion_version', None)
+        recipes.apply_project(p)
+        legacy = next(l for l in p['scenes'][1]['layers'] if l['id']=='ship_0')
+        self.assertTrue(any(k['property']=='position' for k in legacy['keyframes']))
 
     def test_cargo_and_vanishing_ending(self):
         from mha import recipes

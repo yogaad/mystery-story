@@ -65,7 +65,33 @@ EASINGS = {
 }
 
 
-def ease(name, t):
+def ease(name, t, version=1):
     t = _clamp(t)
+    opts = name if isinstance(name, dict) else {}
+    name = opts.get('type') if isinstance(name, dict) else name
+    if version == 2:
+        if t in (0, 1):
+            return t
+        if name == 'easeInQuad':
+            return t*t
+        if name == 'easeInOutQuart':
+            return 8*t**4 if t < .5 else 1-8*(1-t)**4
+        if name == 'easeOutBack':
+            return 1+(t-1)**2*(t-1+opts.get('overshoot', 1.7)*t)
+        if name == 'spring':
+            k, d = opts.get('stiffness', 81), opts.get('damping', 6)
+            return 1-(1-t*t)*math.exp(-max(0,d)*t)*math.cos(math.sqrt(max(0,k))*t)
+        if name == 'cubic-bezier':
+            x,y,u,v = opts['points']
+            def curve(a,b,q):
+                return 3*q*(1-q)*((1-q)*a+q*b)+q**3
+            lo,hi = 0.,1.
+            for _ in range(28):
+                mid = (lo+hi)/2
+                if curve(x,u,mid) < t:
+                    lo = mid
+                else:
+                    hi = mid
+            return curve(y,v,(lo+hi)/2)
     fn = EASINGS.get(name or "easeInOutSine", easeInOutSine)
     return fn(t)

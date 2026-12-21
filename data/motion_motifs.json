@@ -1,0 +1,6 @@
+{
+  "propeller": {"words": ["baling-baling", "propeler", "propeller"], "seconds": 3.8},
+  "lantern": {"words": ["lentera", "lampu minyak", "lantern"], "seconds": 3.6},
+  "archive": {"words": ["catatan", "buku harian", "surat kabar", "logbook", "manifes"], "seconds": 3.5},
+  "ice": {"words": ["gunung es", "hamparan es", "terjebak es", "menabrak es", "iceberg"], "seconds": 4.2}
+}

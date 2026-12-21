@@ -63,7 +63,7 @@
     "id": "n03",
     "validity": "fact",
     "beat": "escalation",
-    "text": "Lambungnya besi, digerakkan baling-baling, dan sebagian besar penumpangnya membeli tiket kelas termurah.",
+    "text": "Lambungnya terbuat dari besi. Baling-baling menggerakkan kapal ini melintasi Atlantik. Kebanyakan penumpangnya membeli tiket kelas termurah.",
     "source_ids": [
      "src_wiki",
      "src_norway"
@@ -110,7 +110,7 @@
     "id": "n08",
     "validity": "theory",
     "beat": "theory",
-    "text": "Dugaan terkuat tetap es: kapal itu menabrak es, atau terjebak di dalamnya.",
+    "text": "Apakah kapal itu menabrak es? Ada juga dugaan kapal terjebak di antara bongkahan es.",
     "source_ids": [
      "src_wiki",
      "src_tribune"
@@ -156,7 +156,7 @@
    },
    {
     "scene": 3,
-    "text": "Lambungnya besi, digerakkan baling-baling, dan sebagian besar penumpangnya membeli tiket kelas termurah.",
+    "text": "Lambungnya terbuat dari besi. Baling-baling menggerakkan kapal ini melintasi Atlantik. Kebanyakan penumpangnya membeli tiket kelas termurah.",
     "validity": "fact",
     "beat": "escalation",
     "source_ids": [
@@ -203,7 +203,7 @@
    },
    {
     "scene": 8,
-    "text": "Dugaan terkuat tetap es: kapal itu diduga menabrak es, atau terjebak di dalamnya.",
+    "text": "Apakah kapal itu menabrak es? Kapal itu juga diduga terjebak di antara bongkahan es.",
     "validity": "theory",
     "beat": "theory",
     "source_ids": [
@@ -245,7 +245,7 @@
     "recipe_params": {
      "title": "Liverpool ke Philadelphia, 1854",
      "vehicle": "ship",
-     "reached": 0,
+     "reached": 1,
      "places": [
       {
        "name": "Liverpool",
@@ -348,7 +348,7 @@
  "hooks": {
   "pertanyaan": "Bagaimana kapal uap berisi lebih dari 400 orang bisa lenyap begitu saja?",
   "angka": "Lebih dari 400 orang naik kapal ini. Tak satu pun tiba.",
-  "kontras": "Kapalnya berangkat. Tak satu pun tiba.",
+  "kontras": "Lebih dari 400 orang berangkat dari Liverpool. Tak seorang pun tiba di Philadelphia.",
   "momen_terakhir": "Liverpool, 1 Maret 1854: itu terakhir kali kapal ini terlihat.",
   "orang": "Lebih dari 400 emigran naik kapal ini menuju Amerika. Tak satu pun tiba."
  },

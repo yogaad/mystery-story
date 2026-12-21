@@ -477,6 +477,14 @@ def validate(project):
     check_audio(p, r)
     check_pictures(p, r)
     check_motion(p, r)
+    from .motion_v2 import route_error
+    from .geomap import land_conflict
+    for sc in p['scenes']:
+        if land_conflict(sc):
+            r.add('MAP02','error',f"{sc['id']}: jalur kapal memotong daratan")
+        gap = route_error(sc)
+        if gap > 4:
+            r.add('MAP01','error',f"{sc['id']}: pusat ikon meleset {gap:.2f} px (>4 px)")
     check_text_overlap(p, r)
     check_extras(p, r)
     return finish(p, r, total, wc)

@@ -220,6 +220,9 @@ def compile_scene(scene):
             compile_layer(layer, dur)
     apply_occluders(scene)
     compile_camera(scene)
+    if scene.get('motion_v2'):
+        from .motion_v2 import style
+        style(scene)
     scene["transition_in"] = compile_transition(scene.get("transition_in"))
     scene["transition_out"] = compile_transition(scene.get("transition_out"))
     return scene

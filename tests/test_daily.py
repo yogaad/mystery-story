@@ -245,6 +245,37 @@ class RenderTest(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 daily.render("pid", hf, "hf", out)
 
+    def test_missing_cli_is_installed_and_never_falls_back_to_python(self):
+        d = tempfile.mkdtemp()
+        hf = os.path.join(d, "hf")
+        os.makedirs(hf)
+        out = os.path.join(d, "v.mp4")
+        calls = []
+
+        def fake_run(cmd, **kw):
+            calls.append(cmd)
+            if cmd[:2] == ["npm", "install"]:
+                return mock.Mock(returncode=1, stdout="", stderr="EACCES")
+            os.makedirs(os.path.join(kw["cwd"], "renders"), exist_ok=True)
+            open(os.path.join(kw["cwd"], "renders", "daily.mp4"), "w").write("video")
+            return mock.Mock(returncode=0, stdout="", stderr="")
+
+        which = lambda c: None if c == "hyperframes" else "/usr/bin/" + c
+        env = {k: v for k, v in os.environ.items() if k not in ("MHA_HF_CLI", "MHA_HF_AUTO_INSTALL", "MHA_HF_PACKAGE")}
+        with mock.patch.dict(os.environ, env, clear=True), mock.patch.object(daily.shutil, "which", which), \
+                mock.patch.object(daily.subprocess, "run", fake_run):
+            self.assertEqual(daily.render("pid", hf, "auto", out), "hf")
+        self.assertEqual(calls[0], ["npm", "install", "-g", daily.HF_PACKAGE])
+        self.assertEqual(calls[1][:3], ["npx", "--yes", daily.HF_PACKAGE])   # npm -g refused: run through npx
+        nothing = lambda c: None
+        with mock.patch.dict(os.environ, env, clear=True), mock.patch.object(daily.shutil, "which", nothing):
+            with self.assertRaises(RuntimeError):   # no Node at all: stop, no silent Python render
+                daily.render("pid", hf, "auto", out)
+        with mock.patch.dict(os.environ, dict(env, MHA_HF_AUTO_INSTALL="0"), clear=True), \
+                mock.patch.object(daily.shutil, "which", which):
+            with self.assertRaises(RuntimeError):
+                daily.render("pid", hf, "auto", out)
+
 
 @unittest.skipUnless(shutil.which("ffmpeg"), "butuh ffmpeg")
 class EndToEndTest(unittest.TestCase):

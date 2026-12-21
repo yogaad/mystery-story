@@ -43,7 +43,7 @@ def eval_keyframes(keyframes, prop, base, t):
     s, e = cur.get("start", 0), cur.get("end", 0)
     if e <= s or t >= e:
         return cur["to"]
-    u = ease(cur.get("easing", "easeInOutSine"), (t - s) / (e - s))
+    u = ease(cur.get("easing", "easeInOutSine"), (t - s) / (e - s), cur.get('motion_version', 1))
     if isinstance(cur["from"], (list, tuple)):
         return [_lerp(a, b, u) for a, b in zip(cur["from"], cur["to"])]
     return _lerp(cur["from"], cur["to"], u)
@@ -198,6 +198,30 @@ def subtitle_at(scene, t):
     return None
 
 
+def route_ops(layer, st, cam, t, W, H):
+    from bisect import bisect_left
+    r = layer['route']
+    pts, lengths = r['points'], r['lengths']
+    dist = lengths[-1] * ease(r['easing'], (t-r['start'])/(r['end']-r['start']), 2)
+
+    def sample(d):
+        i = bisect_left(lengths, d, 1)
+        u = (d-lengths[i-1]) / (lengths[i]-lengths[i-1])
+        return i, [_lerp(a,b,u) for a,b in zip(pts[i-1], pts[i])]
+
+    i, tip = sample(dist)
+    ax, ay = sample(max(0, dist-16))[1]
+    bx, by = sample(min(lengths[-1], dist+16))[1]
+    st.update(x=tip[0]/1080, y=tip[1]/1920, rotation=st['rotation']+math.degrees(math.atan2(by-ay,bx-ax)))
+    icon = project(layer, st, cam, W, H)
+    line = []
+    for x,y in pts[:i]+[tip]:
+        op = project(layer, dict(st, x=x/1080, y=y/1920), cam, W, H)
+        line.append([op['x'],op['y']])
+    return {'kind':'trail', 'id':layer['id']+'_trail', 'points':line, 'w':7*W/1080,
+            'color':'#e0533a' if r.get('hypothesis') else '#f2c46b'}, icon
+
+
 def scene_plan(scene, t, W, H, hidden_roles=()):
     """Frame plan for one scene at local time t: {'images': [...], 'grade': {...}, 'texts': [...]}"""
     cam = eval_camera(scene.get("camera"), t)
@@ -206,6 +230,13 @@ def scene_plan(scene, t, W, H, hidden_roles=()):
         if layer.get("visible", True) is False or layer.get("role") in hidden_roles:
             continue
         st = eval_layer(layer, t)
+        if layer.get('route'):
+            trail, icon = route_ops(layer, st, cam, t, W, H)
+            if t >= layer['route']['start']:
+                images.append(trail)
+            if st['opacity'] > .001:
+                images.append(icon)
+            continue
         if st["opacity"] <= 0.001:
             continue
         if layer.get("type", "image") == "text":
@@ -260,6 +291,6 @@ def frame_plan(project, T, W, H, hidden_roles=()):
         progress = ease(tr.get("easing", "easeInOutSine"), (T - s) / d)
         return {"scenes": [prev_plan, cur],
                 "transition": {"type": typ, "render_as": tr.get("render_as") or typ, "progress": progress, "mask": tr.get("mask"),
-                               "softness": tr.get("softness", 0.15), "color": tr.get("color")},
+                               "softness": tr.get("softness", 0.15), "color": tr.get("color"), **({'direction':tr['direction']} if 'direction' in tr else {})},
                 "scene_index": idx, "local_time": T - s}
     return {"scenes": [cur], "transition": None, "scene_index": idx, "local_time": T - s}

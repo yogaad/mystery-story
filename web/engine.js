@@ -19,8 +19,26 @@
     gentleSpring: (t) => (1 - Math.exp(-SPRING_K * t) * Math.cos(SPRING_W * t)) / SPRING_N,
     smoothDamped: (t) => (1 - (1 + DAMP_K * t) * Math.exp(-DAMP_K * t)) / DAMP_N,
   };
-  function ease(name, t) {
+  function ease(name, t, version = 1) {
     t = clamp01(t);
+    const opts = name && typeof name === 'object' ? name : {};
+    name = opts.type || name;
+    if (version === 2) {
+      if (t === 0 || t === 1) return t;
+      if (name === 'easeInQuad') return t*t;
+      if (name === 'easeInOutQuart') return t < .5 ? 8*t**4 : 1-8*(1-t)**4;
+      if (name === 'easeOutBack') return 1+(t-1)**2*(t-1+(opts.overshoot ?? 1.7)*t);
+      if (name === 'spring') return 1-(1-t*t)*Math.exp(-Math.max(0,opts.damping ?? 6)*t)*Math.cos(Math.sqrt(Math.max(0,opts.stiffness ?? 81))*t);
+      if (name === 'cubic-bezier') {
+        const [x,y,u,v] = opts.points, curve = (a,b,q) => 3*q*(1-q)*((1-q)*a+q*b)+q**3;
+        let lo = 0, hi = 1;
+        for (let i=0; i<28; i++) {
+          const mid = (lo+hi)/2;
+          if (curve(x,u,mid)<t) lo=mid; else hi=mid;
+        }
+        return curve(y,v,(lo+hi)/2);
+      }
+    }
     const fn = EASINGS[name || 'easeInOutSine'] || EASINGS.easeInOutSine;
     return fn(t);
   }
@@ -54,7 +72,7 @@
     for (const k of kfs) if ((k.start || 0) <= t) cur = k;
     const s = cur.start || 0, e = cur.end || 0;
     if (e <= s || t >= e) return cur.to;
-    const u = ease(cur.easing || 'easeInOutSine', (t - s) / (e - s));
+    const u = ease(cur.easing || 'easeInOutSine', (t - s) / (e - s), cur.motion_version);
     if (Array.isArray(cur.from)) return cur.from.map((a, i) => lerp(a, cur.to[i], u));
     return lerp(cur.from, cur.to, u);
   }
@@ -359,6 +377,24 @@
     return null;
   }
 
+  function routeOps(layer, st, cam, t, W, H) {
+    const r = layer.route, pts = r.points, L = r.lengths, total = L[L.length-1];
+    const dist = total*ease(r.easing,(t-r.start)/(r.end-r.start),2);
+    function sample(d) {
+      let i=1;
+      while (i<L.length-1 && L[i]<d) i++;
+      const u=(d-L[i-1])/(L[i]-L[i-1]);
+      return [i, pts[i-1].map((a,j)=>lerp(a,pts[i][j],u))];
+    }
+    const [i,tip]=sample(dist), [ax,ay]=sample(Math.max(0,dist-16))[1], [bx,by]=sample(Math.min(total,dist+16))[1];
+    st.x=tip[0]/1080; st.y=tip[1]/1920; st.rotation+=Math.atan2(by-ay,bx-ax)*180/PI;
+    const points=pts.slice(0,i).concat([tip]).map(([x,y])=>{
+      const op=project(layer,{...st,x:x/1080,y:y/1920},cam,W,H);
+      return [op.x,op.y];
+    });
+    return [{kind:'trail',id:layer.id+'_trail',points,w:7*W/1080,color:r.hypothesis?'#e0533a':'#f2c46b'},project(layer,st,cam,W,H)];
+  }
+
   function scenePlan(scene, t, W, H, hiddenRoles) {
     hiddenRoles = hiddenRoles || [];
     const cam = evalCamera(scene.camera, t);
@@ -366,6 +402,12 @@
     for (const layer of scene.layers || []) {
       if (layer.visible === false || hiddenRoles.includes(layer.role)) continue;
       const st = evalLayer(layer, t);
+      if (layer.route) {
+        const [line,icon]=routeOps(layer,st,cam,t,W,H);
+        if (t>=layer.route.start) images.push(line);
+        if (st.opacity>.001) images.push(icon);
+        continue;
+      }
       if (st.opacity <= 0.001) continue;
       if ((layer.type || 'image') === 'text') {
         texts.push({ id: layer.id, kind: 'text', text: layer.text || '', x: st.x * W, y: st.y * H,
@@ -404,7 +446,7 @@
       const prevPlan = scenePlan(prev, T - ps, W, H, hiddenRoles);
       const progress = ease(tr.easing || 'easeInOutSine', (T - s) / d);
       return { scenes: [prevPlan, cur], transition: { type: typ, render_as: tr.render_as || typ, progress, mask: tr.mask || null,
-        softness: tr.softness === undefined ? 0.15 : tr.softness, color: tr.color || null }, scene_index: idx, local_time: T - s };
+        softness: tr.softness === undefined ? 0.15 : tr.softness, color: tr.color || null, direction:tr.direction }, scene_index: idx, local_time: T - s };
     }
     return { scenes: [cur], transition: null, scene_index: idx, local_time: T - s };
   }
@@ -422,6 +464,11 @@
   }
 
   function drawImageOp(ctx, op, img, W, H) {
+    if (op.kind === 'trail') {
+      ctx.save(); ctx.strokeStyle=op.color; ctx.lineWidth=op.w; ctx.lineJoin='round';
+      ctx.beginPath(); op.points.forEach(([x,y])=>ctx.lineTo(x,y)); ctx.stroke(); ctx.restore();
+      return;
+    }
     if (!img || !img.width) return;
     const w = op.w, h = w * img.height / img.width;
     ctx.save();
@@ -533,7 +580,8 @@
     const da = a.getContext('2d').getImageData(0, 0, W, H), db = b.getContext('2d').getImageData(0, 0, W, H);
     const out = da.data, bd = db.data, thr = p * (1 + s);
     for (let i = 0; i < m.length; i++) {
-      let al = (thr - m[i]) / s; al = al < 0 ? 0 : al > 1 ? 1 : al;
+      const mi = tr.direction === 'left' ? i+W-1-2*(i%W) : i;
+      let al = (thr - m[mi]) / s; al = al < 0 ? 0 : al > 1 ? 1 : al;
       const j = i * 4;
       out[j] += (bd[j] - out[j]) * al; out[j + 1] += (bd[j + 1] - out[j + 1]) * al; out[j + 2] += (bd[j + 2] - out[j + 2]) * al;
     }
@@ -541,7 +589,7 @@
   }
 
   const API = { EASINGS, ease, hash01, noise1, fbm, evalKeyframes, evalMotions, evalLayer, evalCamera, project,
-    subtitleAt, scenePlan, timelineScenes, framePlan, evalRig, rigOps, contactState, assetNames, drawFrame, drawScenePlan, wrapLines };
+    subtitleAt, routeOps, scenePlan, timelineScenes, framePlan, evalRig, rigOps, contactState, assetNames, drawFrame, drawScenePlan, wrapLines };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else root.MHAEngine = API;
 })(typeof window !== 'undefined' ? window : globalThis);

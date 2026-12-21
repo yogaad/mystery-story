@@ -41,6 +41,17 @@ window.MHA = (function () {
   gsap.config({ force3D: true });   // keep transforms on the GPU path: sub-pixel motion, no snapping to whole pixels
   function build(tl, root, spec) {
     var dur = spec.dur, bg = spec.bg || {}, B = spec.beats || [];
+    const motion = spec.motion, engine = window.MHAEngine;
+    // Property setters run even on HyperFrames seeks that suppress GSAP callbacks.
+    function track(draw) {
+      const clock = {get time() { return 0; }, set time(t) { draw(t); }};
+      draw(0);
+      tl.to(clock, {time:dur, duration:dur, ease:'none'}, 0);
+    }
+    function enter(node, at, scale) {
+      tl.fromTo(node,{opacity:0,scale:scale*.94},{opacity:1,scale:scale*.91,duration:.1,ease:'power1.in'},at);
+      tl.to(node,{scale:scale,duration:.45,ease:'back.out('+motion.overshoot+')'},at+.1);
+    }
     var stage = H("div", "mha-stage", root);
     var world = H("div", "mha-world", stage);      // moves with the map camera
     var ui = H("div", "mha-ui", stage);            // screen-fixed layer
@@ -48,15 +59,50 @@ window.MHA = (function () {
     stage.style.background = bg.color || "#0d1620";   // on the stage (wiped in), never on the root: the previous scene must stay visible underneath
 
     /* ---------- backgrounds ---------- */
-    if (bg.t === "image") {
+    if (bg.t === 'navigation') {
+      const nodes = new Map();
+      for (const layer of bg.scene.layers) {
+        if (layer.route) {
+          const svg = S('svg',{width:SW,height:SH,class:'mha-svg'},world);
+          nodes.set(layer.id+'_trail',S('polyline',{stroke:'#f2c46b',fill:'none','stroke-linejoin':'round','stroke-width':7},svg));
+        }
+        const el = H(layer.type==='text'?'div':'img','',world,null,'position:absolute;left:0;top:0;transform-origin:0 0;white-space:nowrap');
+        if (layer.asset) el.src=layer.asset;
+        else el.textContent=layer.text || '';
+        nodes.set(layer.id,el);
+      }
+      track(t=>{
+        const plan=engine.scenePlan(bg.scene,t,SW,SH);
+        nodes.forEach(el=>el.style.visibility='hidden');
+        for (const op of plan.images.concat(plan.texts)) {
+          const el=nodes.get(op.id), css=el.style;
+          css.visibility='visible';
+          if (op.kind==='trail') { el.setAttribute('points',op.points.join(' ')); el.setAttribute('stroke',op.color); continue; }
+          css.opacity=op.opacity;
+          const anchor=op.anchor || [op.align==='left'?0:op.align==='right'?1:.5,.5];
+          css.transform=`translate(${op.x}px,${op.y}px) rotate(${op.rot||0}deg) translate(${100*((op.offset_x||0)-anchor[0])}%,${100*((op.offset_y||0)-anchor[1])}%)`;
+          if (op.kind==='text') { css.fontSize=op.size+'px'; css.color=op.color; }
+          else css.width=op.w+'px';
+        }
+      });
+    } else if (bg.t === "image") {
       var im = H("div", "mha-img", world, "", "background-image:url(" + bg.src + ")");
       var k = bg.kb || [1.06, 1.16, 0, 0, 0, 0];     // zoom a->b, x a->b, y a->b (px)
-      tl.fromTo(im, { scale: k[0], x: k[2], y: k[4] }, { scale: k[1], x: k[3], y: k[5], duration: dur, ease: "sine.inOut" }, 0);
+      if (motion && motion.picture) {
+        track(t=>{
+          const pos=engine.evalKeyframes(motion.picture,'position',[.5,.5],t);
+          im.style.transform=`translate(${(pos[0]-.5)*SW}px,${(pos[1]-.5)*SH}px) scale(${engine.evalKeyframes(motion.picture,'scale',1,t)})`;
+          if (wb) wb.style.transform=im.style.transform+` translateY(${5*Math.sin(Math.max(0,t-motion.lag)*6.283/motion.period)}px)`;
+        });
+      } else tl.fromTo(im, { scale: k[0], x: k[2], y: k[4] }, { scale: k[1], x: k[3], y: k[5], duration: dur, ease: "sine.inOut" }, 0);
       if (bg.water) {   // the water band heaves on its own
         var wb = H("div", "mha-img", world, "", "background-image:url(" + bg.src + ");-webkit-mask-image:linear-gradient(transparent 70%,#000 78%);mask-image:linear-gradient(transparent 70%,#000 78%)");
+        if (motion && motion.picture) wb.style.transform=im.style.transform;
+        else {
         tl.fromTo(wb, { scale: k[0], x: k[2], y: k[4] }, { scale: k[1], x: k[3], y: k[5], duration: dur, ease: "sine.inOut" }, 0);
         for (var i = 0; i < Math.ceil(dur / 3); i++) tl.fromTo(wb, { y: k[4] + (i ? -10 : 0) }, { y: k[4] + 10, duration: 1.5, ease: "sine.inOut" }, i * 3);
       }
+        }
       if (bg.rain) {
         var rain = H("div", "mha-rain", ui);
         tl.fromTo(rain, { backgroundPosition: "0px 0px" }, { backgroundPosition: "-160px 900px", duration: dur, ease: "none" }, 0);
@@ -148,7 +194,11 @@ window.MHA = (function () {
     } else if (bg.t === "night") {
       H("div", "mha-night", world);
     }
-    if (bg.open) {   // wipe up over the previous scene (it stays underneath): the picture settles from a slight zoom
+    if (bg.open && motion) {
+      const tr=spec.transition, duration=Math.min(.8,tr.duration || 0);
+      if (tr.render_as==='mask') tl.fromTo(stage,{clipPath:motion.direction==='left'?'inset(0% 0% 0% 100%)':'inset(0% 100% 0% 0%)'}, {clipPath:'inset(0% 0% 0% 0%)',duration,ease:'sine.inOut'},0);
+      else if (duration) tl.fromTo(stage,{opacity:0},{opacity:1,duration,ease:'sine.inOut'},0);
+    } else if (bg.open) {   // wipe up over the previous scene (it stays underneath): the picture settles from a slight zoom
       tl.fromTo(stage, { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.7, ease: "power3.inOut" }, 0);
       if (bg.t !== "map") tl.fromTo(world, { scale: 1.07 }, { scale: 1, duration: 0.9, ease: "power2.out", transformOrigin: "50% 50%" }, 0);   // (a map's world scale belongs to its camera)
     }
@@ -190,6 +240,26 @@ window.MHA = (function () {
       return C(H("div", "mha-pill" + (o.gold ? " gold" : ""), parent, text, "left:" + x + "px;top:" + y + "px"));
     }
 
+    // Scene-local GSAP tracks; absolute seeks must reproduce every part without callbacks.
+    for (const layer of spec.motifs || []) {
+      const el = H('img','',world,null,'position:absolute;left:0;top:0;pointer-events:none');
+      el.src = layer.asset;
+      const [ax,ay] = layer.anchor;
+      gsap.set(el,{width:layer.width*SW,xPercent:-100*ax,yPercent:-100*ay,
+        transformOrigin:`${100*ax}% ${100*ay}%`,x:layer.position[0]*SW,y:layer.position[1]*SH,opacity:0});
+      for (const key of layer.keyframes) {
+        const props = value => {
+          if (key.property==='position') return {x:value[0]*SW,y:value[1]*SH};
+          if (key.property==='reveal') return {clipPath:`inset(0% ${100*(1-value)}% 0% 0%)`};
+          return {[key.property]:value};
+        };
+        const from = props(key.from);
+        if (key.property==='reveal') gsap.set(el,from);
+        tl.fromTo(el,from,{...props(key.to),duration:key.end-key.start,immediateRender:false,
+          ease:u=>engine.ease(key.easing,u,2)},key.start);
+      }
+    }
+
     /* ---------- beats ---------- */
     var titleBottom = null;
     B.forEach(function (b) {
@@ -205,12 +275,16 @@ window.MHA = (function () {
       } else if (b.type === "label") {
         var l = pill(b.world ? world : ui, b.text, b.x == null ? 540 : b.x, b.after_title && titleBottom != null ? Math.max(b.y, titleBottom + 70) : b.y, { gold: b.gold });
         if (b.zs) gsap.set(l, { scale: b.zs });
-        fade(tl, l, a, b.t1);
+        if (motion) {
+          enter(l,a,b.zs||1);
+          if (b.t1) tl.to(l,{opacity:0,duration:.35},b.t1-.35);
+        } else fade(tl, l, a, b.t1);
       } else if (b.type === "cam") {
         camGoTo && camGoTo({ cx: b.cx, cy: b.cy, z: b.z }, a, e, b.ease);
       } else if (b.type === "marker") {
         var m = C(H("div", "mha-marker" + (b.kind === "q" ? " q" : ""), world, b.kind === "q" ? "?" : "<i></i>", "left:" + b.x + "px;top:" + b.y + "px"));
-        tl.fromTo(m, { opacity: 0, scale: 2.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, a);
+        if (motion) enter(m,a,1);
+        else tl.fromTo(m, { opacity: 0, scale: 2.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, a);
         if (b.text) { var ml = pill(world, b.text, b.x, b.y + (b.dy == null ? 64 : b.dy)); gsap.set(ml, { scale: b.zs || 1 }); fade(tl, ml, a + 0.2); }
       } else if (b.type === "plan") {   // the planned route, dashed and faint: where the vehicle was heading
         var psv = S("svg", { width: SW, height: SH, viewBox: "0 0 " + SW + " " + SH, class: "mha-svg" }, world);
@@ -317,8 +391,13 @@ window.MHA = (function () {
       } else if (b.type === "stamp") {
         var st = H("div", "mha-stamp" + (b.red === false ? " ink" : ""), ui, b.text, "top:" + (b.y || 1050) + "px");
         st.setAttribute("data-layout-allow-overlap", "");   // a stamp lands on top of the page on purpose
-        tl.fromTo(st, { opacity: 0, scale: 2.2, rotation: -2 }, { opacity: 1, scale: 1, rotation: -7, duration: 0.22, ease: "power4.in" }, a);
-        tl.fromTo(world, { x: 0 }, { keyframes: [{ x: -4, duration: 0.06 }, { x: 4, duration: 0.06 }, { x: -2, duration: 0.06 }, { x: 0, duration: 0.06 }] }, a + 0.2);
+        if (motion) {
+          tl.fromTo(st,{opacity:0,scale:1.18,rotation:-3},{opacity:1,scale:.98,rotation:-7,duration:.2,ease:'power2.in'},a);
+          tl.to(st,{scale:1,duration:.32,ease:'back.out('+motion.overshoot+')'},a+.2);
+        } else {
+          tl.fromTo(st, { opacity: 0, scale: 2.2, rotation: -2 }, { opacity: 1, scale: 1, rotation: -7, duration: 0.22, ease: "power4.in" }, a);
+          tl.fromTo(world, { x: 0 }, { keyframes: [{ x: -4, duration: 0.06 }, { x: 4, duration: 0.06 }, { x: -2, duration: 0.06 }, { x: 0, duration: 0.06 }] }, a + 0.2);
+        }
       } else if (b.type === "count") {
         var cn = H("div", "mha-count", ui, "0", "top:" + (b.y || 360) + "px"), o = { v: b.from || 0 };
         tl.fromTo(cn, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3 }, a);
@@ -333,14 +412,17 @@ window.MHA = (function () {
           var row = Math.floor(pi / cols), col = pi % cols, px = (col - (cols - 1) / 2) * (b.gap || 54) + (row % 2) * 20, py = row * (b.rowgap || 70);
           if (b.ring) { var ang = -Math.PI / 2 + 2 * Math.PI * pi / per2; px = Math.cos(ang) * b.ring; py = Math.sin(ang) * b.ring * 1.1; }
           var psc = b.scale || 1, pe = H("div", "mha-person", wrap, ICON.person, "left:" + px + "px;top:" + py + "px;transform-origin:50% 100%;width:" + 38 * psc + "px;height:" + 66 * psc + "px;margin-left:" + (-19 * psc) + "px");
-          tl.fromTo(pe, { opacity: 0, y: 14, scale: 1.3 }, { opacity: b.op || 0.95, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)" }, a + (e - a) * ((pi * 7) % per2) / per2);
-          tl.fromTo(pe, { y: 0 }, { y: -3, duration: 1.4 + (pi % 5) * 0.2, yoyo: true, repeat: 3, ease: "sine.inOut" }, a + 0.5);
+          const arrival=motion?a+Math.max(0,e-a-.4)*(pi+Math.abs(motion.stagger[pi]))/per2:a+(e-a)*((pi*7)%per2)/per2;
+          if (motion) enter(pe,arrival,1);
+          else tl.fromTo(pe, { opacity: 0, y: 14, scale: 1.3 }, { opacity: b.op || 0.95, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)" }, arrival);
+          tl.fromTo(pe, { y: 0 }, { y: -3, duration: 1.4 + (pi % 5) * 0.2, yoyo: true, repeat: 3, ease: "sine.inOut" }, motion?arrival+motion.lag:a+0.5);
           out.push(pe);
         }
         if (b.fade_at != null) out.forEach(function (pe, i4) { tl.to(pe, { opacity: 0, y: -18, duration: 0.7, ease: "power1.in" }, b.fade_at + (b.fade_for || 2.5) * ((i4 * 5) % per2) / per2); });
       } else if (b.type === "paper") {   // newspaper page with real text; lands, sways; the myth stamp follows as its own beat
         var pg = H("div", "mha-paper", ui, '<div class="mast">' + (b.masthead || "KABAR HARIAN") + '</div><h2>' + b.headline + '</h2><div class="deck">' + (b.deck || "") + '</div><div class="cols"><i></i><i></i><i></i></div>');
-        tl.fromTo(pg, { y: 140, opacity: 0, rotation: -6 }, { y: 0, opacity: 1, rotation: -1.5, duration: 0.8, ease: "power4.out" }, a);
+        tl.fromTo(pg, { y: 140, opacity: 0, rotation: -6 }, { y: 0, opacity: 1, rotation: -1.5, duration: 0.8, ease: motion?'back.out('+motion.overshoot*.6+')':'power4.out' }, a);
+        if (motion) tl.fromTo(pg.querySelector('.deck'),{opacity:0,y:8},{opacity:1,y:0,duration:.5,ease:'sine.inOut'},a+motion.lag);
         tl.fromTo(pg, { rotation: -1.5 }, { rotation: -0.5, duration: Math.max(1, dur - a - 0.8), ease: "sine.inOut" }, a + 0.8);
       } else if (b.type === "flash") {
         var fl = H("div", "mha-flash", ui);

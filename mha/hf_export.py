@@ -36,6 +36,9 @@ def _chunks(sc):
 
 def cue_t(sc, word, default=0.6):
     """Seconds (scene-local) when the narration reaches `word`."""
+    if sc.get('motion_version') == 2:
+        from .motion_v2 import word_time
+        return word_time(_chunks(sc), word, default)
     if word:
         for c in _chunks(sc):
             if word.lower() in c["text"].lower():
@@ -366,6 +369,20 @@ def scene_spec(p, sc, i, hf):
     if rid in CLIP_RECIPES:
         bg = {"t": "video", "src": _scene_clip(p, sc, i, hf), "dur": round(dur + (OVERLAP if i + 1 < len(p["scenes"]) else 0.0), 2)}
         sfx += [(x["sound_id"], x.get("volume", 0.35), x["start"]) for x in sc.get("sound_effects") or []]
+    elif sc.get('motion_v2') and (any(l.get('route') for l in sc['layers']) or
+            (rid in ('place_map','route_map','lost_map') and (pr.get('vehicle') or 'ship')=='ship' and
+             any(l['id']=='map_base' for l in sc['layers']))):
+        layers = []
+        for layer in sc['layers']:
+            layer = dict(layer)
+            if layer.get('asset'):
+                src = layer['asset']
+                if os.path.isabs(src) or '..' in src.split('/'):
+                    raise ValueError('Invalid map asset')
+                layer['asset'] = _asset(src,hf)
+            layers.append(layer)
+        bg = {'t':'navigation', 'scene':{'camera':sc['camera'], 'layers':layers}}
+        sfx += [(x['sound_id'], x.get('volume',.35), x['start']) for x in sc.get('sound_effects') or []]
     elif rid == "route_map":
         bg, beats = _voyage(recipes._places(pr, sc), sc, pr, hf, dur)
         sfx += [("ocean_hull_lap", 0.4, 0.2)]
@@ -511,6 +528,16 @@ def scene_spec(p, sc, i, hf):
             if nxt.get("lost_at") is not None:
                 nxt["lost_at"] = round(nxt["lost_at"] + shift, 2)
     spec = {"dur": dur, "bg": bg, "beats": beats}
+    if sc.get('motion_v2'):
+        spec['motion'] = sc['motion_v2']
+        spec['transition'] = sc.get('transition_in') or {}
+        if bg['t'] == 'image':
+            for layer in sc.get('layers', []):
+                if layer.get('motif'):
+                    src = layer['asset']
+                    if not re.fullmatch(r'motifs/[a-z_]+\.png', src):
+                        raise ValueError('Invalid motif asset')
+                    spec.setdefault('motifs', []).append(dict(layer, asset=_asset(src,hf)))
     th = _thumb(p, hf) if i == 0 else None
     if th:
         spec["thumb"] = th
@@ -551,6 +578,9 @@ def export_project(pid):
     hf = os.path.join(store.project_dir(pid), "hf")
     os.makedirs(os.path.join(hf, "compositions"), exist_ok=True)
     runtime = open(os.path.join(HERE, "hf", "runtime.js"), encoding="utf-8").read()
+    if any(sc.get('motion_v2') for sc in p['scenes']):
+        with open(os.path.join(HERE,'..','web','engine.js'),encoding='utf-8') as source:
+            runtime = source.read() + '\n' + runtime
     css = open(os.path.join(HERE, "hf", "style.css"), encoding="utf-8").read()
     global CSS
     CSS = css
