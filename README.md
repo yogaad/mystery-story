@@ -54,6 +54,8 @@ Efek suara -9 dB (maks 3 detik), suara narasi +4 dB. Baseline yang disetujui: `h
 Proyek baru memakai `motion_version: 2`. Proyek tanpa field ini tetap memakai gerak lama. Produksi menyimpan variasi gerak di `scene.motion_v2` dan jalur pelayaran di `layer.route`. HyperFrames memakai `web/engine.js` untuk menghitung posisi peta pada waktu timeline GSAP. `MAP01` memeriksa jarak pusat ikon ke ujung garis (maksimum 4 px). Detail: [panduan gerak](ANIMATION_STYLE_GUIDE.md).
 
 Uji lokal tanpa biaya: `MHA_HF_CLI='npx -y hyperframes' python -m mha.daily run --mock --renderer hf --date 2000-01-01 --root /tmp/mha-demo`. Hasil sukses dengan video berstatus `draft`, tanpa render `checked`.
+
+Kamus sisipan otomatis: `data/motion_motifs.json` (arsip, lentera, baling-baling, es). Panduan pemilihan dan override: `ANIMATION_STYLE_GUIDE.md`. Cek `MAP02` menolak pelayaran v2 yang memotong daratan. [Audit, keputusan, hasil uji dan batasan](docs/changelog/2026-12-21.md).
 Hanya cerita kapal yang distabilkan lebih dulu; stage pesawat, gunung, dan mobil masih ditunda.
 
 ## Render MP4 (lokal, renderer Python)

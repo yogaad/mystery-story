@@ -53,6 +53,8 @@ def prepare(p):
     if p.get('motion_version') != 2:
         return
     prev = 0
+    from .motifs import compose
+    used = set()
     for sc in p.get('scenes', []):
         sc['motion_version'] = 2
         seed = int(hashlib.sha256(f"{p.get('seed',p['id'])}:{sc['id']}".encode()).hexdigest()[:8],16)
@@ -93,6 +95,7 @@ def prepare(p):
         sc.setdefault('transition_in',{})['direction']=m['direction']
         prev=dx
         style(sc)
+        compose(sc, used)
 
 
 def style(sc):

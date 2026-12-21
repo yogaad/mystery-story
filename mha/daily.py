@@ -295,6 +295,10 @@ def build_notes(topic, plan, seconds, feedback=""):
     parts = [
         "Cerita KAPAL saja, video maksimal %d detik, %d-%d kata, 7-10 scene." % (seconds, words[0], words[1]),
         SKELETON[topic["kind"]],
+        "Bangun ketegangan lewat urutan bukti: apa yang seharusnya terjadi, apa yang tercatat, lalu apa yang belum diketahui. "
+        "Satu gagasan per kalimat. Sebut benda konkret saat dibahas; pakai kata yang sama persis sebagai cue. Jangan menambah "
+        "benda demi animasi. Penutup kembali ke bukti pembuka. Pada route_map isi reached dengan jumlah tempat yang benar-benar "
+        "dicapai, termasuk titik berangkat (1 bila hilang sebelum pelabuhan berikutnya).",
         "RENCANA HARI INI (wajib, dicek otomatis): HOOK: %s OPENING: %s PENUTUP: %s THUMBNAIL: %s"
         % (HOOKS[plan["hook"]], OPENINGS[plan["opening"]], ENDINGS[plan["ending"]][0], THUMBS[plan["thumb"]]),
         "HANYA pakai recipe: %s. Beat yang boleh HANYA: call (kind radio), label, title. DILARANG stage sky/mountain/road/night."
@@ -738,7 +742,7 @@ def qc(pid, data, story_errors, plan, specs, entries, hf=None, mp4=None, seconds
     mi = map_issues(p, data)
     from .motion_v2 import route_error
     gaps = [route_error(sc) for sc in p['scenes'] if any(l.get('route') for l in sc.get('layers', []))]
-    mi.extend(i['message'] for i in v['issues'] if i['code']=='MAP01')
+    mi.extend(i['message'] for i in v['issues'] if i['code'] in ('MAP01','MAP02'))
     put("V3", not mi, "; ".join(mi) or (f"Pusat ikon: maks {max(gaps):.2f} px / 4 px (0,1 s)" if gaps else ''))
     ov = label_overlaps(specs)
     text_warn = [i["message"][:80] for i in v["issues"] if i["code"].startswith("TXT") and i["severity"] != "info"]

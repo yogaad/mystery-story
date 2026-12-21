@@ -76,8 +76,9 @@ class FetchTest(unittest.TestCase):
             if b["model"] == ai_images.IMG_MODEL:
                 raise ai_images.ImageError("timeout")
             return png()
-        with mock.patch.object(ai_images, "OUT", d), mock.patch.object(ai_images, "_post_sse", post):
+        with mock.patch.object(ai_images, "OUT", d), mock.patch.object(ai_images, "_post_sse", post), mock.patch('builtins.print') as log:
             r = ai_images.generate("uji_scene", "a ship at night")
+        log.assert_called_once_with('gambar uji_scene: Muse Image (GPT gagal: timeout)', flush=True)
         self.assertEqual(r["mode"], "muse")
         self.assertIn("timeout", r["fallback_reason"])
         man = json.load(open(os.path.join(d, "manifest.json")))

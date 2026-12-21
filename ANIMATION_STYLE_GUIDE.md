@@ -2,6 +2,10 @@
 
 ## Gerak versi 2
 
+Foto AI minimal tiga detik tanpa aksi lain selain label dapat memakai `scene.motif`: `auto` (default), `off`, `archive`, `lantern`, `propeller`, atau `ice`. Dalam mode otomatis, urutan entri `data/motion_motifs.json` menentukan prioritas. Sebut benda hanya jika didukung naskah. Pemilih melewati negasi sederhana dan motif yang sudah muncul. Hasil ada di `motion_v2.selected`; tiap bagian menjadi layer dengan `motif` dan keyframe waktu lokal. Untuk variasi kata atau durasi, edit kamus dan bangun ulang scene. Untuk jenis baru, tambahkan komposisi di `mha/motifs.py` dan aset transparan di `assets/motifs`.
+
+Peta kapal menggunakan `coast_projection` untuk memeriksa ulang jalur terhadap siluet daratan. Marker kota tidak boleh menarik ikon keluar dari laut. Pada selat sempit, kecilkan ikon; jika jalur tetap buntu jangan menggambar garis lurus.
+
 Saat membuat proyek baru, `motion_version: 2` mengaktifkan kompilasi `motion_v2`. Variasi dari `seed` proyek (default ID proyek) dan ID scene disimpan bersama scene: `lag` dalam detik, `overshoot`, `period`, `drift`, `stagger`, `direction` dan keyframe `picture` bila ada foto penuh. Gunakan `staging.focal_point` berupa ID layer atau koordinat relatif `[x,y]` untuk pan foto. Jaga skala di atas 1,02 dan batasi perubahan zoom kamera 0,035/detik. Arah mask mengikuti pan, tanpa menambah pergantian adegan.
 
 Easing keyframe v2: `easeInQuad`, `easeInOutQuart`, `easeOutBack`, `{"type":"easeOutBack","overshoot":1.4}`, `{"type":"spring","stiffness":81,"damping":6}` atau `{"type":"cubic-bezier","points":[0.22,0.6,0.65,1]}`. Gunakan kurva monoton untuk rute. Simpan hentakan balik untuk masuknya objek. Proyek lama mempertahankan fallback sinus.

@@ -531,6 +531,13 @@ def scene_spec(p, sc, i, hf):
     if sc.get('motion_v2'):
         spec['motion'] = sc['motion_v2']
         spec['transition'] = sc.get('transition_in') or {}
+        if bg['t'] == 'image':
+            for layer in sc.get('layers', []):
+                if layer.get('motif'):
+                    src = layer['asset']
+                    if not re.fullmatch(r'motifs/[a-z_]+\.png', src):
+                        raise ValueError('Invalid motif asset')
+                    spec.setdefault('motifs', []).append(dict(layer, asset=_asset(src,hf)))
     th = _thumb(p, hf) if i == 0 else None
     if th:
         spec["thumb"] = th

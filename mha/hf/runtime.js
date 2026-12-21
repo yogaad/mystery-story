@@ -79,7 +79,7 @@ window.MHA = (function () {
           css.visibility='visible';
           if (op.kind==='trail') { el.setAttribute('points',op.points.join(' ')); el.setAttribute('stroke',op.color); continue; }
           css.opacity=op.opacity;
-          const anchor=op.anchor || [.5,.5];
+          const anchor=op.anchor || [op.align==='left'?0:op.align==='right'?1:.5,.5];
           css.transform=`translate(${op.x}px,${op.y}px) rotate(${op.rot||0}deg) translate(${100*((op.offset_x||0)-anchor[0])}%,${100*((op.offset_y||0)-anchor[1])}%)`;
           if (op.kind==='text') { css.fontSize=op.size+'px'; css.color=op.color; }
           else css.width=op.w+'px';
@@ -238,6 +238,26 @@ window.MHA = (function () {
     function pill(parent, text, x, y, o) {
       o = o || {};
       return C(H("div", "mha-pill" + (o.gold ? " gold" : ""), parent, text, "left:" + x + "px;top:" + y + "px"));
+    }
+
+    // Scene-local GSAP tracks; absolute seeks must reproduce every part without callbacks.
+    for (const layer of spec.motifs || []) {
+      const el = H('img','',world,null,'position:absolute;left:0;top:0;pointer-events:none');
+      el.src = layer.asset;
+      const [ax,ay] = layer.anchor;
+      gsap.set(el,{width:layer.width*SW,xPercent:-100*ax,yPercent:-100*ay,
+        transformOrigin:`${100*ax}% ${100*ay}%`,x:layer.position[0]*SW,y:layer.position[1]*SH,opacity:0});
+      for (const key of layer.keyframes) {
+        const props = value => {
+          if (key.property==='position') return {x:value[0]*SW,y:value[1]*SH};
+          if (key.property==='reveal') return {clipPath:`inset(0% ${100*(1-value)}% 0% 0%)`};
+          return {[key.property]:value};
+        };
+        const from = props(key.from);
+        if (key.property==='reveal') gsap.set(el,from);
+        tl.fromTo(el,from,{...props(key.to),duration:key.end-key.start,immediateRender:false,
+          ease:u=>engine.ease(key.easing,u,2)},key.start);
+      }
     }
 
     /* ---------- beats ---------- */

@@ -82,7 +82,7 @@
     "id": "n05",
     "validity": "fact",
     "beat": "evidence",
-    "text": "Catatan armada Inggris yang memblokade pantai menyebut badai hebat mulai sore 2 Januari 1813. Perjalanan itu biasanya hanya lima atau enam hari.",
+    "text": "Pelayaran itu biasanya hanya lima atau enam hari. Tapi catatan armada Inggris menyebut badai hebat melanda pantai pada sore 2 Januari 1813.",
     "source_ids": [
      "src_wiki",
      "src_schs"
@@ -111,7 +111,7 @@
     "id": "n08",
     "validity": "theory",
     "beat": "theory",
-    "text": "Dugaan lain menuduh penjarah pantai Nags Head memancing kapal ke darat dengan lentera.",
+    "text": "Ada dugaan lain. Penjarah di Nags Head diduga memakai cahaya lentera untuk memancing kapal ke pantai.",
     "source_ids": [
      "src_wiki"
     ]
@@ -176,7 +176,7 @@
    },
    {
     "scene": 5,
-    "text": "Catatan armada Inggris yang memblokade pantai menyebut badai hebat mulai sore 2 Januari 1813. Perjalanan itu biasanya hanya lima atau enam hari.",
+    "text": "Pelayaran itu biasanya hanya lima atau enam hari. Tapi catatan armada Inggris menyebut badai hebat melanda pantai pada sore 2 Januari 1813.",
     "validity": "fact",
     "beat": "evidence",
     "source_ids": [
@@ -205,7 +205,7 @@
    },
    {
     "scene": 8,
-    "text": "Dugaan lain menuduh penjarah pantai Nags Head memancing kapal ke darat dengan lentera.",
+    "text": "Ada dugaan lain. Penjarah di Nags Head diduga memakai cahaya lentera untuk memancing kapal ke pantai.",
     "validity": "theory",
     "beat": "theory",
     "source_ids": [
@@ -359,7 +359,7 @@
  },
  "thumbs": {
   "angka_tanya": "1812: PUTRI WAKIL PRESIDEN | KE MANA?",
-  "kontras": "PUTRI PRESIDEN NAIK. | KAPAL LENYAP?",
+  "kontras": "PUTRI MANTAN WAPRES | HILANG DI LAUT?",
   "nama_tahun": "SEKUNAR PATRIOT 1812 | HILANG KE MANA?"
  }
 }
