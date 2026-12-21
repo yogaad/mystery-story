@@ -201,6 +201,12 @@ STAGES = ("sky", "mountain", "night", "sea", "road")
 PEAK = {"x": 540, "y": 640, "w": 1000, "base": 1480}
 
 
+
+def _steam(p):
+    """Side view ship: a steamer (funnel, no sails) when the story says so, else the sailing hull."""
+    from .recipes import ship_kind
+    return ship_kind(" ".join([p.get("title") or ""] + [s.get("narration") or "" for s in p.get("scenes", [])])) == "steam"
+
 def _setting(p):
     """Where the story happens, from its scenes: 'mountain', 'land' (air / road) or 'sea' (the default)."""
     scenes = (p or {}).get("scenes") or []
@@ -397,7 +403,7 @@ def scene_spec(p, sc, i, hf):
     elif rid == "theory_map":
         hit = cue_t(sc, pr.get("cue_1") or "gunung es", dur * 0.4)
         bg = {"t": "sea", "horizon": 1180}
-        beats = [{"type": "sideship", "t0": 0.2, "t1": dur - 0.3, "hit": max(2.0, hit + 0.8), "berg": True, "x1": 300}]
+        beats = [{"type": "sideship", "steam": _steam(p), "t0": 0.2, "t1": dur - 0.3, "hit": max(2.0, hit + 0.8), "berg": True, "x1": 300}]
         if pr.get("label"):
             beats.append({"type": "label", "t0": 0.4, "text": pr["label"], "y": 420, "gold": True})
         beats.append({"type": "label", "t0": hit - 0.2, "text": pr.get("text_1") or "Menabrak gunung es?", "y": 500})
@@ -412,7 +418,7 @@ def scene_spec(p, sc, i, hf):
         where = _setting(p)
         if where == "sea":   # a ship at sea: the people stand on its deck
             bg = {"t": "sea", "horizon": 1180}
-            beats = [{"type": "sideship", "t0": 0.0, "t1": dur, "x0": 270, "x1": 290},
+            beats = [{"type": "sideship", "steam": _steam(p), "t0": 0.0, "t1": dur, "x0": 270, "x1": 290},
                      {"type": "people", "t0": t0, "t1": t1, "n": 22, "x": 540, "y": 1040, "rows": 2, "gap": 30, "rowgap": -44}]
         else:   # on the snow at the foot of the peak, or in the dark of an empty road / sky
             bg = {"t": "mountain", "tone": "night", "open": i > 0, "peak": PEAK, "fog": False} if where == "mountain" else {"t": "night"}
