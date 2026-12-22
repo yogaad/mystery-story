@@ -30,7 +30,7 @@ import sys
 import time
 import traceback
 
-from . import api_studio, hf_export, library, llm_io, models, picture_mix, recipes, scene_images, store, validator, vanish
+from . import api_studio, hf_export, library, llm_io, models, picture_mix, recipes, render_gpu, scene_images, store, validator, vanish
 from .library import ROOT
 
 REPORT_FORMAT = "MHA_DAILY_REPORT_V1"
@@ -576,7 +576,8 @@ def export_hf(pid):
     return hf, specs
 
 
-HF_PACKAGE = "hyperframes@0.10.41"   # versi yang sudah diuji di engine ini; ganti lewat env MHA_HF_PACKAGE
+HF_PACKAGE = render_gpu.hf_package(env=False)   # versi yang sudah diuji (hyperframes@0.10.41, dari render-gpu.json); ganti lewat env MHA_HF_PACKAGE
+LAST_RENDER = {}   # where the last HyperFrames render ran: {"mode": "cloud"|"docker"|"host", ...} (mha.render_gpu)
 
 
 def hf_cli():
@@ -610,16 +611,25 @@ def ensure_hf_cli():
     raise RuntimeError("gagal memasang HyperFrames (%s): %s" % (pkg, (r.stderr or r.stdout)[-400:]))
 
 
+def _render_host(hf, out_rel, fps, crf):
+    """HyperFrames CLI on this machine (MHA_HF_CLI or the auto install): the last resort of mha.render_gpu."""
+    cli = ensure_hf_cli()
+    os.makedirs(os.path.join(hf, "renders"), exist_ok=True)
+    r = subprocess.run(cli + ["render", "-o", out_rel, "--fps", str(fps), "--crf", str(crf)], cwd=hf, capture_output=True, text=True, timeout=7200)
+    if r.returncode != 0:
+        raise RuntimeError("render HyperFrames gagal: %s" % (r.stderr or r.stdout)[-400:])
+    return {"mode": "host"}
+
+
 def render(pid, hf, renderer, out, fps=30):
-    """renderer 'auto' dan 'hf' sama-sama memaksa HyperFrames (dipasang otomatis bila perlu). 'python' hanya
-    dipakai kalau diminta jelas."""
+    """renderer 'auto' dan 'hf' sama-sama memaksa HyperFrames. Lewat mha.render_gpu: saklar dashboard render-gpu
+    aktif = render cloud, mati/tidak terhubung = image Docker worker yang sama, tanpa Docker = CLI di mesin ini
+    (dipasang otomatis bila perlu). 'python' hanya dipakai kalau diminta jelas."""
     if renderer in ("auto", "hf"):
         renderer = "hf"
-        cli = ensure_hf_cli()
-        os.makedirs(os.path.join(hf, "renders"), exist_ok=True)
-        r = subprocess.run(cli + ["render", "-o", "renders/daily.mp4", "--fps", str(fps), "--crf", "21"], cwd=hf, capture_output=True, text=True, timeout=7200)
-        if r.returncode != 0:
-            raise RuntimeError("render HyperFrames gagal: %s" % (r.stderr or r.stdout)[-400:])
+        LAST_RENDER.clear()
+        LAST_RENDER.update(render_gpu.render_hf(hf, "renders/daily.mp4", fps=fps, crf=21, label=pid, host=_render_host))
+        log("render HyperFrames di %s" % LAST_RENDER.get("mode"))
         shutil.copyfile(os.path.join(hf, "renders", "daily.mp4"), out)
     else:
         from . import render as prender
@@ -630,6 +640,11 @@ def render(pid, hf, renderer, out, fps=30):
 def hf_overlaps(hf):
     """content_overlap errors from `hyperframes check --json`, or None when the CLI is not there."""
     cli = hf_cli()
+    if not cli and LAST_RENDER.get("mode") in ("cloud", "docker"):   # render ran elsewhere: install the CLI here like before
+        try:
+            cli = ensure_hf_cli()
+        except RuntimeError:
+            cli = None
     if not cli:
         return None
     try:
@@ -864,6 +879,8 @@ def attempt(topic, plan, date, seconds, entries, renderer, render_video, out_dir
         log("percobaan %d: render (%s)" % (n, renderer))
         try:
             res["renderer"] = render(pid, hf, renderer, mp4)
+            if res["renderer"] == "hf":
+                res["render_at"] = LAST_RENDER.get("mode")
         except Exception as e:
             res["problems"].append("render gagal: %s" % e)
             return res
@@ -921,7 +938,7 @@ def run(topic_slug=None, date=None, seconds=75, renderer="auto", render_video=Tr
     rep = {"format": REPORT_FORMAT, "date": date, "status": status, "slug": topic["slug"], "topic": topic["topic"], "kind": topic["kind"],
            "title": best.get("title"), "score": best.get("score"), "min_score": MIN_SCORE, "hard_fail": best.get("hard_fail") or [],
            "problems": best.get("problems") or [], "plan": plan_out, "project_id": best.get("project_id"), "duration": best.get("duration"),
-           "words": best.get("words"), "renderer": best.get("renderer"), "thumbnail_result": best.get("thumbnail"), "images": best.get("images"),
+           "words": best.get("words"), "renderer": best.get("renderer"), "render_at": best.get("render_at"), "thumbnail_result": best.get("thumbnail"), "images": best.get("images"),
            "checks": best.get("checks") or [], "warnings": best.get("warnings") or [], "storyboard": best.get("storyboard"),
            "attempts": [{"attempt": a["attempt"], "ok": a["ok"], "score": a.get("score"), "problems": a["problems"][:12]} for a in attempts],
            "files": {k: os.path.join(out_dir, f) for k, f in (("video", "video.mp4"), ("thumbnail", "thumbnail.jpg"), ("sheet", "sheet.jpg"),

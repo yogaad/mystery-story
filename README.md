@@ -41,6 +41,34 @@ Layanan luar (`mha/relay.py`): TTS, LLM, dan gambar lewat gateway. Kunci dibaca 
 
 Brief pasang untuk Muse: `docs/muse/BRIEF.md`. Script host untuk cron: `tools/mha_daily_host.sh`.
 
+## Render lewat render-gpu (satu perintah, cloud atau lokal)
+
+```bash
+python -m mha.render_gpu <project-id>                 # export HyperFrames + render -> projects/<id>/hf/renders/<id>.mp4
+python -m mha.render_gpu <project-id> -o hasil.mp4    # simpan juga ke hasil.mp4
+python -m mha.render_gpu projects/<id>/hf --no-export # render folder hf yang sudah ada
+```
+
+Sebelum render, perintah ini bertanya ke dashboard [render-gpu](https://github.com/yogaad/render-gpu)
+apakah saklar **Render cloud** project `mystery-story` nyala (`GET /projects/mystery-story/cloud`).
+
+- Nyala: folder hf dibungkus dan dikirim ke `POST /jobs/bundle` (header `x-app: mystery-story`), ditunggu, hasil diunduh.
+- Mati, dashboard tidak bisa dihubungi, atau job cloud gagal/`fallback`: render lokal dengan `docker run` image worker yang sama, peringatan ditulis di log.
+- Docker tidak ada (misalnya di dalam container app): render langsung di mesin, dengan peringatan bahwa hasilnya bisa beda tipis dari cloud.
+
+Di semua jalur yang jalan perintah yang sama, `tools/rg_render.sh`, dengan dependensi dari manifest `render-gpu.json`
+(image worker, `hyperframes@0.10.41`, argumen render `--no-browser-gpu` supaya Chrome tidak memakai GPU di cloud).
+HyperFrames meng-encode sendiri dengan libx264, jadi `RG_VCODEC`/NVENC dari worker tidak dipakai dan render tetap jalan di GPU mana pun.
+Image tidak dibangun sendiri. Pipeline harian (`python -m mha.daily run`) memakai jalur yang sama.
+
+| Env | Isi |
+|---|---|
+| `RENDER_GPU_URL` | alamat dashboard (bawaan `https://rungpu.imeijistudio.org`, di server bisa `http://127.0.0.1:47210`) |
+| `RENDER_GPU_KEY` atau `RG_API_KEY` | kunci API render-gpu (dikirim sebagai `Authorization: Bearer`) |
+| `MHA_RENDER_MODE` | `auto` (bawaan, ikut saklar), `cloud`, `local`, `host` (CLI HyperFrames di mesin, perilaku lama) |
+| `MHA_RG_DOCKER` | `auto` (bawaan), `1` wajib Docker, `0` tanpa Docker |
+| `MHA_RG_IMAGE`, `MHA_HF_PACKAGE` | ganti tag image / paket hyperframes dari manifest |
+
 ## Render HyperFrames
 
 ```bash

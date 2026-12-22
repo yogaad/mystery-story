@@ -23,7 +23,9 @@ Ganti `mystery-story` dengan nama container app (`docker ps`). Yang terjadi di d
    (peta, kamus kapal, dokumen) TIDAK diberi gambar di atasnya. Thumbnail, validator. Gambar: GPT Image 2.6 Sunburst (`cx/gpt-image-2.6-sunburst`) dulu, gagal = Muse Image
    (`muse-web/muse-image`) sekali.
 6. Export HyperFrames + cek statis (scene kosong, label menimpa caption, peta).
-7. Render (HyperFrames bila `MHA_HF_CLI` ada, kalau tidak renderer Python).
+7. Render HyperFrames lewat `mha/render_gpu.py`: saklar Render cloud di dashboard render-gpu nyala = render di RunPod,
+   mati atau dashboard tidak bisa dihubungi = render lokal (peringatan `[render-gpu]` di log). Tempat render tercatat di
+   `report.json` (`render_at`: cloud, docker atau host). Perintah dan kode keluar tidak berubah.
 8. QC video (layar hitam, audio, ukuran, durasi) lalu skor 0-100.
 9. Lolos (tanpa gagal wajib, skor >= 80) = DRAFT. Gagal = ulang 1x dengan alasan gagal dikirim ke LLM. Gagal lagi = DITAHAN.
 
