@@ -1,7 +1,7 @@
 {
   "_tentang": "Manifest render mystery-story untuk render-gpu (github.com/yogaad/render-gpu). Image worker dipakai apa adanya; dependensi tambahan project ditulis di sini dan dipasang tools/rg_render.sh saat job jalan. Dibaca mha/render_gpu.py.",
   "app": "mystery-story",
-  "image": "ghcr.io/yogaad/render-gpu-serverless:1e7b693e27e70fb03463bb1f99ce23a76ebf4526",
+  "image": "ghcr.io/yogaad/render-gpu-serverless:9ab32323859d2b3c2a3ac0e0ea841a4bc259d318",
   "npm": [
     "hyperframes@0.10.41"
   ],
@@ -15,5 +15,6 @@
     "node_modules",
     ".rg-deps"
   ],
-  "timeout_s": 3000
+  "timeout_s": 3000,
+  "_encoder": "HyperFrames encode sendiri dengan libx264 (tanpa --gpu), jadi RG_VCODEC dari worker sengaja tidak dipakai: hasil cloud = lokal, dan tidak bergantung NVENC."
 }

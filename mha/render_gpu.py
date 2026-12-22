@@ -15,7 +15,7 @@ Job cloud yang gagal atau berstatus fallback (batas biaya harian) dirender ulang
 
 Env:
   RENDER_GPU_URL     alamat dashboard render-gpu (bawaan https://rungpu.imeijistudio.org; di server bisa http://127.0.0.1:47210)
-  RENDER_GPU_KEY     kunci API render-gpu, kalau RG_API_KEY diisi di server
+  RENDER_GPU_KEY     kunci API render-gpu (atau RG_API_KEY, nama di README render-gpu)
   MHA_RENDER_MODE    auto (bawaan, ikut saklar) | cloud | local (docker lalu mesin) | host (langsung di mesin, perilaku lama)
   MHA_RG_DOCKER      auto (bawaan: dipakai kalau daemon Docker hidup) | 1 (wajib) | 0 (jangan)
   MHA_RG_IMAGE       ganti tag image worker dari render-gpu.json
@@ -71,7 +71,7 @@ def _server():
 
 def _req(path, data=None, headers=None, method=None, timeout=60):
     req = urllib.request.Request(_server() + path, data=data, method=method)
-    key = os.environ.get("RENDER_GPU_KEY")
+    key = os.environ.get("RENDER_GPU_KEY") or os.environ.get("RG_API_KEY")
     if key:
         req.add_header("Authorization", "Bearer " + key)
     for k, v in (headers or {}).items():

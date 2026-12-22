@@ -58,12 +58,13 @@ apakah saklar **Render cloud** project `mystery-story` nyala (`GET /projects/mys
 
 Di semua jalur yang jalan perintah yang sama, `tools/rg_render.sh`, dengan dependensi dari manifest `render-gpu.json`
 (image worker, `hyperframes@0.10.41`, argumen render `--no-browser-gpu` supaya Chrome tidak memakai GPU di cloud).
+HyperFrames meng-encode sendiri dengan libx264, jadi `RG_VCODEC`/NVENC dari worker tidak dipakai dan render tetap jalan di GPU mana pun.
 Image tidak dibangun sendiri. Pipeline harian (`python -m mha.daily run`) memakai jalur yang sama.
 
 | Env | Isi |
 |---|---|
 | `RENDER_GPU_URL` | alamat dashboard (bawaan `https://rungpu.imeijistudio.org`, di server bisa `http://127.0.0.1:47210`) |
-| `RENDER_GPU_KEY` | kunci API render-gpu (dikirim sebagai `Authorization: Bearer`) |
+| `RENDER_GPU_KEY` atau `RG_API_KEY` | kunci API render-gpu (dikirim sebagai `Authorization: Bearer`) |
 | `MHA_RENDER_MODE` | `auto` (bawaan, ikut saklar), `cloud`, `local`, `host` (CLI HyperFrames di mesin, perilaku lama) |
 | `MHA_RG_DOCKER` | `auto` (bawaan), `1` wajib Docker, `0` tanpa Docker |
 | `MHA_RG_IMAGE`, `MHA_HF_PACKAGE` | ganti tag image / paket hyperframes dari manifest |

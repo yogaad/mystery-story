@@ -107,7 +107,7 @@ class RenderGpuTest(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         self.hf = make_hf(self.tmp)
         self.env = mock.patch.dict(os.environ, {k: v for k, v in os.environ.items()
-                                                 if not k.startswith(("MHA_RG_", "RENDER_GPU_", "MHA_RENDER_MODE", "MHA_HF_PACKAGE"))}, clear=True)
+                                                 if not k.startswith(("MHA_RG_", "RENDER_GPU_", "RG_API_KEY", "MHA_RENDER_MODE", "MHA_HF_PACKAGE"))}, clear=True)
         self.env.start()
         self.addCleanup(self.env.stop)
         self.addCleanup(shutil.rmtree, self.tmp, True)
@@ -144,6 +144,10 @@ class RenderGpuTest(unittest.TestCase):
         self.assertFalse([n for n in job["files"] if n.startswith(("renders", ".hyperframes"))])   # old results stay home
         self.assertTrue(all(h.get("Authorization") == "Bearer rahasia" for h in fake.headers))
         self.assertEqual(self.host_calls, [])
+        del os.environ["RENDER_GPU_KEY"]   # README render-gpu calls it RG_API_KEY
+        os.environ["RG_API_KEY"] = "kunci-lain"
+        self.assertTrue(render_gpu.cloud_switch("mystery-story"))
+        self.assertEqual(fake.headers[-1].get("Authorization"), "Bearer kunci-lain")
 
     def test_switch_off_renders_locally_in_the_same_image(self):
         fake = self.serve(cloud=False)
