@@ -40,3 +40,6 @@ _update/
 # hasil export HyperFrames, bisa dibuat ulang (python -m mha.hf_export)
 projects/*/hf/assets/
 /daily/
+
+# file job render-gpu yang disalin saat render (mha/render_gpu.py)
+projects/*/hf/.rg/

@@ -237,11 +237,11 @@ class RenderTest(unittest.TestCase):
         hf = os.path.join(d, "hf")
         os.makedirs(hf)
         out = os.path.join(d, "v.mp4")
-        with mock.patch.dict(os.environ, {"MHA_HF_CLI": cli}):
+        with mock.patch.dict(os.environ, {"MHA_HF_CLI": cli, "MHA_RENDER_MODE": "host"}):
             self.assertEqual(daily.render("pid", hf, "auto", out, fps=30), "hf")
         self.assertEqual(open(out).read().strip(), "video")
         self.assertIn("render -o renders/daily.mp4 --fps 30", open(os.path.join(hf, "args.txt")).read())
-        with mock.patch.dict(os.environ, {"MHA_HF_CLI": os.path.join(d, "missing")}):
+        with mock.patch.dict(os.environ, {"MHA_HF_CLI": os.path.join(d, "missing"), "MHA_RENDER_MODE": "host"}):
             with self.assertRaises(RuntimeError):
                 daily.render("pid", hf, "hf", out)
 
@@ -262,6 +262,7 @@ class RenderTest(unittest.TestCase):
 
         which = lambda c: None if c == "hyperframes" else "/usr/bin/" + c
         env = {k: v for k, v in os.environ.items() if k not in ("MHA_HF_CLI", "MHA_HF_AUTO_INSTALL", "MHA_HF_PACKAGE")}
+        env["MHA_RENDER_MODE"] = "host"   # this test is about the CLI on this machine (mha.render_gpu's last resort)
         with mock.patch.dict(os.environ, env, clear=True), mock.patch.object(daily.shutil, "which", which), \
                 mock.patch.object(daily.subprocess, "run", fake_run):
             self.assertEqual(daily.render("pid", hf, "auto", out), "hf")
