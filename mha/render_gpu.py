@@ -66,7 +66,7 @@ def hf_package(env=True):
 
 
 def _server():
-    return (os.environ.get("RENDER_GPU_URL") or DEFAULT_SERVER).rstrip("/")
+    return (os.environ.get("RENDER_GPU_URL") or os.environ.get("RG_BASE_URL") or DEFAULT_SERVER).rstrip("/")
 
 
 def _req(path, data=None, headers=None, method=None, timeout=60):
