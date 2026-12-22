@@ -24,6 +24,11 @@ DEPS="$ROOT/$KEY"
 mkdir -p "$DEPS"
 
 echo "RG_PROGRESS 0.02 pasang dependensi"
+if [ -x /opt/rg-deps/mystery/node_modules/.bin/hyperframes ]; then
+  ln -sfn /opt/rg-deps/mystery/node_modules "$DEPS/npm/node_modules" 2>/dev/null || true
+  mkdir -p "$DEPS/npm"; ln -sfn /opt/rg-deps/mystery/node_modules "$DEPS/npm/node_modules"
+  touch "$DEPS/npm.ok"
+fi
 if [ "${#NPM[@]}" -gt 0 ] && [ ! -f "$DEPS/npm.ok" ]; then
   npm install --prefix "$DEPS/npm" --no-save --no-audit --no-fund --no-package-lock --loglevel=error "${NPM[@]}" >&2
   touch "$DEPS/npm.ok"
