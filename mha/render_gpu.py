@@ -23,6 +23,7 @@ Env:
   MHA_HF_PACKAGE     ganti paket hyperframes dari render-gpu.json
 """
 import argparse
+import hashlib
 import json
 import os
 import shlex
@@ -133,7 +134,7 @@ def _multipart(fields, file_field, file_path):
     return b"".join(out), "multipart/form-data; boundary=" + boundary
 
 
-def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None):
+def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None, lost_s=3600):
     """Send the hf folder to render-gpu and download the result into <hf>/<out_rel>. Raises RuntimeError on failure."""
     app = m["app"]
     with tempfile.TemporaryDirectory() as tmp:
@@ -148,13 +149,21 @@ def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None):
                 jid = json.loads(r.read())["id"]
         except (OSError, ValueError, KeyError, urllib.error.URLError) as e:
             raise RuntimeError("kirim job gagal: %s" % e)
-    t0, last = time.time(), None
+    t0, last, lost = time.time(), None, None
     while True:
         try:
             with _req("/jobs/%s" % jid) as r:
                 job = json.loads(r.read())
+            lost = None
         except (OSError, ValueError, urllib.error.URLError) as e:
-            raise RuntimeError("status job %s tidak terbaca: %s" % (jid, e))
+            # job sudah diterima cloud: render lokal sekarang berarti render dua kali, jadi coba lagi.
+            # IOError (bukan RuntimeError) supaya render_hf tidak jatuh ke render lokal.
+            lost = lost or time.time()
+            if time.time() - lost >= lost_s:
+                raise IOError("status job %s tidak terbaca, render lokal ditahan: %s" % (jid, e))
+            warn("status job %s belum terbaca (%s), coba lagi" % (jid, e))
+            time.sleep(poll)
+            continue
         line = "%s %d%%" % (job.get("status"), round((job.get("progress") or 0) * 100))
         if line != last:
             warn("job %s %s" % (jid, line))
@@ -167,15 +176,46 @@ def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None):
     if job.get("status") != "done":
         raise RuntimeError("job %s %s: %s" % (jid, job.get("status"), job.get("error")))
     name = out_rel.replace("/", "__")
-    files = [o.get("file") for o in (job.get("result") or {}).get("outputs") or []]
+    files = {o['file']: o for o in (job.get('result') or {}).get('outputs') or []}
     if name not in files:
-        raise RuntimeError("job %s selesai tanpa %s (ada: %s)" % (jid, name, files))
+        raise IOError(f'job {jid} selesai tanpa {name}')
     dest = os.path.join(hf, out_rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    with _req("/jobs/%s/files/%s" % (jid, urllib.parse.quote(name)), timeout=600) as r, open(dest + ".part", "wb") as f:
-        shutil.copyfileobj(r, f)
-    os.replace(dest + ".part", dest)
+    with _req("/jobs/%s/files/%s" % (jid, urllib.parse.quote(name)), timeout=600) as r:
+        _save_video(r, dest, files[name])
     return {"mode": "cloud", "job_id": jid, "gpu": job.get("gpu"), "cost_usd": job.get("cost_usd")}
+
+
+def _save_video(response, dest, meta):
+    expected = meta.get('bytes')
+    if type(expected) is not int or expected <= 0:
+        raise IOError('Ukuran MP4 tidak valid')
+    length = response.headers.get('Content-Length')
+    if length is not None and length.strip() != str(expected):
+        raise IOError('Content-Length MP4 tidak cocok')
+    digest = hashlib.sha256()
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(dest)) as tmp:
+        part = os.path.join(tmp, 'video.mp4')
+        with open(part, 'wb') as f:
+            while chunk := response.read(1024 * 1024):
+                if f.tell() + len(chunk) > expected:
+                    raise IOError('MP4 melebihi ukuran hasil')
+                digest.update(chunk)
+                f.write(chunk)
+            if f.tell() != expected:
+                raise IOError('Unduhan MP4 terpotong')
+        if 'sha256' in meta:
+            if digest.hexdigest() != meta['sha256']:
+                raise IOError('SHA-256 MP4 tidak cocok')
+        else:
+            # Worker lama hanya menyertakan ukuran. Pastikan ada frame yang bisa dibaca.
+            probe = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_frames',
+                                    '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', part],
+                                   capture_output=True, text=True, timeout=300)
+            frames = probe.stdout.strip()
+            if probe.returncode or probe.stderr or not frames.isdigit() or int(frames) < 1:
+                raise IOError('Video MP4 tidak terbaca')
+        os.replace(part, dest)
 
 
 # ------------------------------------------------------------------ local

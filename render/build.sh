@@ -9,7 +9,7 @@
 #   PUSH=1          docker push setelah build
 set -euo pipefail
 cd "$(dirname "$0")"
-RG_WORKER_REF="${RG_WORKER_REF:-ed3841d}"
+RG_WORKER_REF="${RG_WORKER_REF:-81bcec889000e0bc48f85b0c4d1036f8c7767f07}"
 REF="$(git log -1 --format=%H -- . ../tools/rg_render.sh | cut -c1-12)"
 TAG="${1:-ghcr.io/yogaad/mystery-story-render:${REF:-dev}}"
 HF_PACKAGE="$(python3 -c 'import json; print(next(p for p in json.load(open("../render-gpu.json"))["npm"] if p.split("@")[0]=="hyperframes"))')"
