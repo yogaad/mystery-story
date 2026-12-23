@@ -64,4 +64,7 @@ RUN /opt/rg-deps/mystery-story/node_modules/.bin/hyperframes browser path \
     && python3 -c "import runpod"
 COPY .build/worker/ /worker/
 WORKDIR /worker
+RUN python3 -c 'import handler' \
+    && browser="$(find /opt/hf-cache/chrome -type f -name chrome-headless-shell -print -quit)" \
+    && "$browser" --no-sandbox --disable-dev-shm-usage --dump-dom 'data:text/html,<p>render-ok</p>' | grep -q render-ok
 CMD ["python3", "-u", "/worker/handler.py"]
