@@ -14,12 +14,13 @@ MAN=".rg/render-gpu.json"
 [ -f index.html ] || { echo "index.html tidak ada di $(pwd), bukan folder hf" >&2; exit 2; }
 
 field() { python3 -c 'import json,sys; v=json.load(open(sys.argv[1])).get(sys.argv[2]) or []; sys.stdout.write("".join(str(x) + "\n" for x in v))' "$MAN" "$1"; }
-mapfile -t NPM < <(field npm)
-mapfile -t PIP < <(field pip)
-mapfile -t ARGS < <(field render_args)
+NPM=(); PIP=(); ARGS=()
+while IFS= read -r item; do NPM+=("$item"); done < <(field npm)
+while IFS= read -r item; do PIP+=("$item"); done < <(field pip)
+while IFS= read -r item; do ARGS+=("$item"); done < <(field render_args)
 
 ROOT="${RG_DEPS_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/mha-rg}"
-KEY=$(printf '%s\n' "${NPM[@]}" "--" "${PIP[@]}" | sha1sum | cut -c1-12)
+KEY=$(printf '%s\n' "${NPM[@]-}" "--" "${PIP[@]-}" | python3 -c 'import hashlib,sys; print(hashlib.sha1(sys.stdin.buffer.read()).hexdigest()[:12])')
 DEPS="$ROOT/$KEY"
 mkdir -p "$DEPS"
 
@@ -66,7 +67,7 @@ command -v hyperframes >/dev/null || { echo "hyperframes tidak terpasang (cek np
 
 echo "RG_PROGRESS 0.05 render HyperFrames"
 mkdir -p "$(dirname "$OUT")"
-hyperframes render -o "$OUT" --fps "$FPS" --crf "$CRF" "${ARGS[@]}"
+hyperframes render -o "$OUT" --fps "$FPS" --crf "$CRF" ${ARGS[@]+"${ARGS[@]}"}
 [ -s "$OUT" ] || { echo "render selesai tanpa file $OUT" >&2; exit 4; }
 # hasil docker lokal (root) dikembalikan ke pemilik folder mesin
 if [ -n "${RG_CHOWN:-}" ]; then chown -R "$RG_CHOWN" "$(dirname "$OUT")" 2>/dev/null || true; fi

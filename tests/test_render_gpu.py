@@ -1,5 +1,6 @@
 """mha.render_gpu: dashboard switch -> cloud job or local render (Docker image, then this machine), same job script."""
 import io
+import hashlib
 import json
 import os
 import re
@@ -68,7 +69,8 @@ class FakeRenderGpu:
                         return self._json(200, {"id": m.group(1), "status": "running", "progress": 0.5})
                     out = j["fields"]["outputs"].replace("/", "__")
                     return self._json(200, {"id": m.group(1), "status": fake.status, "progress": 1, "error": "x" if fake.status != "done" else None,
-                                            "gpu": "RTX A4500", "cost_usd": 0.01, "result": {"outputs": [{"file": out, "bytes": 14}]}})
+                                            "gpu": "RTX A4500", "cost_usd": 0.01, "result": {"outputs": [{"file": out, "bytes": 14,
+                                            "sha256": hashlib.sha256(b'MP4-DARI-CLOUD').hexdigest()}]}})
                 self._json(404, {})
 
             def do_POST(self):
