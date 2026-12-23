@@ -19,11 +19,13 @@ Env:
   MHA_RENDER_MODE    auto (bawaan, ikut saklar) | cloud | local (docker lalu mesin) | host (langsung di mesin, perilaku lama)
   MHA_RG_DOCKER      auto (bawaan: dipakai kalau daemon Docker hidup) | 1 (wajib) | 0 (jangan)
   MHA_RG_IMAGE       ganti tag image worker dari render-gpu.json
+  MHA_RG_DOCKER_ARGS argumen tambahan untuk `docker run` lokal (mis. "--network host")
   MHA_HF_PACKAGE     ganti paket hyperframes dari render-gpu.json
 """
 import argparse
 import json
 import os
+import shlex
 import shutil
 import subprocess
 import sys
@@ -197,8 +199,9 @@ def render_docker(hf, out_rel, fps, crf, m, timeout=7200):
     os.makedirs(cache, exist_ok=True)
     uid = "%d:%d" % (os.getuid(), os.getgid()) if hasattr(os, "getuid") else ""
     cmd = ["docker", "run", "--rm", "-v", "%s:/work" % os.path.abspath(hf), "-w", "/work",
-           "-v", "%s:/rg-deps" % cache, "-e", "RG_DEPS_DIR=/rg-deps", "-e", "RG_CHOWN=" + uid,
-           m["image"], "bash", ".rg/rg_render.sh", out_rel, str(int(fps)), str(int(crf))]
+           "-v", "%s:/rg-deps" % cache, "-e", "RG_DEPS_DIR=/rg-deps", "-e", "RG_CHOWN=" + uid]
+    cmd += shlex.split(os.environ.get("MHA_RG_DOCKER_ARGS", ""))
+    cmd += [m["image"], "bash", ".rg/rg_render.sh", out_rel, str(int(fps)), str(int(crf))]
     warn("render lokal di image %s" % m["image"])
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
     if r.returncode != 0 or not os.path.exists(os.path.join(hf, out_rel)):
