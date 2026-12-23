@@ -1,0 +1,28 @@
+# Build image render slim mystery-story (render/Dockerfile) lalu push ke GHCR. Dijalankan manual.
+# Hasil: ghcr.io/yogaad/mystery-story-render:<12 karakter sha commit terakhir yang mengubah render/ atau tools/rg_render.sh>. Package perlu dijadikan public sekali
+# supaya RunPod bisa menarik tanpa kredensial (Settings package di GitHub).
+name: render-image
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build dan push
+        run: PUSH=1 render/build.sh
+      - name: Ukuran terkompresi
+        run: |
+          TAG=ghcr.io/yogaad/mystery-story-render:$(git log -1 --format=%H -- render tools/rg_render.sh | cut -c1-12)
+          docker manifest inspect -v "$TAG" | python3 -c 'import json,sys; m=json.load(sys.stdin); m=m[0] if isinstance(m,list) else m; l=m["OCIManifest" if "OCIManifest" in m else "SchemaV2Manifest"]["layers"]; print("terkompresi MB", round(sum(x["size"] for x in l)/1e6))' | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "tag: $TAG" >> "$GITHUB_STEP_SUMMARY"

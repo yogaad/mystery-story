@@ -245,6 +245,33 @@ class RenderGpuTest(unittest.TestCase):
         self.assertEqual(len(open(os.path.join(self.tmp, "npm.log")).read().splitlines()), 1)
 
 
+    def test_job_script_uses_deps_baked_in_the_image_when_versions_match(self):
+        baked = os.path.join(self.tmp, "baked")
+        bin_dir = os.path.join(baked, "node_modules", ".bin")
+        os.makedirs(bin_dir)
+        os.makedirs(os.path.join(baked, "node_modules", "hyperframes"))
+        hf_bin = os.path.join(bin_dir, "hyperframes")
+        with open(hf_bin, "w") as f:
+            f.write('#!/bin/sh\necho baked > baked.txt\nwhile [ "$1" != "-o" ]; do shift; done\nmkdir -p "$(dirname "$2")"; echo video > "$2"\n')
+        os.chmod(hf_bin, 0o755)
+        pkg = os.path.join(baked, "node_modules", "hyperframes", "package.json")
+        no_npm = os.path.join(self.tmp, "nonpm")
+        os.makedirs(no_npm)
+        with open(os.path.join(no_npm, "npm"), "w") as f:   # npm must not be called when the image already has the deps
+            f.write("#!/bin/sh\necho npm-dipanggil >&2\nexit 9\n")
+        os.chmod(os.path.join(no_npm, "npm"), 0o755)
+        os.environ.update(PATH=no_npm + os.pathsep + os.environ.get("PATH", ""), RG_DEPS_DIR=os.path.join(self.tmp, "deps"), RG_BAKED_DEPS=baked)
+        render_gpu.prepare(self.hf, render_gpu.manifest())
+        json.dump({"version": "0.10.41"}, open(pkg, "w"))
+        self.assertEqual(render_gpu.render_host_script(self.hf, "renders/daily.mp4", 30, 21), {"mode": "host"})
+        self.assertEqual(open(os.path.join(self.hf, "baked.txt")).read().strip(), "baked")
+        self.assertFalse(os.path.exists(os.path.join(self.tmp, "deps")) and any(
+            f == "npm.ok" for _, _, fs in os.walk(os.path.join(self.tmp, "deps")) for f in fs))   # cache untouched
+        json.dump({"version": "0.10.40"}, open(pkg, "w"))   # other version in the image: install from the manifest
+        with self.assertRaises(RuntimeError):
+            render_gpu.render_host_script(self.hf, "renders/daily.mp4", 30, 21)
+
+
 class DailyUsesRenderGpuTest(unittest.TestCase):
     def test_daily_render_goes_through_render_gpu(self):
         d = tempfile.mkdtemp()

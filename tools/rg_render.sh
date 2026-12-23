@@ -24,21 +24,44 @@ DEPS="$ROOT/$KEY"
 mkdir -p "$DEPS"
 
 echo "RG_PROGRESS 0.02 pasang dependensi"
-if [ -x /opt/rg-deps/mystery/node_modules/.bin/hyperframes ]; then
-  ln -sfn /opt/rg-deps/mystery/node_modules "$DEPS/npm/node_modules" 2>/dev/null || true
-  mkdir -p "$DEPS/npm"; ln -sfn /opt/rg-deps/mystery/node_modules "$DEPS/npm/node_modules"
-  touch "$DEPS/npm.ok"
-fi
-if [ "${#NPM[@]}" -gt 0 ] && [ ! -f "$DEPS/npm.ok" ]; then
-  npm install --prefix "$DEPS/npm" --no-save --no-audit --no-fund --no-package-lock --loglevel=error "${NPM[@]}" >&2
-  touch "$DEPS/npm.ok"
+# paket npm yang sudah terpasang di image (image slim mystery-story: $RG_BAKED_DEPS, image gabungan render-gpu:
+# /opt/rg-deps/mystery) dipakai kalau versinya sama persis dengan manifest, jadi job tidak npm install
+baked_ok() {   # $1 = folder berisi node_modules; cocok kalau tiap paket "nama@versi" di manifest terpasang dengan versi itu
+  python3 - "$1" "${NPM[@]}" <<'PY'
+import json, os, sys
+root, pkgs = sys.argv[1], sys.argv[2:]
+for spec in pkgs:
+    scoped = spec.startswith("@")
+    name, _, ver = spec[scoped:].partition("@")
+    name = "@" * scoped + name
+    try:
+        got = json.load(open(os.path.join(root, "node_modules", name, "package.json")))["version"]
+    except (OSError, ValueError, KeyError):
+        sys.exit(1)
+    if ver and got != ver:
+        sys.exit(1)
+PY
+}
+NPM_BIN="$DEPS/npm/node_modules/.bin"
+if [ "${#NPM[@]}" -gt 0 ]; then
+  for dir in ${RG_BAKED_DEPS:-} /opt/rg-deps/mystery-story /opt/rg-deps/mystery; do
+    if [ -x "$dir/node_modules/.bin/hyperframes" ] && baked_ok "$dir"; then
+      NPM_BIN="$dir/node_modules/.bin"   # langsung dari image, cache tidak disentuh
+      echo "dependensi npm dari image: $dir" >&2
+      break
+    fi
+  done
+  if [ "$NPM_BIN" = "$DEPS/npm/node_modules/.bin" ] && [ ! -f "$DEPS/npm.ok" ]; then
+    npm install --prefix "$DEPS/npm" --no-save --no-audit --no-fund --no-package-lock --loglevel=error "${NPM[@]}" >&2
+    touch "$DEPS/npm.ok"
+  fi
 fi
 if [ "${#PIP[@]}" -gt 0 ] && [ ! -f "$DEPS/pip.ok" ]; then
   python3 -m pip install --quiet --target "$DEPS/py" "${PIP[@]}" >&2
   touch "$DEPS/pip.ok"
 fi
 [ -d "$DEPS/py" ] && export PYTHONPATH="$DEPS/py${PYTHONPATH:+:$PYTHONPATH}"
-export PATH="$DEPS/npm/node_modules/.bin:$PATH"
+export PATH="$NPM_BIN:$PATH"
 command -v hyperframes >/dev/null || { echo "hyperframes tidak terpasang (cek npm di $MAN)" >&2; exit 3; }
 
 echo "RG_PROGRESS 0.05 render HyperFrames"
