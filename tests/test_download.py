@@ -29,3 +29,23 @@ def test_legacy_real_mp4(tmp_path):
     r.headers = {}
     _save_video(r, dest, {'bytes': len(data)})
     assert dest.read_bytes() == data
+
+
+def test_status_putus_tidak_render_lokal(monkeypatch, tmp_path):
+    from mha import render_gpu as rg
+    answers = [io.BytesIO(b'{"id":"j"}'), OSError('putus'), io.BytesIO(b'{"status":"failed"}')]
+
+    def req(*a, **k):
+        answer = answers.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    monkeypatch.setattr(rg, '_req', req)
+    monkeypatch.setattr(rg, 'bundle', lambda hf, m, dest: open(dest, 'wb').close() or dest)
+    args = (str(tmp_path), 'renders/a.mp4', 30, 21, {'app': 'mystery-story'})
+    with pytest.raises(RuntimeError, match='failed'):       # status akhir terbaca: boleh render lokal
+        rg.render_cloud(*args, poll=0)
+    answers[:] = [io.BytesIO(b'{"id":"j"}'), OSError('putus')]
+    with pytest.raises(IOError, match='ditahan'):
+        rg.render_cloud(*args, poll=0, lost_s=0)

@@ -134,7 +134,7 @@ def _multipart(fields, file_field, file_path):
     return b"".join(out), "multipart/form-data; boundary=" + boundary
 
 
-def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None):
+def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None, lost_s=3600):
     """Send the hf folder to render-gpu and download the result into <hf>/<out_rel>. Raises RuntimeError on failure."""
     app = m["app"]
     with tempfile.TemporaryDirectory() as tmp:
@@ -149,13 +149,21 @@ def render_cloud(hf, out_rel, fps, crf, m, label=None, poll=3.0, wait_s=None):
                 jid = json.loads(r.read())["id"]
         except (OSError, ValueError, KeyError, urllib.error.URLError) as e:
             raise RuntimeError("kirim job gagal: %s" % e)
-    t0, last = time.time(), None
+    t0, last, lost = time.time(), None, None
     while True:
         try:
             with _req("/jobs/%s" % jid) as r:
                 job = json.loads(r.read())
+            lost = None
         except (OSError, ValueError, urllib.error.URLError) as e:
-            raise RuntimeError("status job %s tidak terbaca: %s" % (jid, e))
+            # job sudah diterima cloud: render lokal sekarang berarti render dua kali, jadi coba lagi.
+            # IOError (bukan RuntimeError) supaya render_hf tidak jatuh ke render lokal.
+            lost = lost or time.time()
+            if time.time() - lost >= lost_s:
+                raise IOError("status job %s tidak terbaca, render lokal ditahan: %s" % (jid, e))
+            warn("status job %s belum terbaca (%s), coba lagi" % (jid, e))
+            time.sleep(poll)
+            continue
         line = "%s %d%%" % (job.get("status"), round((job.get("progress") or 0) * 100))
         if line != last:
             warn("job %s %s" % (jid, line))
