@@ -19,6 +19,8 @@ LLM_URL = "https://9ai.imeijistudio.org/v1/chat/completions"
 LLM_MODEL = "cc/claude-opus-5-5"
 # output cap; a story JSON hit the old 16000 cap and came back cut mid-JSON (Derbyshire, 19 Dec). Env MHA_LLM_MAX_TOKENS overrides.
 LLM_MAX_TOKENS = int(os.environ.get("MHA_LLM_MAX_TOKENS") or 32000)
+# thinking is on by default and shares max_tokens with the answer; "low" leaves room for the JSON. Env MHA_LLM_EFFORT: low|medium|high, "off" = do not send.
+LLM_EFFORT = os.environ.get("MHA_LLM_EFFORT") or "low"
 # "strong" wave variation: pink noise at -48 dBFS + a slow +-0.3 % gain wobble; the digital fingerprint changes, the ear hears nothing
 NOISE_DB, DRIFT = -48.0, 0.003
 
@@ -76,8 +78,10 @@ def llm(prompt, max_tokens=None):
     """Answer text from Opus 5.5. The gateway streams server-sent events, so read both shapes.
     Raises LLMTruncated when the answer hit the max_tokens cap (finish_reason "length"/"max_tokens")."""
     cap = int(max_tokens or LLM_MAX_TOKENS)
-    with _post(LLM_URL, key("imeiji_api_key"), {"model": LLM_MODEL, "max_tokens": cap, "stream": True,
-                                                 "messages": [{"role": "user", "content": prompt}]}, 900) as r:
+    body = {"model": LLM_MODEL, "max_tokens": cap, "stream": True, "messages": [{"role": "user", "content": prompt}]}
+    if LLM_EFFORT != "off":
+        body["reasoning_effort"] = LLM_EFFORT
+    with _post(LLM_URL, key("imeiji_api_key"), body, 900) as r:
         raw = r.read().decode("utf-8")
     if not raw.lstrip().startswith("data:"):
         c = json.loads(raw)["choices"][0]

@@ -37,6 +37,19 @@ class LLMTest(unittest.TestCase):
         self.assertEqual(sent["max_tokens"], relay.LLM_MAX_TOKENS)
         self.assertGreaterEqual(relay.LLM_MAX_TOKENS, 32000)
 
+    def test_sends_low_effort_unless_off(self):
+        sent = []
+        def fake(url, k, body, timeout):
+            sent.append(body)
+            return _sse(["{}"], "stop")
+        with mock.patch.object(relay, "_post", fake):
+            with mock.patch.object(relay, "LLM_EFFORT", "low"):
+                relay.llm("x")
+            with mock.patch.object(relay, "LLM_EFFORT", "off"):
+                relay.llm("x")
+        self.assertEqual(sent[0]["reasoning_effort"], "low")
+        self.assertNotIn("reasoning_effort", sent[1])
+
     def test_truncated_stream_raises(self):
         with mock.patch.object(relay, "_post", lambda *a: _sse(['{"a": ', '"b'], "length")):
             with self.assertRaises(relay.LLMTruncated):
