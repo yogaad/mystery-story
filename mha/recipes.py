@@ -670,14 +670,21 @@ def r_route_geo(sc, pr, ch):
     cam_pts = [(0.5, 0.5)]
     xs = [m.xy(p["lon"], p["lat"])[0] / W for p in P]
     follow = max(xs) - min(xs) > 0.4   # a wide route is too small in a 9:16 frame: the camera closes in and sails with the ship
+    legs = len(P) - 1
+    if nav:
+        try:
+            sea, symbol = geomap.voyage(m.proj, P, 86 / (1.8 if follow else 1.0))
+        except geomap.NoPassage:
+            # Peta selebar ini menutup selat sempit (mis. Inggris ke Arktik Kanada), atau dua tempat jatuh di titik
+            # yang sama. Daripada video harian gagal atau kapal digambar menembus daratan: penanda tempat saja.
+            follow, legs = False, 0
     ZC = 1.8 if follow else 1.0
     DM = 1.0 if follow else 0.05   # parallax depth of everything that belongs to the map: 1.0 = moves with the camera
     L[0]["depth"] = DM
     if nav:
-        sea, symbol = geomap.voyage(m.proj,P,86/ZC)
         sc['coast_projection'] = [m.proj.lon_c,m.proj.m_c,m.proj.k,m.proj.cx,m.proj.cy]
     legs_t = []
-    for i in range(len(P) - 1):
+    for i in range(legs):
         pts = sea[i] if nav else geomap.polyline_px(m, m.legs[i])
         t0 = times[i] + 0.25
         t1 = max(t0 + 1.0, times[i + 1] - 0.05)
